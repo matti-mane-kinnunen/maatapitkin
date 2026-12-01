@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "dates": [
   "2026-12-08",
   "2026-12-11",
@@ -7,7 +7,7 @@
   "2026-12-13"
  ],
  "draft": false,
- "departures": 14623,
+ "departures": 14774,
  "warnings": 0,
  "capitals": {
   "2026-12-08": {
@@ -342,7 +342,7 @@
  },
  "origins": {
   "Stockholm": {
-   "generated": "2026-11-30",
+   "generated": "2026-12-01",
    "dates": [
     "2026-12-08",
     "2026-12-11",
@@ -350,7 +350,7 @@
     "2026-12-13"
    ],
    "draft": false,
-   "departures": 14623,
+   "departures": 14774,
    "warnings": 0,
    "capitals": {
     "2026-12-08": {
@@ -685,7 +685,7 @@
    }
   },
   "Copenhagen": {
-   "generated": "2026-11-30",
+   "generated": "2026-12-01",
    "dates": [
     "2026-12-08",
     "2026-12-11",
@@ -693,7 +693,7 @@
     "2026-12-13"
    ],
    "draft": false,
-   "departures": 14623,
+   "departures": 14774,
    "warnings": 0,
    "capitals": {
     "2026-12-08": {
@@ -1028,7 +1028,7 @@
    }
   },
   "London": {
-   "generated": "2026-11-30",
+   "generated": "2026-12-01",
    "dates": [
     "2026-12-08",
     "2026-12-11",
@@ -1036,7 +1036,7 @@
     "2026-12-13"
    ],
    "draft": false,
-   "departures": 14623,
+   "departures": 14774,
    "warnings": 0,
    "capitals": {
     "2026-12-08": {
@@ -1371,7 +1371,7 @@
    }
   },
   "Berlin": {
-   "generated": "2026-11-30",
+   "generated": "2026-12-01",
    "dates": [
     "2026-12-08",
     "2026-12-11",
@@ -1379,7 +1379,7 @@
     "2026-12-13"
    ],
    "draft": false,
-   "departures": 14623,
+   "departures": 14774,
    "warnings": 0,
    "capitals": {
     "2026-12-08": {
@@ -1714,7 +1714,7 @@
    }
   },
   "Paris": {
-   "generated": "2026-11-30",
+   "generated": "2026-12-01",
    "dates": [
     "2026-12-08",
     "2026-12-11",
@@ -1722,7 +1722,7 @@
     "2026-12-13"
    ],
    "draft": false,
-   "departures": 14623,
+   "departures": 14774,
    "warnings": 0,
    "capitals": {
     "2026-12-08": {
@@ -2057,7 +2057,7 @@
    }
   },
   "Rome": {
-   "generated": "2026-11-30",
+   "generated": "2026-12-01",
    "dates": [
     "2026-12-08",
     "2026-12-11",
@@ -2065,7 +2065,7 @@
     "2026-12-13"
    ],
    "draft": false,
-   "departures": 14623,
+   "departures": 14774,
    "warnings": 0,
    "capitals": {
     "2026-12-08": {
@@ -2400,7 +2400,7 @@
    }
   },
   "Hamburg": {
-   "generated": "2026-11-30",
+   "generated": "2026-12-01",
    "dates": [
     "2026-12-08",
     "2026-12-11",
@@ -2408,7 +2408,7 @@
     "2026-12-13"
    ],
    "draft": false,
-   "departures": 14623,
+   "departures": 14774,
    "warnings": 0,
    "capitals": {
     "2026-12-08": {

@@ -1,6 +1,6 @@
 # Journeys from Helsinki
 
-_leave Helsinki Tue 8.12.2026 from 17:00 · generated 30.11.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
+_leave Helsinki Tue 8.12.2026 from 17:00 · generated 1.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -21,7 +21,7 @@ _leave Helsinki Tue 8.12.2026 from 17:00 · generated 30.11.2026. Change 20 min 
 | Luxembourg | Tue 8.12. 17:35 | Thu 10.12. 12:49 | 44 h 14 min | 7 | 2 | 0 | fewest changes: 46 h 14 min, 5 ch., 0 hotel |
 | London | Tue 8.12. 17:35 | Thu 10.12. 11:57 | 44 h 22 min | 7 | 2 | 0 | fewest changes: 46 h 22 min, 5 ch., 0 hotel |
 | Budapest | Tue 8.12. 17:35 | Thu 10.12. 13:02 | 44 h 27 min | 6 | 2 | 0 | fewest changes: 48 h 00 min, 5 ch., 0 hotel |
-| Warsaw | Wed 9.12. 07:30 | Thu 10.12. 13:07 | 30 h 37 min | 5 | 0 | 1 (Vilnius) |  |
+| Warsaw | Wed 9.12. 07:30 | Thu 10.12. 13:07 | 30 h 37 min | 5 | 0 | 1 (Vilnius) | fewest hotel nights: 53 h 33 min, 5 ch., 0 hotel |
 | Rome | Tue 8.12. 17:35 | Thu 10.12. 15:49 | 47 h 14 min | 9 | 2 | 0 | fewest changes: 50 h 05 min, 5 ch., 0 hotel |
 | San Marino | Tue 8.12. 17:35 | Thu 10.12. 16:00 | 47 h 25 min | 11 | 2 | 0 | fewest changes: 50 h 25 min, 6 ch., 0 hotel |
 | Cardiff | Tue 8.12. 17:35 | Thu 10.12. 15:08 | 47 h 33 min | 8 | 2 | 0 | fewest changes: 49 h 34 min, 6 ch., 0 hotel |
@@ -126,7 +126,7 @@ Not reachable without night trains: Valletta, Podgorica
 | Bratislava | Tue 8.12. 07:30 | Wed 9.12. 23:12 | 40 h 42 min | arrives 11 h 58 min earlier |
 | Luxembourg | Tue 8.12. 05:32 | Wed 9.12. 23:49 | 43 h 17 min | arrives 13 h 00 min earlier |
 | London | Tue 8.12. 05:32 | Thu 10.12. 08:30 | 52 h 58 min | arrives 3 h 27 min earlier |
-| Budapest | Tue 8.12. 05:32 | Thu 10.12. 08:29 | 51 h 57 min | arrives 4 h 33 min earlier |
+| Budapest | Tue 8.12. 07:30 | Thu 10.12. 08:29 | 49 h 59 min | arrives 4 h 33 min earlier |
 | Warsaw | Tue 8.12. 07:30 | Wed 9.12. 13:07 | 30 h 37 min | arrives 24 h 00 min earlier |
 | Rome | Tue 8.12. 05:32 | Thu 10.12. 14:49 | 58 h 17 min | arrives 1 h 00 min earlier |
 | San Marino | Tue 8.12. 05:32 | Thu 10.12. 15:00 | 58 h 28 min | arrives 1 h 00 min earlier |
@@ -136,7 +136,7 @@ Not reachable without night trains: Valletta, Podgorica
 | Edinburgh | Tue 8.12. 05:32 | Thu 10.12. 13:38 | 58 h 06 min | arrives 3 h 53 min earlier |
 | Monaco | Tue 8.12. 05:32 | Thu 10.12. 14:59 | 58 h 27 min | arrives 4 h 28 min earlier |
 | Zagreb | Tue 8.12. 05:32 | Thu 10.12. 10:30 | 53 h 58 min | arrives 9 h 28 min earlier |
-| Belgrade | Tue 8.12. 05:32 | Thu 10.12. 15:15 | 58 h 43 min | arrives 6 h 00 min earlier |
+| Belgrade | Tue 8.12. 07:30 | Thu 10.12. 15:15 | 56 h 45 min | arrives 6 h 00 min earlier |
 | Madrid | Tue 8.12. 05:32 | Thu 10.12. 18:17 | 61 h 45 min | arrives 4 h 25 min earlier |
 | Bucharest | – | – | – | no gain: take the 17:00 journey |
 | Kyiv | Tue 8.12. 07:30 | Thu 10.12. 09:49 | 50 h 19 min | arrives 24 h 00 min earlier |
@@ -176,9 +176,9 @@ Not reachable without night trains: Valletta, Podgorica
 | Boden | Wed 9.12. 11:35 | 19 h 15 min | 2 | 0 |
 | Göteborg | Wed 9.12. 11:47 | 19 h 12 min | 2 | 0 |
 | Malmö | Wed 9.12. 11:53 | 19 h 18 min | 2 | 0 |
-| Haparanda | Wed 9.12. 12:23 | 8 h 20 min | 1 | 0 |
+| Haparanda | Wed 9.12. 12:23 | 14 h 10 min | 1 | 0 |
 | Östersund | Wed 9.12. 12:37 | 20 h 17 min | 3 | 0 |
-| Valga | Wed 9.12. 14:14 | 6 h 44 min | 1 | 0 |
+| Valga | Wed 9.12. 14:02 | 6 h 32 min | 1 | 0 |
 | Aarhus | Wed 9.12. 16:38 | 24 h 03 min | 4 | 0 |
 | Storlien | Wed 9.12. 18:27 | 26 h 07 min | 3 | 0 |
 | Hamburg | Wed 9.12. 19:01 | 26 h 26 min | 4 | 0 |
@@ -222,11 +222,11 @@ Not reachable without night trains: Valletta, Podgorica
 | Brno | Thu 10.12. 12:41 | 44 h 06 min | 6 | 0 |
 | Wroclaw | Thu 10.12. 12:54 | 44 h 19 min | 6 | 1 |
 | Lyon | Thu 10.12. 12:59 | 44 h 24 min | 7 | 0 |
-| Kolding | Thu 10.12. 12:59 | 44 h 24 min | 3 | 0 |
 | Bordeaux | Thu 10.12. 13:14 | 44 h 39 min | 8 | 0 |
 | Brescia | Thu 10.12. 13:21 | 44 h 46 min | 9 | 0 |
 | Bologna | Thu 10.12. 13:24 | 44 h 49 min | 9 | 0 |
 | Genoa | Thu 10.12. 13:44 | 45 h 09 min | 9 | 0 |
+| Kolding | Thu 10.12. 13:44 | 45 h 09 min | 3 | 0 |
 | Torino | Thu 10.12. 13:54 | 45 h 19 min | 9 | 0 |
 | Florence | Thu 10.12. 14:04 | 45 h 29 min | 9 | 0 |
 | Nantes | Thu 10.12. 14:20 | 45 h 45 min | 8 | 0 |
@@ -250,6 +250,7 @@ Not reachable without night trains: Valletta, Podgorica
 | Manchester | Thu 10.12. 15:19 | 47 h 44 min | 8 | 0 |
 | Leeds | Thu 10.12. 15:21 | 47 h 46 min | 8 | 0 |
 | Liverpool | Thu 10.12. 15:23 | 47 h 48 min | 8 | 0 |
+| Krakow | Thu 10.12. 16:27 | 33 h 57 min | 6 | 1 |
 | Brest | Thu 10.12. 16:29 | 47 h 54 min | 8 | 0 |
 | Bradford | Thu 10.12. 16:01 | 48 h 26 min | 9 | 0 |
 | Hendaye | Thu 10.12. 17:04 | 48 h 29 min | 8 | 0 |
@@ -272,7 +273,6 @@ Not reachable without night trains: Valletta, Podgorica
 | Zaragoza | Thu 10.12. 21:46 | 53 h 11 min | 9 | 0 |
 | Villa San Giovanni | Thu 10.12. 21:46 | 53 h 11 min | 10 | 0 |
 | Lviv | Thu 10.12. 22:56 | 53 h 21 min | 7 | 1 |
-| Krakow | Thu 10.12. 22:53 | 40 h 23 min | 6 | 1 |
 | Messina | Thu 10.12. 23:00 | 54 h 25 min | 11 | 0 |
 | Valencia | Thu 10.12. 23:34 | 54 h 59 min | 9 | 0 |
 | Stranraer | Thu 10.12. 23:00 | 55 h 25 min | 10 | 0 |
@@ -355,14 +355,14 @@ _Fastest: 20 h 48 min, arrive Wed 9.12. 13:23, 2 changes, 0 hotel nights_
 _Fastest: 9 h 14 min, arrive Wed 9.12. 16:44, 2 changes, 0 hotel nights_
 
 - Wed 9.12. 07:30 → Wed 9.12. 09:30  **Helsinki → Tallinn**  Megastar
-- Wed 9.12. 10:22 → Wed 9.12. 14:14  **Tallinn → Valga**  Elron
+- Wed 9.12. 10:32 → Wed 9.12. 14:02  **Tallinn → Valga**  E35 Tallinn
 - Wed 9.12. 14:25 → Wed 9.12. 16:44  **Valga → Riga**  875
 
 ### Vilnius
 _Fastest: 13 h 56 min, arrive Wed 9.12. 21:26, 3 changes, 0 hotel nights_
 
 - Wed 9.12. 07:30 → Wed 9.12. 09:30  **Helsinki → Tallinn**  Megastar
-- Wed 9.12. 10:22 → Wed 9.12. 14:14  **Tallinn → Valga**  Elron
+- Wed 9.12. 10:32 → Wed 9.12. 14:02  **Tallinn → Valga**  E35 Tallinn
 - Wed 9.12. 14:25 → Wed 9.12. 16:44  **Valga → Riga**  875
 - Wed 9.12. 16:55 → Wed 9.12. 21:26  **Riga → Vilnius**  891/892
 
@@ -624,12 +624,23 @@ _Fewest changes: 48 h 00 min, arrive Thu 10.12. 16:35, 5 changes, 0 hotel nights
 _Fastest: 30 h 37 min, arrive Thu 10.12. 13:07, 5 changes, 1 hotel nights_
 
 - Wed 9.12. 07:30 → Wed 9.12. 09:30  **Helsinki → Tallinn**  Megastar
-- Wed 9.12. 10:22 → Wed 9.12. 14:14  **Tallinn → Valga**  Elron
+- Wed 9.12. 10:32 → Wed 9.12. 14:02  **Tallinn → Valga**  E35 Tallinn
 - Wed 9.12. 14:25 → Wed 9.12. 16:44  **Valga → Riga**  875
 - Wed 9.12. 16:55 → Wed 9.12. 21:26  **Riga → Vilnius**  891/892
 - 🛏 Overnight in Vilnius (Wed 9.12. 21:26 → Thu 10.12. 06:27)
 - Thu 10.12. 06:27 → Thu 10.12. 08:52  **Vilnius → Mockava**  31
 - Thu 10.12. 09:05 → Thu 10.12. 13:07  **Mockava → Warsaw**  IC Wigry
+
+### Warsaw — fewest hotel nights
+_Fewest hotel nights: 53 h 33 min, arrive Thu 10.12. 22:08, 5 changes, 0 hotel nights_
+
+- Tue 8.12. 17:35 → Tue 8.12. 19:49  **Helsinki → Turku**  IC
+- Tue 8.12. 20:55 → Wed 9.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
+- Wait 4 h 13 min in Stockholm
+- Wed 9.12. 10:43 → Wed 9.12. 21:57  **Stockholm → Hamburg**  IC
+- Wed 9.12. 22:28 → Thu 10.12. 06:55  **Hamburg → Munich**  ICE  (night)
+- Thu 10.12. 08:03 → Thu 10.12. 12:47  **Munich → Vienna**  IC
+- Thu 10.12. 14:10 → Thu 10.12. 22:08  **Vienna → Warsaw**  IC
 
 ### Rome
 _Fastest: 47 h 14 min, arrive Thu 10.12. 15:49, 9 changes, 0 hotel nights_
@@ -920,7 +931,7 @@ _Fewest changes: 65 h 02 min, arrive Fri 11.12. 10:37, 6 changes, 0 hotel nights
 _Fastest: 50 h 19 min, arrive Fri 11.12. 09:49, 6 changes, 1 hotel nights_
 
 - Wed 9.12. 07:30 → Wed 9.12. 09:30  **Helsinki → Tallinn**  Megastar
-- Wed 9.12. 10:22 → Wed 9.12. 14:14  **Tallinn → Valga**  Elron
+- Wed 9.12. 10:32 → Wed 9.12. 14:02  **Tallinn → Valga**  E35 Tallinn
 - Wed 9.12. 14:25 → Wed 9.12. 16:44  **Valga → Riga**  875
 - Wed 9.12. 16:55 → Wed 9.12. 21:26  **Riga → Vilnius**  891/892
 - 🛏 Overnight in Vilnius (Wed 9.12. 21:26 → Thu 10.12. 06:27)
