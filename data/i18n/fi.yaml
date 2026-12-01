@@ -189,7 +189,7 @@ og_desc: "{origin_from} {n} pääkaupunkiin Euroopassa ja Välimeren ympärillä
 og_alt: "Kartta junamatkoista {origin_from} pääkaupunkeihin Euroopassa ja Välimeren ympärillä"
 
 # --- own settings, worked out in the browser (IDEA-21) ---
-own_summary: "Muu päivä tai kellonaika …"
+own_summary: "Lisää: kellonaika, vaihtoaika, lautat, bussit …"
 own_date: "Päivä"
 own_time: "Lähtö aikaisintaan"
 own_transfer: "Vaihtoaika vähintään"
@@ -244,3 +244,9 @@ cmp_stop: "{dur} pidempi kuin suoraan ({straight})."
 cmp_longer: "{dur} pidempi kuin kartan matka ({map})."
 cmp_shorter: "{dur} nopeampi kuin kartan matka ({map})."
 cmp_same: "Yhtä nopea kuin kartan matka ({map})."
+# UI review mockup (1.12.2026)
+other_date: "Muu päivä …"
+day_range_title: "Junat eroavat lähinnä arkipäivien, perjantain ja viikonlopun välillä, joten kartta on laskettu yhdelle päivälle kustakin: tämä edustaa päiviä {range} ({date}). Muille päiville valitse päivämäärä."
+stop_chip: "+ Välipysähdys"
+stop_chip_on: {"one": "Välipysähdys {place} · {n} yö", "other": "Välipysähdys {place} · {n} yötä"}
+stop_echo: {"one": "Välipysähdys: {n} yö, {place}, vain matkalla kohteeseen {dest}.", "other": "Välipysähdys: {n} yötä, {place}, vain matkalla kohteeseen {dest}."}

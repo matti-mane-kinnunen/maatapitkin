@@ -187,7 +187,7 @@ og_desc: "Ab {origin} in {n} Hauptstädte Europas und rund ums Mittelmeer mit Zu
 og_alt: "Karte der Zugreisen ab {origin} in die Hauptstädte Europas und rund ums Mittelmeer"
 
 # --- own settings, worked out in the browser (IDEA-21) ---
-own_summary: "Anderer Tag oder andere Uhrzeit …"
+own_summary: "Mehr: Uhrzeit, Umsteigezeit, Fähren, Busse …"
 own_date: "Datum"
 own_time: "Abfahrt ab"
 own_transfer: "Umsteigen mindestens"
@@ -242,3 +242,9 @@ cmp_stop: "{dur} länger als direkt ({straight})."
 cmp_longer: "{dur} länger als die Reise der Karte ({map})."
 cmp_shorter: "{dur} schneller als die Reise der Karte ({map})."
 cmp_same: "So schnell wie die Reise der Karte ({map})."
+# UI review mockup (1.12.2026)
+other_date: "Anderes Datum …"
+day_range_title: "Die Züge unterscheiden sich vor allem zwischen Werktagen, Freitag und Wochenende; deshalb wurde die Karte für je einen Tag berechnet: dieser steht für {range} ({date}). Für andere Tage ein Datum wählen."
+stop_chip: "+ Zwischenhalt"
+stop_chip_on: {"one": "Über {place} · {n} Nacht", "other": "Über {place} · {n} Nächte"}
+stop_echo: {"one": "Zwischenhalt: {n} Nacht in {place}, nur auf der Reise nach {dest}.", "other": "Zwischenhalt: {n} Nächte in {place}, nur auf der Reise nach {dest}."}
