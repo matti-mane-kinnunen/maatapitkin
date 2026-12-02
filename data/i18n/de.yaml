@@ -242,7 +242,7 @@ cmp_stop: "{dur} länger als direkt ({straight})."
 cmp_longer: "{dur} länger als die Reise der Karte ({map})."
 cmp_shorter: "{dur} schneller als die Reise der Karte ({map})."
 cmp_same: "So schnell wie die Reise der Karte ({map})."
-# UI review mockup (1.12.2026)
+# UI review (D-71)
 other_date: "Anderes Datum …"
 day_range_title: "Die Züge unterscheiden sich vor allem zwischen Werktagen, Freitag und Wochenende; deshalb wurde die Karte für je einen Tag berechnet: dieser steht für {range} ({date}). Für andere Tage ein Datum wählen."
 stop_chip: "+ Zwischenhalt"

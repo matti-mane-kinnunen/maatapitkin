@@ -244,7 +244,7 @@ cmp_stop: "{dur} pidempi kuin suoraan ({straight})."
 cmp_longer: "{dur} pidempi kuin kartan matka ({map})."
 cmp_shorter: "{dur} nopeampi kuin kartan matka ({map})."
 cmp_same: "Yhtä nopea kuin kartan matka ({map})."
-# UI review mockup (1.12.2026)
+# UI review (D-71)
 other_date: "Muu päivä …"
 day_range_title: "Junat eroavat lähinnä arkipäivien, perjantain ja viikonlopun välillä, joten kartta on laskettu yhdelle päivälle kustakin: tämä edustaa päiviä {range} ({date}). Muille päiville valitse päivämäärä."
 stop_chip: "+ Välipysähdys"

@@ -183,7 +183,7 @@ og_desc: "Da {origin} a {n} capitali d’Europa e del Mediterraneo in treno, tra
 og_alt: "Mappa dei viaggi in treno da {origin} verso le capitali d’Europa e del Mediterraneo"
 
 # --- own settings, worked out in the browser (IDEA-21) ---
-own_summary: "Altro giorno o orario …"
+own_summary: "Altro: orario, tempo di cambio, traghetti, autobus …"
 own_date: "Data"
 own_time: "Partenza dalle"
 own_transfer: "Cambi di almeno"
@@ -238,3 +238,9 @@ cmp_stop: "{dur} in più che senza tappa ({straight})."
 cmp_longer: "{dur} in più del viaggio della mappa ({map})."
 cmp_shorter: "{dur} in meno del viaggio della mappa ({map})."
 cmp_same: "Veloce come il viaggio della mappa ({map})."
+# UI review (D-71)
+other_date: "Altra data …"
+day_range_title: "I treni cambiano soprattutto tra giorni feriali, venerdì e fine settimana, quindi la mappa è calcolata per un giorno di ciascuno: questo vale per {range} ({date}). Per altri giorni scegli una data."
+stop_chip: "+ Tappa"
+stop_chip_on: {"one": "Via {place} · {n} notte", "other": "Via {place} · {n} notti"}
+stop_echo: {"one": "Tappa: {n} notte a {place}, solo per il viaggio verso {dest}.", "other": "Tappa: {n} notti a {place}, solo per il viaggio verso {dest}."}

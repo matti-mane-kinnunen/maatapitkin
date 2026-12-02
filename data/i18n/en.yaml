@@ -241,7 +241,7 @@ cmp_stop: "{dur} longer than going straight ({straight})."
 cmp_longer: "{dur} longer than the map's journey ({map})."
 cmp_shorter: "{dur} quicker than the map's journey ({map})."
 cmp_same: "As quick as the map's journey ({map})."
-# UI review mockup (1.12.2026)
+# UI review (D-71)
 other_date: "Other date …"
 day_range_title: "Trains differ mainly between weekdays, Friday and the weekend, so the map was worked out for one day of each: this stands for {range} ({date}). For any other day, pick a date."
 stop_chip: "+ Stop over"

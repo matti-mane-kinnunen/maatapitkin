@@ -187,7 +187,7 @@ og_desc: "Fra {origin} til {n} hovedstæder i Europa og omkring Middelhavet med 
 og_alt: "Kort over togrejser fra {origin} til hovedstæder i Europa og omkring Middelhavet"
 
 # --- own settings, worked out in the browser (IDEA-21) ---
-own_summary: "Anden dag eller tid …"
+own_summary: "Mere: tid, skiftetid, færger, busser …"
 own_date: "Dato"
 own_time: "Afgang fra"
 own_transfer: "Skift mindst"
@@ -242,3 +242,9 @@ cmp_stop: "{dur} længere end direkte ({straight})."
 cmp_longer: "{dur} længere end kortets rejse ({map})."
 cmp_shorter: "{dur} hurtigere end kortets rejse ({map})."
 cmp_same: "Lige så hurtig som kortets rejse ({map})."
+# UI review (D-71)
+other_date: "Anden dato …"
+day_range_title: "Togene er mest forskellige mellem hverdage, fredag og weekend, så kortet er regnet ud for én dag af hver: denne står for {range} ({date}). Vælg en dato for andre dage."
+stop_chip: "+ Ophold"
+stop_chip_on: {"one": "Via {place} · {n} nat", "other": "Via {place} · {n} nætter"}
+stop_echo: {"one": "Ophold: {n} nat i {place}, kun på rejsen til {dest}.", "other": "Ophold: {n} nætter i {place}, kun på rejsen til {dest}."}

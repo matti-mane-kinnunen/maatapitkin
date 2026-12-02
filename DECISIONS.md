@@ -77,6 +77,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-67 | A USA map from Amtrak's and Greyhound's GTFS, as a network of its own | 19.11.2026 | Accepted (live 19.11.2026) |
 | D-68 | Faster buses: an option, off by default | 20.11.2026 | Accepted |
 | D-69 | A stopover on one journey, worked out in the browser | 25.11.2026 | Accepted |
+| D-71 | A trip bar for the settings, filters by the map, the stopover beside the journey options | 2.12.2026 | Accepted |
 
 ---
 
@@ -1601,6 +1602,39 @@ them together, although only the browser uses it.
 the row, the compare line, the link and *Remove the stopover*. 20 new texts × 7 languages
 (Claude's translations, native check still open) and a guide bullet per language. Possible later: two
 or more stopovers, a stopover for the whole map.
+
+---
+
+## D-71 A trip bar for the settings, filters by the map, the stopover beside the journey options
+**Date:** 2.12.2026 · **Status:** Accepted (Matti, after trying the Hamburg map)
+
+**Context.** The controls had grown one feature at a time: about 30 in six places, settings that change
+the journeys mixed with filters that only change what is shown ("No hotel nights" next to "Night trains:
+avoid"), the stopover far down under the itinerary, and visitors asking why the days are Tue, Fri, Sat
+and Sun (UI review 1.12.2026, project doc UI-REVIEW-2026-12.md).
+
+**Decision.**
+- The bar above the map holds only settings: the day chips say what they stand for – the sampled
+  Tuesday shows as *Mon–Thu* when Friday is sampled too (D-24), with a tooltip that explains the four
+  days; an *Other date …* chip opens the date form and shows the own date and time while they are on;
+  the time chips show the time (*morning 06:00*); night trains; *More: time, change time, ferries,
+  buses …* (the D-62 form, still with its button).
+- *No hotel nights*, *Include other cities* and *All connections* move to the row above the map,
+  under the *How far in* slider.
+- The stopover (D-69) is a *+ Stop over* chip after the journey options; its form opens right under
+  them and closes once the stopover is worked out; the chip then reads *Via Vienna · 2 nights* and the
+  settings bar repeats it with *Remove the stopover*.
+- Element ids, links (#…/tue/…, /via-…/n2) and the router are unchanged, so tests/check_pages.py
+  and old links work as before. Texts and user guides in all seven languages.
+
+**Why.** One place for "how do I travel", one for "what do I want to see"; a stopover is another way
+to do the journey on screen, so it belongs with the journey options. The day labels answer the
+"why Tuesday?" question on the page itself.
+
+**Consequences.** The sv, da, fr, it (and fi, de) texts are Claude's – a native-speaker check is
+welcome. Still open from the review: one "Arrive within" filter instead of the slider + Day chips,
+the list row wording ("Option: …"), a compact settings bar on phones, a shorter header. A Thursday
+departure that reaches Friday-only trains is still only approximated by the Mon–Thu day.
 
 ---
 

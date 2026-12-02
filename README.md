@@ -157,10 +157,10 @@ been shared; to refresh it, paste the link into the
 Links to a journey: `…/maatapitkin/#lisbon/sat/no-night/fewestchanges` – place, then
 optionally the day (`tue`, `fri`, `sat`, `sun`), `no-night`, `morning`, and the journey option. The
 map's *Copy link* button gives the link for whatever is on screen.
-With own settings (*Other date or time …*, D-62) the link carries them instead of the weekday:
+With own settings (*Other date …* and *More …* in the settings bar, D-62, D-71) the link carries them instead of the weekday:
 `#rome/2026-12-03/1430/t30/noferry/nobus` – date, start time, change time, no ferries, no buses;
 the browser works the journey out when the link is opened.
-A stopover (*Stop over on the way …* under the itinerary, D-69) adds `/via-vienna/n2` – the place and
+A stopover (*+ Stop over* next to the journey options, D-69, D-71) adds `/via-vienna/n2` – the place and
 the nights – and `/l0900` when the journey goes on at another time than the morning.
 
 ## Safety net before each commit
@@ -188,7 +188,7 @@ The weekly workflow runs them first and stops if one fails. When you change a ru
 its test too.
 
 **Two routers** (IDEA-21, D-62): the map can also work journeys out in the visitor's browser
-(*Other date or time …*), with `src/router.js`, a JavaScript port of `src/journeys.py` and of the
+(*Other date …*, *More …*), with `src/router.js`, a JavaScript port of `src/journeys.py` and of the
 `Journeys` class in build.py; the same router also adds a stopover to one journey (*Stop over on
 the way …*, D-69, `Router.stopover` in both). Python stays the reference; two checks keep them together:
 
