@@ -183,7 +183,7 @@ og_desc: "De {origin} à {n} capitales d’Europe et du pourtour méditerranéen
 og_alt: "Carte des voyages en train de {origin} vers les capitales d’Europe et de la Méditerranée"
 
 # --- own settings, worked out in the browser (IDEA-21) ---
-own_summary: "Autre date ou heure …"
+own_summary: "Plus : heure, correspondances, ferries, bus …"
 own_date: "Date"
 own_time: "Départ à partir de"
 own_transfer: "Correspondances d'au moins"
@@ -238,3 +238,9 @@ cmp_stop: "{dur} de plus que sans étape ({straight})."
 cmp_longer: "{dur} de plus que le voyage de la carte ({map})."
 cmp_shorter: "{dur} de moins que le voyage de la carte ({map})."
 cmp_same: "Aussi rapide que le voyage de la carte ({map})."
+# UI review (D-71)
+other_date: "Autre date …"
+day_range_title: "Les trains diffèrent surtout entre jours de semaine, vendredi et week-end : la carte est donc calculée pour un jour de chaque. Celui-ci vaut pour {range} ({date}). Pour un autre jour, choisis une date."
+stop_chip: "+ Étape"
+stop_chip_on: {"one": "Via {place} · {n} nuit", "other": "Via {place} · {n} nuits"}
+stop_echo: {"one": "Étape : {n} nuit à {place}, seulement pour le voyage vers {dest}.", "other": "Étape : {n} nuits à {place}, seulement pour le voyage vers {dest}."}

@@ -186,7 +186,7 @@ og_desc: "{origin} to {n} capitals in Europe and around the Mediterranean by tra
 og_alt: "Map of train journeys from {origin} to capitals in Europe and around the Mediterranean"
 
 # --- own settings, worked out in the browser (IDEA-21) ---
-own_summary: "Other date or time …"
+own_summary: "More: time, change time, ferries, buses …"
 own_date: "Date"
 own_time: "Leave from"
 own_transfer: "Changes at least"
@@ -241,3 +241,9 @@ cmp_stop: "{dur} longer than going straight ({straight})."
 cmp_longer: "{dur} longer than the map's journey ({map})."
 cmp_shorter: "{dur} quicker than the map's journey ({map})."
 cmp_same: "As quick as the map's journey ({map})."
+# UI review (D-71)
+other_date: "Other date …"
+day_range_title: "Trains differ mainly between weekdays, Friday and the weekend, so the map was worked out for one day of each: this stands for {range} ({date}). For any other day, pick a date."
+stop_chip: "+ Stop over"
+stop_chip_on: {"one": "Via {place} · {n} night", "other": "Via {place} · {n} nights"}
+stop_echo: {"one": "Stopover: {n} night in {place}, on the journey to {dest} only.", "other": "Stopover: {n} nights in {place}, on the journey to {dest} only."}

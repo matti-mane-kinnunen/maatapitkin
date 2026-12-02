@@ -271,6 +271,17 @@ footer { font-size: 12px; color: var(--muted); border-top: 1px solid var(--rule)
 .itin .own.stopf { padding: 6px 14px 0; flex-basis: auto }
 .itin .own-note { margin: 6px 14px 0 }
 .chip.stop { background: var(--accent); color: var(--panel) }
+/* UI review mockup (1.12.2026): trip bar = settings that change the journeys; filters by the map */
+.controls .own > summary { color: var(--muted) }
+.seg button.otherdate { border-style: dashed }
+.trip-stop { flex-basis: 100%; margin: 0; font-size: 12px; padding: 6px 10px; border-left: 3px solid var(--accent); background: var(--panel) }
+.trip-stop button { all: unset; cursor: pointer; color: var(--accent); text-decoration: underline; margin-left: 6px }
+.reach .togs { flex-basis: 100%; color: var(--fg) }
+.reach .togs input { flex: none; max-width: none }
+.opts button.addstop { display: flex; align-items: center; border-style: dashed; font: 600 12px/1.2 var(--body); letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent) }
+.opts button.addstop[aria-pressed="true"] { border-style: solid; border-color: var(--accent) }
+.itin .own.stopf > summary { display: none }
+.itin .own.stopf:not([open]) { display: none }
 </style>
 
 <div class="wrap">
@@ -285,11 +296,6 @@ footer { font-size: 12px; color: var(--muted); border-top: 1px solid var(--rule)
         <div class="seg" id="f-start" role="group" aria-label="{{from_aria}}"><span>{{from}}</span></div>
         <div class="seg" id="f-night" role="group" aria-label="{{night_trains}}">
           <span>{{night_trains}}</span><button type="button" data-n="1">{{allowed}}</button><button type="button" data-n="0">{{avoid}}</button>
-        </div>
-        <div class="togs">
-          <label><input type="checkbox" id="f-nohotel"> {{no_hotel_nights}}</label>
-          <label><input type="checkbox" id="f-cities"> {{other_cities}}</label>
-          <label title="{{all_connections_title}}"><input type="checkbox" id="f-alllegs"> {{all_connections}}</label>
         </div>
     <a class="tolist" href="#arrivals" id="arrivals-link">{{to_list}}</a>
     <p class="valid" id="valid" hidden></p>
@@ -308,6 +314,7 @@ footer { font-size: 12px; color: var(--muted); border-top: 1px solid var(--rule)
       <p class="hint">{{own_hint}}</p>
     </details>
     <p class="own-note" id="own-note" hidden><span></span><button type="button" id="own-reset">{{own_reset}}</button></p>
+    <p class="trip-stop" id="trip-stop" hidden><span></span><button type="button" id="trip-stop-x">{{stop_reset}}</button></p>
   </div>
   <div class="grid">
     <div class="mapcol">
@@ -321,7 +328,13 @@ footer { font-size: 12px; color: var(--muted); border-top: 1px solid var(--rule)
         <span><svg viewBox="-14 -8 28 16" style="height:14px"><g class="mark hotel"><rect x="-10" y="-7" width="20" height="14" rx="4"/><path d="M-6 3.5V-3.5 M-6 1.5h12v2 M6 1.5v-1.5a1.5 1.5 0 0 0-1.5-1.5H-1v3 M-3.4 -1.3a0.01 0.01 0 1 0 0.02 0"/></g></svg>{{leg_hotel}}</span>
       </div>
       <div class="reach" id="reach-box"><label for="reach">{{reach_label}}</label>
-        <input type="range" id="reach" min="6" step="6" aria-describedby="reach-out"><output id="reach-out" for="reach" aria-live="polite"></output></div>
+        <input type="range" id="reach" min="6" step="6" aria-describedby="reach-out"><output id="reach-out" for="reach" aria-live="polite"></output>
+        <div class="togs">
+          <label><input type="checkbox" id="f-nohotel"> {{no_hotel_nights}}</label>
+          <label><input type="checkbox" id="f-cities"> {{other_cities}}</label>
+          <label title="{{all_connections_title}}"><input type="checkbox" id="f-alllegs"> {{all_connections}}</label>
+        </div>
+      </div>
       <div class="mapbox">
         <svg id="map" viewBox="0 0 __W__ __H__" role="img" aria-label="{{map_aria}}">
           <g id="land">__BASEMAP__</g>
@@ -338,16 +351,6 @@ footer { font-size: 12px; color: var(--muted); border-top: 1px solid var(--rule)
       <section class="itin" aria-live="polite">
         <h2><span id="itin-title">{{itinerary}}</span><span id="itin-sum"></span></h2>
         <div class="opts" id="opts" role="tablist" aria-label="{{options_aria}}"></div>
-        <p class="co2" id="cmp" hidden></p>
-        <p class="co2" id="co2" hidden></p>
-        <div class="co2-how" id="co2-how" hidden>
-          <p>{{co2_how_1}}</p>
-          <p>{{co2_factors_label}}<span id="co2-factors"></span>.
-          {{co2_how_2}} <a id="co2-src" href="#" target="_blank" rel="noopener">{{co2_source}}</a></p>
-        </div>
-        <div class="wiki" id="wiki" hidden></div>
-        <p class="nearby" id="nearby" hidden></p>
-        <div class="share"><button type="button" id="share">{{copy_link}}</button><button type="button" id="ics" title="{{calendar_title}}">{{add_calendar}}</button><span id="share-msg" role="status"></span></div>
         <details class="own stopf" id="stop">
           <summary>{{stop_summary}}</summary>
           <div class="row">
@@ -361,6 +364,16 @@ footer { font-size: 12px; color: var(--muted); border-top: 1px solid var(--rule)
           <p class="hint">{{stop_hint}}</p>
         </details>
         <p class="own-note" id="stop-note" hidden><span></span><button type="button" id="stop-reset">{{stop_reset}}</button></p>
+        <p class="co2" id="cmp" hidden></p>
+        <p class="co2" id="co2" hidden></p>
+        <div class="co2-how" id="co2-how" hidden>
+          <p>{{co2_how_1}}</p>
+          <p>{{co2_factors_label}}<span id="co2-factors"></span>.
+          {{co2_how_2}} <a id="co2-src" href="#" target="_blank" rel="noopener">{{co2_source}}</a></p>
+        </div>
+        <div class="wiki" id="wiki" hidden></div>
+        <p class="nearby" id="nearby" hidden></p>
+        <div class="share"><button type="button" id="share">{{copy_link}}</button><button type="button" id="ics" title="{{calendar_title}}">{{add_calendar}}</button><span id="share-msg" role="status"></span></div>
         <ol class="steps" id="steps"></ol>
       </section>
   </div>
@@ -404,7 +417,7 @@ const varOf = (date, t) => { const b = VARS[date]; return (t && t !== DEF_START 
 const partOfDay = t => t < "12:00" ? "morning" : t < "17:00" ? "afternoon" : "evening";   // link word
 // two start times in the same part of the day (Miami 06:00 and 10:00): the clock time tells them apart
 const partShared = t => STARTS.filter(s => partOfDay(s) === partOfDay(t)).length > 1;
-const partLabel = t => T("part_" + partOfDay(t)) + (partShared(t) ? " " + t : "");     // shown word
+const partLabel = t => T("part_" + partOfDay(t)) + " " + t;                             // "morning 06:00" (UI review)     // shown word
 const partLink = t => partShared(t) ? t.replace(":", "") : partOfDay(t);                // link word, unique
 const OPT_KEY = { "Fastest": "opt_fastest", "Fewest changes": "opt_fewest_changes", "Fewest hotel nights": "opt_fewest_hotels" };
 const optLabel = l => OPT_KEY[l] ? T(OPT_KEY[l]) : l;   // labels stay English in the data and in links
@@ -1009,7 +1022,10 @@ function setVariant(date, allowed, start = curStart) {
 function showVariant(allowed) {
   for (const bt of document.querySelectorAll("#f-start button")) bt.setAttribute("aria-pressed", String(!OWN_Q && bt.dataset.t === curStart));
   updateFoot();
-  for (const bt of document.querySelectorAll("#f-date button")) bt.setAttribute("aria-pressed", String(!OWN_Q && bt.dataset.date === curDate));
+  for (const bt of document.querySelectorAll("#f-date button[data-date]")) bt.setAttribute("aria-pressed", String(!OWN_Q && bt.dataset.date === curDate));
+  const ob = document.getElementById("f-otherdate");
+  if (ob) { ob.setAttribute("aria-pressed", String(!!OWN_Q)); if (OWN_Q) { const od = new Date(OWN_Q.date + "T12:00:00");
+    ob.textContent = `${od.toLocaleDateString(LOCALE, { weekday: "short" }).replace(/\.$/, "")} ${od.getDate()}.${od.getMonth() + 1}. ${OWN_Q.start}`; } else ob.textContent = T("other_date"); }
   const v = allowed || !V.no ? V.yes : V.no;
   NET.routes = v.routes; NET.city_routes = v.city_routes || []; NET.unreached = v.unreached || [];
   ALL_ROUTES = [...NET.routes, ...NET.city_routes];
@@ -1026,12 +1042,28 @@ if (VARS && NET.dates.length > 1) {
   for (const d of NET.dates) {
     const bt = document.createElement("button");
     // weekday only: the trains are those of a typical week (see the validity note below the bar)
-    bt.type = "button"; bt.dataset.date = d; bt.textContent = VARS[d].label.split(" ")[0]; bt.title = VARS[d].label;
+    bt.type = "button"; bt.dataset.date = d;
+    const [txt, range] = dayChip(d);
+    bt.textContent = txt; bt.title = range ? T("day_range_title", { range, date: VARS[d].label }) : VARS[d].label;
     bt.setAttribute("aria-pressed", String(d === curDate));
     bt.addEventListener("click", () => setVariant(d, F.nightTrains !== false));
     dateGroup.appendChild(bt);
   }
+  const ob = document.createElement("button");
+  ob.type = "button"; ob.className = "otherdate"; ob.id = "f-otherdate"; ob.textContent = T("other_date");
+  ob.addEventListener("click", () => { const o = document.getElementById("own"); o.open = true; document.getElementById("own-date").focus(); });
+  dateGroup.appendChild(ob);
 } else dateGroup.hidden = true;
+// UI review: a sampled Tuesday stands for Mon-Thu when Friday is sampled too (D-24); say so on the chip
+function dayChip(d) {
+  const wd = x => new Date(x + "T12:00:00").getDay(), short = n => {
+    const dt = new Date(2026, 10, 1 + n);           // 1.11.2026 is a Sunday
+    return dt.toLocaleDateString(LOCALE, { weekday: "short" }).replace(/\.$/, "");
+  };
+  const own = VARS[d].label.split(" ")[0];
+  if (wd(d) === 2 && NET.dates.some(x => wd(x) === 5)) { const r = `${short(1)}–${short(4)}`; return [r, r]; }
+  return [own, ""];
+}
 // how long the timetables hold: until the next European timetable change (D-52)
 if (NET.valid_until) {
   const v = document.getElementById("valid"), u = new Date(NET.valid_until + "T12:00:00");
@@ -1111,6 +1143,13 @@ function select(cap, opt = 0, fromMap = false, fromList = false) {
     b.addEventListener("click", () => select(cap, i));
     optsEl.appendChild(b);
   });
+  {                                                // UI review: the stopover is one more way to do this journey
+    const sb = document.createElement("button"); sb.type = "button"; sb.className = "addstop";
+    sb.setAttribute("aria-pressed", String(!!STOP)); sb.setAttribute("aria-controls", "stop");
+    sb.textContent = STOP ? T("stop_chip_on", { place: LN(STOP.place), n: STOP.nights }) : T("stop_chip");
+    sb.addEventListener("click", () => { const d = document.getElementById("stop"); d.open = !d.open; if (d.open) document.getElementById("stop-place").focus(); });
+    optsEl.appendChild(sb);
+  }
   for (const [c, b] of Object.entries(buttons)) b.setAttribute("aria-pressed", String(c === cap));
   routeG.replaceChildren();
   const legs = r.steps.filter(s => s.kind === "leg");
@@ -1641,6 +1680,7 @@ function clearStop() {
   if (!STOP) return;
   STOP = null; stopStatus("");
   const n = document.getElementById("stop-note"); if (n) n.hidden = true;
+  const e = document.getElementById("trip-stop"); if (e) e.hidden = true;
 }
 function stopPlaces() {                              // every place in the network, in the map's language
   const ps = OWN.net ? Object.keys(OWN.net.places) : Object.keys(P);
@@ -1665,6 +1705,11 @@ function stopForm(cap) {                             // the form and the note fo
     note.firstChild.textContent = T("stop_note", { n: STOP.r.stopover.nights, place: LN(STOP.place), dest: LN(cap) });
     note.hidden = false;
   } else note.hidden = true;
+  const echo = document.getElementById("trip-stop");
+  if (echo) {
+    echo.hidden = !(STOP && STOP.cap === cap);
+    if (!echo.hidden) echo.firstChild.textContent = T("stop_echo", { n: STOP.r.stopover.nights, place: LN(STOP.place), dest: LN(cap) });
+  }
 }
 function runStop(cap, place, nights, leave) {
   const go = document.getElementById("stop-go");
@@ -1680,6 +1725,7 @@ function runStop(cap, place, nights, leave) {
       expandRoute(r, date);
       STOP = { cap, place, nights, leave, r };
       stopStatus("");
+      document.getElementById("stop").open = false;     // UI review: the chip and the note show it now
       select(cap, 0);
       return true;
     })
@@ -1716,6 +1762,7 @@ function stopFromLink(want) {                        // #rome/via-vienna/n2/l090
       runStop(cap, place, +nEl.value || 1, leave);
     }).catch(() => stopStatus(T("own_failed")));
   });
+  document.getElementById("trip-stop-x").addEventListener("click", () => document.getElementById("stop-reset").click());
   document.getElementById("stop-reset").addEventListener("click", () => {
     const cap = curRoute && curRoute.capital;
     clearStop();

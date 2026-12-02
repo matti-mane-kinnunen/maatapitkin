@@ -187,7 +187,7 @@ og_desc: "Från {origin} till {n} huvudstäder i Europa och runt Medelhavet med 
 og_alt: "Karta över tågresor från {origin} till huvudstäder i Europa och runt Medelhavet"
 
 # --- own settings, worked out in the browser (IDEA-21) ---
-own_summary: "Annan dag eller tid …"
+own_summary: "Mer: tid, bytestid, färjor, bussar …"
 own_date: "Datum"
 own_time: "Avresa från"
 own_transfer: "Byten minst"
@@ -242,3 +242,9 @@ cmp_stop: "{dur} längre än direkt ({straight})."
 cmp_longer: "{dur} längre än kartans resa ({map})."
 cmp_shorter: "{dur} snabbare än kartans resa ({map})."
 cmp_same: "Lika snabb som kartans resa ({map})."
+# UI review (D-71)
+other_date: "Annat datum …"
+day_range_title: "Tågen skiljer sig främst mellan vardagar, fredag och helg, så kartan är uträknad för en dag av varje: den här står för {range} ({date}). Välj ett datum för andra dagar."
+stop_chip: "+ Uppehåll"
+stop_chip_on: {"one": "Via {place} · {n} natt", "other": "Via {place} · {n} nätter"}
+stop_echo: {"one": "Uppehåll: {n} natt i {place}, bara på resan till {dest}.", "other": "Uppehåll: {n} nätter i {place}, bara på resan till {dest}."}
