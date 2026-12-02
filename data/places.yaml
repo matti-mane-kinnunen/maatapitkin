@@ -167,6 +167,7 @@ places:
   Hendaye: {lat: 43.353, lon: -1.782, country: "FR", db: 8700149}  # added by add_leg.py
   Irun: {lat: 43.340, lon: -1.801, country: "ES", db: 7100009}  # added by add_leg.py
   Donostia: {lat: 43.317, lon: -1.977, country: "ES", aliases: [San Sebastian, San Sebastián], db: 7100008}  # corrected by hand 31.10.2026
+  Bilbao: {lat: 43.261, lon: -2.927, country: ES, aliases: [Bilbo, "Bilbao Txurdinaga", "Txurdinaga"]}  # city centre (Abando), set by hand 1.12.2026; Euskotren E1 from Donostia ends at Txurdinaga/Matiko
   Gdansk: {lat: 54.410, lon: 18.572, country: "PL", db: 5100009}  # added by add_leg.py
   Tanger: {lat: 35.771, lon: -5.786, country: "MA", aliases: [Tangier, Tanger Ville]}  # city and Tanger Ville port (Tarifa ferry)
   Tanger Med: {lat: 35.887, lon: -5.503, country: "MA", aliases: [Tangier Med]}  # port 40 km east of Tangier; Algeciras ferries land here (FIX-05)

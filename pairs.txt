@@ -119,6 +119,7 @@ Paris -> Hendaye : *
 Hendaye -> Irun : *
 Irun -> Donostia : *
 Vitoria-Gasteiz -> Donostia : *
+Donostia -> Bilbao : Euskotren E1 every 60 06:47-19:47 2:30   # Amara -> Txurdinaga, local train; hourly 06:47-19:47 (Matti, from DB / bahn.de, 1.12.2026)
 Paris -> Montpellier : *
 Helsinki -> Turku : *
 Köln -> Paris : *

@@ -36,7 +36,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-26 | Journeys leave Helsinki with the evening train | 31.10.2026 | Accepted |
 | D-27 | Journeys with or without night trains | 31.10.2026 | Accepted |
 | D-28 | Several travel dates on the map | 31.10.2026 | Accepted |
-| D-29 | Weekly automatic update, published on GitHub Pages | 31.10.2026 | Accepted |
+| D-29 | Weekly automatic update, published on GitHub Pages | 31.10.2026 | Accepted (time changed by D-70) |
 | D-30 | Shareable links to a journey | 31.10.2026 | Accepted |
 | D-31 | Weekly lookup within a time budget, oldest first | 31.10.2026 | Accepted |
 | D-32 | Morning or evening departure from Helsinki | 31.10.2026 | Accepted |
@@ -77,6 +77,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-67 | A USA map from Amtrak's and Greyhound's GTFS, as a network of its own | 19.11.2026 | Accepted (live 19.11.2026) |
 | D-68 | Faster buses: an option, off by default | 20.11.2026 | Accepted |
 | D-69 | A stopover on one journey, worked out in the browser | 25.11.2026 | Accepted |
+| D-70 | Weekly run at 00:17 UTC, off the full hour | 30.11.2026 | Accepted |
 | D-71 | A trip bar for the settings, filters by the map, the stopover beside the journey options | 2.12.2026 | Accepted |
 
 ---
@@ -497,6 +498,8 @@ change is tedious and easy to forget.
   issue (GitHub e-mails it).
 - Generated map files are not committed any more (they would grow the repository by ~10 MB
   a week); only the data, routes.md and a small summary.json are.
+
+**Update 30.11.2026 (D-70).** The schedule is now 00:17 UTC (02:17 Finnish winter time).
 
 **Why GitHub Actions.** It reaches Transitous (Claude's environments cannot), does not
 depend on the Mac being awake, and every update is a reviewable, revertible commit.
@@ -1602,6 +1605,18 @@ them together, although only the browser uses it.
 the row, the compare line, the link and *Remove the stopover*. 20 new texts × 7 languages
 (Claude's translations, native check still open) and a guide bullet per language. Possible later: two
 or more stopovers, a stopover for the whole map.
+
+---
+
+## D-70 Weekly run at 00:17 UTC, off the full hour
+**Date:** 30.11.2026 · **Status:** Accepted (Matti)
+
+**Context.** The scheduled run (`cron: "0 1 * * 1"`, D-29) started late: on 23.11. at 10:33 Finnish
+time instead of 03:00, and on 30.11. it had not started by 10:00, so Matti started it by hand.
+GitHub may delay scheduled runs when it is busy, most of all at the start of an hour.
+
+We decided to run the weekly update on 17 past full hour to avoid rush in Github
+`cron: "17 0 * * 1"` – Mondays 00:17 UTC = 02:17 in Finland in winter (03:17 in summer).
 
 ---
 

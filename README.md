@@ -99,7 +99,7 @@ Outputs in `out/`:
 
 ## Automatic weekly update
 
-Every Monday at 03:00 (Finnish winter time) GitHub Actions looks up next week's trains,
+Every Monday at 02:17 (Finnish winter time; 00:17 UTC, D-70) GitHub Actions looks up next week's trains,
 rebuilds the map for Tue, Fri, Sat and Sun, checks it and publishes it at
 https://matti-mane-kinnunen.github.io/maatapitkin/ (Helsinki), with `stockholm.html`,
 `copenhagen.html`, `london.html`, `berlin.html`, `paris.html`, `rome.html` and `hamburg.html` next to it.

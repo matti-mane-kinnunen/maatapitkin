@@ -3910,3 +3910,4 @@ legs:
   - {from: Poznań, to: Berlin, service: "95 000040", mode: train, runs: "sat", times: ["03:19-06:19", "07:30-10:13", "09:30-12:03", "10:30-13:13", "11:30-14:03", "13:30-16:03",
       "17:30-20:13"], query: "*", checked: 2026-11-30, source: transitous}
   - {from: Poznań, to: Berlin, service: "95 000040", mode: train, runs: "sun", times: ["07:33-10:06", "10:33-13:07", "17:33-20:07", "19:33-22:28"], query: "*", checked: 2026-11-30, source: transitous}
+  - {from: Donostia, to: Bilbao, service: "Euskotren E1", mode: train, every: 60, first: "06:47", last: "19:47", duration: "2:30", checked: 2026-12-01, source: manual}
