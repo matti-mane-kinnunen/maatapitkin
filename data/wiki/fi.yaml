@@ -258,6 +258,16 @@ Bern:
     Bern toimii ns.
   title: Bern
   url: https://fi.wikipedia.org/wiki/Bern
+Bilbao:
+  checked: '2026-12-02'
+  fetched: '2026-12-02'
+  revid: 54588
+  source: wikivoyage
+  text: Bilbao (bask. Bilbo) on kaupunki Baskimaan itsehallintoalueella Pohjois-Espanjassa. Tämä Vizcayan maakunnan
+    pääkaupunki on yksi alueen tärkeimmistä satama- ja teollisuuskaupungeista. Nervión-joen varrella sijaitsevassa
+    Bilbaossa asuu reilut 350 000 asukasta.
+  title: Bilbao
+  url: https://fi.wikivoyage.org/wiki/Bilbao
 Birmingham:
   checked: '2026-11-17'
   fetched: '2026-11-17'

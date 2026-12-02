@@ -22,7 +22,12 @@ _Door-to-door times to capitals for Tue 24.11.2026, compared with Tue 17.11.2026
 
 ### Paris
 
+- from 06:00, **faster:** Zagreb −14 h 59 (33 h 34 → 18 h 35); Sarajevo −12 h 25 (41 h 25 → 29 h 00); Ljubljana −9 h 35 (25 h 29 → 15 h 54); Belgrade −3 h 14 (35 h 13 → 31 h 59); Belfast −1 h 00 (33 h 49 → 32 h 49)
+- without night trains, **faster:** Riga −8 h 39 (75 h 18 → 66 h 39); Belfast −1 h 00 (33 h 49 → 32 h 49); Vilnius −36 min (51 h 19 → 50 h 43)
+- without night trains, **slower:** Warsaw +32 min (29 h 44 → 30 h 16)
 - without night trains, **now reachable:** Kyiv (59 h 54)
+- from 17:00, **faster:** Sarajevo −22 h 03 (51 h 03 → 29 h 00)
+- from 17:00, **slower:** Kyiv +10 h 20 (38 h 57 → 49 h 17); Warsaw +9 h 07 (19 h 08 → 28 h 15); Vilnius +5 h 49 (40 h 43 → 46 h 32); Vienna +1 h 14 (17 h 40 → 18 h 54); Budapest +59 min (21 h 43 → 22 h 42); Bratislava +59 min (19 h 18 → 20 h 17)
 
 ### Rome
 

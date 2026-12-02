@@ -151,6 +151,12 @@ Bern:
   km: 0.6
   label: Bern
   wd: Q70
+Bilbao:
+  checked: '2026-12-02'
+  description: municipality and city in Spain
+  km: 0.7
+  label: Bilbao
+  wd: Q8692
 Birmingham:
   checked: '2026-11-17'
   description: large city in the West Midlands region of England; classed as the 'second city' of the United Kingdom,
