@@ -93,17 +93,17 @@ STATIC = r"""
 })
 """
 
-CONTROLS = [   # (what, selector) - clicked one after another; a JavaScript error counts as a problem
-    ("night trains: avoid", '#f-night button[data-n="0"]'),
-    ("night trains: allowed", '#f-night button[data-n="1"]'),
-    ("first start time", "#f-start button:nth-of-type(1)"),
-    ("second travel day", "#f-date button:nth-of-type(2)"),
-    ("arrive by day 3", "#f-day button:nth-of-type(3)"),
-    ("no hotel nights", "#f-nohotel"),
-    ("other cities", "#f-cities"),
-    ("all connections", "#f-alllegs"),
-    ("copy link", "#share"),
-    ("user guide link", "#guide-link"),
+CONTROLS = [   # (what, selector, usage event it counts - D-72) - clicked one after another; a JavaScript error counts as a problem
+    ("night trains: avoid", '#f-night button[data-n="0"]', "night-avoid"),
+    ("night trains: allowed", '#f-night button[data-n="1"]', "night-allowed"),
+    ("first start time", "#f-start button:nth-of-type(1)", "start-"),
+    ("second travel day", "#f-date button:nth-of-type(2)", "day-"),
+    ("arrive by day 3", "#f-day button:nth-of-type(3)", "arrive-by"),
+    ("no hotel nights", "#f-nohotel", "no-hotel-nights-on"),
+    ("other cities", "#f-cities", "other-cities-on"),
+    ("all connections", "#f-alllegs", "all-connections-on"),
+    ("copy link", "#share", "copy-link"),
+    ("user guide link", "#guide-link", "user-guide"),
 ]
 
 
@@ -203,10 +203,12 @@ def check_page(browser, path: Path) -> tuple[list[str], str]:
     problems += j["problems"]
 
     page.evaluate("() => { history.replaceState(null, '', location.pathname); fromHash(); }")
-    for what, sel in CONTROLS:
+    expected = ["search"]
+    for what, sel, event in CONTROLS:
         el = page.query_selector(sel)
         if el is None:
             continue            # a page without that control (e.g. one travel day)
+        expected.append(event)
         try:
             el.click(timeout=3000)
             page.wait_for_timeout(150)
@@ -216,6 +218,15 @@ def check_page(browser, path: Path) -> tuple[list[str], str]:
     page.fill("#q", "")
     problems += check_stop(page)
     problems += check_own(page)
+    # usage counts (D-72): every control used above left its event name (nothing is sent from a test browser)
+    seen = page.evaluate("() => window.__uiEvents || []")
+    if page.query_selector("#stop"):
+        expected += ["stop-apply", "stop-remove"]
+    if page.query_selector("#own"):
+        expected += ["own-apply", "own-reset"]
+    for event in expected:
+        if not any(n == event or (event.endswith("-") and n.startswith(event)) for n in seen):
+            problems.append(f"usage count: no event '{event}' (counted: {', '.join(seen) or 'none'})")
     problems += [f"JavaScript error: {e}" for e in dict.fromkeys(errors)]
     ctx.close()
     summary = f"{j['journeys']} journeys, {j['links']} bahn.de / booking links ({secs:.0f} s)"

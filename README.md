@@ -271,6 +271,11 @@ not in local files, automated browsers (the weekly page check) or when the brows
 tracked (Do Not Track, Global Privacy Control). The address is `settings.goatcounter` in
 places.yaml; remove it to switch counting off.
 
+It also counts which controls are used (D-72): a GoatCounter event per control, such as `ui-day-fri`,
+`ui-stop-apply` or `ui-bahn-link`, at most once per page view and only the control's name – never what was
+typed or chosen. They show in the dashboard as paths starting `ui-`; the list of names is in `usageCounts()` in
+src/map_template.html.
+
 ## DB station numbers
 
 Each place in `places.yaml` can have `db:`, its station number in Deutsche Bahn's planner (EVA), so that

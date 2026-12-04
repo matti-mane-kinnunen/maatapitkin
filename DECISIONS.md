@@ -79,6 +79,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-69 | A stopover on one journey, worked out in the browser | 25.11.2026 | Accepted |
 | D-70 | Weekly run at 00:17 UTC, off the full hour | 30.11.2026 | Accepted |
 | D-71 | A trip bar for the settings, filters by the map, the stopover beside the journey options | 2.12.2026 | Accepted |
+| D-72 | Usage counts per control (GoatCounter events) | 4.12.2026 | Accepted |
 
 ---
 
@@ -1650,6 +1651,34 @@ to do the journey on screen, so it belongs with the journey options. The day lab
 welcome. Still open from the review: one "Arrive within" filter instead of the slider + Day chips,
 the list row wording ("Option: …"), a compact settings bar on phones, a shorter header. A Thursday
 departure that reaches Friday-only trains is still only approximated by the Mon–Thu day.
+
+---
+
+## D-72 Usage counts per control (GoatCounter events)
+**Date:** 4.12.2026 · **Status:** Accepted
+
+**Context.** The UI review (UI-REVIEW-2026-12.md, D-71) asked which controls people actually use – the day chips,
+*Other date*, the stopover, night trains, the filters. Page views (D-56) do not show it.
+
+**Decision.**
+- The page sends a GoatCounter **event** per control: `p=ui-<name>`, `e=true`, `t=<origin>` (e.g. `ui-day-fri`,
+  `ui-night-avoid`, `ui-stop-apply`, `ui-more-open`, `ui-bahn-link`, `ui-list-pick`). Names are fixed English words
+  in the template (`usageCounts()`), the same on every map; the map is the title.
+- Each name at most **once per page view**, so the dashboard reads "page views in which X was used", not clicks.
+- Only the control's name is sent – never what was typed or chosen (no search text, places, dates, times).
+- Same rules as the visit count (`COUNTING`): only on github.io, not in automated browsers, not with Do Not
+  Track / Global Privacy Control. Only real user input counts (`isTrusted`); a `<details>` opened by a link does
+  not (it must follow a key or pointer press within 1.5 s).
+- The names are also kept in `window.__uiEvents`; tests/check_pages.py checks that each control it clicks left its
+  name. Nothing is sent from the test browser.
+
+**Why.** A few weeks of counts show which controls earn their place before the next UI round (phone summary,
+merging the hours slider with *Arrive by*) – with no more data than the page views already send.
+
+**Consequences.** Events appear in the GoatCounter dashboard next to the pages (as paths starting `ui-`) and may
+add to its totals; read page views from the map paths. Checked 4.12.2026 on a Hamburg build (Tue + Fri): page
+check OK (2,319 journeys, every clicked control left its name); served as github.io with the counts caught: one
+page view plus one event per control, a second click not sent again, the search sent as `ui-search` only.
 
 ---
 

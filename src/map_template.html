@@ -1140,6 +1140,7 @@ function select(cap, opt = 0, fromMap = false, fromList = false) {
     const when = o.depart !== r0.depart ? T("card_leave", { when: day(o.depart_txt) }) : "";
     b.innerHTML = `<b>${optLabel(o.label)}</b><span>${when}${T("card_arrive", { when: day(o.arrive_txt) })}</span>` +
       `<span>${T("card_stats", { dur: dur(o.door_to_door_min), c: o.changes, h: o.hotel_nights })}</span>`;
+    b.dataset.label = o.label;                     // for the usage counts (D-72)
     b.addEventListener("click", () => select(cap, i));
     optsEl.appendChild(b);
   });
@@ -1918,10 +1919,15 @@ document.fonts?.ready.then(() => { drawMarks(); layoutMain(); layoutCities(); pl
 // personal data, and no script of theirs: we send the same request GoatCounter's count.js would.
 // Only on the published site (github.io), never in tests or local files, nor in automated
 // browsers or when the browser asks not to be tracked (Do Not Track, Global Privacy Control).
+const COUNTING = (() => {
+  try {
+    return !!NET.goatcounter && /\.github\.io$/.test(location.hostname) &&
+      !(navigator.webdriver || navigator.doNotTrack === "1" || navigator.globalPrivacyControl);
+  } catch (e) { return false; }
+})();
 (function countVisit() {
   try {
-    if (!NET.goatcounter || !/\.github\.io$/.test(location.hostname)) return;
-    if (navigator.webdriver || navigator.doNotTrack === "1" || navigator.globalPrivacyControl) return;
+    if (!COUNTING) return;
     const q = new URLSearchParams({
       p: location.pathname,                          // which map: /maatapitkin/, /maatapitkin/stockholm.html ...
       t: document.title, r: document.referrer,       // where the visitor came from (Facebook, the blog ...)
@@ -1929,5 +1935,71 @@ document.fonts?.ready.then(() => { drawMarks(); layoutMain(); layoutCities(); pl
     });
     new Image().src = NET.goatcounter + "?" + q;
   } catch (e) { /* counting must never break the map */ }
+})();
+
+// Usage counts (UI review, D-72): which controls people use. A GoatCounter event per control
+// ("ui-day-fri", "ui-stop-apply" ...), sent the first time it is used in a page view and never
+// again in that view - so the dashboard reads "page views in which X was used". Only the
+// control's name and the map are sent, never what was typed or chosen (no places, dates).
+// Same rules as the visit count (COUNTING); the names are kept in window.__uiEvents either way,
+// so the page check (tests/check_pages.py) can test them without sending anything.
+(function usageCounts() {
+  const sent = new Set(), WD = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
+  window.__uiEvents = [];
+  let userAt = 0;                                    // last real key or pointer press: a <details> opened by a link is no use
+  for (const t of ["pointerdown", "keydown"]) document.addEventListener(t, e => { if (e.isTrusted) userAt = Date.now(); }, true);
+  const IDS = { "own-go": "own-apply", "own-reset": "own-reset", "stop-go": "stop-apply", "stop-reset": "stop-remove",
+    "trip-stop-x": "stop-remove", "zoom-in": "zoom-in", "zoom-out": "zoom-out", "zoom-fit": "zoom-fit",
+    "share": "copy-link", "ics": "calendar", "co2-btn": "co2-how", "arrivals-link": "to-list",
+    "guide-link": "user-guide", "f-otherdate": "other-date" };
+  const CHANGES = { "f-nohotel": "no-hotel-nights", "f-cities": "other-cities", "f-alllegs": "all-connections",
+    "own-noferry": "own-no-ferries", "own-nobus": "own-no-buses", "own-fastbus": "own-faster-buses",
+    "own-transfer": "own-change-time", "own-date": "own-date", "own-time": "own-time",
+    "stop-nights": "stop-nights", "stop-leave": "stop-leave", "reach": "reach-slider", "q": "search" };
+  function name(el, type) {
+    if (!el || !el.closest) return null;
+    const c = sel => el.closest(sel);
+    let b;
+    if (type === "toggle") return el.open && el.id === "own" ? "more-open" : el.open && el.id === "stop" ? "stop-open" : null;
+    if (type === "change" || type === "input") {
+      const n = CHANGES[el.id];
+      return n ? n + (el.type === "checkbox" ? (el.checked ? "-on" : "-off") : "") : null;
+    }
+    if ((b = c("#f-date button[data-date]"))) return "day-" + WD[new Date(b.dataset.date + "T12:00:00").getDay()];
+    if ((b = c("#f-start button[data-t]"))) return "start-" + b.dataset.t.replace(":", "");
+    if ((b = c("#f-night button[data-n]"))) return b.dataset.n === "1" ? "night-allowed" : "night-avoid";
+    if (c("#f-day button")) return "arrive-by";
+    if ((b = c("#opts button[data-label]"))) return "option-" + b.dataset.label.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    if (c("#opts .addstop")) return "stop-chip";
+    for (const id in IDS) if (c("#" + id)) return IDS[id];
+    if (c("a.report")) return "report-problem";
+    if (c("li.booking a")) return "booking-link";
+    if (c("li.bahn a")) return "bahn-link";
+    if (c("#steps a")) return "continue-map";
+    if (c("#origins a")) return "other-map";
+    if (c("#wiki a")) return "wiki-link";
+    if (c("#nearby")) return "nearby";
+    if (c("#list li.nearhit button")) return "nearby-town-pick";
+    if (c("#list li.empty button")) return "clear-filters";
+    if (c("#list li.noroute, #list li.empty")) return null;
+    if (c("#list li")) return "list-pick";
+    if (c("#hits")) return moved ? null : "map-pick"; // a drag that ends on a city is not a pick
+    return null;
+  }
+  function count(n) {
+    if (!n || sent.has(n)) return;
+    sent.add(n); window.__uiEvents.push(n);
+    if (!COUNTING) return;
+    try {
+      new Image().src = NET.goatcounter + "?" + new URLSearchParams({
+        p: "ui-" + n, t: NET.origin, e: "true", rnd: Math.random().toString(36).slice(2) });
+    } catch (e) { /* counting must never break the map */ }
+  }
+  // capture phase: an option card is replaced while its own click is handled
+  document.addEventListener("click", e => { if (e.isTrusted) count(name(e.target, "click")); }, true);
+  document.addEventListener("change", e => { if (e.isTrusted) count(name(e.target, "change")); }, true);
+  document.addEventListener("input", e => { if (e.isTrusted && (e.target.id === "reach" || e.target.id === "q")) count(name(e.target, "input")); }, true);
+  // <details> fire "toggle" (it does not bubble, but capture listeners on the document see it)
+  document.addEventListener("toggle", e => { if (Date.now() - userAt < 1500) count(name(e.target, "toggle")); }, true);
 })();
 </script>
