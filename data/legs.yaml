@@ -2585,12 +2585,12 @@ legs:
   - {from: Brussels, to: Lyon, service: "TGV INOUI", mode: train, runs: "sat", times: ["06:27-10:28"], query: "*", checked: 2026-11-30, source: transitous}
   - {from: Brussels, to: Lyon, service: "TGV INOUI", mode: train, runs: "sat,sun", times: ["10:17-14:00"], query: "*", checked: 2026-11-30, source: transitous}
   - {from: Brussels, to: Lyon, service: "TGV INOUI", mode: train, runs: "sun", times: ["06:27-10:30", "18:17-21:59"], query: "*", checked: 2026-11-30, source: transitous}
-  - {from: Belgrade, to: Podgorica, dep: "19:54", arr: "05:44", service: "Lovćen 433", mode: train, night: true, checked: 2026-11-14, source: manual}
-  - {from: Podgorica, to: Bar, dep: "05:44", arr: "06:54", service: "Lovćen 433", mode: train, checked: 2026-11-14, source: manual}
-  - {from: Belgrade, to: Bar, dep: "19:54", arr: "06:54", service: "Lovćen 433", mode: train, night: true, checked: 2026-11-14, source: manual}
-  - {from: Bar, to: Podgorica, dep: "20:10", arr: "21:20", service: "Lovćen 432", mode: train, checked: 2026-11-14, source: manual}
-  - {from: Podgorica, to: Belgrade, dep: "21:20", arr: "07:08", service: "Lovćen 432", mode: train, night: true, checked: 2026-11-14, source: manual}
-  - {from: Bar, to: Belgrade, dep: "20:10", arr: "07:08", service: "Lovćen 432", mode: train, night: true, checked: 2026-11-14, source: manual}
+  - {from: Belgrade, to: Podgorica, dep: "19:54", arr: "05:44", service: "Lovćen 433", mode: train, night: true, checked: 2026-12-02, source: manual}
+  - {from: Podgorica, to: Bar, dep: "05:44", arr: "06:54", service: "Lovćen 433", mode: train, checked: 2026-12-02, source: manual}
+  - {from: Belgrade, to: Bar, dep: "19:54", arr: "06:54", service: "Lovćen 433", mode: train, night: true, checked: 2026-12-02, source: manual}
+  - {from: Bar, to: Podgorica, dep: "20:10", arr: "21:20", service: "Lovćen 432", mode: train, checked: 2026-12-02, source: manual}
+  - {from: Podgorica, to: Belgrade, dep: "21:20", arr: "07:08", service: "Lovćen 432", mode: train, night: true, checked: 2026-12-02, source: manual}
+  - {from: Bar, to: Belgrade, dep: "20:10", arr: "07:08", service: "Lovćen 432", mode: train, night: true, checked: 2026-12-02, source: manual}
   - {from: Belgrade, to: Pristina, dep: "12:00", arr: "17:30", service: "Adio 12:00", mode: bus, checked: 2026-11-14, source: manual}
   - {from: Belgrade, to: Pristina, dep: "21:30", arr: "04:00", service: "Adio 21:30", mode: bus, night: true, checked: 2026-11-14, source: manual}
   - {from: Belgrade, to: Skopje, dep: "15:30", arr: "21:45", service: "Coach 15:30", mode: bus, checked: 2026-11-14, source: manual}
@@ -3911,3 +3911,11 @@ legs:
       "17:30-20:13"], query: "*", checked: 2026-11-30, source: transitous}
   - {from: Poznań, to: Berlin, service: "95 000040", mode: train, runs: "sun", times: ["07:33-10:06", "10:33-13:07", "17:33-20:07", "19:33-22:28"], query: "*", checked: 2026-11-30, source: transitous}
   - {from: Donostia, to: Bilbao, service: "Euskotren E1", mode: train, every: 60, first: "06:47", last: "19:47", duration: "2:30", checked: 2026-12-01, source: manual}
+  - {from: Ankara, to: Izmir, dep: "20:00", arr: "10:01", service: "TCDD 22006", mode: train, night: true, checked: 2026-12-02, source: manual}
+  - {from: Izmir, to: Ankara, dep: "19:05", arr: "09:07", service: "TCDD 32005", mode: train, night: true, checked: 2026-12-02, source: manual}
+  - {from: Krakow, to: Vienna, dep: "10:23", arr: "15:49", service: "IC 205", mode: train, checked: 2026-12-04, source: manual}
+  - {from: Krakow, to: Vienna, dep: "13:58", arr: "19:49", service: "IC 207", mode: train, checked: 2026-12-04, source: manual}
+  - {from: Krakow, to: Vienna, dep: "20:57", arr: "05:25", service: "EN 40417", mode: train, night: true, checked: 2026-12-04, source: manual}
+  - {from: Vienna, to: Krakow, dep: "12:10", arr: "17:47", service: "EC 204", mode: train, checked: 2026-12-04, source: manual}
+  - {from: Vienna, to: Krakow, dep: "16:10", arr: "21:28", service: "EC 202", mode: train, checked: 2026-12-04, source: manual}
+  - {from: Vienna, to: Krakow, dep: "23:19", arr: "07:08", service: "EN 40416", mode: train, night: true, checked: 2026-12-04, source: manual}

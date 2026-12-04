@@ -246,7 +246,7 @@ places:
   Stavanger: {lat: 58.966, lon: 5.733, country: "NO", aliases: ["Stavanger bussterminal"], db: 7600039}  # added by add_leg.py
   Kuopio: {lat: 62.897, lon: 27.680, country: "FI", db: 1000030}  # added by add_leg.py
   Sundsvall: {lat: 62.387, lon: 17.308, country: "SE", aliases: ["Sundsvall Bydalen", "Sundsvall Centralstation", "Sundsvall C"], db: 7400412}  # Centralstation; corrected by hand 4.11.2026 (was the Bydalen stop, 3 km north)
-  Izmir: {lat: 38.431, lon: 27.214, country: "TR", aliases: ["İzmir bus station"], db: 7521920}  # added by add_leg.py
+  Izmir: {lat: 38.431, lon: 27.214, country: "TR", aliases: ["İzmir bus station", "İzmir", "Izmir Basmane", "İzmir Basmane"], db: 7521920}  # added by add_leg.py
   Thessaloniki: {lat: 40.635, lon: 22.933, country: "GR", db: 7300415}  # added by add_leg.py
   Seinäjoki: {lat: 62.792, lon: 22.844, country: "FI", db: 1000089}  # added by add_leg.py
   Podgorica: {lat: 42.430, lon: 19.259, capital: true, country: ME, db: 6231001}  # from not_yet_covered; Lovćen night train from Belgrade
