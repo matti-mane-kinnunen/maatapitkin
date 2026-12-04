@@ -736,3 +736,15 @@ Madrid -> Cádiz : *
 Sevilla -> Cádiz : *
 Cádiz -> Las Palmas : Baleària Tue ferry night 16:00-02:30+1 tue        # Marie Curie; Tue 16:00 -> Thu 02:30, 35 h 30
 Cádiz -> Santa Cruz de Tenerife : Baleària Sat ferry night 12:00-20:00+1 sat   # Sat 12:00 -> Sun 20:00, about 33 h (Matti)
+
+# --- Faster buses beside the Baltic trains (IDEA-26, D-68): off by default, "Faster buses" in Other date or time ---
+# Lux Express, from Matti's luxexpress.eu screenshots 4.12.2026. Tallinn – Riga and Riga/Vilnius have many more
+# buses a day; only those that are part of the Tallinn <-> Warsaw journeys are entered.
+Tallinn -> Warsaw : Lux Express 12:30 bus alt 12:30-04:45
+Tallinn -> Warsaw : Lux Express 22:30 bus alt 22:30-14:00
+Tallinn -> Riga : Lux Express 07:00 bus alt 07:00-11:35
+Riga -> Warsaw : Lux Express 17:30 bus alt 17:30-04:45
+Warsaw -> Tallinn : Lux Express 12:50 bus alt 12:50-06:55
+Warsaw -> Tallinn : Lux Express 21:45 bus alt 21:45-15:35
+Warsaw -> Vilnius : Lux Express 23:59 bus alt 23:59-08:45
+Vilnius -> Tallinn : Lux Express 09:00 bus alt 09:00-18:30

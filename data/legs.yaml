@@ -3919,3 +3919,11 @@ legs:
   - {from: Vienna, to: Krakow, dep: "12:10", arr: "17:47", service: "EC 204", mode: train, checked: 2026-12-04, source: manual}
   - {from: Vienna, to: Krakow, dep: "16:10", arr: "21:28", service: "EC 202", mode: train, checked: 2026-12-04, source: manual}
   - {from: Vienna, to: Krakow, dep: "23:19", arr: "07:08", service: "EN 40416", mode: train, night: true, checked: 2026-12-04, source: manual}
+  - {from: Tallinn, to: Warsaw, dep: "12:30", arr: "04:45", service: "Lux Express 12:30", mode: bus, night: true, alternative: true, checked: 2026-12-04, source: manual}
+  - {from: Tallinn, to: Warsaw, dep: "22:30", arr: "14:00", service: "Lux Express 22:30", mode: bus, night: true, alternative: true, checked: 2026-12-04, source: manual}
+  - {from: Tallinn, to: Riga, dep: "07:00", arr: "11:35", service: "Lux Express 07:00", mode: bus, alternative: true, checked: 2026-12-04, source: manual}
+  - {from: Riga, to: Warsaw, dep: "17:30", arr: "04:45", service: "Lux Express 17:30", mode: bus, night: true, alternative: true, checked: 2026-12-04, source: manual}
+  - {from: Warsaw, to: Tallinn, dep: "12:50", arr: "06:55", service: "Lux Express 12:50", mode: bus, night: true, alternative: true, checked: 2026-12-04, source: manual}
+  - {from: Warsaw, to: Tallinn, dep: "21:45", arr: "15:35", service: "Lux Express 21:45", mode: bus, night: true, alternative: true, checked: 2026-12-04, source: manual}
+  - {from: Warsaw, to: Vilnius, dep: "23:59", arr: "08:45", service: "Lux Express 23:59", mode: bus, night: true, alternative: true, checked: 2026-12-04, source: manual}
+  - {from: Vilnius, to: Tallinn, dep: "09:00", arr: "18:30", service: "Lux Express 09:00", mode: bus, alternative: true, checked: 2026-12-04, source: manual}
