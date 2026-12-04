@@ -50,7 +50,7 @@ LEGS = ROOT / "data" / "legs.yaml"
 PLACES = ROOT / "data" / "places.yaml"
 SECTION = "  # --- Added with add_leg.py ----------------------------------------------"
 LINE_RE = re.compile(r"^\s*(?P<a>.+?)\s*->\s*(?P<b>.+?)\s*:\s*(?P<svc>.+?)\s*$")
-FLAGS = {"ferry", "bus", "train", "night"}
+FLAGS = {"ferry", "bus", "train", "night", "alt"}   # alt: a faster bus beside a train, off by default (D-68)
 RUNS_WORD = re.compile(r"(?i)^(daily|(mon|tue|wed|thu|fri|sat|sun)(-(mon|tue|wed|thu|fri|sat|sun))?"
                        r"(,(mon|tue|wed|thu|fri|sat|sun)(-(mon|tue|wed|thu|fri|sat|sun))?)*)$")
 _T = r"\d{1,2}:\d{2}"
@@ -317,6 +317,8 @@ def entry_text(e: dict) -> str:
         parts += [f"service: {q(e['service'])}", f"mode: {e['mode']}"]
         if e.get("night"):
             parts.append("night: true")
+        if e.get("alternative"):
+            parts.append("alternative: true")
         if e.get("runs"):
             parts.append(f"runs: {q(e['runs'])}")
         parts += [f"every: {e['every']}", f'first: "{e["first"]}"', f'last: "{e["last"]}"', f'duration: "{e["duration"]}"']
@@ -325,6 +327,8 @@ def entry_text(e: dict) -> str:
         parts.append(f"mode: {e['mode']}")
         if e.get("night"):
             parts.append("night: true")
+        if e.get("alternative"):
+            parts.append("alternative: true")
         if e.get("runs"):
             parts.append(f"runs: {q(e['runs'])}")
         times = [q(t) for t in e["times"]]
@@ -335,6 +339,8 @@ def entry_text(e: dict) -> str:
             + [f"service: {q(e['service'])}", f"mode: {e['mode']}"]
         if e.get("night"):
             parts.append("night: true")
+        if e.get("alternative"):
+            parts.append("alternative: true")
         if e.get("runs"):
             parts.append(f"runs: {q(e['runs'])}")
     if e.get("query"):
@@ -554,6 +560,8 @@ def handle(line: str, args) -> bool:
              "duration": f"{mins(dur) // 60}:{mins(dur) % 60:02d}", "runs": runs,
              "mode": next((f for f in ("ferry", "bus") if f in flags), "train"),
              "night": "night" in flags, "checked": today, "source": "manual"}
+        if "alt" in flags:
+            e["alternative"] = True
         print(f"  {frm} -> {to}  {e['service']}: {n} departures, every {step} min {first}-{last}, "
               f"{e['duration']} each{' (' + runs_text(runs) + ')' if runs else ''} - not looked up")
         return save_entries([e], args)
@@ -567,6 +575,8 @@ def handle(line: str, args) -> bool:
              "night": "night" in flags or (dur >= 300 and a < d) or extra > 0, "runs": runs, "checked": today, "source": "manual"}
         if extra:
             e["days"] = extra
+        if "alt" in flags:
+            e["alternative"] = True
         print(f"  {frm} -> {to}  {d}-{a}  {e['service']}  ({e['mode']}{', night' if e['night'] else ''}) - not looked up")
         return save_entries([e], args)
 
