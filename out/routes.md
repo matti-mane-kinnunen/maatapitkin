@@ -1,6 +1,6 @@
 # Journeys from Helsinki
 
-_leave Helsinki Tue 8.12.2026 from 17:00 · generated 1.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
+_leave Helsinki Tue 8.12.2026 from 17:00 · generated 4.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -21,7 +21,7 @@ _leave Helsinki Tue 8.12.2026 from 17:00 · generated 1.12.2026. Change 20 min (
 | Luxembourg | Tue 8.12. 17:35 | Thu 10.12. 12:49 | 44 h 14 min | 7 | 2 | 0 | fewest changes: 46 h 14 min, 5 ch., 0 hotel |
 | London | Tue 8.12. 17:35 | Thu 10.12. 11:57 | 44 h 22 min | 7 | 2 | 0 | fewest changes: 46 h 22 min, 5 ch., 0 hotel |
 | Budapest | Tue 8.12. 17:35 | Thu 10.12. 13:02 | 44 h 27 min | 6 | 2 | 0 | fewest changes: 48 h 00 min, 5 ch., 0 hotel |
-| Warsaw | Wed 9.12. 07:30 | Thu 10.12. 13:07 | 30 h 37 min | 5 | 0 | 1 (Vilnius) | fewest hotel nights: 53 h 33 min, 5 ch., 0 hotel |
+| Warsaw | Wed 9.12. 07:30 | Thu 10.12. 13:07 | 30 h 37 min | 5 | 0 | 1 (Vilnius) | fewest hotel nights: 53 h 01 min, 7 ch., 0 hotel |
 | Rome | Tue 8.12. 17:35 | Thu 10.12. 15:49 | 47 h 14 min | 9 | 2 | 0 | fewest changes: 50 h 05 min, 5 ch., 0 hotel |
 | San Marino | Tue 8.12. 17:35 | Thu 10.12. 16:00 | 47 h 25 min | 11 | 2 | 0 | fewest changes: 50 h 25 min, 6 ch., 0 hotel |
 | Cardiff | Tue 8.12. 17:35 | Thu 10.12. 15:08 | 47 h 33 min | 8 | 2 | 0 | fewest changes: 49 h 34 min, 6 ch., 0 hotel |
@@ -287,6 +287,7 @@ Not reachable without night trains: Valletta, Podgorica
 | Palermo | Fri 11.12. 09:13 | 64 h 38 min | 6 | 0 |
 | Sevilla | Fri 11.12. 09:35 | 65 h 00 min | 10 | 1 |
 | Newcastle | Fri 11.12. 09:15 | 65 h 40 min | 5 | 0 |
+| Bilbao | Fri 11.12. 10:17 | 65 h 42 min | 8 | 1 |
 | Malaga | Fri 11.12. 10:35 | 66 h 00 min | 10 | 1 |
 | Vitoria-Gasteiz | Fri 11.12. 10:38 | 66 h 03 min | 10 | 1 |
 | Syracuse | Fri 11.12. 11:29 | 66 h 54 min | 6 | 0 |
@@ -320,6 +321,7 @@ Not reachable without night trains: Valletta, Podgorica
 | Marrakech | Sat 12.12. 12:37 | 93 h 02 min | 14 | 2 |
 | Chania | Sun 13.12. 07:00 | 109 h 25 min | 8 | 0 |
 | Santa Cruz de Tenerife | Sun 13.12. 20:00 | 124 h 25 min | 8 | 2 |
+| Izmir | Mon 14.12. 10:01 | 135 h 26 min | 12 | 1 |
 | Thessaloniki | Mon 14.12. 12:10 | 138 h 35 min | 8 | 2 |
 | Las Palmas | Thu 17.12. 02:30 | 202 h 55 min | 8 | 5 |
 
@@ -632,15 +634,17 @@ _Fastest: 30 h 37 min, arrive Thu 10.12. 13:07, 5 changes, 1 hotel nights_
 - Thu 10.12. 09:05 → Thu 10.12. 13:07  **Mockava → Warsaw**  IC Wigry
 
 ### Warsaw — fewest hotel nights
-_Fewest hotel nights: 53 h 33 min, arrive Thu 10.12. 22:08, 5 changes, 0 hotel nights_
+_Fewest hotel nights: 53 h 01 min, arrive Thu 10.12. 21:36, 7 changes, 0 hotel nights_
 
 - Tue 8.12. 17:35 → Tue 8.12. 19:49  **Helsinki → Turku**  IC
 - Tue 8.12. 20:55 → Wed 9.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
-- Wait 4 h 13 min in Stockholm
-- Wed 9.12. 10:43 → Wed 9.12. 21:57  **Stockholm → Hamburg**  IC
-- Wed 9.12. 22:28 → Thu 10.12. 06:55  **Hamburg → Munich**  ICE  (night)
-- Thu 10.12. 08:03 → Thu 10.12. 12:47  **Munich → Vienna**  IC
-- Thu 10.12. 14:10 → Thu 10.12. 22:08  **Vienna → Warsaw**  IC
+- Wed 9.12. 07:22 → Wed 9.12. 11:53  **Stockholm → Malmö**  X2 523
+- Wed 9.12. 12:20 → Wed 9.12. 12:58  **Malmö → Copenhagen**  6802
+- Wed 9.12. 14:22 → Wed 9.12. 19:01  **Copenhagen → Hamburg**  ECE
+- Wed 9.12. 20:10 → Thu 10.12. 09:48  **Hamburg → Vienna**  ICE  (night)
+- Wait 2 h 22 min in Vienna
+- Thu 10.12. 12:10 → Thu 10.12. 17:47  **Vienna → Krakow**  EC 204
+- Thu 10.12. 18:48 → Thu 10.12. 21:36  **Krakow → Warsaw**  EIP
 
 ### Rome
 _Fastest: 47 h 14 min, arrive Thu 10.12. 15:49, 9 changes, 0 hotel nights_
