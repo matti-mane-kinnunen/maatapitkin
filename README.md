@@ -103,6 +103,8 @@ Every Monday at 02:17 (Finnish winter time; 00:17 UTC, D-70) GitHub Actions look
 rebuilds the map for Tue, Fri, Sat and Sun, checks it and publishes it at
 https://matti-mane-kinnunen.github.io/maatapitkin/ (Helsinki), with `stockholm.html`,
 `copenhagen.html`, `london.html`, `berlin.html`, `paris.html`, `rome.html` and `hamburg.html` next to it.
+GitHub may start a scheduled run hours late or not at all, so a backup schedule runs at 11:43 (09:43 UTC,
+D-73); every scheduled run first checks whether this week's update is already on main and, if so, does nothing.
 
 The run has four jobs (D-65): *lookup* (routing tests, Transitous lookup, tidy, city texts), one *map*
 job per origin side by side (build, page check, router check), *publish* (joins the summaries with

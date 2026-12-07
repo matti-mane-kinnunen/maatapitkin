@@ -6,6 +6,7 @@ name: Update map
 on:
   schedule:
     - cron: "17 0 * * 1"   # Mondays 00:17 UTC = 02:17 in Finland in winter (03:17 in summer)
+    - cron: "43 9 * * 1"   # backup (D-73): 11:43 in Finland; does nothing if this week's update is already on main
   push:
     branches: [main]
     paths: [pairs.txt]
@@ -32,7 +33,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # D-73: GitHub may delay a scheduled run for hours or drop it (D-70: 23.11., 30.11., 7.12.). So there is a
+  # second, later schedule, and any scheduled run first asks: is this week's update already on main? If so,
+  # nothing else runs (the jobs below are skipped). Pushes and runs by hand always go ahead.
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 30           # enough to see the last weekly update commit
+
+      - name: This week's update already on main?
+        id: check
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          tue=$(python3 -c 'import datetime as d; t = d.date.today(); print(t + d.timedelta(days=7 - t.weekday() + 1))')
+          msg="Weekly update: trains for the week of $tue"
+          if [ "$EVENT" = "schedule" ] && git log -30 --format=%s | grep -qxF "$msg"; then
+            echo "go=false" >> "$GITHUB_OUTPUT"
+            echo "\"$msg\" is already on main - this scheduled run has nothing to do (D-73)." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
   lookup:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     outputs:
@@ -176,6 +206,8 @@ jobs:
   # The USA map (IDEA-25, D-67): download both operators' GTFS feeds, import them into data/us/,
   # build data/us -> out/site/us/, check it like the other maps. Runs beside the lookup.
   us:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 120           # five maps in one job; ~1 h before the search only took legs that can run (20.11.)
     name: map (USA)

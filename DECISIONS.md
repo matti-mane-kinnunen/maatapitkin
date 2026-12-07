@@ -80,6 +80,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-70 | Weekly run at 00:17 UTC, off the full hour | 30.11.2026 | Accepted |
 | D-71 | A trip bar for the settings, filters by the map, the stopover beside the journey options | 2.12.2026 | Accepted |
 | D-72 | Usage counts per control (GoatCounter events) | 4.12.2026 | Accepted |
+| D-73 | A backup schedule for the weekly run | 7.12.2026 | Accepted |
 
 ---
 
@@ -1679,6 +1680,31 @@ merging the hours slider with *Arrive by*) – with no more data than the page v
 add to its totals; read page views from the map paths. Checked 4.12.2026 on a Hamburg build (Tue + Fri): page
 check OK (2,319 journeys, every clicked control left its name); served as github.io with the counts caught: one
 page view plus one event per control, a second click not sent again, the search sent as `ui-search` only.
+
+---
+
+## D-73 A backup schedule for the weekly run
+**Date:** 7.12.2026 · **Status:** Accepted (Matti)
+
+**Context.** Moving the run off the full hour (D-70) did not help: on 7.12. the 00:17 UTC run had not started by
+09:30 Finnish time – the third Monday in a row (23.11. 7.5 h late, 30.11. never). GitHub says scheduled runs can be
+delayed or, under heavy load, dropped; a dropped run does not fail, it just does not happen, so nothing alerts.
+Night hours UTC are reported as the busiest.
+
+**Decision.**
+- A second schedule, `43 9 * * 1` (Mondays 11:43 Finnish winter time), as a backup.
+- A first job `gate`: for a *scheduled* run it works out next week's Tuesday (as the lookup does) and looks for the
+  commit "Weekly update: trains for the week of <Tuesday>" in the last 30 commits on main. If it is there, `go=false`:
+  lookup and the US job are skipped, and so map, publish and deploy (they need lookup). Pushes and runs by hand
+  always go ahead.
+- So a late night run that arrives after the backup has run (or after a run by hand) does nothing either; and a
+  backup that fires while another run is going waits for it (concurrency group) and then finds the commit.
+
+**Why.** Catches a dropped night run the same morning without Matti, and costs one ~10-second job in a normal week.
+
+**Consequences.** Limits: a Monday push run (pairs.txt, `--new` only) commits the same message and would make that
+day's scheduled runs skip the full lookup – push pairs.txt changes on other days, or start a full run by hand. A
+run held back by the page check commits nothing, so the backup tries again (as it should). Checked with actionlint.
 
 ---
 
