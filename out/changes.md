@@ -4,7 +4,13 @@ _Door-to-door times to capitals for Tue 24.11.2026, compared with Tue 17.11.2026
 
 ### Berlin
 
+- from 06:00, **faster:** Belfast −52 min (34 h 19 → 33 h 27)
+- from 06:00, **slower:** Vatican +7 h 07 (17 h 34 → 24 h 41); Stockholm +43 min (14 h 25 → 15 h 08); Rome +31 min (16 h 54 → 17 h 25)
+- without night trains, **faster:** Belfast −52 min (34 h 19 → 33 h 27)
+- without night trains, **slower:** Vatican +8 h 11 (17 h 34 → 25 h 45); Stockholm +43 min (14 h 25 → 15 h 08); Rome +31 min (16 h 54 → 17 h 25)
 - without night trains, **now reachable:** Kyiv (34 h 39)
+- from 17:00, **faster:** Riga −12 h 06 (52 h 50 → 40 h 44); Warsaw −7 h 00 (12 h 12 → 5 h 12); Vilnius −6 h 16 (28 h 51 → 22 h 35); Athens −5 h 19 (70 h 21 → 65 h 02); Tunis −5 h 19 (100 h 21 → 95 h 02); Valletta −5 h 19 (53 h 06 → 47 h 47); Tallinn −3 h 33 (51 h 03 → 47 h 30); Belgrade −3 h 20 (25 h 07 → 21 h 47); Belfast −1 h 14 (42 h 07 → 40 h 53); Brussels −59 min (9 h 44 → 8 h 45); Paris −31 min (16 h 28 → 15 h 57)
+- from 17:00, **slower:** Oslo +9 h 12 (18 h 20 → 27 h 32); Monaco +5 h 31 (19 h 19 → 24 h 50); Copenhagen +4 h 38 (9 h 28 → 14 h 06); Stockholm +2 h 51 (15 h 07 → 17 h 58); San Marino +1 h 22 (22 h 33 → 23 h 55); Helsinki +1 h 21 (38 h 12 → 39 h 33); Rabat +1 h 06 (45 h 14 → 46 h 20); Madrid +1 h 06 (22 h 34 → 23 h 40); Lisbon +1 h 06 (41 h 52 → 42 h 58); Andorra la Vella +1 h 06 (34 h 07 → 35 h 13); Algiers +1 h 06 (88 h 52 → 89 h 58); Vatican +47 min (23 h 02 → 23 h 49); Rome +47 min (22 h 22 → 23 h 09)
 
 ### Copenhagen
 
