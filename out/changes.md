@@ -46,14 +46,14 @@ _Door-to-door times to capitals for Tue 24.11.2026, compared with Tue 17.11.2026
 
 ### Helsinki
 
-- from 17:00, **faster:** Warsaw −11 h 08 (41 h 45 → 30 h 37); Belfast −1 h 00 (72 h 23 → 71 h 23); Brussels −1 h 00 (41 h 00 → 40 h 00)
-- without night trains, **faster:** Warsaw −13 h 48 (44 h 25 → 30 h 37); Chisinau −6 h 00 (101 h 25 → 95 h 25); Bucharest −1 h 13 (78 h 15 → 77 h 02); Belfast −1 h 00 (72 h 23 → 71 h 23)
-- without night trains, **slower:** Luxembourg +1 h 00 (45 h 14 → 46 h 14); Brussels +1 h 00 (42 h 00 → 43 h 00); Paris +36 min (43 h 40 → 44 h 16)
+- from 17:00, **faster:** Warsaw −3 h 56 (41 h 45 → 37 h 49); Belfast −1 h 00 (72 h 23 → 71 h 23); Brussels −1 h 00 (41 h 00 → 40 h 00); Monaco −1 h 00 (50 h 52 → 49 h 52); Zagreb −33 min (51 h 23 → 50 h 50); Paris −31 min (41 h 30 → 40 h 59); Vienna −30 min (41 h 13 → 40 h 43)
+- from 17:00, **slower:** Vilnius +33 h 52 (13 h 58 → 47 h 50); Kyiv +13 h 55 (50 h 19 → 64 h 14); Riga +4 h 02 (9 h 14 → 13 h 16); San Marino +1 h 00 (47 h 25 → 48 h 25)
+- without night trains, **faster:** Chisinau −6 h 00 (101 h 25 → 95 h 25); Bucharest −1 h 13 (78 h 15 → 77 h 02); Belfast −1 h 00 (72 h 23 → 71 h 23); Warsaw −58 min (44 h 25 → 43 h 27)
+- without night trains, **slower:** Vilnius +24 h 04 (13 h 58 → 38 h 02); Riga +4 h 02 (9 h 14 → 13 h 16); Amsterdam +1 h 27 (41 h 27 → 42 h 54); Vatican +46 min (52 h 44 → 53 h 30); Rome +46 min (52 h 04 → 52 h 50)
 - without night trains, **now reachable:** Kyiv (74 h 35)
-- from 05:00, **faster:** Bratislava −7 h 58 (48 h 40 → 40 h 42); Zagreb −4 h 55 (58 h 53 → 53 h 58); Ljubljana −4 h 06 (55 h 23 → 51 h 17); Vienna −3 h 58 (43 h 17 → 39 h 19); Belgrade −3 h 20 (60 h 05 → 56 h 45)
-- from 05:00, **slower:** London +10 h 33 (42 h 25 → 52 h 58); Edinburgh +6 h 08 (51 h 58 → 58 h 06); Cardiff +3 h 01 (53 h 07 → 56 h 08); Monaco +1 h 11 (57 h 16 → 58 h 27); Brussels +1 h 00 (39 h 03 → 40 h 03); Paris +45 min (41 h 35 → 42 h 20)
-- from 05:00, **now reachable:** Sarajevo (64 h 23)
-- from 05:00, **no longer reachable:** Belfast
+- from 05:00, **faster:** Belgrade −1 h 16 (60 h 05 → 58 h 49)
+- from 05:00, **slower:** Vilnius +24 h 04 (13 h 58 → 38 h 02); Luxembourg +11 h 06 (43 h 17 → 54 h 23); London +11 h 06 (42 h 25 → 53 h 31); Paris +11 h 04 (41 h 35 → 52 h 39); Vienna +7 h 46 (43 h 17 → 51 h 03); Edinburgh +7 h 03 (51 h 58 → 59 h 01); Prague +4 h 28 (38 h 43 → 43 h 11); Brussels +4 h 07 (39 h 03 → 43 h 10); Bratislava +4 h 04 (48 h 40 → 52 h 44); Riga +4 h 02 (9 h 14 → 13 h 16); Cardiff +3 h 37 (53 h 07 → 56 h 44); Monaco +3 h 16 (57 h 16 → 60 h 32); Amsterdam +3 h 00 (39 h 29 → 42 h 29); Berlin +2 h 33 (34 h 51 → 37 h 24); Zagreb +2 h 10 (58 h 53 → 61 h 03); Ljubljana +2 h 05 (55 h 23 → 57 h 28); Pristina +2 h 04 (69 h 30 → 71 h 34); Podgorica +2 h 04 (71 h 14 → 73 h 18); Budapest +2 h 04 (49 h 59 → 52 h 03)
+- from 05:00, **no longer reachable:** Andorra la Vella; Athens; Belfast; Bern; Kyiv; Madrid; Rome; San Marino; Vatican; Warsaw
 
 ### Miami
 
