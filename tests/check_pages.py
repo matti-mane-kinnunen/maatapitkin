@@ -97,6 +97,7 @@ CONTROLS = [   # (what, selector, usage event it counts - D-72) - clicked one af
     ("night trains: avoid", '#f-night button[data-n="0"]', "night-avoid"),
     ("night trains: allowed", '#f-night button[data-n="1"]', "night-allowed"),
     ("first start time", "#f-start button:nth-of-type(1)", "start-"),
+    ("same trip on another day", "#days button:nth-of-type(2)", "day-compare"),   # IDEA-05
     ("second travel day", "#f-date button:nth-of-type(2)", "day-"),
     ("arrive by day 3", "#f-day button:nth-of-type(3)", "arrive-by"),
     ("no hotel nights", "#f-nohotel", "no-hotel-nights-on"),

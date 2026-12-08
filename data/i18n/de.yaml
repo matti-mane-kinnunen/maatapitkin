@@ -248,3 +248,7 @@ day_range_title: "Die Züge unterscheiden sich vor allem zwischen Werktagen, Fre
 stop_chip: "+ Zwischenhalt"
 stop_chip_on: {"one": "Über {place} · {n} Nacht", "other": "Über {place} · {n} Nächte"}
 stop_echo: {"one": "Zwischenhalt: {n} Nacht in {place}, nur auf der Reise nach {dest}.", "other": "Zwischenhalt: {n} Nächte in {place}, nur auf der Reise nach {dest}."}
+# IDEA-05: the same journey on the other travel days
+days_label: "An anderen Reisetagen"
+days_none: "keine Verbindung"
+days_title: "{day}: {dur}, an {when} – klicken, um an diesem Tag zu reisen"

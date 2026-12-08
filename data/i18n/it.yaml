@@ -244,3 +244,7 @@ day_range_title: "I treni cambiano soprattutto tra giorni feriali, venerdì e fi
 stop_chip: "+ Tappa"
 stop_chip_on: {"one": "Via {place} · {n} notte", "other": "Via {place} · {n} notti"}
 stop_echo: {"one": "Tappa: {n} notte a {place}, solo per il viaggio verso {dest}.", "other": "Tappa: {n} notti a {place}, solo per il viaggio verso {dest}."}
+# IDEA-05: the same journey on the other travel days
+days_label: "Lo stesso viaggio in altri giorni"
+days_none: "nessun collegamento"
+days_title: "{day}: {dur}, arrivo {when} – clicca per viaggiare quel giorno"

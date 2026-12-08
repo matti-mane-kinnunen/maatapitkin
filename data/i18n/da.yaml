@@ -248,3 +248,7 @@ day_range_title: "Togene er mest forskellige mellem hverdage, fredag og weekend,
 stop_chip: "+ Ophold"
 stop_chip_on: {"one": "Via {place} · {n} nat", "other": "Via {place} · {n} nætter"}
 stop_echo: {"one": "Ophold: {n} nat i {place}, kun på rejsen til {dest}.", "other": "Ophold: {n} nætter i {place}, kun på rejsen til {dest}."}
+# IDEA-05: the same journey on the other travel days
+days_label: "Samme rejse på andre dage"
+days_none: "ingen forbindelse"
+days_title: "{day}: {dur}, fremme {when} – klik for at rejse den dag"

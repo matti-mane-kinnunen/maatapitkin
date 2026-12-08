@@ -81,6 +81,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-71 | A trip bar for the settings, filters by the map, the stopover beside the journey options | 2.12.2026 | Accepted |
 | D-72 | Usage counts per control (GoatCounter events) | 4.12.2026 | Accepted |
 | D-73 | A backup schedule for the weekly run | 7.12.2026 | Accepted |
+| D-74 | The same journey on the other travel days, under the journey options | 8.12.2026 | Accepted |
 
 ---
 
@@ -1710,6 +1711,30 @@ run held back by the page check commits nothing, so the backup tries again (as i
 pushing: it had built from Friday's main and its commit clashed with that day's update. A run keeps the commit it
 was triggered on, so the gate as first written (checking out that commit) would have missed it too. The gate now
 checks out the default branch as it is when the gate runs.
+
+---
+
+## D-74 The same journey on the other travel days, under the journey options
+**Date:** 8.12.2026 · **Status:** Accepted (Matti)
+
+**Context.** IDEA-05: which weekday to travel? Each map already holds the journeys of every sampled travel day
+(D-24: Tue standing for Mon–Thu, Fri, Sat, Sun), but a visitor sees only one day at a time. A mockup on the
+Hamburg map (8.12.) showed how much it can matter: Hamburg → Algiers takes 106 h leaving Mon–Thu and 53 h leaving
+on Friday (ferry days); Tunis 112 h vs 56 h.
+
+**Decision (Matti).**
+- Under the journey option cards (and the *+ Stop over* chip): *Same trip on other days* – one small chip per
+  travel day the map was worked out for: the day (as on the trip bar), door-to-door time, a bar scaled to the
+  slowest day, arrival (`→ Sa 17:00`); ★ on the fastest day; the day on screen framed like the trip bar's chips.
+- Same start time and night-train choice as on screen; the fastest journey of each day (not the alternatives).
+- A click travels that day (the same as the day chip in the trip bar). Shown whenever a map has two or more
+  travel days; hidden with own settings (D-62) or a stopover (D-69).
+- No new data: it reads the variants already in the page. Usage event `ui-day-compare` (D-72).
+
+**Why.** It answers "when should I go?" where the question comes up – on the journey – and needs no extra build.
+
+**Consequences.** 3 texts × 7 languages, one bullet in each user guide (and the US guide); the page check clicks
+a day chip (tests/check_pages.py). Translations are Claude's – native-speaker check welcome.
 
 ---
 

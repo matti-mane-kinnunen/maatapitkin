@@ -211,6 +211,20 @@ svg { display: block; width: 100%; height: auto; touch-action: pan-y; user-selec
 .opts button b { font: 600 12px/1.2 var(--body); letter-spacing: 0.04em; text-transform: uppercase }
 .opts button span { font: 12px/1.4 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums }
 .opts button:hover { border-color: var(--accent) }
+/* IDEA-05: the same journey on the other travel days */
+.days { display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 6px; padding: 0 14px 10px }
+.days > span { grid-column: 1 / -1; font: 12px/1.3 var(--body); color: var(--muted) }
+.days button { all: unset; cursor: pointer; border: 1px solid var(--rule); border-radius: 4px; padding: 4px 6px;
+  min-width: 0; display: flex; flex-direction: column; gap: 3px; font: 12px/1.3 var(--mono); font-variant-numeric: tabular-nums }
+.days button:hover { border-color: var(--accent) }
+.days button[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent) }
+.days button b { font: 600 11px/1.2 var(--body); letter-spacing: 0.04em; text-transform: uppercase }
+.days button.best b::after { content: " ★"; color: var(--accent) }
+.days button small { color: var(--muted); font-size: 10px; letter-spacing: -0.02em }
+.days button span, .days button small { white-space: nowrap }
+.days .bar { height: 3px; background: var(--rule); border-radius: 2px }
+.days .bar i { display: block; height: 100%; background: var(--accent); border-radius: 2px }
+.days button.none { opacity: 0.55; cursor: default }
 .opts button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px }
 .opts button[aria-selected="true"] { border-color: var(--accent); box-shadow: inset 0 -3px 0 var(--accent) }
 .alt { color: var(--accent) }
@@ -351,6 +365,7 @@ footer { font-size: 12px; color: var(--muted); border-top: 1px solid var(--rule)
       <section class="itin" aria-live="polite">
         <h2><span id="itin-title">{{itinerary}}</span><span id="itin-sum"></span></h2>
         <div class="opts" id="opts" role="tablist" aria-label="{{options_aria}}"></div>
+        <div class="days" id="days" role="group" aria-label="{{days_label}}" hidden></div>
         <details class="own stopf" id="stop">
           <summary>{{stop_summary}}</summary>
           <div class="row">
@@ -1137,7 +1152,9 @@ function select(cap, opt = 0, fromMap = false, fromList = false) {
     b.setAttribute("aria-selected", String(o === r));
     // compare by arrival: an option that leaves next morning has a shorter door-to-door time but arrives later
     const day = t => t.replace(/ \d+\.\d+\./, "");                  // "Mon 16.11. 18:40" -> "Mon 18:40"
-    const when = o.depart !== r0.depart ? T("card_leave", { when: day(o.depart_txt) }) : "";
+    // when any option leaves at another time, every card says when it leaves - otherwise the fastest
+    // (earliest arrival, 12 h 50) looked slower than a later one with a short door-to-door time (7 h 28)
+    const when = options.some(x => x.depart !== r0.depart) ? T("card_leave", { when: day(o.depart_txt) }) : "";
     b.innerHTML = `<b>${optLabel(o.label)}</b><span>${when}${T("card_arrive", { when: day(o.arrive_txt) })}</span>` +
       `<span>${T("card_stats", { dur: dur(o.door_to_door_min), c: o.changes, h: o.hotel_nights })}</span>`;
     b.dataset.label = o.label;                     // for the usage counts (D-72)
@@ -1151,6 +1168,7 @@ function select(cap, opt = 0, fromMap = false, fromList = false) {
     sb.addEventListener("click", () => { const d = document.getElementById("stop"); d.open = !d.open; if (d.open) document.getElementById("stop-place").focus(); });
     optsEl.appendChild(sb);
   }
+  showDays(cap);
   for (const [c, b] of Object.entries(buttons)) b.setAttribute("aria-pressed", String(c === cap));
   routeG.replaceChildren();
   const legs = r.steps.filter(s => s.kind === "leg");
@@ -1246,6 +1264,38 @@ function buildRoute(cap) {
   const wd = weekdayOf(OWN_Q.date), d = VARS[OWN_Q.date] ? OWN_Q.date : NET.dates.find(x => weekdayOf(x) === wd) || NET.dates[0];
   const v = VARS[d], b = F.nightTrains === false && v.no ? v.no : v.yes;
   return [...b.routes, ...(b.city_routes || [])].find(x => x.capital === cap) || null;
+}
+// IDEA-05: the fastest journey to `cap` on each travel day the map was worked out for, side by side -
+// same start time and night-train choice; a click travels that day. Not with own settings or a stopover.
+function dayRoute(d, cap) {
+  const sv = varOf(d, curStart), b = F.nightTrains === false && sv.no ? sv.no : sv.yes;
+  return [...b.routes, ...(b.city_routes || [])].find(x => x.capital === cap) || null;
+}
+function showDays(cap) {
+  const box = document.getElementById("days"); box.replaceChildren();
+  box.hidden = !VARS || NET.dates.length < 2 || !!OWN_Q || !!STOP;
+  if (box.hidden) return;
+  const rows = NET.dates.map(d => [d, dayRoute(d, cap)]);
+  const mins = rows.filter(([, r]) => r).map(([, r]) => r.door_to_door_min);
+  const best = Math.min(...mins), worst = Math.max(...mins);
+  const lbl = document.createElement("span"); lbl.textContent = T("days_label"); box.appendChild(lbl);
+  for (const [d, r] of rows) {
+    const b = document.createElement("button"); b.type = "button"; b.dataset.date = d;
+    const day = dayChip(d)[0];
+    b.setAttribute("aria-pressed", String(d === curDate));
+    if (!r) {
+      b.className = "none"; b.innerHTML = `<b>${day}</b><span>–</span><small>${T("days_none")}</small>`;
+    } else {
+      const arr = r.arrive_txt.replace(/ \d+\.\d+\./, "");
+      if (mins.length > 1 && r.door_to_door_min === best && best < worst) b.className = "best";
+      b.innerHTML = `<b>${day}</b><span>${dur(r.door_to_door_min)}</span>` +
+        `<span class="bar"><i style="width:${Math.max(8, Math.round(100 * r.door_to_door_min / worst))}%"></i></span>` +
+        `<small>→ ${arr}</small>`;
+      b.title = T("days_title", { day, dur: dur(r.door_to_door_min), when: r.arrive_txt });
+      b.addEventListener("click", () => { if (d !== curDate) setVariant(d, F.nightTrains !== false); });
+    }
+    box.appendChild(b);
+  }
 }
 function showCmp(r, r0) {
   const el = document.getElementById("cmp");
@@ -1965,6 +2015,7 @@ const COUNTING = (() => {
       const n = CHANGES[el.id];
       return n ? n + (el.type === "checkbox" ? (el.checked ? "-on" : "-off") : "") : null;
     }
+    if (c("#days button[data-date]")) return "day-compare";   // IDEA-05
     if ((b = c("#f-date button[data-date]"))) return "day-" + WD[new Date(b.dataset.date + "T12:00:00").getDay()];
     if ((b = c("#f-start button[data-t]"))) return "start-" + b.dataset.t.replace(":", "");
     if ((b = c("#f-night button[data-n]"))) return b.dataset.n === "1" ? "night-allowed" : "night-avoid";

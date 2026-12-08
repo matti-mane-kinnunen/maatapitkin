@@ -247,3 +247,7 @@ day_range_title: "Trains differ mainly between weekdays, Friday and the weekend,
 stop_chip: "+ Stop over"
 stop_chip_on: {"one": "Via {place} · {n} night", "other": "Via {place} · {n} nights"}
 stop_echo: {"one": "Stopover: {n} night in {place}, on the journey to {dest} only.", "other": "Stopover: {n} nights in {place}, on the journey to {dest} only."}
+# IDEA-05: the same journey on the other travel days
+days_label: "Same trip on other days"
+days_none: "no journey"
+days_title: "{day}: {dur}, arrives {when} – click to travel that day"

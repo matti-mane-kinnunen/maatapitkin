@@ -250,3 +250,7 @@ day_range_title: "Junat eroavat lähinnä arkipäivien, perjantain ja viikonlopu
 stop_chip: "+ Välipysähdys"
 stop_chip_on: {"one": "Välipysähdys {place} · {n} yö", "other": "Välipysähdys {place} · {n} yötä"}
 stop_echo: {"one": "Välipysähdys: {n} yö, {place}, vain matkalla kohteeseen {dest}.", "other": "Välipysähdys: {n} yötä, {place}, vain matkalla kohteeseen {dest}."}
+# IDEA-05: the same journey on the other travel days
+days_label: "Sama matka muina päivinä"
+days_none: "ei yhteyttä"
+days_title: "{day}: {dur}, perillä {when} – valitse, niin matkustat sinä päivänä"
