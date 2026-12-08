@@ -42,8 +42,11 @@ jobs:
     outputs:
       go: ${{ steps.check.outputs.go }}
     steps:
+      # main as it is NOW: a scheduled run started hours late still carries the commit it was triggered on
+      # (8.12.: the 7.12. night run came from Friday's main and missed that day's update - D-73)
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ github.event.repository.default_branch }}
           fetch-depth: 30           # enough to see the last weekly update commit
 
       - name: This week's update already on main?

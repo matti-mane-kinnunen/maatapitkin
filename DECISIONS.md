@@ -1706,6 +1706,11 @@ Night hours UTC are reported as the busiest.
 day's scheduled runs skip the full lookup – push pairs.txt changes on other days, or start a full run by hand. A
 run held back by the page check commits nothing, so the backup tries again (as it should). Checked with actionlint.
 
+**Update 8.12.2026.** The late 7.12. night run did arrive (~9 h late, after the run by hand) and failed only when
+pushing: it had built from Friday's main and its commit clashed with that day's update. A run keeps the commit it
+was triggered on, so the gate as first written (checking out that commit) would have missed it too. The gate now
+checks out the default branch as it is when the gate runs.
+
 ---
 
 ## Template for a new decision
