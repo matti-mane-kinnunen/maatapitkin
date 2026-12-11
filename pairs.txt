@@ -354,6 +354,7 @@ Ankara -> Istanbul : YHT 81023 19:50-23:31   # daily? (Matti, TCDD e-bilet, Tue 
 Ankara -> Istanbul : Ankara Ekspresi 22001 night 22:00-05:39   # daily?; night train (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
 Split -> Zagreb : *
 Bucharest -> Chisinau : 402 night 19:20-08:10   # 2023 times - Transitous has no trains here; check by hand
+Chisinau -> Bucharest : INT 401 Prietenia night 16:50-06:38   # daily?; night train to Bucuresti Nord (Matti, 11.12.2026, seen for Sat 12.12.); the way back (IDEA-29)
 Sofia -> Varna : *
 
 # Connections stored as one leg, and ferries, from the original graph (your own times)
