@@ -3810,3 +3810,4 @@ legs:
   - {from: Lisbon, to: Abrantes, dep: "13:15", arr: "14:43", service: "IC 543", mode: train, checked: 2026-12-11, source: manual}
   - {from: Lisbon, to: Abrantes, dep: "16:14", arr: "17:57", service: "R 5601", mode: train, checked: 2026-12-11, source: manual}
   - {from: Lisbon, to: Abrantes, dep: "19:15", arr: "20:48", service: "IC 545", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Algeciras, to: Madrid, dep: "10:20", arr: "18:39", service: "IR 13065 / AVE 2163", mode: train, checked: 2026-12-11, source: manual}
