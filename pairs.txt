@@ -291,7 +291,9 @@ Ayr -> Stranraer : ScotRail 17:32 17:32-18:57
 Ayr -> Stranraer : ScotRail 21:39 21:39-23:00
 Stranraer -> Cairnryan : * bus   # local bus to the Stena Line port (FIX-04)
 London -> Holyhead : *
-Rome -> Syracuse : ICN1959 night 23:00-11:29   # 2023 times - Transitous has no trains here; check by hand
+Rome -> Syracuse : IC 723 / LP721 07:24-21:01   # daily; IC 723 to Messina 15:50, replacement bus 16:10 (Matti, bahn.de 11.12.2026; the Catania - Messina railway is closed); replaces the 2023 night train ICN1959
+Rome -> Syracuse : IC 727 / LP727 11:26-00:56   # daily; IC 727 to Messina 19:45, replacement bus 20:05, arrives after midnight (Matti, bahn.de 11.12.2026; the Catania - Messina railway is closed)
+Rome -> Syracuse : FR 9519 / IC 727 / LP727 12:00-00:56   # daily; FR 9519 to Salerno 14:06, IC 727 14:24 to Messina, replacement bus 20:05 (Matti, bahn.de 11.12.2026; the Catania - Messina railway is closed)
 Syracuse -> Pozzallo : *
 Syracuse -> Rome : LP724 / IC 724 07:59-21:34   # daily; replacement bus to Messina 12:50, IC 724 13:20 (the Catania - Messina railway is closed) (Matti, bahn.de 11.12.2026); the way back (IDEA-29)
 Syracuse -> Rome : LP956 / ICN 1956 night 16:49-07:24   # daily; replacement bus to Messina 21:40, Intercity Notte 22:10 (Matti, bahn.de 11.12.2026)

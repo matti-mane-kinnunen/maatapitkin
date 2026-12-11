@@ -39,7 +39,6 @@ legs:
   # --- Night train Hamburg -> Basel ----------------------------------------
 
   # --- Italy and Malta ------------------------------------------------------
-  - {from: Rome,      to: Syracuse,  dep: "23:00", arr: "11:29", service: ICN1959, mode: train, night: true}
   - {from: Syracuse,  to: Pozzallo,  dep: "14:45", arr: "15:58", service: R 12936, mode: train, checked: 2026-10-30}
 
   # --- Iberia ---------------------------------------------------------------
@@ -3873,3 +3872,6 @@ legs:
   - {from: Syracuse, to: Rome, dep: "07:59", arr: "21:34", service: "LP724 / IC 724", mode: train, checked: 2026-12-11, source: manual}
   - {from: Syracuse, to: Rome, dep: "16:49", arr: "07:24", service: "LP956 / ICN 1956", mode: train, night: true, checked: 2026-12-11, source: manual}
   - {from: Syracuse, to: Rome, dep: "20:25", arr: "09:51", service: "LP960 / ICN 1960", mode: train, night: true, checked: 2026-12-11, source: manual}
+  - {from: Rome, to: Syracuse, dep: "07:24", arr: "21:01", service: "IC 723 / LP721", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Rome, to: Syracuse, dep: "11:26", arr: "00:56", service: "IC 727 / LP727", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Rome, to: Syracuse, dep: "12:00", arr: "00:56", service: "FR 9519 / IC 727 / LP727", mode: train, checked: 2026-12-11, source: manual}
