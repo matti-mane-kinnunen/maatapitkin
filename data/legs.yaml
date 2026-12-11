@@ -3857,3 +3857,4 @@ legs:
   - {from: Durrës, to: Bari, dep: "23:00", arr: "08:00", service: "Ferry 23:00", mode: ferry, night: true, checked: 2026-12-11, source: manual}
   - {from: Bari, to: Durrës, dep: "22:00", arr: "08:00", service: "Ferry 22:00", mode: ferry, night: true, checked: 2026-12-11, source: manual}
   - {from: Bari, to: Durrës, dep: "23:00", arr: "08:00", service: "Ferry 23:00", mode: ferry, night: true, checked: 2026-12-11, source: manual}
+  - {from: Patras, to: Bari, dep: "17:00", arr: "10:00", service: "Anek Superfast", mode: ferry, night: true, checked: 2026-12-11, source: manual}
