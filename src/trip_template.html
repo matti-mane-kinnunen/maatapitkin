@@ -174,8 +174,11 @@ const dl = $("placelist");
 for (const k of keys) dl.appendChild(el("option", { value: k }));
 const countries = [...new Set(Object.values(D.places).map(p => p.c).filter(Boolean))].sort();
 const resSel = $("res");
+resSel.appendChild(el("option", { value: "" }, "–"));             // until a start city sets it
 for (const c of countries) resSel.appendChild(el("option", { value: c }, c));
-resSel.appendChild(el("option", { value: "" }, "outside Europe"));
+resSel.appendChild(el("option", { value: "-" }, "outside Europe"));
+resSel.value = "";
+const residence = () => resSel.value && resSel.value !== "-" ? resSel.value : null;
 resSel.addEventListener("change", () => { S.resTouched = true; stale(); });
 $("date").value = nextMonday(); $("date").min = todayIso();
 ["date", "time", "leave", "night"].forEach(id => $(id).addEventListener("change", stale));
@@ -365,7 +368,7 @@ function planNow() {
   }
   const legs = res.steps.filter(s => s.kind === "leg");
   planned = { legs }; drawRoute(legs); fitTo(legs.flatMap(s => [s.leg.frm, s.leg.to])); drawLabels();
-  const f = F.analyse(res.steps, n.places, D.fares, router.startDay, resSel.value || null);
+  const f = F.analyse(res.steps, n.places, D.fares, router.startDay, residence());
   const end = legs[legs.length - 1].arr, start = legs[0].dep;
   const hotels = res.steps.filter(s => s.kind === "stay").reduce((k, s) => k + s.nights, 0);
   box.append(el("p", { class: "summary" },
@@ -393,7 +396,7 @@ function planNow() {
   [`Interrail travel days: each date on which you board a train the pass covers (a night train boarded before midnight counts once). Buses and most ferries need their own tickets.`,
    `Pass prices: Interrail Global Pass list prices 2026, adult, 2nd class (sales are common). Reservation fees: Interrail's own fee tables (e.g. Eurostar, TGV, Frecciarossa, AVE); night-train berths are an estimate (€${D.fares.separate.night_berth}).`,
    `Separate tickets: about €${(D.fares.separate.per_km * 100).toFixed(0)} per 100 km (straight-line distance × ${D.fares.separate.route_factor}), shown from ×${D.fares.separate.low} (booked early) to ×${D.fares.separate.high} (last minute). Real prices vary much more – check before you buy.`,
-   `A Flexi pass may cover only the dearest days: on cheap days a separate ticket can cost less than using a pass day. The ${resSel.value ? "country you live in (" + resSel.value + ")" : "home country"}: a Global Pass covers one journey out of it and one back.`]
+   `A Flexi pass may cover only the dearest days: on cheap days a separate ticket can cost less than using a pass day. The ${residence() ? "country you live in (" + residence() + ")" : "home country"}: a Global Pass covers one journey out of it and one back.`]
     .forEach(s => how.append(el("p", { class: "muted" }, s)));
   box.append(how);
   // days
@@ -432,19 +435,19 @@ const unslug = s => { const k = decodeURIComponent(s).replace(/_/g, " "); return
 function writeLink(date) {
   const st = S.stops.map(s => `${slug(s.place)}.${s.nights}${s.leave ? "@" + s.leave.replace(":", "") : ""}`);
   const h = [slug(S.start), ...st, slug(S.end), date, ($("time").value || "06:00").replace(":", ""), ($("leave").value || "09:00").replace(":", ""),
-    $("night").checked ? "night" : "no-night", resSel.value ? resSel.value.toLowerCase() : "x"].join("/");
+    $("night").checked ? "night" : "no-night", residence() ? residence().toLowerCase() : "x"].join("/");
   history.replaceState(null, "", "#" + h);
 }
 function readLink() {
   const parts = location.hash.replace(/^#/, "").split("/").filter(Boolean);
-  if (parts.length < 9) return false;
+  if (parts.length < 8) return false;                 // start, at least one stop, end + date, time, leave, night trains, residence
   const [res, night, leave, time, date] = [parts.pop(), parts.pop(), parts.pop(), parts.pop(), parts.pop()];
   const start = unslug(parts.shift()), end = unslug(parts.pop());
   const stops = parts.map(x => { const m = /^(.*)\.(\d+)(?:@(\d{4}))?$/.exec(x); return m && { place: unslug(m[1]), nights: +m[2], leave: m[3] ? m[3].slice(0, 2) + ":" + m[3].slice(2) : null }; });
   if (!start || !end || stops.some(s => !s || !s.place) || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return false;
   Object.assign(S, { start, end, stops, endTouched: end !== start, resTouched: true });
   $("date").value = date; $("time").value = time.slice(0, 2) + ":" + time.slice(2); $("leave").value = leave.slice(0, 2) + ":" + leave.slice(2);
-  $("night").checked = night !== "no-night"; resSel.value = res === "x" ? "" : res.toUpperCase();
+  $("night").checked = night !== "no-night"; resSel.value = res === "x" ? "-" : res.toUpperCase();
   return true;
 }
 
