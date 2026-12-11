@@ -41,6 +41,7 @@ jobs:
     timeout-minutes: 5
     outputs:
       go: ${{ steps.check.outputs.go }}
+      sha: ${{ steps.check.outputs.sha }}
     steps:
       # main as it is NOW: a scheduled run started hours late still carries the commit it was triggered on
       # (8.12.: the 7.12. night run came from Friday's main and missed that day's update - D-73)
@@ -54,6 +55,9 @@ jobs:
         env:
           EVENT: ${{ github.event_name }}
         run: |
+          # every later job checks out this commit: a queued run must start from main as it is now,
+          # not from the commit that triggered it (11.12.: rebase conflict after a queued pairs.txt run)
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           tue=$(python3 -c 'import datetime as d; t = d.date.today(); print(t + d.timedelta(days=7 - t.weekday() + 1))')
           msg="Weekly update: trains for the week of $tue"
           if [ "$EVENT" = "schedule" ] && git log -30 --format=%s | grep -qxF "$msg"; then
@@ -74,6 +78,8 @@ jobs:
       origins: ${{ steps.origins.outputs.origins }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.gate.outputs.sha }}
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
@@ -140,7 +146,7 @@ jobs:
             wiki.log
 
   map:
-    needs: lookup
+    needs: [gate, lookup]
     runs-on: ubuntu-latest
     timeout-minutes: 120
     name: map (${{ matrix.origin }})
@@ -152,6 +158,8 @@ jobs:
       ORIGIN: ${{ matrix.origin }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.gate.outputs.sha }}
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
@@ -216,6 +224,8 @@ jobs:
     name: map (USA)
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.gate.outputs.sha }}
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
@@ -296,7 +306,7 @@ jobs:
             us-import.log
 
   publish:
-    needs: [lookup, map, us]
+    needs: [gate, lookup, map, us]
     # also when a map job failed: the update is then held back and the issue says why
     if: always() && needs.lookup.result == 'success'
     runs-on: ubuntu-latest
@@ -309,6 +319,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ needs.gate.outputs.sha }}
           fetch-depth: 0            # whats_changed.py compares with last week's route tables (IDEA-08)
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -381,8 +392,9 @@ jobs:
           git add data/ out/summary.json out/routes*.md out/us/summary.json out/us/routes*.md
           if [ -f out/changes.md ]; then git add out/changes.md; fi
           git commit -m "Weekly update: trains for the week of ${{ needs.lookup.outputs.tue }}" || echo "nothing to commit"
-          git pull --rebase
-          git push
+          # checked out by commit (detached), so name the branch; main may have moved during the run
+          git pull --rebase origin "${{ github.event.repository.default_branch }}"
+          git push origin "HEAD:${{ github.event.repository.default_branch }}"
 
       - name: Prepare the web page
         if: steps.check.outputs.ok == 'true'
