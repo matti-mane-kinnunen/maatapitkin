@@ -34,6 +34,7 @@ legs:
 
   # --- Night train Hamburg -> Munich ---------------------------------------
   - {from: Rome,      to: Vatican,   duration: "0:20", service: Metro line A, mode: local}
+  - {from: Vatican,   to: Rome,      duration: "0:20", service: Metro line A, mode: local}   # the way back (IDEA-28)
 
   # --- Night train Hamburg -> Basel ----------------------------------------
 

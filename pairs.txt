@@ -761,3 +761,21 @@ Udine -> Vienna : *
 Vienna -> Udine : *
 Prague -> Vienna : *
 Vienna -> Berlin : *              # only Berlin -> Vienna existed; northbound through trains (11.12.2026)
+# The way back (reverse_lines.py, IDEA-28): reversed * lines so every capital reaches the map cities
+Belfast -> Dublin : *
+Bern -> Basel : *
+Bratislava -> Vienna : *
+Bucharest -> Budapest : *
+Budapest -> Prague : *
+Cardiff -> London : *
+Edinburgh -> London : *
+Holyhead -> London : *
+L'Hospitalet -> Paris : *
+Ljubljana -> Vienna : *
+Luxembourg -> Brussels : *
+Monaco -> Nice : *
+Oslo -> Stockholm : *
+Palermo -> Rome : *
+Pozzallo -> Syracuse : *
+Subotica -> Szeged : *
+Szeged -> Budapest : *
