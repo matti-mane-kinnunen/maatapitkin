@@ -48,9 +48,9 @@ _leave Helsinki Tue 15.12.2026 from 17:00 · generated 11.12.2026. Change 20 min
 | Podgorica | Tue 15.12. 17:35 | Sat 19.12. 05:44 | 85 h 09 min | 8 | 3 | 1 (Vienna) | fewest hotel nights: 85 h 09 min, 9 ch., 0 hotel |
 | Ankara | Tue 15.12. 17:35 | Sat 19.12. 13:16 | 90 h 41 min | 11 | 4 | 0 |  |
 | Athens | Tue 15.12. 17:35 | Sat 19.12. 17:30 | 95 h 55 min | 7 | 3 | 1 (Bologna) | fewest hotel nights: 95 h 55 min, 8 ch., 0 hotel |
-| Algiers | Tue 15.12. 17:35 | Sat 19.12. 17:00 | 96 h 25 min | 6 | 4 | 0 |  |
+| Algiers | Tue 15.12. 17:35 | Sat 19.12. 17:00 | 96 h 25 min | 6 | 4 | 0 | fewest changes: 73 h 15 min, 5 ch., 0 hotel |
 | Valletta | Tue 15.12. 17:35 | Sat 19.12. 21:15 | 100 h 40 min | 8 | 3 | 1 (Syracuse) |  |
-| Tunis | Tue 15.12. 17:35 | Sat 19.12. 22:30 | 101 h 55 min | 7 | 4 | 0 |  |
+| Tunis | Tue 15.12. 17:35 | Sat 19.12. 22:30 | 101 h 55 min | 7 | 4 | 0 | fewest changes: 78 h 45 min, 6 ch., 0 hotel |
 
 ## Without night trains
 
@@ -114,10 +114,10 @@ Not reachable without night trains: Podgorica
 | Stockholm | Tue 15.12. 05:26 | Tue 15.12. 18:55 | 14 h 29 min | arrives 11 h 35 min earlier |
 | Tallinn | Tue 15.12. 07:30 | Tue 15.12. 09:30 | 2 h 00 min | arrives 24 h 00 min earlier |
 | Copenhagen | Tue 15.12. 05:26 | Wed 16.12. 07:58 | 27 h 32 min | arrives 5 h 00 min earlier |
-| Oslo | Tue 15.12. 05:26 | Wed 16.12. 13:16 | 32 h 50 min | arrives 0 h 08 min earlier |
+| Oslo | Tue 15.12. 05:26 | Wed 16.12. 11:45 | 31 h 19 min | arrives 1 h 39 min earlier |
 | Riga | Tue 15.12. 07:30 | Tue 15.12. 20:46 | 13 h 16 min | arrives 24 h 00 min earlier |
-| Berlin | Tue 15.12. 05:26 | Wed 16.12. 17:50 | 37 h 24 min | arrives 3 h 31 min earlier |
-| Warsaw | – | – | – | no gain: take the 17:00 journey |
+| Berlin | Tue 15.12. 05:26 | Wed 16.12. 17:22 | 36 h 56 min | arrives 3 h 59 min earlier |
+| Warsaw | Tue 15.12. 05:26 | Wed 16.12. 23:02 | 42 h 36 min | arrives 7 h 22 min earlier |
 | Amsterdam | Tue 15.12. 05:26 | Wed 16.12. 22:55 | 42 h 29 min | arrives 8 h 33 min earlier |
 | Bern | – | – | – | no gain: take the 17:00 journey |
 | Brussels | Tue 15.12. 05:26 | Wed 16.12. 23:36 | 43 h 10 min | arrives 8 h 59 min earlier |
@@ -262,7 +262,7 @@ Not reachable without night trains: Podgorica
 | Naples | Thu 17.12. 18:08 | 49 h 33 min | 10 | 0 |
 | Udine | Thu 17.12. 18:16 | 49 h 41 min | 5 | 0 |
 | Trieste | Thu 17.12. 18:37 | 50 h 02 min | 10 | 0 |
-| Przemyśl | Thu 17.12. 18:48 | 50 h 13 min | 6 | 0 |
+| Przemyśl | Thu 17.12. 18:48 | 50 h 13 min | 5 | 0 |
 | Ventimiglia | Thu 17.12. 18:59 | 50 h 24 min | 10 | 0 |
 | Glasgow | Thu 17.12. 18:01 | 50 h 26 min | 9 | 0 |
 | Foggia | Thu 17.12. 19:19 | 50 h 44 min | 10 | 0 |
@@ -277,7 +277,7 @@ Not reachable without night trains: Podgorica
 | L'Hospitalet | Thu 17.12. 21:10 | 52 h 35 min | 9 | 0 |
 | Zaragoza | Thu 17.12. 21:46 | 53 h 11 min | 9 | 0 |
 | Villa San Giovanni | Thu 17.12. 21:46 | 53 h 11 min | 10 | 0 |
-| Lviv | Thu 17.12. 22:56 | 53 h 21 min | 7 | 0 |
+| Lviv | Thu 17.12. 22:56 | 53 h 21 min | 6 | 0 |
 | Messina | Thu 17.12. 23:00 | 54 h 25 min | 11 | 0 |
 | Valencia | Thu 17.12. 23:34 | 54 h 59 min | 9 | 0 |
 | Stranraer | Thu 17.12. 23:00 | 55 h 25 min | 11 | 0 |
@@ -1314,6 +1314,18 @@ _Fastest: 96 h 25 min, arrive Sat 19.12. 17:00, 6 changes, 0 hotel nights_
 - Wait 12 h 26 min in Marseille
 - Fri 18.12. 19:00 → Sat 19.12. 17:00  **Marseille → Algiers**  Nouris Elbahr  (night)
 
+### Algiers — fewest changes
+_Fewest changes: 73 h 15 min, arrive Sat 19.12. 17:00, 5 changes, 0 hotel nights_
+
+- Wed 16.12. 16:45 → Thu 17.12. 10:00  **Helsinki → Stockholm**  Silja Line  (night)
+- Thu 17.12. 10:43 → Thu 17.12. 21:57  **Stockholm → Hamburg**  IC
+- Thu 17.12. 22:29 → Fri 18.12. 06:07  **Hamburg → Munich**  ICE  (night)
+- Fri 18.12. 06:51 → Fri 18.12. 12:35  **Munich → Paris**  ICE
+- Wait 1 h 35 min in Paris
+- Fri 18.12. 14:10 → Fri 18.12. 17:14  **Paris → Marseille**  TGV INOUI
+- Wait 1 h 46 min in Marseille
+- Fri 18.12. 19:00 → Sat 19.12. 17:00  **Marseille → Algiers**  Nouris Elbahr  (night)
+
 ### Valletta
 _Fastest: 100 h 40 min, arrive Sat 19.12. 21:15, 8 changes, 1 hotel nights_
 
@@ -1345,6 +1357,19 @@ _Fastest: 101 h 55 min, arrive Sat 19.12. 22:30, 7 changes, 0 hotel nights_
 - Wait 9 h 25 min in Bologna
 - Fri 18.12. 01:33 → Fri 18.12. 06:35  **Bologna → Rome**  FR  (night)
 - Wait 13 h 56 min in Rome
+- Fri 18.12. 20:31 → Sat 19.12. 09:13  **Rome → Palermo**  IC  (night)
+- Sat 19.12. 10:30 → Sat 19.12. 22:30  **Palermo → Tunis**  Ferry 10:30
+
+### Tunis — fewest changes
+_Fewest changes: 78 h 45 min, arrive Sat 19.12. 22:30, 6 changes, 0 hotel nights_
+
+- Wed 16.12. 16:45 → Thu 17.12. 10:00  **Helsinki → Stockholm**  Silja Line  (night)
+- Thu 17.12. 10:43 → Thu 17.12. 21:57  **Stockholm → Hamburg**  IC
+- Thu 17.12. 22:29 → Fri 18.12. 06:07  **Hamburg → Munich**  ICE  (night)
+- Wait 3 h 25 min in Munich
+- Fri 18.12. 09:32 → Fri 18.12. 16:08  **Munich → Bologna**  ICE
+- Fri 18.12. 16:37 → Fri 18.12. 18:44  **Bologna → Rome**  FR
+- Wait 1 h 47 min in Rome
 - Fri 18.12. 20:31 → Sat 19.12. 09:13  **Rome → Palermo**  IC  (night)
 - Sat 19.12. 10:30 → Sat 19.12. 22:30  **Palermo → Tunis**  Ferry 10:30
 
