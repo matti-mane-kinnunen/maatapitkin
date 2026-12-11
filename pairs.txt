@@ -61,6 +61,7 @@ Lisbon -> Porto : *
 Madrid -> Malaga : *
 Madrid -> Algeciras : Alvia 08:30-13:59   # daily direct Alvia (Rome2Rio); Transitous does not offer it as direct
 Algeciras -> Madrid : IR 13065 / AVE 2163 10:20-18:39   # daily; change at Antequera-Santa Ana 13:42-16:01, both need a reservation (Matti, bahn.de 11.12.2026); the way back (IDEA-29)
+Algeciras -> Madrid : A 9331 16:03-21:53   # daily, direct Alvia to Atocha (Matti, bahn.de 11.12.2026; current notices on bahn.de)
 
 
 Vilnius -> Mockava : *
