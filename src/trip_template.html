@@ -169,7 +169,7 @@ const placeOf = s => { const n = P.norm(s); if (!n) return null; const e = V.byN
 
 // ---- state --------------------------------------------------------------------------------
 const S = { start: null, end: null, stops: [], resTouched: false, endTouched: false };
-let planned = null;
+let planned = null, planToken = 0;
 
 // ---- the list ---------------------------------------------------------------------------------
 const dl = $("placelist");
@@ -218,7 +218,7 @@ function renderList() {
   });
   const re = el("div", { class: "row" }); re.append(el("span", { class: "tag" }, "End"), placeInput(S.end, p => { S.end = p; S.endTouched = true; afterEdit(); }));
   box.append(re);
-  $("plan").disabled = !(S.start && S.end && S.stops.length);
+  $("plan").disabled = !(S.start && S.end && (S.stops.length || S.start !== S.end));   // "from A to B" needs no stops
 }
 $("add").addEventListener("change", e => {
   const p = placeOf(e.target.value);
@@ -357,9 +357,29 @@ function plan() {
 function planNow() {
   const box = $("result"); box.textContent = "";
   const n = network(), date = $("date").value || nextMonday();
-  const router = new R.Router(n, date, { nightTrains: $("night").checked });
-  const res = router.trip(S.start, S.stops.map(s => ({ place: s.place, nights: s.nights, leave: s.leave ? R.hm(s.leave) : undefined })),
-    S.end, R.hm($("time").value || "06:00"), { leave: R.hm($("leave").value || "09:00") });
+  const today = Math.round(Date.parse(todayIso() + "T00:00:00Z") / 864e5);
+  // the trip worked out a few ways (F.VARIANTS); shown: the fastest, or the cheapest when asked
+  const makeTrip = v => {
+    const o = { nightTrains: $("night").checked }, r = new R.Router(n, date, { ...o, skip: v.noFees ? l => F.hasFee(l, n.places, D.fares) : undefined });
+    const out = r.trip(S.start, S.stops.map(s => ({ place: s.place, nights: s.nights, leave: s.leave ? R.hm(s.leave) : undefined })),
+      S.end, R.hm($("time").value || "06:00"), { leave: R.hm($("leave").value || "09:00"), objective: v.objective,
+      fallback: v.noFees ? new R.Router(n, date, o) : undefined });
+    return { ...out, startDay: r.startDay, router: r };
+  };
+  // each way worked out once (the fastest is reused by the comparison)
+  const done = {}, makeOnce = v => done[v.key] || (done[v.key] = makeTrip(v));
+  const compare = () => F.routes(makeOnce, n.places, D.fares, residence(), today, traveller());
+  // the fastest is shown at once and the comparison runs after it (it can double the time, 11.12.2026);
+  // a link to the cheapest route waits for the comparison
+  let rr = S.cheapest ? compare() : null, shown;
+  if (rr) shown = rr.cheapest || rr.fastest;
+  else {
+    const r0 = makeOnce(F.VARIANTS[0]);
+    shown = r0.fail !== undefined ? null : { ...F.VARIANTS[0], res: r0,
+      f: F.analyse(r0.steps, n.places, D.fares, r0.startDay, residence(), today, traveller()) };
+  }
+  const res = shown ? shown.res : makeOnce(F.VARIANTS[0]), router = res.router;
+  const token = ++planToken;
   writeLink(date);
   if (res.fail !== undefined) {
     const seq = [S.start, ...S.stops.map(s => s.place), S.end], to = seq[res.fail + 1], from = seq[res.fail];
@@ -372,12 +392,43 @@ function planNow() {
   }
   const legs = res.steps.filter(s => s.kind === "leg");
   planned = { legs }; drawRoute(legs); fitTo(legs.flatMap(s => [s.leg.frm, s.leg.to])); drawLabels();
-  const f = F.analyse(res.steps, n.places, D.fares, router.startDay, residence(), Math.round(Date.parse(todayIso() + "T00:00:00Z") / 864e5), traveller());
+  const f = shown.f;
   const end = legs[legs.length - 1].arr, start = legs[0].dep;
   const hotels = res.steps.filter(s => s.kind === "stay").reduce((k, s) => k + s.nights, 0);
   box.append(el("p", { class: "summary" },
-    `${dayNo(end) - dayNo(start) + 1} days · leave ${dateOf(router, start)} ${clk(start)} · back in ${S.end} ${dateOf(router, end)} ${clk(end)} · ${f.days.length} Interrail travel days` +
+    `${dayNo(end) - dayNo(start) + 1} days · leave ${dateOf(router, start)} ${clk(start)} · ${S.end === S.start ? "back in" : "in"} ${S.end} ${dateOf(router, end)} ${clk(end)} · ${f.days.length} Interrail travel days` +
     (hotels ? ` · ${hotels} hotel night${hotels > 1 ? "s" : ""} on the way` : "")));
+  // the cheapest route (IDEA-28): tickets + €hotel_night for each night the route itself adds
+  const slot = el("div"); box.append(slot);
+  const showHint = rr => {
+    slot.textContent = "";
+    const hn = D.fares.hotel_night ?? 60, later = (a, b) => { const h = Math.round((a - b) / 60); return h >= 1 ? `home about ${h} h later` : "home at about the same time"; };
+    const cost = x => `${eur(x.total)} (tickets ${eur(x.ticket)}${x.hotels ? ` + ${x.hotels} hotel night${x.hotels > 1 ? "s" : ""} × ${eur(hn)}` : ""})`;
+    if (!rr.fastest) return;
+    if (rr.cheapest && shown.key === "fastest") {
+      const c = rr.cheapest, p = el("p", { class: "note hint" },
+        `A cheaper route: about ${cost(c)} instead of ${cost(rr.fastest)} – ${c.label}, ${later(c.end, rr.fastest.end)}. `);
+      const b = el("button", { type: "button" }, "Show the cheaper route");
+      b.onclick = () => { S.cheapest = true; plan(); };
+      p.append(b); slot.append(p);
+    } else if (shown.key !== "fastest") {
+      const p = el("p", { class: "note hint" },
+        `Showing the cheapest route we found: about ${cost(shown)} instead of ${cost(rr.fastest)} for the fastest – ${shown.label}, ${later(shown.end, rr.fastest.end)}. `);
+      const b = el("button", { type: "button" }, "Show the fastest route");
+      b.onclick = () => { S.cheapest = false; plan(); };
+      p.append(b); slot.append(p);
+    } else if (S.cheapest) {
+      slot.append(el("p", { class: "note" }, "The fastest route is also the cheapest we found."));
+    }
+  };
+  if (rr) showHint(rr);
+  else {
+    slot.append(el("p", { class: "muted" }, "Looking for a cheaper route…"));
+    setTimeout(() => {                       // after the plan is on screen; a newer plan wins
+      if (token !== planToken) return;
+      try { showHint(compare()); } catch (e) { slot.textContent = ""; }
+    }, 50);
+  }
   // "Go on earlier?" (Matti): a stay that leaves a day later than planned, because nothing leaves
   // after the chosen time that day (Valletta: ferries only at 05:00 and 07:30). Offer the latest earlier
   // departure that day - if planning with it really gets the trip home sooner.
@@ -439,6 +490,7 @@ function planNow() {
        ` (the cheapest train fares found on ${R.routes_used} of their routes, booked a month or more ahead) – inside a country its own average, across a border the two countries' average; distance: straight line × ${D.fares.separate.route_factor}. ` +
        `Trains within a week of today: ×${R.soon_factor} (bought late)${f.legs.some(l => l.soon) ? " – used above" : ""}. Shown from ×${R.low} to ×${R.high}, as their fares spread.${traveller() !== "adult" ? ` ${D.fares.travellers[traveller()].label}: ×${D.fares.travellers[traveller()].separate} of the adult price – our rough guess; discounts on ordinary tickets differ by country and often need a railcard.` : ""} Real prices vary more – check before you buy. Thank you, Greenpeace!`);
      return p; })(),
+   `Cheapest route: the trip is also worked out without trains that need a paid reservation (TGV, Frecciarossa, Eurostar, AVE …) and with the fewest hotel nights; a route at most a day slower than the fastest is suggested when it saves at least ${eur(D.fares.cheapest_min_saving ?? 20)}; ferries and buses no pass covers are counted at their estimate. Each hotel night the route itself adds (on the way, or a stay made longer) counts as ${eur(D.fares.hotel_night ?? 60)} – a cheap bed; your own nights in the cities are the same on every route and not counted.`,
    `A Flexi pass may cover only the dearest days: on cheap days a separate ticket can cost less than using a pass day. The ${residence() ? "country you live in (" + residence() + ")" : "home country"}: a Global Pass covers one journey out of it and one back.`]
     .forEach(s => how.append(typeof s === "string" ? el("p", { class: "muted" }, s) : s));
   box.append(how);
@@ -479,19 +531,20 @@ function writeLink(date) {
   const st = S.stops.map(s => `${slug(s.place)}.${s.nights}${s.leave ? "@" + s.leave.replace(":", "") : ""}`);
   const h = [slug(S.start), ...st, slug(S.end), date, ($("time").value || "06:00").replace(":", ""), ($("leave").value || "09:00").replace(":", ""),
     $("night").checked ? "night" : "no-night", residence() ? residence().toLowerCase() : "x",
-    ...(traveller() !== "adult" ? [traveller()] : [])].join("/");
+    ...(traveller() !== "adult" ? [traveller()] : []), ...(S.cheapest ? ["cheapest"] : [])].join("/");
   history.replaceState(null, "", "#" + h);
 }
 function readLink() {
   const parts = location.hash.replace(/^#/, "").split("/").filter(Boolean);
   // start, at least one stop, end + date, time, leave, night trains, residence (+ traveller when not adult)
+  const cheapest = parts[parts.length - 1] === "cheapest" ? !!parts.pop() : false;
   const who = (D.fares.travellers || {})[parts[parts.length - 1]] ? parts.pop() : "adult";
-  if (parts.length < 8) return false;
+  if (parts.length < 7) return false;                 // start, end (stops between them may be none)
   const [res, night, leave, time, date] = [parts.pop(), parts.pop(), parts.pop(), parts.pop(), parts.pop()];
   const start = unslug(parts.shift()), end = unslug(parts.pop());
   const stops = parts.map(x => { const m = /^(.*)\.(\d+)(?:@(\d{4}))?$/.exec(x); return m && { place: unslug(m[1]), nights: +m[2], leave: m[3] ? m[3].slice(0, 2) + ":" + m[3].slice(2) : null }; });
   if (!start || !end || stops.some(s => !s || !s.place) || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return false;
-  Object.assign(S, { start, end, stops, endTouched: end !== start, resTouched: true });
+  Object.assign(S, { start, end, stops, endTouched: end !== start, resTouched: true, cheapest });
   $("date").value = date; $("time").value = time.slice(0, 2) + ":" + time.slice(2); $("leave").value = leave.slice(0, 2) + ":" + leave.slice(2);
   $("night").checked = night !== "no-night"; resSel.value = res === "x" ? "-" : res.toUpperCase();
   $("who").value = who;

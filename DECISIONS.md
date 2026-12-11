@@ -1818,6 +1818,33 @@ factor is the honest level of detail for now.
 1st-class fares and 1st-class reservation fees. Next: the cheapest route (up to a day slower, hotel
 nights on the way counted at a rough price).
 
+## D-78 The cheapest route in the trip planner
+**Date:** 11.12.2026 · **Status:** Accepted
+
+**Context.** The planner showed the fastest route only. People planning a cheap holiday (Matti's example:
+Stockholm to Rome) want the cheapest way that is still sensible.
+
+**Decision.** The trip is also worked out without trains that need a paid reservation (a known fee in
+data/fares.yaml; a stretch with no other train keeps them), with the fewest hotel nights (search
+objective fewest_hotels), and both. Each way is priced as the ticket comparison does - the best option
+plus the ferries and buses no pass covers - plus €60 (Matti: a cheap bed) for every night the route itself
+adds. A way is suggested when it is home at most a day after the fastest (Matti) and saves at least €20
+(Claude's choice, in fares.yaml: €9 for 18 h longer is not worth it); routes that pass the same place
+twice on one stretch are dropped (a night train out and back instead of a hotel). The page shows the
+fastest plan at once and the comparison right after it ("Show the cheaper route"); the choice is kept in
+the link. A way is skipped when it cannot differ: no fee train on the fastest route, or no night added.
+From A to B with no stops can now be planned. Router: opt.skip (constructor), opt.objective and
+opt.fallback (trip) - JS only.
+
+**Why.** A few alternative searches give honest, checkable alternatives in the router we have; a real
+lowest-price search would be a much bigger change. Our network holds mostly fast trains (the lookups ask
+for direct trains between hubs), so a cheaper route shows up only where the data has one: from Stockholm,
+6 of 47 capitals (11.12.2026), e.g. Prague (a night on the overnight train instead of a hotel) and Monaco
+(no TGV). Stockholm to Rome: none - Milan to Rome has only Frecciarossas in our data.
+
+**Consequences.** Slower, cheaper lines in pairs.txt (Italian Intercity, regional routes) would give it more
+to find. The comparison roughly doubles the work for trips with fee trains; it runs after the plan is shown.
+
 ---
 
 ## Template for a new decision

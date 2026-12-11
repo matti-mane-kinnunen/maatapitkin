@@ -292,3 +292,57 @@
   fares: *ages
   costs: {"Separate tickets": 240, "Flexi 2": 180}
 
+# The cheapest route (F.routes): route_costs = tickets (the best option) + hotel_night for each night the
+# route adds, per way of doing the trip; `cheapest` = the key of the cheapest one that beats the fastest.
+- name: cheapest - a night train beats day trains with a hotel night on the way
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "20:00", service: T1}
+    - {from: B, to: C, dep: "08:00", arr: "10:00", service: T2}
+    - {from: A, to: C, dep: "22:00", arr: "11:00", service: NJ 1, night: true}
+  stops: []
+  end: C
+  residence: FI
+  cheapest: true
+  fares: &cheap
+    separate: {per_km: 1.0, route_factor: 1.0, low: 1.0, high: 1.0, night_berth: 40}
+    hotel_night: 60
+    passes: []
+    rules:
+      - {service: "^NJ", night: true, fee: night_berth}
+      - {service: "^TGV", fee: 30}
+  arrival: "day 2 10:00"
+  route_costs: {fastest: 282, hotels: 262}
+  cheapest_key: hotels
+
+- name: cheapest - a slower train without a reservation fee
+  places: {B: {country: SE}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: TGV 1}
+    - {from: A, to: B, dep: "08:00", arr: "13:00", service: T2}
+  stops: []
+  end: B
+  residence: FI
+  cheapest: true
+  fares:
+    separate: {per_km: 1.0, route_factor: 1.0, low: 1.0, high: 1.0, night_berth: 40}
+    hotel_night: 60
+    passes: [{name: Flexi 1, days: 1, window: 1m, price: 10}]
+    rules: [{service: "^TGV", fee: 30}]
+  route_costs: {fastest: 40, nofees: 10}
+  cheapest_key: nofees
+
+
+- name: cheapest - a night train out and back instead of a hotel is not a route
+  places: {D: {lat: 51.5, lon: 9.0}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "20:00", service: T1}
+    - {from: B, to: C, dep: "08:00", arr: "10:00", service: T2}
+    - {from: B, to: D, dep: "22:00", arr: "05:00", service: NJ 1, night: true}
+    - {from: D, to: B, dep: "05:30", arr: "07:30", service: T3}
+  stops: []
+  end: C
+  residence: FI
+  cheapest: true
+  fares: *cheap
+  route_costs: {fastest: 282}
+  cheapest_key: null
