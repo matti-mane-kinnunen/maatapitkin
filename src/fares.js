@@ -1,7 +1,7 @@
 /* Fares for the trip planner (IDEA-28, D-75): Interrail travel days and "pass or separate
    tickets?" for a trip worked out by Router.trip (src/router.js). Browser and Node, like router.js.
    Rough by design: pass prices are list prices, reservation fees are Interrail's own, separate
-   tickets are a per-km guess shown as a range (data/fares.yaml). Nothing here books or promises. */
+   tickets are per-km averages shown as a range (data/fares_rates.yaml, from Greenpeace). Nothing here books or promises. */
 (function (root) {
 "use strict";
 const R = typeof module !== "undefined" && module.exports ? require("./router.js") : root.MPRouter;
@@ -46,22 +46,38 @@ function classify(leg, places, cfg) {
   return { cover: "pass", fee: [0, 0] };
 }
 
-/* The separate-ticket price of a leg: [low, typical, high] */
-function separatePrice(leg, places, cfg, berth = false) {
-  // a berth only on the trains the night-train rule names (a seat train running at night has none)
-  const s = cfg.separate, a = places[leg.frm], b = places[leg.to];
-  const typ = (a && b ? km(a, b) * s.route_factor * s.per_km : 0) + (berth ? s.night_berth : 0);
-  return [typ * s.low, typ, typ * s.high];
+/* EUR per km for a leg from a to b (countries): cfg.rates (data/fares_rates.yaml, from Greenpeace's
+   2025 fare survey) - a country's domestic rate inside it, the mean of the two countries' cross-border
+   rates across a border, falling back to the country's region and then to all routes; without
+   cfg.rates the flat cfg.separate.per_km. */
+function rate(ca, cb, cfg) {
+  const r = cfg.rates;
+  if (!r) return cfg.separate.per_km;
+  const region = c => Object.values(r.regions || {}).find(g => g.countries.split(" ").includes(c)) || {};
+  const one = (c, k) => ((r.countries || {})[c] || {})[k] ?? region(c)[k] ?? r.all[k];
+  return ca === cb ? one(ca, "domestic") : (one(ca, "cross_border") + one(cb, "cross_border")) / 2;
 }
 
-/* steps: Router.trip's steps; startDay: the router's startDay; residence: a country code.
+/* The separate-ticket price of a leg: [low, typical, high]. soon: the train leaves within
+   rates.soon_days of today (bought late: rates.soon_factor dearer). */
+function separatePrice(leg, places, cfg, berth = false, soon = false) {
+  // a berth only on the trains the night-train rule names (a seat train running at night has none)
+  const s = cfg.separate, r = cfg.rates, a = places[leg.frm], b = places[leg.to];
+  const f = soon && r ? r.soon_factor : 1;
+  const typ = (a && b ? km(a, b) * s.route_factor * rate(a.country, b.country, cfg) * f : 0) + (berth ? s.night_berth : 0);
+  return [typ * (r ? r.low : s.low), typ, typ * (r ? r.high : s.high)];
+}
+
+/* steps: Router.trip's steps; startDay: the router's startDay; residence: a country code;
+   today: today's day number (as startDay), for the bought-late factor (null: none).
    Returns {legs, days, uncovered, separateOnly, options, best, close, notes}. */
-function analyse(steps, places, cfg, startDay, residence) {
+function analyse(steps, places, cfg, startDay, residence, today = null) {
   const legs = steps.filter(s => s.kind === "leg").map(s => {
     const c = classify(s.leg, places, cfg);
-    const dep = places[s.leg.frm] || {}, arr = places[s.leg.to] || {};
+    const dep = places[s.leg.frm] || {}, arr = places[s.leg.to] || {}, day = startDay + fdiv(s.dep, DAY);
+    const soon = today != null && cfg.rates != null && day - today < cfg.rates.soon_days;
     return { from: s.leg.frm, to: s.leg.to, service: s.leg.service, mode: s.leg.mode || "train", night: !!s.leg.night,
-             day: startDay + fdiv(s.dep, DAY), dep: s.dep, ...c, price: separatePrice(s.leg, places, cfg, c.berth),
+             day, dep: s.dep, soon, ...c, price: separatePrice(s.leg, places, cfg, c.berth, soon),
              home: residence != null && (dep.country === residence || arr.country === residence) };
   });
   const notes = [];
@@ -146,7 +162,7 @@ function analyse(steps, places, cfg, startDay, residence) {
            uncoveredEstimate: [sum(uncovered, l => l.price[0]), sum(uncovered, l => l.price[1]), sum(uncovered, l => l.price[2])] };
 }
 
-const API = { classify, separatePrice, analyse, windowEnd, km };
+const API = { classify, separatePrice, rate, analyse, windowEnd, km };
 if (typeof module !== "undefined" && module.exports) module.exports = API;
 else root.MPFares = API;
 })(typeof self !== "undefined" ? self : this);

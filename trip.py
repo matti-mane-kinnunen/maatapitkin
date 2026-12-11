@@ -21,6 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
 import yaml  # noqa: E402
+import make_trip  # noqa: E402
 
 from journeys import load  # noqa: E402
 from router_data import export  # noqa: E402
@@ -47,7 +48,7 @@ const legs = res.steps.filter(s => s.kind === "leg"), end = legs[legs.length - 1
 console.log(`\nHome ${day(end)} ${clk(end)} - ${Math.floor(end / R.DAY) + 1} days, ${legs.length} legs, ` +
   `${res.steps.filter(s => s.kind === "stay").reduce((n, s) => n + s.nights, 0)} hotel nights on the way`);
 const F = require(process.argv[1] + "/src/fares.js");
-const f = F.analyse(res.steps, net.places, a.fares, r.startDay, a.residence);
+const f = F.analyse(res.steps, net.places, a.fares, r.startDay, a.residence, Math.round(Date.parse(a.today + "T00:00:00Z") / 864e5));
 const eur = x => "€" + Math.round(x);
 console.log(`\nInterrail travel days: ${f.days.length} (residence ${a.residence})`);
 for (const d of f.days) console.log(`  ${d.date}  ${d.legs.map(l => l.from + "-" + l.to).join(", ")}  ` +
@@ -93,7 +94,7 @@ def main() -> None:
     date = a.date or (dt.date.today() + dt.timedelta(days=(1 - dt.date.today().weekday()) % 7 or 7)).isoformat()
     payload = {"data": export(net), "date": date, "time": a.start, "leave": a.leave, "night": not a.no_night,
                "start": name(a.places[0]), "end": name(a.places[-1]), "stops": stops,
-               "fares": yaml.safe_load((ROOT / "data" / "fares.yaml").read_text()),
+               "fares": make_trip.fares(ROOT / "data"), "today": dt.date.today().isoformat(),
                "residence": a.residence or net.places[name(a.places[0])]["country"]}
     node = shutil.which("node") or sys.exit("trip.py runs src/router.js in Node, which was not found. On a Mac: brew install node")
     p = subprocess.run([node, "-e", JS, str(ROOT)], input=json.dumps(payload), text=True)

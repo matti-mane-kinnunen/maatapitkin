@@ -116,6 +116,7 @@
 
 # --- fares (src/fares.js) ----------------------------------------------------------------------
 # A, B, C are 111 km apart in a line (C - A 222 km); 1 euro per km, no range, so a leg costs its km.
+# `today`: today as days from the trip's first day (0: the trip starts today; -10: in ten days).
 
 - name: fares - a 2-day Flexi pass covers the two dearest days
   legs:
@@ -207,3 +208,59 @@
   fares: *toy
   pass_days: ["day 1", "day 4"]
   separate_only: []
+
+# Separate tickets from country rates (data/fares_rates.yaml-like `rates`): domestic inside a
+# country, the mean of the two countries' cross-border rates across a border, else the region's,
+# else all routes'; legs leaving within soon_days of today x soon_factor.
+- name: fares - rates - a domestic leg uses the country's domestic rate
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  residence: FI
+  today: -30
+  fares: &rates
+    separate: {per_km: 9.0, route_factor: 1.0, low: 1.0, high: 1.0, night_berth: 40}
+    passes: []
+    rules: []
+    rates:
+      all: {domestic: 0.5, cross_border: 1.0}
+      low: 0.5
+      high: 2.0
+      soon_days: 7
+      soon_factor: 1.5
+      regions: {north: {countries: "SE NO", domestic: 0.2, cross_border: 0.4}}
+      countries: {DE: {domestic: 1.0, cross_border: 2.0}, AT: {cross_border: 3.0}}
+  costs: {"Separate tickets": 222}
+
+- name: fares - rates - across a border, the mean of the two cross-border rates
+  places: {B: {country: AT}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  residence: FI
+  fares: *rates
+  costs: {"Separate tickets": 556}
+
+- name: fares - rates - a country without its own rate falls back to its region, then to all
+  places: {A: {country: SE}, B: {country: "NO"}, C: {country: FI}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "09:00", arr: "11:00", service: T2}
+    - {from: C, to: A, dep: "09:00", arr: "12:00", service: T4}
+  stops: [[B, 1], [C, 1]]
+  residence: DK
+  fares: *rates
+  costs: {"Separate tickets": 278}
+
+- name: fares - rates - trains within a week of today cost more (bought late)
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 7]]
+  residence: FI
+  today: 0
+  fares: *rates
+  costs: {"Separate tickets": 278}
+

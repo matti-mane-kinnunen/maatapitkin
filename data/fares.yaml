@@ -5,9 +5,10 @@
 currency: EUR
 traveller: adult, 2nd class            # v1 (Matti, Q-7)
 
-# Separate tickets (v1): Matti's guess, about 10 euros per 100 km on the CO2 distance
-# (straight line x route_factor). Shown as a range: low = x0.7, high = x1.5 (Claude's guess for
-# early / last-minute booking). To be replaced by real samples after v1 (D-75).
+# Separate tickets: per-country EUR/km rates, the range and the bought-late factor come from
+# data/fares_rates.yaml (fares_from_greenpeace.py, Greenpeace's 2025 fare survey; D-76), on the CO2
+# distance (straight line x route_factor). per_km, low and high below are the v1 guess (about 10
+# euros per 100 km, x0.7 - x1.5), used only when fares_rates.yaml is missing.
 separate:
   per_km: 0.10
   route_factor: 1.2

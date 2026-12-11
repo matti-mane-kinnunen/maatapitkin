@@ -1772,6 +1772,32 @@ and the results testable.
 **Consequences.** trip.py tries trips from the command line before the page exists. Next steps: pass
 travel days and the cost comparison, the parser, then the page.
 
+## D-76 Separate-ticket prices from Greenpeace's 2025 fare survey
+**Date:** 11.12.2026 · **Status:** Accepted
+
+**Context.** The planner's separate tickets were a flat guess (about €10 per 100 km, D-75). Collecting
+our own prices would be a large job; Greenpeace CEE has already collected them: the cheapest train fare
+on 142 European routes for 9 travel dates in three booking horizons (Ticket prices of planes vs trains -
+a Europe-wide analysis, Aug 2025). Matti shared their datasheet.
+
+**Decision.** fares_from_greenpeace.py turns the sheet into data/fares_rates.yaml (generated, not edited
+by hand): per country the median €/km of domestic routes and of cross-border routes touching it, on our
+own distances (straight line × route_factor between our places; routes to places we don't have are left
+out), from fares bought a week or more ahead; a country with fewer than 6 fares falls back to its region,
+a region to all routes. A domestic leg uses its country's domestic rate, a cross-border leg the mean of
+the two countries' cross-border rates. The range is the 25th-75th percentile spread (×0.65-×1.45).
+Trains leaving within a week of today cost ×1.22 - the median short-term (2-7 days) over mid-term (about a
+month) ratio per route, as Matti asked. Greenpeace is credited with a link in the page footer and in "How
+is this worked out?". The raw sheet is not kept in the repo (it carries no licence); only these
+averages are.
+
+**Why.** No point repeating Greenpeace's work. Country rates catch the big differences (cheap east,
+dear west, Britain dearest) that a single rate missed.
+
+**Consequences.** The rates are cheapest-fare medians, so a real booking is often dearer - hence the
+range and "check before you buy". To refresh: run the script on a newer sheet. Places in the survey
+that we lack (e.g. Salzburg, Graz, Cluj) could be added as aliases to use more of it.
+
 ---
 
 ## Template for a new decision

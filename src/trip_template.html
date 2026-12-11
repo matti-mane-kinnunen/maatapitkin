@@ -137,7 +137,7 @@ footer { color: var(--muted); font-size: 13px; padding-bottom: 30px; }
   <section id="result"></section>
 </main>
 <footer>
-  <p>Trains and times come from the network behind the <a href="index.html">Maata pitkin maps</a> (a typical week's timetable). Prices are rough: Interrail Global Pass list prices (adult, 2nd class), Interrail's reservation fees, and about €10 per 100 km for separate tickets. Nothing you type leaves your browser. Visits and the use of "Plan the trip" are counted anonymously with GoatCounter – no cookies, nothing you type or choose; not counted when your browser asks not to be tracked.</p>
+  <p>Trains and times come from the network behind the <a href="index.html">Maata pitkin maps</a> (a typical week's timetable). Prices are rough: Interrail Global Pass list prices (adult, 2nd class), Interrail's reservation fees, and for separate tickets average prices per km from <a href="https://www.greenpeace.org/eu-unit/issues/climate-energy/47717/low-cost-flights-up-to-26-times-cheaper-than-trains/" target="_blank" rel="noopener">Greenpeace's 2025 Europe-wide study of plane and train fares</a> – thank you, Greenpeace. Nothing you type leaves your browser. Visits and the use of "Plan the trip" are counted anonymously with GoatCounter – no cookies, nothing you type or choose; not counted when your browser asks not to be tracked.</p>
 </footer>
 <datalist id="placelist"></datalist>
 <script src="router-data.js"></script>
@@ -369,7 +369,7 @@ function planNow() {
   }
   const legs = res.steps.filter(s => s.kind === "leg");
   planned = { legs }; drawRoute(legs); fitTo(legs.flatMap(s => [s.leg.frm, s.leg.to])); drawLabels();
-  const f = F.analyse(res.steps, n.places, D.fares, router.startDay, residence());
+  const f = F.analyse(res.steps, n.places, D.fares, router.startDay, residence(), Math.round(Date.parse(todayIso() + "T00:00:00Z") / 864e5));
   const end = legs[legs.length - 1].arr, start = legs[0].dep;
   const hotels = res.steps.filter(s => s.kind === "stay").reduce((k, s) => k + s.nights, 0);
   box.append(el("p", { class: "summary" },
@@ -430,9 +430,14 @@ function planNow() {
   const how = el("details"); how.append(el("summary", {}, "How is this worked out?"));
   [`Interrail travel days: each date on which you board a train the pass covers (a night train boarded before midnight counts once). Buses and most ferries need their own tickets.`,
    `Pass prices: Interrail Global Pass list prices 2026, adult, 2nd class (sales are common). Reservation fees: Interrail's own fee tables (e.g. Eurostar, TGV, Frecciarossa, AVE); night-train berths are an estimate (€${D.fares.separate.night_berth}).`,
-   `Separate tickets: about €${(D.fares.separate.per_km * 100).toFixed(0)} per 100 km (straight-line distance × ${D.fares.separate.route_factor}), shown from ×${D.fares.separate.low} (booked early) to ×${D.fares.separate.high} (last minute). Real prices vary much more – check before you buy.`,
+   (() => { const R = D.fares.rates, p = el("p", { class: "muted" });
+     if (!R) { p.append(`Separate tickets: about €${(D.fares.separate.per_km * 100).toFixed(0)} per 100 km, shown from ×${D.fares.separate.low} to ×${D.fares.separate.high}. Real prices vary much more – check before you buy.`); return p; }
+     p.append("Separate tickets: average prices per km from ", el("a", { href: R.url, target: "_blank", rel: "noopener" }, R.credit),
+       ` (the cheapest train fares found on ${R.routes_used} of their routes, booked a month or more ahead) – inside a country its own average, across a border the two countries' average; distance: straight line × ${D.fares.separate.route_factor}. ` +
+       `Trains within a week of today: ×${R.soon_factor} (bought late)${f.legs.some(l => l.soon) ? " – used above" : ""}. Shown from ×${R.low} to ×${R.high}, as their fares spread. Real prices vary more – check before you buy. Thank you, Greenpeace!`);
+     return p; })(),
    `A Flexi pass may cover only the dearest days: on cheap days a separate ticket can cost less than using a pass day. The ${residence() ? "country you live in (" + residence() + ")" : "home country"}: a Global Pass covers one journey out of it and one back.`]
-    .forEach(s => how.append(el("p", { class: "muted" }, s)));
+    .forEach(s => how.append(typeof s === "string" ? el("p", { class: "muted" }, s) : s));
   box.append(how);
   // days
   box.append(el("h2", {}, "Day by day"));

@@ -2,7 +2,7 @@
 
 One self-contained page beside the maps: the basemap and every place's position (projected as
 in make_map.py), the words the sentence reader knows (places.yaml aliases, names.yaml, nearby.yaml)
-and data/fares.yaml go into the page; the network comes from router-data.js (build.py writes it
+and data/fares.yaml (+ fares_rates.yaml) go into the page; the network comes from router-data.js (build.py writes it
 for the maps' own settings, D-62), loaded with a <script> tag. router.js, fares.js and
 trip_parse.js are put into the page as they are.
 """
@@ -78,6 +78,14 @@ def head_tags(root: Path, data: Path) -> str:
     return "\n".join(tags)
 
 
+def fares(data: Path) -> dict:
+    """data/fares.yaml with the separate-ticket rates (data/fares_rates.yaml, fares_from_greenpeace.py) as "rates"."""
+    f = yaml.safe_load((data / "fares.yaml").read_text())
+    if (data / "fares_rates.yaml").exists():
+        f["rates"] = yaml.safe_load((data / "fares_rates.yaml").read_text())
+    return f
+
+
 def build(root: Path, site: Path, data: Path | None = None) -> Path:
     data = data or root / "data"
     P = yaml.safe_load((data / "places.yaml").read_text())["places"]
@@ -91,7 +99,7 @@ def build(root: Path, site: Path, data: Path | None = None) -> Path:
         if v.get("capital"):
             places[k]["cap"] = 1
     w, h = make_map.size()
-    page_data = {"places": places, "vocab": vocab(data), "fares": yaml.safe_load((data / "fares.yaml").read_text()),
+    page_data = {"places": places, "vocab": vocab(data), "fares": fares(data),
                  "examples": EXAMPLES,
                  "goatcounter": (yaml.safe_load((data / "places.yaml").read_text()).get("settings") or {}).get("goatcounter")}
     tpl = (root / "src" / "trip_template.html").read_text().replace("<!--__HEAD__-->", head_tags(root, data))
