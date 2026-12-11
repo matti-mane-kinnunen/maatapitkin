@@ -179,6 +179,11 @@ Bucharest -> Ruse : 1095 10:46-13:40
 Ruse -> Sofia : IC463 14:25-20:41
 Holyhead -> Dublin : IrishFerry ferry 07:30-11:00
 Patras -> Athens : ? bus 14:30-17:30
+Athens -> Patras : KTEL 09:00 bus 09:00-12:00   # every day of the week; 3 h (Matti, KTEL Athens-Patras timetable 11.12.2026); the way back (IDEA-29)
+Athens -> Patras : KTEL 11:00 bus 11:00-14:00   # every day of the week; 3 h (Matti, KTEL Athens-Patras timetable 11.12.2026); the way back (IDEA-29)
+Athens -> Patras : KTEL 12:30 bus 12:30-15:30   # every day of the week - the latest for the 17:00 ferry to Bari; 3 h (Matti, KTEL Athens-Patras timetable 11.12.2026); the way back (IDEA-29)
+Athens -> Patras : KTEL 14:00 bus 14:00-17:00   # every day of the week; 3 h (Matti, KTEL Athens-Patras timetable 11.12.2026); the way back (IDEA-29)
+Athens -> Patras : KTEL 16:00 bus 16:00-19:00   # every day of the week; 3 h (Matti, KTEL Athens-Patras timetable 11.12.2026); the way back (IDEA-29)
 Bari -> Durrës : Ferry 22:00 ferry night 22:00-08:00   # daily, valid 15.9.-14.12. (and 22:00 again 15.1.-14.7.); operator not shown (Matti, ferry timetable site 11.12.2026; replaces '? 22:00-07:00', DATA-03)
 Bari -> Durrës : Ferry 23:00 ferry night 23:00-08:00   # daily, valid 15.9.-14.12. (and 15.12.-14.1., plus a day ferry 12:00/13:00 -> 21:00/22:00 then) (Matti, ferry timetable site 11.12.2026)
 Durrës -> Bari : Ferry 22:00 ferry night 22:00-08:00   # daily, valid 15.9.-14.12. (and 22:00 again 15.1.-14.7.); operator not shown (Matti, ferry timetable site 11.12.2026); the way back (IDEA-29)

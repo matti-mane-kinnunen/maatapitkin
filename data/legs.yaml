@@ -3858,3 +3858,8 @@ legs:
   - {from: Bari, to: Durrës, dep: "22:00", arr: "08:00", service: "Ferry 22:00", mode: ferry, night: true, checked: 2026-12-11, source: manual}
   - {from: Bari, to: Durrës, dep: "23:00", arr: "08:00", service: "Ferry 23:00", mode: ferry, night: true, checked: 2026-12-11, source: manual}
   - {from: Patras, to: Bari, dep: "17:00", arr: "10:00", service: "Anek Superfast", mode: ferry, night: true, checked: 2026-12-11, source: manual}
+  - {from: Athens, to: Patras, dep: "09:00", arr: "12:00", service: "KTEL 09:00", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Athens, to: Patras, dep: "11:00", arr: "14:00", service: "KTEL 11:00", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Athens, to: Patras, dep: "12:30", arr: "15:30", service: "KTEL 12:30", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Athens, to: Patras, dep: "14:00", arr: "17:00", service: "KTEL 14:00", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Athens, to: Patras, dep: "16:00", arr: "19:00", service: "KTEL 16:00", mode: bus, checked: 2026-12-11, source: manual}
