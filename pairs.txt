@@ -748,3 +748,15 @@ Warsaw -> Tallinn : Lux Express 12:50 bus alt 12:50-06:55
 Warsaw -> Tallinn : Lux Express 21:45 bus alt 21:45-15:35
 Warsaw -> Vilnius : Lux Express 23:59 bus alt 23:59-08:45
 Vilnius -> Tallinn : Lux Express 09:00 bus alt 09:00-18:30
+# Milan - Vienna by day (Matti, 11.12.2026: the trip planner went via Zürich and Munich, 13.5 h;
+# Venice -> Vienna has only three direct trains). Udine is a new place.
+Milan -> Verona : *
+Verona -> Milan : *
+Innsbruck -> Verona : *
+Innsbruck -> Vienna : *
+Vienna -> Innsbruck : *
+Venice -> Udine : *
+Udine -> Venice : *
+Udine -> Vienna : *
+Vienna -> Udine : *
+Prague -> Vienna : *
