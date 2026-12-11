@@ -827,7 +827,6 @@ legs:
   - {from: Messina, to: Taormina, service: "REG", mode: train, runs: "mon-thu", times: ["06:52-08:12", "11:46-13:10", "17:15-18:13"], query: "*", checked: 2026-12-01, source: transitous}
   - {from: Messina, to: Taormina, service: "REG", mode: train, runs: "sat", times: ["11:15-12:04", "22:17-23:00"], query: "*", checked: 2026-12-01, source: transitous}
   - {from: Tallinn, to: Valga, dep: "10:22", arr: "14:14", service: "Elron", mode: train, checked: 2026-10-31, source: manual}
-  - {from: Algeciras, to: Tarifa, service: "FRS shuttle", mode: bus, every: 120, first: "07:45", last: "19:45", duration: "1:00", checked: 2026-10-31, source: manual}
   - {from: Basel, to: Lugano, service: "IC21", mode: train, times: ["05:04-07:58", "07:04-09:58", "09:04-11:58", "11:04-13:58", "11:07-14:28", "13:04-15:58",
       "15:04-17:58", "17:04-19:58", "19:04-21:58", "21:04-23:58"], query: "*", checked: 2026-12-07, source: transitous}
   - {from: Lugano, to: Milan, service: "RE80", mode: train, times: ["04:31-05:17", "06:02-07:17", "07:02-08:17", "08:02-09:17", "08:30-09:51", "09:02-10:17",
@@ -3831,3 +3830,15 @@ legs:
   - {from: Tarifa, to: Tanger, dep: "17:00", arr: "17:00", service: "FRS 17:00", mode: ferry, checked: 2026-12-11, source: manual}
   - {from: Tarifa, to: Tanger, dep: "19:00", arr: "19:00", service: "FRS 19:00", mode: ferry, checked: 2026-12-11, source: manual}
   - {from: Tarifa, to: Tanger, dep: "21:00", arr: "21:00", service: "FRS 21:00", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Algeciras, to: Tarifa, dep: "07:30", arr: "08:00", service: "FRS shuttle 07:30", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Algeciras, to: Tarifa, dep: "09:30", arr: "10:00", service: "FRS shuttle 09:30", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Algeciras, to: Tarifa, dep: "13:30", arr: "14:00", service: "FRS shuttle 13:30", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Algeciras, to: Tarifa, dep: "15:30", arr: "16:00", service: "FRS shuttle 15:30", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Algeciras, to: Tarifa, dep: "17:30", arr: "18:00", service: "FRS shuttle 17:30", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Algeciras, to: Tarifa, dep: "19:30", arr: "20:00", service: "FRS shuttle 19:30", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Tarifa, to: Algeciras, dep: "10:30", arr: "11:00", service: "FRS shuttle 10:30", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Tarifa, to: Algeciras, dep: "12:30", arr: "13:00", service: "FRS shuttle 12:30", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Tarifa, to: Algeciras, dep: "16:30", arr: "17:00", service: "FRS shuttle 16:30", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Tarifa, to: Algeciras, dep: "18:30", arr: "19:00", service: "FRS shuttle 18:30", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Tarifa, to: Algeciras, dep: "20:30", arr: "21:00", service: "FRS shuttle 20:30", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Tarifa, to: Algeciras, dep: "22:30", arr: "23:00", service: "FRS shuttle 22:30", mode: bus, checked: 2026-12-11, source: manual}
