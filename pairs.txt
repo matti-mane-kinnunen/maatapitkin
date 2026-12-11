@@ -564,6 +564,20 @@ Sarajevo -> Zagreb : Centrotrans 22:00 bus night 22:00-06:00   # daily, direct n
 
 # -- San Marino --
 Rimini -> San Marino : Bonelli bus every 60 08:10-19:10 0:50   # Seat61, Nov 2026: 'every hour or so' 08:10-19:25 in winter (06:45-20:30 in summer), fewer on winter Sundays; from outside Rimini station
+San Marino -> Rimini : Bonelli 08:10 bus 08:10-09:05 mon-sat   # the way back (IDEA-29); (Matti, Bonelli timetable 11.12.2026; Park 2 bus stop -> Rimini railway station)
+San Marino -> Rimini : Bonelli 09:15 bus 09:15-10:10 mon-sat   # (Matti, Bonelli timetable 11.12.2026; Park 2 bus stop -> Rimini railway station)
+San Marino -> Rimini : Bonelli 10:30 bus 10:30-11:25 mon-sat   # (Matti, Bonelli timetable 11.12.2026; Park 2 bus stop -> Rimini railway station)
+San Marino -> Rimini : Bonelli 12:00 bus 12:00-12:55 mon-sat   # (Matti, Bonelli timetable 11.12.2026; Park 2 bus stop -> Rimini railway station)
+San Marino -> Rimini : Bonelli 14:15 bus 14:15-15:10 mon-sat   # (Matti, Bonelli timetable 11.12.2026; Park 2 bus stop -> Rimini railway station)
+San Marino -> Rimini : Bonelli 15:30 bus 15:30-16:25 mon-sat   # (Matti, Bonelli timetable 11.12.2026; Park 2 bus stop -> Rimini railway station)
+San Marino -> Rimini : Bonelli 17:00 bus 17:00-17:55 mon-sat   # (Matti, Bonelli timetable 11.12.2026; Park 2 bus stop -> Rimini railway station)
+San Marino -> Rimini : Bonelli 19:00 bus 19:00-19:55 mon-sat   # (Matti, Bonelli timetable 11.12.2026; Park 2 bus stop -> Rimini railway station)
+San Marino -> Rimini : Bonelli 08:10 Sun bus 08:10-09:05 sun   # Sundays and holidays (8.12., 25.-26.12., 1.1., 6.1. - not modelled) (Matti, Bonelli timetable 11.12.2026; Park 2 bus stop -> Rimini railway station)
+San Marino -> Rimini : Bonelli 10:30 Sun bus 10:30-11:25 sun   # Sundays and holidays (8.12., 25.-26.12., 1.1., 6.1. - not modelled) (Matti, Bonelli timetable 11.12.2026; Park 2 bus stop -> Rimini railway station)
+San Marino -> Rimini : Bonelli 12:00 Sun bus 12:00-12:55 sun   # Sundays and holidays (8.12., 25.-26.12., 1.1., 6.1. - not modelled) (Matti, Bonelli timetable 11.12.2026; Park 2 bus stop -> Rimini railway station)
+San Marino -> Rimini : Bonelli 15:30 Sun bus 15:30-16:25 sun   # Sundays and holidays (8.12., 25.-26.12., 1.1., 6.1. - not modelled) (Matti, Bonelli timetable 11.12.2026; Park 2 bus stop -> Rimini railway station)
+San Marino -> Rimini : Bonelli 17:00 Sun bus 17:00-17:55 sun   # Sundays and holidays (8.12., 25.-26.12., 1.1., 6.1. - not modelled) (Matti, Bonelli timetable 11.12.2026; Park 2 bus stop -> Rimini railway station)
+San Marino -> Rimini : Bonelli 18:30 Sun bus 18:30-19:25 sun   # Sundays and holidays (8.12., 25.-26.12., 1.1., 6.1. - not modelled) (Matti, Bonelli timetable 11.12.2026; Park 2 bus stop -> Rimini railway station)
 
 # -- small fixes --
 Hamburg -> Kolding : *

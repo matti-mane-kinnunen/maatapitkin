@@ -3919,3 +3919,17 @@ legs:
   - {from: Kyiv, to: Budapest, dep: "12:05", arr: "06:56", service: "D 40749", mode: train, night: true, checked: 2026-12-11, source: manual}
   - {from: Andorra la Vella, to: L'Hospitalet, dep: "06:00", arr: "07:20", service: "Hife 06:00", mode: bus, checked: 2026-12-11, source: manual}
   - {from: Andorra la Vella, to: L'Hospitalet, dep: "17:00", arr: "18:20", service: "Hife 17:00", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: San Marino, to: Rimini, dep: "08:10", arr: "09:05", service: "Bonelli 08:10", mode: bus, runs: "mon-sat", checked: 2026-12-11, source: manual}
+  - {from: San Marino, to: Rimini, dep: "09:15", arr: "10:10", service: "Bonelli 09:15", mode: bus, runs: "mon-sat", checked: 2026-12-11, source: manual}
+  - {from: San Marino, to: Rimini, dep: "10:30", arr: "11:25", service: "Bonelli 10:30", mode: bus, runs: "mon-sat", checked: 2026-12-11, source: manual}
+  - {from: San Marino, to: Rimini, dep: "12:00", arr: "12:55", service: "Bonelli 12:00", mode: bus, runs: "mon-sat", checked: 2026-12-11, source: manual}
+  - {from: San Marino, to: Rimini, dep: "14:15", arr: "15:10", service: "Bonelli 14:15", mode: bus, runs: "mon-sat", checked: 2026-12-11, source: manual}
+  - {from: San Marino, to: Rimini, dep: "15:30", arr: "16:25", service: "Bonelli 15:30", mode: bus, runs: "mon-sat", checked: 2026-12-11, source: manual}
+  - {from: San Marino, to: Rimini, dep: "17:00", arr: "17:55", service: "Bonelli 17:00", mode: bus, runs: "mon-sat", checked: 2026-12-11, source: manual}
+  - {from: San Marino, to: Rimini, dep: "19:00", arr: "19:55", service: "Bonelli 19:00", mode: bus, runs: "mon-sat", checked: 2026-12-11, source: manual}
+  - {from: San Marino, to: Rimini, dep: "08:10", arr: "09:05", service: "Bonelli 08:10 Sun", mode: bus, runs: "sun", checked: 2026-12-11, source: manual}
+  - {from: San Marino, to: Rimini, dep: "10:30", arr: "11:25", service: "Bonelli 10:30 Sun", mode: bus, runs: "sun", checked: 2026-12-11, source: manual}
+  - {from: San Marino, to: Rimini, dep: "12:00", arr: "12:55", service: "Bonelli 12:00 Sun", mode: bus, runs: "sun", checked: 2026-12-11, source: manual}
+  - {from: San Marino, to: Rimini, dep: "15:30", arr: "16:25", service: "Bonelli 15:30 Sun", mode: bus, runs: "sun", checked: 2026-12-11, source: manual}
+  - {from: San Marino, to: Rimini, dep: "17:00", arr: "17:55", service: "Bonelli 17:00 Sun", mode: bus, runs: "sun", checked: 2026-12-11, source: manual}
+  - {from: San Marino, to: Rimini, dep: "18:30", arr: "19:25", service: "Bonelli 18:30 Sun", mode: bus, runs: "sun", checked: 2026-12-11, source: manual}
