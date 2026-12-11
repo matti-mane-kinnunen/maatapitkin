@@ -549,6 +549,7 @@ Athens -> Chania : Blue Star Ferries ferry night 22:00-07:00 daily   # Crete; fr
 Marseille -> Algiers : Corsica Linea ferry night 10:00-09:00 tue          # ~23 h, arrives Wednesday
 Marseille -> Algiers : Algérie Ferries ferry night 15:00-12:00 sat        # ~21 h, arrives Sunday
 Marseille -> Algiers : Nouris Elbahr ferry night 19:00-17:00 fri          # ~22 h, arrives Saturday
+Algiers -> Marseille : Corsica Linea ferry night 10:00-16:00+1 wed   # Wednesday 10:00, arrives Thursday 16:00 (30 h) (Matti, ferry timetable site 11.12.2026); the way back (IDEA-29)
 
 # some additions 3.11.2026
 Helsinki -> Kuopio : *
