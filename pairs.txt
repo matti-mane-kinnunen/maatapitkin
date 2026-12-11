@@ -658,6 +658,9 @@ Bar -> Belgrade : Lovćen 432 night 20:10-07:08
 # -- Kosovo: Adio buses Belgrade (Novi Beograd bus station) - Pristina (Matti, booking site, Nov 2026; EUR 22; run days not checked, entered as daily)
 Belgrade -> Pristina : Adio 12:00 bus 12:00-17:30
 Belgrade -> Pristina : Adio 21:30 bus night 21:30-04:00
+Pristina -> Belgrade : Erhan Trans 09:00 bus 09:00-15:30   # daily, direct, €20 (Matti, bus booking site 11.12.2026); the way back (IDEA-29)
+Pristina -> Belgrade : Adio 11:00 bus 11:00-17:30   # daily, direct, Adio Tours, €20 (Matti, bus booking site 11.12.2026)
+Pristina -> Belgrade : Fjolla Impex 22:30 bus night 22:30-05:00   # daily, direct night bus, €20 (Matti, bus booking site 11.12.2026)
 
 # -- North Macedonia: daily bus Belgrade (Novi Beograd bus station) - Skopje (Transporten Centar) (Matti, booking site, Nov 2026; EUR 36)
 Belgrade -> Skopje : Coach 15:30 bus 15:30-21:45

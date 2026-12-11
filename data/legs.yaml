@@ -3850,3 +3850,6 @@ legs:
   - {from: Skopje, to: Belgrade, dep: "13:10", arr: "20:30", service: "Niš Ekspres 13:10", mode: bus, checked: 2026-12-11, source: manual}
   - {from: Skopje, to: Belgrade, dep: "16:45", arr: "00:05", service: "Niš Ekspres 16:45", mode: bus, checked: 2026-12-11, source: manual}
   - {from: Skopje, to: Belgrade, dep: "23:59", arr: "06:20", service: "Fudeks 23:59", mode: bus, night: true, checked: 2026-12-11, source: manual}
+  - {from: Pristina, to: Belgrade, dep: "09:00", arr: "15:30", service: "Erhan Trans 09:00", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Pristina, to: Belgrade, dep: "11:00", arr: "17:30", service: "Adio 11:00", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Pristina, to: Belgrade, dep: "22:30", arr: "05:00", service: "Fjolla Impex 22:30", mode: bus, night: true, checked: 2026-12-11, source: manual}
