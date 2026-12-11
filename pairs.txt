@@ -180,6 +180,8 @@ Ruse -> Sofia : IC463 14:25-20:41
 Holyhead -> Dublin : IrishFerry ferry 07:30-11:00
 Patras -> Athens : ? bus 14:30-17:30
 Bari -> Durrës : ? ferry night 22:00-07:00
+Durrës -> Bari : Ferry 22:00 ferry night 22:00-08:00   # daily, valid 15.9.-14.12. (and 22:00 again 15.1.-14.7.); operator not shown (Matti, ferry timetable site 11.12.2026); the way back (IDEA-29)
+Durrës -> Bari : Ferry 23:00 ferry night 23:00-08:00   # daily, valid 15.9.-14.12. (and 15.12.-14.1., plus a day ferry 12:00/13:00 -> 21:00/22:00 then) (Matti, ferry timetable site 11.12.2026)
 Durrës -> Tirana : ? bus 10:00-12:40
 Tirana -> Durrës : Riki Trans bus every 60 07:00-21:00 0:40   # daily, hourly, from Garibaldi Square to Plepat station, €3 (Matti, bus booking site 11.12.2026); the way back (IDEA-29)
 Algeciras -> Tanger Med : Balearia ferry 20:30-21:00

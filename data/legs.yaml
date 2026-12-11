@@ -3854,3 +3854,5 @@ legs:
   - {from: Pristina, to: Belgrade, dep: "11:00", arr: "17:30", service: "Adio 11:00", mode: bus, checked: 2026-12-11, source: manual}
   - {from: Pristina, to: Belgrade, dep: "22:30", arr: "05:00", service: "Fjolla Impex 22:30", mode: bus, night: true, checked: 2026-12-11, source: manual}
   - {from: Tirana, to: Durrës, service: "Riki Trans", mode: bus, every: 60, first: "07:00", last: "21:00", duration: "0:40", checked: 2026-12-11, source: manual}
+  - {from: Durrës, to: Bari, dep: "22:00", arr: "08:00", service: "Ferry 22:00", mode: ferry, night: true, checked: 2026-12-11, source: manual}
+  - {from: Durrës, to: Bari, dep: "23:00", arr: "08:00", service: "Ferry 23:00", mode: ferry, night: true, checked: 2026-12-11, source: manual}
