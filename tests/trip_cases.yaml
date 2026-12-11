@@ -196,3 +196,14 @@
   fares: *toy
   pass_days: ["day 1", "day 3", "day 4"]
   separate_only: [[E, C], [C, D]]
+
+- name: fares - over the border and back from home - the pass covers both journeys
+  places: {A: {country: FI}, B: {country: SE}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 3]]
+  residence: FI
+  fares: *toy
+  pass_days: ["day 1", "day 4"]
+  separate_only: []

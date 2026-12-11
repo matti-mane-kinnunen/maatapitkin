@@ -18,6 +18,16 @@ h1 { font-size: 22px; margin: 0 0 2px; }
 .sub { color: var(--muted); margin: 0 0 12px; }
 .sub a { color: inherit; }
 textarea { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); resize: vertical; min-height: 64px; }
+.qwrap { position: relative; }
+.exw { position: absolute; right: 8px; bottom: 10px; }
+#exbtn { font-size: 13px; background: var(--bg); }
+#exlist { position: absolute; right: 0; top: calc(100% + 4px); z-index: 10; width: min(560px, 92vw); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 6px 24px rgba(0,0,0,.15); padding: 10px 12px; font-size: 14px; }
+#exlist ul { list-style: none; margin: 6px 0; padding: 0; }
+#exlist li button { display: block; width: 100%; text-align: left; border: 0; background: none; padding: 5px 6px; border-radius: 6px; }
+#exlist li button:hover, #exlist li button:focus { background: var(--soft); }
+#exlist .tips { margin: 6px 0 0; padding-left: 18px; color: var(--muted); font-size: 13px; }
+#exlist code { font: inherit; color: var(--fg); }
 #found { min-height: 1.4em; color: var(--muted); font-size: 13.5px; margin: 6px 0 10px; }
 #found .unk { color: var(--warn); }
 .cols { display: grid; grid-template-columns: 340px 1fr; gap: 16px; align-items: start; }
@@ -84,7 +94,23 @@ footer { color: var(--muted); font-size: 13px; padding-bottom: 30px; }
 <header>
   <h1>Trip planner</h1>
   <p class="sub">Say where you'd like to go – get a train trip across Europe, and a rough answer to "Interrail pass or separate tickets?". A sketch: check and book with the train and ferry companies. <a href="index.html">The maps</a></p>
-  <textarea id="q" rows="2" placeholder="e.g. Start from Stockholm and visit Paris, Milan, Vienna and Berlin, one night in each, and return to Stockholm"></textarea>
+  <div class="qwrap">
+    <textarea id="q" rows="2" placeholder="e.g. From Stockholm to London via Amsterdam, Lyon and Paris and back"></textarea>
+    <div class="exw" id="exw">
+      <button id="exbtn" type="button" aria-expanded="false" aria-controls="exlist">Examples</button>
+      <div id="exlist" hidden>
+        <div class="muted">Pick one to try – then change it to your own trip.</div>
+        <ul id="exul"></ul>
+        <ul class="tips">
+          <li><code>From X to Y via A, B and C</code> – ends in Y; add <code>and back</code> to return to X</li>
+          <li>Nights: <code>2 nights in Paris</code>, <code>Paris 2</code>, <code>one night in each</code> – 1 night if not said</li>
+          <li>Just changing trains: <code>change in Turin</code> or <code>through Turin</code></li>
+          <li><code>no night trains</code>, a date: <code>on 3 May</code> or <code>3.5.</code></li>
+          <li>Anything not understood can be fixed in the list below.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
   <div id="found"></div>
 </header>
 <main>
@@ -199,6 +225,23 @@ function afterEdit() {
   renderList(); drawStops(); stale();
 }
 function stale() { if (planned) $("result").classList.add("stale"); }
+
+// ---- examples ---------------------------------------------------------------------------------
+const exw = $("exw"), exbtn = $("exbtn"), exlist = $("exlist");
+let exBy = null;                                 // "hover" or "click": a list opened by a click stays until a pick, Esc or a click outside
+const showEx = (on, by = null) => { exlist.hidden = !on; exBy = on ? by : null; exbtn.setAttribute("aria-expanded", String(on)); };
+for (const t of D.examples || []) {
+  const b = el("button", { type: "button" }, t);
+  b.onclick = () => { $("q").value = t; showEx(false); readSentence(); $("q").focus(); };
+  const li = el("li"); li.append(b); $("exul").append(li);
+}
+exbtn.onclick = () => showEx(exlist.hidden || exBy === "hover", "click");
+if (window.matchMedia && matchMedia("(hover: hover)").matches) {
+  exw.addEventListener("mouseenter", () => { if (exlist.hidden) showEx(true, "hover"); });
+  exw.addEventListener("mouseleave", () => { if (exBy === "hover") showEx(false); });
+}
+document.addEventListener("keydown", e => { if (e.key === "Escape") showEx(false); });
+document.addEventListener("click", e => { if (!exw.contains(e.target)) showEx(false); });
 
 // ---- the sentence ---------------------------------------------------------------------------
 let tmr = null;

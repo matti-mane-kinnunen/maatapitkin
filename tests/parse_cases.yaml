@@ -26,8 +26,8 @@
   stops: [[Copenhagen, 1], [Hamburg, 1], [Amsterdam, 1]]
   notes: ["Back to Stockholm"]
 
-- name: via = 0 nights, "for N nights", another end
-  text: "Start in Paris, via Brussels to Amsterdam for 2 nights, end in London"
+- name: through = 0 nights, "for N nights", another end
+  text: "Start in Paris, through Brussels to Amsterdam for 2 nights, end in London"
   start: Paris
   end: London
   stops: [[Brussels, 0], [Amsterdam, 2]]
@@ -76,3 +76,38 @@
   start: Munich
   stops: [[Venice, 1], [Zürich, 1]]
   notes: ["Salzburg isn't a stop"]
+
+# --- "From X to Y via A, B, C [and back]" (Matti, 11.12.2026): via cities get a night
+
+- name: from X to Y via A B C and back
+  text: "From Stockholm to London via Amsterdam, Lyon and Paris and back"
+  start: Stockholm
+  end: Stockholm
+  stops: [[Amsterdam, 1], [Lyon, 1], [Paris, 1], [London, 1]]
+  notes: 0
+
+- name: from X to Y via A B C is one way, ending in Y
+  text: "From Stockholm to London via Amsterdam, Lyon and Paris"
+  start: Stockholm
+  end: London
+  stops: [[Amsterdam, 1], [Lyon, 1], [Paris, 1]]
+  notes: 0
+
+- name: nights inside the pattern, a change on the way
+  text: "From Helsinki to Rome via Berlin 2 nights, Munich and Venice, change in Hamburg, 3 nights in Rome and back"
+  start: Helsinki
+  end: Helsinki
+  stops: [[Berlin, 2], [Munich, 1], [Venice, 1], [Hamburg, 0], [Rome, 3]]
+
+- name: from X via A to Y
+  text: "From Berlin via Prague and Vienna to Budapest"
+  start: Berlin
+  end: Budapest
+  stops: [[Prague, 1], [Vienna, 1]]
+
+- name: from X to Y and back - Y is a stay
+  text: "From Paris to Barcelona and back, 3 nights in Barcelona, no night trains"
+  start: Paris
+  end: Paris
+  stops: [[Barcelona, 3]]
+  night: false

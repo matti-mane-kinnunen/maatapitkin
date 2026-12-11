@@ -16,6 +16,20 @@ import yaml
 import make_map
 
 
+# Example sentences under "Examples" (Matti, 11.12.2026). Each was planned on the real data when
+# added (all reach their end); tests/test_parse_cases.py checks that each still reads cleanly.
+EXAMPLES = [
+    "From Stockholm to London via Amsterdam, Lyon and Paris and back",
+    "Start from Helsinki and visit Berlin, Prague and Vienna, two nights in each, and return to Helsinki",
+    "From Hamburg to Rome via Munich and Venice, 3 nights in Rome and back",
+    "From Munich to Vienna and back, 3 nights in Vienna, no night trains",
+    "From Berlin via Prague and Vienna to Budapest",
+    "Copenhagen, Hamburg 2, Amsterdam, Brussels, Paris 3 and back to Copenhagen",
+    "From London to Rome via Paris, change in Turin, Florence 2 nights, without night trains",
+    "From Helsinki to Lisbon via Stockholm, Copenhagen, Cologne, Paris and Madrid",
+]
+
+
 def vocab(data: Path) -> list:
     """[[name, place, near?], ...]: every name a visitor may write for a place."""
     P = yaml.safe_load((data / "places.yaml").read_text())["places"]
@@ -53,7 +67,8 @@ def build(root: Path, site: Path, data: Path | None = None) -> Path:
         if v.get("capital"):
             places[k]["cap"] = 1
     w, h = make_map.size()
-    page_data = {"places": places, "vocab": vocab(data), "fares": yaml.safe_load((data / "fares.yaml").read_text())}
+    page_data = {"places": places, "vocab": vocab(data), "fares": yaml.safe_load((data / "fares.yaml").read_text()),
+                 "examples": EXAMPLES}
     tpl = (root / "src" / "trip_template.html").read_text()
     src = {k: (root / "src" / f).read_text() for k, f in
            (("ROUTER", "router.js"), ("FARES", "fares.js"), ("PARSE", "trip_parse.js"))}

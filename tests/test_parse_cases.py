@@ -54,6 +54,22 @@ class Parse(unittest.TestCase):
                     self.assertTrue(any(s in n for n in got["notes"]), f"{c['name']}: no note with {s!r} in {got['notes']}")
 
 
+class Examples(unittest.TestCase):
+    """The page's example sentences (make_trip.EXAMPLES) read without unknown names, with stops and an end."""
+
+    def test_examples(self):
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("no node")
+        payload = {"vocab": make_trip.vocab(HERE.parent / "data"), "today": "2026-12-11",
+                   "cases": [{"text": t} for t in make_trip.EXAMPLES]}
+        p = subprocess.run([node, str(HERE / "parse_cases.mjs")], input=json.dumps(payload), capture_output=True, text=True, timeout=60)
+        for t, r in zip(make_trip.EXAMPLES, json.loads(p.stdout)):
+            with self.subTest(example=t):
+                self.assertEqual(r["unknown"], [])
+                self.assertTrue(r["start"] and r["end"] and r["stops"], r)
+
+
 for _i, _c in enumerate(CASES):
     setattr(Parse, "test_%02d_%s" % (_i, "".join(ch if ch.isalnum() else "_" for ch in _c["name"])[:50]),
             lambda self, i=_i, c=_c: self.check(i, c))

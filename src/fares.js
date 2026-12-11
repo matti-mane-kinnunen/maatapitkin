@@ -65,23 +65,27 @@ function analyse(steps, places, cfg, startDay, residence) {
              home: residence != null && (dep.country === residence || arr.country === residence) };
   });
   const notes = [];
-  // the home country (Interrail Global Pass): one outbound journey before the first foreign covered
-  // leg and one inbound after the last, each on one day; any other home-country leg needs its own ticket
-  const covered = legs.filter(l => l.cover === "pass");
-  const foreign = covered.filter(l => !l.home);
-  if (residence != null && covered.some(l => l.home)) {
-    if (!foreign.length) {
-      covered.forEach(l => { l.cover = "separate"; });
+  // the home country (Interrail Global Pass): one journey out - the trains up to the first one that
+  // arrives abroad - and one back - from the last one that leaves from abroad -, each on one day;
+  // any other train in the home country needs its own ticket
+  if (residence != null) {
+    const C = l => [(places[l.from] || {}).country, (places[l.to] || {}).country];
+    const firstOut = legs.findIndex(l => l.cover === "pass" && C(l)[1] !== residence);
+    let lastIn = -1;
+    legs.forEach((l, i) => { if (l.cover === "pass" && C(l)[0] !== residence) lastIn = i; });
+    const homeLegs = legs.filter(l => l.cover === "pass" && l.home);
+    if (homeLegs.length && firstOut < 0) {
+      homeLegs.forEach(l => { l.cover = "separate"; });
       notes.push(`The whole trip is in your country of residence (${residence}), where an Interrail Global Pass doesn't apply.`);
-    } else {
-      const first = legs.indexOf(foreign[0]), last = legs.indexOf(foreign[foreign.length - 1]);
-      const outDay = (legs.find((l, i) => i < first && l.cover === "pass" && l.home) || {}).day;
-      const inDay = (legs.find((l, i) => i > last && l.cover === "pass" && l.home) || {}).day;
+    } else if (homeLegs.length) {
+      const dayOf = l => (l || {}).day;
+      const outDay = dayOf(legs.find((l, i) => i <= firstOut && l.cover === "pass" && l.home));
+      const inDay = dayOf(legs.find((l, i) => i >= lastIn && l.cover === "pass" && l.home));
       legs.forEach((l, i) => {
         if (l.cover !== "pass" || !l.home) return;
-        const ok = (i < first && l.day === outDay) || (i > last && l.day === inDay);
-        if (i > first && i < last && !ok) { l.cover = "separate"; l.why = "middle"; }
-        else if (!ok) { l.cover = "separate"; l.why = "second day"; }
+        const isOut = i <= firstOut, isIn = i >= lastIn;
+        if (!isOut && !isIn) { l.cover = "separate"; l.why = "middle"; }
+        else if (!(isOut && l.day === outDay) && !(isIn && l.day === inDay)) { l.cover = "separate"; l.why = "second day"; }
       });
       if (legs.some(l => l.why === "middle"))
         notes.push(`Trains in ${residence} in the middle of the trip need their own tickets: a Global Pass covers only one journey out of your country and one back.`);

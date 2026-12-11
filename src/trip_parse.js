@@ -133,11 +133,19 @@ function parse(text, vocab, today) {
     }
     return false;
   };
+  // the end: "back to X", "return to X", "end in X", "home to X" - an end word, then to/in/at, then X
+  const isW = (j, set) => j >= 0 && items[j].t === "word" && set.has(items[j].w);
+  const CONN = new Set(["to", "in", "at"]);
+  const endBefore = k => isW(k - 1, END_W) || (isW(k - 1, CONN) && isW(k - 2, END_W));
   const places = [];
   items.forEach((it, k) => {
     if (it.t !== "place") return;
+    // "From X to Y via A, B [and back]" (Matti): Y, right after "to", is where the trip turns (dest)
     const role = !out.start && places.length === 0 && before(k, START_W) ? "start"
-      : before(k, END_W, 4) ? "end" : before(k, new Set(["via", "through"]), 1) ? "via" : "stop";
+      : endBefore(k) ? "end"
+      : places.length && !places.some(p => p.role === "dest") && before(k, new Set(["to"]), 1) ? "dest"
+      : before(k, new Set(["through"]), 1) || before(k, new Set(["change", "changing"]), 3) ? "pass"
+      : "stop";                                   // "via A" is a stop like any other: a night by default (Matti)
     places.push({ k, it, role });
   });
   // nights: "N nights in each", "N nights in X", "X for N nights", "X N" / "X (N)"
@@ -161,6 +169,7 @@ function parse(text, vocab, today) {
   const words = new Set(items.filter(x => x.t === "word").map(x => x.w));
   const roundTrip = words.has("back") || words.has("return") || words.has("returning") || words.has("round") || words.has("home");
   const dflt = out.defaultNights != null ? out.defaultNights : 1;
+  let dest = null;
   for (const { k, it, role } of places) {
     let place = it.e.place;
     if (it.e.near) {
@@ -170,10 +179,22 @@ function parse(text, vocab, today) {
     if (it.fuzzy) out.notes.push(`"${it.raw}" read as ${place}.`);
     if (role === "start") { out.start = place; continue; }
     if (role === "end") { out.end = place; continue; }
-    const nights = nightsOf.has(k) ? nightsOf.get(k) : role === "via" ? 0 : dflt;
+    const nights = nightsOf.has(k) ? nightsOf.get(k) : role === "pass" ? 0 : dflt;
+    const stop = { place, nights, given: nightsOf.has(k) || role === "pass" || out.defaultNights != null };
+    if (role === "dest") { dest = stop; continue; }
     const last = out.stops.length ? out.stops[out.stops.length - 1].place : out.start;
     if (last === place) continue;                 // said twice in a row, or a nearby town of the city before
-    out.stops.push({ place, nights, given: nightsOf.has(k) || role === "via" || out.defaultNights != null });
+    out.stops.push(stop);
+  }
+  if (dest) {                                     // named again ("3 nights in Barcelona"): one stay, with those nights
+    const again = out.stops.findIndex(x => x.place === dest.place);
+    if (again >= 0) { const [x] = out.stops.splice(again, 1); if (x.given) { dest.nights = x.nights; dest.given = true; } }
+  }
+  if (dest) {                                     // the turning point comes after the via cities
+    if (out.end || roundTrip) {
+      const last = out.stops.length ? out.stops[out.stops.length - 1].place : out.start;
+      if (last !== dest.place) out.stops.push(dest);
+    } else out.end = dest.place;                  // "From X to Y via ..." without "and back": one way
   }
   if (!out.start && out.stops.length) out.start = out.stops.shift().place;
   if (!out.end && out.stops.length && out.stops[out.stops.length - 1].place === out.start) out.end = out.stops.pop().place;
