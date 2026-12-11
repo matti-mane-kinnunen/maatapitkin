@@ -254,6 +254,10 @@ Badajoz -> Abrantes : R 486 19:41-20:53   # daily (Matti, bahn.de 12.11.2026); r
 Abrantes -> Badajoz : R 481 09:38-12:54   # daily (Matti, bahn.de 11.12.2026); the way back (IDEA-29)
 Abrantes -> Badajoz : R 485 14:08-17:30   # daily (Matti, bahn.de 11.12.2026); the way back (IDEA-29)
 Abrantes -> Lisbon : IC 21:02-22:20   # 2023 times - Transitous has no trains here; check by hand
+Lisbon -> Abrantes : IC 541 08:15-09:45   # daily, from Santa Apolónia (Matti, bahn.de 11.12.2026; current notices on bahn.de); the way back (IDEA-29)
+Lisbon -> Abrantes : IC 543 13:15-14:43   # daily, from Santa Apolónia (Matti, bahn.de 11.12.2026; current notices on bahn.de)
+Lisbon -> Abrantes : R 5601 16:14-17:57   # daily, from Santa Apolónia (Matti, bahn.de 11.12.2026)
+Lisbon -> Abrantes : IC 545 19:15-20:48   # daily, from Santa Apolónia (Matti, bahn.de 11.12.2026; current notices on bahn.de)
 Dublin -> Belfast : *
 Dublin -> Galway : *
 Budapest -> Bucharest : *

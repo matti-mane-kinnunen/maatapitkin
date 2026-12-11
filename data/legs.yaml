@@ -3806,3 +3806,7 @@ legs:
   - {from: Badajoz, to: Madrid, dep: "06:29", arr: "10:46", service: "A 291", mode: train, checked: 2026-12-11, source: manual}
   - {from: Badajoz, to: Madrid, dep: "07:21", arr: "11:51", service: "A 293", mode: train, checked: 2026-12-11, source: manual}
   - {from: Badajoz, to: Madrid, dep: "17:38", arr: "22:17", service: "A 295", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Lisbon, to: Abrantes, dep: "08:15", arr: "09:45", service: "IC 541", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Lisbon, to: Abrantes, dep: "13:15", arr: "14:43", service: "IC 543", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Lisbon, to: Abrantes, dep: "16:14", arr: "17:57", service: "R 5601", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Lisbon, to: Abrantes, dep: "19:15", arr: "20:48", service: "IC 545", mode: train, checked: 2026-12-11, source: manual}
