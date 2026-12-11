@@ -1,0 +1,78 @@
+# The trip planner's sentence reader (src/trip_parse.js, IDEA-28), with the real vocabulary
+# (make_trip.vocab: places.yaml, names.yaml, nearby.yaml). today = Fri 11.12.2026.
+# Answers: start, end, stops ([[place, nights], ...]), date, night (true/false/null),
+# unknown (names not found), notes (count, or a list of substrings).
+
+- name: Matti's sentence (with his typo)
+  text: "I would like to start from Stockholm and visit Paris, Milan, Vianna and Berlin, stay one night in each, and return to Stockholm"
+  start: Stockholm
+  end: Stockholm
+  stops: [[Paris, 1], [Milan, 1], [Vienna, 1], [Berlin, 1]]
+  unknown: []
+  notes: ['"Vianna" read as Vienna']
+
+- name: nights per city, date, no night trains, "and back"
+  text: "From Helsinki: 2 nights in Berlin, Prague 3, Vienna, Budapest and back on 3 May without night trains"
+  start: Helsinki
+  end: Helsinki
+  stops: [[Berlin, 2], [Prague, 3], [Vienna, 1], [Budapest, 1]]
+  date: "2027-05-03"
+  night: false
+
+- name: a bare list - first is the start, back there at the end
+  text: "Stockholm, Copenhagen, Hamburg, Amsterdam"
+  start: Stockholm
+  end: Stockholm
+  stops: [[Copenhagen, 1], [Hamburg, 1], [Amsterdam, 1]]
+  notes: ["Back to Stockholm"]
+
+- name: via = 0 nights, "for N nights", another end
+  text: "Start in Paris, via Brussels to Amsterdam for 2 nights, end in London"
+  start: Paris
+  end: London
+  stops: [[Brussels, 0], [Amsterdam, 2]]
+
+- name: a nearby town becomes its hub
+  text: "Helsinki to Bruges and back"
+  start: Helsinki
+  stops: [[Brussels, 1]]
+  notes: ["Bruges isn't a stop"]
+
+- name: an unknown name is listed
+  text: "From Berlin to Atlantis and Prague"
+  start: Berlin
+  stops: [[Prague, 1]]
+  unknown: [Atlantis]
+
+- name: local names, a date without a year (next January)
+  text: "Wien, Praha and København from 12.1."
+  start: Vienna
+  stops: [[Prague, 1], [Copenhagen, 1]]
+  end: Vienna
+  date: "2027-01-12"
+
+- name: the same city at both ends, said twice
+  text: "Stockholm - Oslo - Copenhagen - Stockholm"
+  start: Stockholm
+  end: Stockholm
+  stops: [[Oslo, 1], [Copenhagen, 1]]
+  notes: 0
+
+- name: night trains welcome, a week in one place
+  text: "From Hamburg to Rome for 7 nights by night train, then home"
+  start: Hamburg
+  end: Hamburg
+  stops: [[Rome, 7]]
+  night: true
+
+- name: N nights right after a city belong to it; typos
+  text: "Tallin Riga Vilnus Warszawa 2 nights Krakow and then fly home"
+  start: Tallinn
+  end: Tallinn
+  stops: [[Riga, 1], [Vilnius, 1], [Warsaw, 2], [Krakow, 1]]
+
+- name: a nearby town of the start city is not a second stop there
+  text: "From Munich to Salzburg, Venice and Zurich"
+  start: Munich
+  stops: [[Venice, 1], [Zürich, 1]]
+  notes: ["Salzburg isn't a stop"]

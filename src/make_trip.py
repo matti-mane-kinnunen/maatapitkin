@@ -1,0 +1,79 @@
+"""out/site/trip.html: the trip planner page (IDEA-28, D-75).
+
+One self-contained page beside the maps: the basemap and every place's position (projected as
+in make_map.py), the words the sentence reader knows (places.yaml aliases, names.yaml, nearby.yaml)
+and data/fares.yaml go into the page; the network comes from router-data.js (build.py writes it
+for the maps' own settings, D-62), loaded with a <script> tag. router.js, fares.js and
+trip_parse.js are put into the page as they are.
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import yaml
+
+import make_map
+
+
+def vocab(data: Path) -> list:
+    """[[name, place, near?], ...]: every name a visitor may write for a place."""
+    P = yaml.safe_load((data / "places.yaml").read_text())["places"]
+    out = []
+    for k, v in P.items():
+        out.append([k, k])
+        for a in (v or {}).get("aliases") or []:
+            out.append([str(a), k])
+    f = data / "names.yaml"
+    for place, names in ((yaml.safe_load(f.read_text()) or {}) if f.exists() else {}).items():
+        if place in P:
+            for name in (names or {}).values():
+                out.append([str(name), place])
+    f = data / "nearby.yaml"
+    for hub, towns in ((yaml.safe_load(f.read_text()) or {}) if f.exists() else {}).items():
+        if hub not in P:
+            continue
+        for t in towns or []:
+            near = {"town": t["name"], "by": t.get("by", "train"), "time": str(t.get("time", ""))}
+            for n in [t["name"], *(t.get("aliases") or [])]:
+                out.append([str(n), hub, near])
+    return out
+
+
+def build(root: Path, site: Path, data: Path | None = None) -> Path:
+    data = data or root / "data"
+    P = yaml.safe_load((data / "places.yaml").read_text())["places"]
+    base = json.loads((data / "basemap.geojson").read_text())
+    pts = {k: v for k, v in P.items() if v and "lat" in v and "lon" in v}
+    make_map.fit(pts, {}, tuple(base.get("extent", (-32, 25, 50, 72))))
+    places = {}
+    for k, v in pts.items():
+        x, y = make_map.project(v["lon"], v["lat"])
+        places[k] = {"x": x, "y": y, "c": v.get("country")}
+        if v.get("capital"):
+            places[k]["cap"] = 1
+    w, h = make_map.size()
+    page_data = {"places": places, "vocab": vocab(data), "fares": yaml.safe_load((data / "fares.yaml").read_text())}
+    tpl = (root / "src" / "trip_template.html").read_text()
+    src = {k: (root / "src" / f).read_text() for k, f in
+           (("ROUTER", "router.js"), ("FARES", "fares.js"), ("PARSE", "trip_parse.js"))}
+    page = (tpl.replace("/*__ROUTER__*/", src["ROUTER"]).replace("/*__FARES__*/", src["FARES"])
+               .replace("/*__PARSE__*/", src["PARSE"])
+               .replace("/*__DATA__*/null", json.dumps(page_data, ensure_ascii=False, separators=(",", ":")))
+               .replace("__BASEMAP__", make_map.basemap_paths(base))
+               .replace("__W__", str(w)).replace("__H__", str(h)))
+    site.mkdir(parents=True, exist_ok=True)
+    path = site / "trip.html"
+    path.write_text(page)
+    return path
+
+
+if __name__ == "__main__":                   # python3 src/make_trip.py -> out/site/trip.html (+ router-data.js), then open it
+    import sys
+    root = Path(__file__).resolve().parent.parent
+    sys.path.insert(0, str(root))
+    from journeys import load
+    import build as full_build
+    net, _ = load(root / "data")
+    full_build.write_router_data(net)
+    print(build(root, root / "out" / "site"))
