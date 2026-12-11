@@ -2028,8 +2028,6 @@ legs:
       "14:13-16:12", "14:45-16:34", "15:45-17:40", "16:45-18:34", "17:45-19:35", "18:45-20:34",
       "19:45-21:34", "20:45-22:34", "21:45-23:34"], query: "*", checked: 2026-12-07, source: transitous}
   - {from: Tanger, to: Rabat, service: "Al Boraq", mode: train, every: 60, first: "07:00", last: "21:00", duration: "1:22", checked: 2026-11-03, source: manual}
-  - {from: Warsaw, to: Budapest, service: "IC", mode: train, runs: "mon-fri,sat", times: ["08:44-19:49"], query: "*", checked: 2026-12-01, source: transitous}
-  - {from: Warsaw, to: Budapest, service: "IC", mode: train, runs: "sun", times: ["09:02-19:49"], query: "*", checked: 2026-12-01, source: transitous}
   - {from: Krakow, to: Budapest, dep: "10:23", arr: "19:49", service: "IC 205", mode: train, checked: 2026-11-03, source: manual}
   - {from: Krakow, to: Budapest, dep: "20:57", arr: "08:29", service: "IC 417", mode: train, night: true, checked: 2026-11-03, source: manual}
   - {from: Boden, to: Narvik, dep: "06:07", arr: "12:37", service: "IC 98", mode: train, runs: "fri,sat,sun", checked: 2026-11-03, source: manual}
@@ -3931,7 +3929,6 @@ legs:
   - {from: San Marino, to: Rimini, dep: "15:30", arr: "16:25", service: "Bonelli 15:30 Sun", mode: bus, runs: "sun", checked: 2026-12-11, source: manual}
   - {from: San Marino, to: Rimini, dep: "17:00", arr: "17:55", service: "Bonelli 17:00 Sun", mode: bus, runs: "sun", checked: 2026-12-11, source: manual}
   - {from: San Marino, to: Rimini, dep: "18:30", arr: "19:25", service: "Bonelli 18:30 Sun", mode: bus, runs: "sun", checked: 2026-12-11, source: manual}
-  - {from: Budapest, to: Warsaw, service: "EC", mode: train, times: ["08:12-19:16"], query: "*", checked: 2026-12-11, source: transitous}
   - {from: Barcelona, to: Paris, service: "TGV INOUI", mode: train, times: ["09:20-16:19", "15:16-22:08"], query: "*", checked: 2026-12-11, source: transitous}
   - {from: Tallinn, to: Helsinki, dep: "06:00", arr: "08:15", service: "Eckerö 06:00", mode: ferry, runs: "mon-sat", checked: 2026-12-11, source: manual}
   - {from: Tallinn, to: Helsinki, dep: "07:00", arr: "09:30", service: "Viking 07:00", mode: ferry, runs: "mon-thu,sat,sun", checked: 2026-12-11, source: manual}
@@ -4015,3 +4012,7 @@ legs:
       "17:55-20:20", "18:30-21:20", "18:55-21:20", "19:30-22:20", "19:55-22:20", "20:30-23:20",
       "20:55-23:20"], query: "*", checked: 2026-12-11, source: transitous}
   - {from: Budapest, to: Vienna, service: "xpress", mode: train, runs: "mon-fri", times: ["06:50-09:17", "06:54-09:24"], query: "*", checked: 2026-12-11, source: transitous}
+  - {from: Budapest, to: Warsaw, dep: "08:12", arr: "19:37", service: "EC 130", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Budapest, to: Warsaw, dep: "19:30", arr: "08:38", service: "EN 476", mode: train, night: true, checked: 2026-12-11, source: manual}
+  - {from: Warsaw, to: Budapest, dep: "08:54", arr: "19:49", service: "IC 131", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Warsaw, to: Budapest, dep: "18:54", arr: "08:29", service: "IC 407", mode: train, night: true, checked: 2026-12-11, source: manual}
