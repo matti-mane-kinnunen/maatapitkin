@@ -3917,3 +3917,5 @@ legs:
   - {from: Sofia, to: Ruse, dep: "06:45", arr: "13:31", service: "E 201 / IC 462", mode: train, checked: 2026-12-11, source: manual}
   - {from: Sofia, to: Ruse, dep: "15:27", arr: "21:55", service: "IC 4610", mode: train, checked: 2026-12-11, source: manual}
   - {from: Kyiv, to: Budapest, dep: "12:05", arr: "06:56", service: "D 40749", mode: train, night: true, checked: 2026-12-11, source: manual}
+  - {from: Andorra la Vella, to: L'Hospitalet, dep: "06:00", arr: "07:20", service: "Hife 06:00", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Andorra la Vella, to: L'Hospitalet, dep: "17:00", arr: "18:20", service: "Hife 17:00", mode: bus, checked: 2026-12-11, source: manual}

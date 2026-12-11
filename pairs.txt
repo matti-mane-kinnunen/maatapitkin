@@ -542,6 +542,8 @@ Berlin -> Przemyśl : EC 59 08:31-18:48                # Matti, bahn.de, Nov 202
 # -- Andorra --
 Paris -> L'Hospitalet : *                                        # Intercités de Nuit 22:14-09:43 (Seat61, Nov 2026): fri,sat; daily Jun-Sep
 L'Hospitalet -> Andorra la Vella : Hife bus 10:15-11:30          # Seat61, Nov 2026; taxi ~47 min, ~€115
+Andorra la Vella -> L'Hospitalet : Hife 06:00 bus 06:00-07:20   # daily?, €2 (Matti, bus booking site, Tue 15.12.2026); the way back (IDEA-29)
+Andorra la Vella -> L'Hospitalet : Hife 17:00 bus 17:00-18:20   # daily?, €2 (Matti, bus booking site, Tue 15.12.2026)
 # Barcelona -> Andorra la Vella by day: Alsa buses (Matti, Nov 2026, Alsa timetable); the slower 15:00 (arr 19:15) left out - same name, never faster
 Barcelona -> Andorra la Vella : Alsa 06:00 bus 06:00-10:30
 Barcelona -> Andorra la Vella : Alsa 07:00 bus 07:00-10:15
