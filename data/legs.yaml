@@ -3870,3 +3870,6 @@ legs:
   - {from: Pozzallo, to: Valletta, dep: "21:30", arr: "23:15", service: "Virtu 21:30", mode: ferry, runs: "mon-sat", checked: 2026-12-11, source: manual}
   - {from: Pozzallo, to: Valletta, dep: "18:00", arr: "19:45", service: "Virtu 18:00 Sun", mode: ferry, runs: "sun", checked: 2026-12-11, source: manual}
   - {from: Pozzallo, to: Valletta, dep: "20:30", arr: "22:15", service: "Virtu 20:30 Sun", mode: ferry, runs: "sun", checked: 2026-12-11, source: manual}
+  - {from: Syracuse, to: Rome, dep: "07:59", arr: "21:34", service: "LP724 / IC 724", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Syracuse, to: Rome, dep: "16:49", arr: "07:24", service: "LP956 / ICN 1956", mode: train, night: true, checked: 2026-12-11, source: manual}
+  - {from: Syracuse, to: Rome, dep: "20:25", arr: "09:51", service: "LP960 / ICN 1960", mode: train, night: true, checked: 2026-12-11, source: manual}
