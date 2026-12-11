@@ -324,6 +324,7 @@ Budapest -> Bucharest : *
 Sofia -> Istanbul : 493 / 12504 night 18:40-06:34   # 2023 times - Transitous has no trains here; check by hand
 Sofia -> Istanbul : Kamil Koç 11:00 bus 11:00-20:30          # Matti, Nov 2026 (bus booking site): daily, direct, to Esenler bus station; local times (Istanbul +1 h)
 Sofia -> Istanbul : Kamil Koç 23:00 bus night 23:00-08:00    # Matti, Nov 2026: direct night bus, arrives 08:00 next day
+Istanbul -> Sofia : 12503 night 23:13-10:28   # daily?; night train (Matti, 11.12.2026); the way back (IDEA-29)
 Istanbul -> Ankara : YHT 81032 07:48-11:32   # daily?; replaces the 2023 train IC81006 08:40-13:16 (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
 Istanbul -> Ankara : YHT 81030 08:53-12:59   # daily? (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
 Istanbul -> Ankara : YHT 81458 09:29-13:16   # daily? (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)

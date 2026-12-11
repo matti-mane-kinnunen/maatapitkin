@@ -3911,3 +3911,4 @@ legs:
   - {from: Istanbul, to: Ankara, dep: "19:29", arr: "23:27", service: "YHT 81022", mode: train, checked: 2026-12-11, source: manual}
   - {from: Istanbul, to: Ankara, dep: "20:08", arr: "23:59", service: "YHT 81024", mode: train, checked: 2026-12-11, source: manual}
   - {from: Istanbul, to: Ankara, dep: "23:17", arr: "06:40", service: "Ankara Ekspresi 12002", mode: train, night: true, checked: 2026-12-11, source: manual}
+  - {from: Istanbul, to: Sofia, dep: "23:13", arr: "10:28", service: "12503", mode: train, night: true, checked: 2026-12-11, source: manual}
