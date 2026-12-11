@@ -184,6 +184,14 @@ Durrës -> Tirana : ? bus 10:00-12:40
 Algeciras -> Tanger Med : Balearia ferry 20:30-21:00
 Tanger -> Casablanca : TGV every 60 07:00-21:00 2:17
 Tanger -> Rabat : Al Boraq every 60 07:00-21:00 1:22   # hourly (Matti, Nov 2026)
+Rabat -> Tanger : Al Boraq 08:21 08:21-10:17   # TNR to Kenitra + Al Boraq, 1 h 56; daily? (Matti, oncf-voyages 11.12.2026; times of the other departures assumed like 08:21)
+Rabat -> Tanger : Al Boraq 09:21 09:21-11:17   # TNR to Kenitra + Al Boraq, 1 h 56; daily? (Matti, oncf-voyages 11.12.2026; times of the other departures assumed like 08:21)
+Rabat -> Tanger : Al Boraq 10:21 10:21-12:17   # TNR to Kenitra + Al Boraq, 1 h 56; daily? (Matti, oncf-voyages 11.12.2026; times of the other departures assumed like 08:21)
+Rabat -> Tanger : Al Boraq 12:21 12:21-14:17   # TNR to Kenitra + Al Boraq, 1 h 56; daily? (Matti, oncf-voyages 11.12.2026; times of the other departures assumed like 08:21)
+Rabat -> Tanger : Al Boraq 14:21 14:21-16:17   # TNR to Kenitra + Al Boraq, 1 h 56; daily? (Matti, oncf-voyages 11.12.2026; times of the other departures assumed like 08:21)
+Rabat -> Tanger : Al Boraq 15:21 15:21-17:17   # TNR to Kenitra + Al Boraq, 1 h 56; daily? (Matti, oncf-voyages 11.12.2026; times of the other departures assumed like 08:21)
+Rabat -> Tanger : Al Boraq 16:21 16:21-18:17   # TNR to Kenitra + Al Boraq, 1 h 56; daily? (Matti, oncf-voyages 11.12.2026; times of the other departures assumed like 08:21)
+Rabat -> Tanger : Al Boraq 18:21 18:21-20:17   # TNR to Kenitra + Al Boraq, 1 h 56; daily? (Matti, oncf-voyages 11.12.2026; times of the other departures assumed like 08:21)
 Casablanca -> Marrakech : IC every 60 09:54-20:54 2:43
 Algeciras -> Tanger Med : AML ferry every 180 06:00-21:00 1:30
 Tanger Med -> Tanger : Port shuttle bus every 60 09:00-21:00 1:00   # buses meet the ferries but are unreliable; a taxi may be needed (Matti, Feb 2026)

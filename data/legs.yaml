@@ -3812,3 +3812,11 @@ legs:
   - {from: Lisbon, to: Abrantes, dep: "19:15", arr: "20:48", service: "IC 545", mode: train, checked: 2026-12-11, source: manual}
   - {from: Algeciras, to: Madrid, dep: "10:20", arr: "18:39", service: "IR 13065 / AVE 2163", mode: train, checked: 2026-12-11, source: manual}
   - {from: Algeciras, to: Madrid, dep: "16:03", arr: "21:53", service: "A 9331", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Rabat, to: Tanger, dep: "08:21", arr: "10:17", service: "Al Boraq 08:21", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Rabat, to: Tanger, dep: "09:21", arr: "11:17", service: "Al Boraq 09:21", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Rabat, to: Tanger, dep: "10:21", arr: "12:17", service: "Al Boraq 10:21", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Rabat, to: Tanger, dep: "12:21", arr: "14:17", service: "Al Boraq 12:21", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Rabat, to: Tanger, dep: "14:21", arr: "16:17", service: "Al Boraq 14:21", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Rabat, to: Tanger, dep: "15:21", arr: "17:17", service: "Al Boraq 15:21", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Rabat, to: Tanger, dep: "16:21", arr: "18:17", service: "Al Boraq 16:21", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Rabat, to: Tanger, dep: "18:21", arr: "20:17", service: "Al Boraq 18:21", mode: train, checked: 2026-12-11, source: manual}
