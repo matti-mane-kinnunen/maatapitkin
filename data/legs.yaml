@@ -3843,7 +3843,7 @@ legs:
   - {from: Skopje, to: Belgrade, dep: "07:45", arr: "15:05", service: "Niš Ekspres 07:45", mode: bus, checked: 2026-12-11, source: manual}
   - {from: Skopje, to: Belgrade, dep: "09:25", arr: "16:45", service: "Coach 09:25", mode: bus, checked: 2026-12-11, source: manual}
   - {from: Skopje, to: Belgrade, dep: "13:10", arr: "20:30", service: "Niš Ekspres 13:10", mode: bus, checked: 2026-12-11, source: manual}
-  - {from: Skopje, to: Belgrade, dep: "16:45", arr: "00:05", service: "Niš Ekspres 16:45", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Skopje, to: Belgrade, dep: "16:45", arr: "00:05", service: "Niš Ekspres 16:45", mode: bus, night: true, checked: 2026-12-11, source: manual}
   - {from: Skopje, to: Belgrade, dep: "23:59", arr: "06:20", service: "Fudeks 23:59", mode: bus, night: true, checked: 2026-12-11, source: manual}
   - {from: Pristina, to: Belgrade, dep: "09:00", arr: "15:30", service: "Erhan Trans 09:00", mode: bus, checked: 2026-12-11, source: manual}
   - {from: Pristina, to: Belgrade, dep: "11:00", arr: "17:30", service: "Adio 11:00", mode: bus, checked: 2026-12-11, source: manual}
@@ -3871,8 +3871,8 @@ legs:
   - {from: Syracuse, to: Rome, dep: "16:49", arr: "07:24", service: "LP956 / ICN 1956", mode: train, night: true, checked: 2026-12-11, source: manual}
   - {from: Syracuse, to: Rome, dep: "20:25", arr: "09:51", service: "LP960 / ICN 1960", mode: train, night: true, checked: 2026-12-11, source: manual}
   - {from: Rome, to: Syracuse, dep: "07:24", arr: "21:01", service: "IC 723 / LP721", mode: train, checked: 2026-12-11, source: manual}
-  - {from: Rome, to: Syracuse, dep: "11:26", arr: "00:56", service: "IC 727 / LP727", mode: train, checked: 2026-12-11, source: manual}
-  - {from: Rome, to: Syracuse, dep: "12:00", arr: "00:56", service: "FR 9519 / IC 727 / LP727", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Rome, to: Syracuse, dep: "11:26", arr: "00:56", service: "IC 727 / LP727", mode: train, night: true, checked: 2026-12-11, source: manual}
+  - {from: Rome, to: Syracuse, dep: "12:00", arr: "00:56", service: "FR 9519 / IC 727 / LP727", mode: train, night: true, checked: 2026-12-11, source: manual}
   - {from: Tunis, to: Palermo, dep: "16:30", arr: "06:30", service: "Ferry 16:30", mode: ferry, night: true, runs: "thu", checked: 2026-12-11, source: manual}
   - {from: Tunis, to: Palermo, dep: "03:30", arr: "16:30", service: "Ferry 03:30", mode: ferry, night: true, runs: "sun", checked: 2026-12-11, source: manual}
   - {from: Algiers, to: Marseille, dep: "10:00", arr: "16:00", days: 1, service: "Corsica Linea", mode: ferry, night: true, runs: "wed", checked: 2026-12-11, source: manual}
@@ -3933,3 +3933,5 @@ legs:
   - {from: San Marino, to: Rimini, dep: "15:30", arr: "16:25", service: "Bonelli 15:30 Sun", mode: bus, runs: "sun", checked: 2026-12-11, source: manual}
   - {from: San Marino, to: Rimini, dep: "17:00", arr: "17:55", service: "Bonelli 17:00 Sun", mode: bus, runs: "sun", checked: 2026-12-11, source: manual}
   - {from: San Marino, to: Rimini, dep: "18:30", arr: "19:25", service: "Bonelli 18:30 Sun", mode: bus, runs: "sun", checked: 2026-12-11, source: manual}
+  - {from: Budapest, to: Warsaw, service: "EC", mode: train, times: ["08:12-19:16"], query: "*", checked: 2026-12-11, source: transitous}
+  - {from: Barcelona, to: Paris, service: "TGV INOUI", mode: train, times: ["09:20-16:19", "15:16-22:08"], query: "*", checked: 2026-12-11, source: transitous}

@@ -7,24 +7,24 @@
   "2026-12-20"
  ],
  "draft": false,
- "departures": 13615,
+ "departures": 13752,
  "warnings": 0,
  "capitals": {
   "2026-12-15": {
    "with_night_trains": 47,
-   "without": 45
+   "without": 46
   },
   "2026-12-18": {
    "with_night_trains": 47,
-   "without": 45
+   "without": 46
   },
   "2026-12-19": {
    "with_night_trains": 47,
-   "without": 45
+   "without": 46
   },
   "2026-12-20": {
    "with_night_trains": 47,
-   "without": 45
+   "without": 46
   }
  },
  "places_reached": {
@@ -124,6 +124,7 @@
    "Tallinn",
    "Tirana",
    "Tunis",
+   "Valletta",
    "Vatican",
    "Vienna",
    "Vilnius",
@@ -353,24 +354,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 13615,
+   "departures": 13752,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     }
    },
    "places_reached": {
@@ -470,6 +471,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Valletta",
      "Vatican",
      "Vienna",
      "Vilnius",
@@ -698,24 +700,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 13615,
+   "departures": 13752,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     }
    },
    "places_reached": {
@@ -815,6 +817,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Valletta",
      "Vatican",
      "Vienna",
      "Vilnius",
@@ -1044,24 +1047,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 13615,
+   "departures": 13752,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     }
    },
    "places_reached": {
@@ -1161,6 +1164,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Valletta",
      "Vatican",
      "Vienna",
      "Vilnius",
@@ -1390,24 +1394,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 13615,
+   "departures": 13752,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     }
    },
    "places_reached": {
@@ -1507,6 +1511,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Valletta",
      "Vatican",
      "Vienna",
      "Vilnius",
@@ -1736,24 +1741,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 13615,
+   "departures": 13752,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     }
    },
    "places_reached": {
@@ -1853,6 +1858,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Valletta",
      "Vatican",
      "Vienna",
      "Vilnius",
@@ -2082,24 +2088,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 13615,
+   "departures": 13752,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     }
    },
    "places_reached": {
@@ -2199,6 +2205,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Valletta",
      "Vatican",
      "Vienna",
      "Vilnius",
@@ -2428,24 +2435,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 13615,
+   "departures": 13752,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 48,
-     "without": 46
+     "without": 47
     },
     "2026-12-18": {
      "with_night_trains": 48,
-     "without": 46
+     "without": 47
     },
     "2026-12-19": {
      "with_night_trains": 48,
-     "without": 46
+     "without": 47
     },
     "2026-12-20": {
      "with_night_trains": 48,
-     "without": 46
+     "without": 47
     }
    },
    "places_reached": {
@@ -2547,6 +2554,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Valletta",
      "Vatican",
      "Vienna",
      "Vilnius",
