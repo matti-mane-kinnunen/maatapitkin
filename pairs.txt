@@ -196,7 +196,12 @@ Casablanca -> Marrakech : IC every 60 09:54-20:54 2:43
 Algeciras -> Tanger Med : AML ferry every 180 06:00-21:00 1:30
 Tanger Med -> Tanger : Port shuttle bus every 60 09:00-21:00 1:00   # buses meet the ferries but are unreliable; a taxi may be needed (Matti, Feb 2026)
 Algeciras -> Tarifa : FRS shuttle bus every 120 07:45-19:45 1:00
-Tarifa -> Tanger : FRS ferry every 120 09:00-21:00 1:00
+Tarifa -> Tanger : FRS 09:00 ferry 09:00-09:00   # daily?, to Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026; replaces the rough every-2-h line, DATA-02)
+Tarifa -> Tanger : FRS 11:00 ferry 11:00-11:00   # daily?, to Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026; replaces the rough every-2-h line, DATA-02)
+Tarifa -> Tanger : FRS 15:00 ferry 15:00-15:00   # daily?, to Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026; replaces the rough every-2-h line, DATA-02)
+Tarifa -> Tanger : FRS 17:00 ferry 17:00-17:00   # daily?, to Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026; replaces the rough every-2-h line, DATA-02)
+Tarifa -> Tanger : FRS 19:00 ferry 19:00-19:00   # daily?, to Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026; replaces the rough every-2-h line, DATA-02)
+Tarifa -> Tanger : FRS 21:00 ferry 21:00-21:00   # daily?, to Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026; replaces the rough every-2-h line, DATA-02)
 Tanger -> Tarifa : FRS 08:00 ferry 08:00-10:00   # daily, from Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026)
 Tanger -> Tarifa : FRS 10:00 ferry 10:00-12:00   # daily, from Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026)
 Tanger -> Tarifa : FRS 14:00 ferry 14:00-16:00   # daily, from Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026)
