@@ -22,6 +22,14 @@ const out = cases.map(c => {
               costs: Object.fromEntries(f.options.map(o => [o.name, Math.round(o.typical)])),
               separate_only: f.separateOnly.map(l => [l.from, l.to]) };
   }
+  if (c.cheapest) {                               // F.routes: the cheapest of the ways to do the trip
+    const make = v => { const r2 = new R.Router(R.loadNetwork(c.data), c.date, { nightTrains: c.night_trains, skip: v.noFees ? l => F.hasFee(l, r.net.places, c.fares) : undefined });
+      return { ...r2.trip("A", stops, c.end, R.hm(c.start), { ...opt, objective: v.objective,
+        fallback: v.noFees ? new R.Router(R.loadNetwork(c.data), c.date, { nightTrains: c.night_trains }) : undefined }), startDay: r2.startDay }; };
+    const rr = F.routes(make, r.net.places, c.fares, c.residence ?? null, null, c.traveller);
+    fares.cheapest = rr.cheapest ? rr.cheapest.key : null;
+    fares.route_costs = Object.fromEntries(rr.all.map(x => [x.key, Math.round(x.total)]));
+  }
   return { ...fares,
     arrival: clock(legs[legs.length - 1].arr), fail: null,
     departures: legs.map(s => clock(s.dep)),

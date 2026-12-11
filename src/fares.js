@@ -165,7 +165,76 @@ function analyse(steps, places, cfg, startDay, residence, today = null, travelle
            uncoveredEstimate: [sum(uncovered, l => l.price[0]), sum(uncovered, l => l.price[1]), sum(uncovered, l => l.price[2])] };
 }
 
-const API = { classify, separatePrice, rate, analyse, windowEnd, km };
+
+/* The cheapest route (IDEA-28, Matti 11.12.2026): the same trip worked out a few ways, each priced
+   with analyse() - the best ticket option plus the ferries and buses no pass covers - plus
+   cfg.hotel_night for every night the route itself adds (hotel nights on the way, a night added for a
+   late arrival, a stay that runs longer because nothing leaves that day). Only routes home at most
+   maxLater after the fastest count, that save at least cfg.cheapest_min_saving, and none that passes the same place twice on one stretch
+   (fewest_hotels can ride a night train out and back rather than sleep in a hotel). makeTrip(variant) -> {steps, startDay} or
+   {fail}; variant: {key, label, objective, noFees} (noFees: a stretch with no other train keeps its
+   fee trains - makeTrip passes a Router without skip as opt.fallback). Returns {fastest, cheapest, all} (cheapest null
+   when no route is cheaper than the fastest). */
+const VARIANTS = [
+  { key: "fastest", label: "the fastest route" },
+  { key: "nofees", label: "no trains with reservation fees", noFees: true },
+  { key: "hotels", label: "fewest hotel nights", objective: "fewest_hotels" },
+  { key: "both", label: "fewest hotel nights, no trains with reservation fees", objective: "fewest_hotels", noFees: true },
+];
+// a leg a pass covers only with a known paid reservation (not a night-train berth, not an unknown fee)
+function hasFee(leg, places, cfg) {
+  const c = classify(leg, places, cfg);
+  return c.cover === "pass" && !c.berth && !!c.fee && c.fee[1] > 0;
+}
+// a stretch (between the trip's own stops) that comes to the same place twice
+function loops(steps) {
+  let seen = null;
+  for (const s of steps) {
+    if (s.kind === "stopover") { seen = null; continue; }
+    if (s.kind !== "leg") continue;
+    if (!seen) seen = new Set([s.leg.frm]);
+    if (seen.has(s.leg.to)) return true;
+    seen.add(s.leg.to);
+  }
+  return false;
+}
+function extraNights(steps) {
+  let n = 0;
+  for (const s of steps) {
+    if (s.kind === "stay") n += s.nights;
+    else if (s.kind === "stopover") n += Math.max(0, s.nights - s.asked);
+  }
+  return n;
+}
+function routes(makeTrip, places, cfg, residence, today = null, traveller = "adult", maxLater = DAY) {
+  const night = cfg.hotel_night ?? 60, all = [];
+  let fees = true, nights = true;          // can a variant find anything else? (each one costs a full search)
+  for (const v of VARIANTS) {
+    if ((v.noFees && !fees) || (v.objective === "fewest_hotels" && !nights)) continue;
+    const r = makeTrip(v);
+    if (!r || r.fail !== undefined) continue;
+    const legs = r.steps.filter(s => s.kind === "leg");
+    if (v.key === "fastest" && r.fail === undefined) {
+      // no fee train on the fastest route: avoiding them changes nothing; no night added: nothing to save
+      fees = legs.some(l => hasFee(l.leg, places, cfg));
+      nights = extraNights(r.steps) > 0;
+    }
+    if (v.key !== "fastest" && loops(r.steps)) continue;
+    const f = analyse(r.steps, places, cfg, r.startDay, residence, today, traveller);
+    const hotels = extraNights(r.steps);
+    const sig = legs.map(l => l.leg.idx + "@" + l.dep).join(",");
+    if (all.some(x => x.sig === sig)) continue;                 // the same route again
+    all.push({ ...v, res: r, f, hotels, end: legs[legs.length - 1].arr, sig,
+               total: f.best.typical + f.uncoveredEstimate[1] + hotels * night, ticket: f.best.typical + f.uncoveredEstimate[1] });
+  }
+  const fastest = all.find(x => x.key === "fastest") || null;
+  if (!fastest) return { fastest: null, cheapest: null, all };
+  const ok = all.filter(x => x !== fastest && x.end <= fastest.end + maxLater && x.total <= fastest.total - (cfg.cheapest_min_saving ?? 20));
+  ok.sort((a, b) => a.total - b.total || a.end - b.end);
+  return { fastest, cheapest: ok[0] || null, all };
+}
+
+const API = { classify, separatePrice, rate, analyse, windowEnd, km, VARIANTS, hasFee, extraNights, routes };
 if (typeof module !== "undefined" && module.exports) module.exports = API;
 else root.MPFares = API;
 })(typeof self !== "undefined" ? self : this);

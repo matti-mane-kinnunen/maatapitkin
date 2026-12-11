@@ -16,6 +16,13 @@ travellers:
 # data/fares_rates.yaml (fares_from_greenpeace.py, Greenpeace's 2025 fare survey; D-76), on the CO2
 # distance (straight line x route_factor). per_km, low and high below are the v1 guess (about 10
 # euros per 100 km, x0.7 - x1.5), used only when fares_rates.yaml is missing.
+# A hotel night the route itself adds (on the way, or a stay made longer), for the cheapest route
+# (IDEA-28): Matti 11.12.2026 - people after the cheapest route don't spend much on a bed.
+hotel_night: 60
+# ... and is suggested only when it saves at least this much (Claude's choice, 11.12.2026: €9 for 18 h
+# longer on the way to Edinburgh is not worth it)
+cheapest_min_saving: 20
+
 separate:
   per_km: 0.10
   route_factor: 1.2

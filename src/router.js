@@ -104,7 +104,8 @@ const OBJECTIVES = {
 /* --- journeys.Router -------------------------------------------------------------------
    opt: nightTrains (default true), minTransfer (replaces the general change time; stations
    with their own keep it, as build.py transfer=N), avoid: ["ferry", "bus"], alternatives (true: also
-   the legs marked `alternative`, faster buses where a train goes too; D-68). */
+   the legs marked `alternative`, faster buses where a train goes too; D-68), skip (a function
+   leg -> true to leave a leg out; the trip planner's cheapest route, IDEA-28 - JS only). */
 class Router {
   constructor(net, startDate, opt = {}) {
     this.net = net;
@@ -131,6 +132,7 @@ class Router {
       if (leg.alternative && !this.alternatives) continue;   // faster buses: only when asked (D-68)
       if ((leg.vt != null && leg.vt < this.startDay) || (leg.vf != null && leg.vf > last)) continue;
       if (avoid.has(leg.mode)) continue;
+      if (opt.skip && opt.skip(leg)) continue;
       if (!this.out.has(leg.frm)) this.out.set(leg.frm, []);
       this.out.get(leg.frm).push(leg);
     }
@@ -286,6 +288,9 @@ class Router {
      steps; a stop is a `stopover` step with {asked, added}. {steps} or {fail: i, steps} where i
      is the index of the first place that cannot be reached (stops.length = the end). */
   trip(start, stops, end, startTime = 0, opt = {}) {
+    // opt.objective: as search() (default "fastest"; "fewest_hotels" for the cheapest route);
+    // opt.fallback: another Router for a stretch this one can't do (e.g. one that skips no legs)
+    const objective = opt.objective || "fastest";
     const leaveDefault = opt.leave ?? hm("09:00"), late = opt.lateAfter ?? hm("22:00");
     const places = [...stops.map(s => s.place), end];
     const steps = [];
@@ -293,8 +298,9 @@ class Router {
     for (let i = 0; i < places.length; i++) {
       const to = places[i];
       if (to === from) return { fail: i, steps };
-      this.search(from, t, "fastest");
-      const seg = this.journey(to);
+      this.search(from, t, objective);
+      let seg = this.journey(to);
+      if ((!seg || !seg.length) && opt.fallback) { opt.fallback.search(from, t, objective); seg = opt.fallback.journey(to); }
       if (!seg || !seg.length) return { fail: i, steps };
       if (pending) { pending.to = seg[0].dep; pending.nights = this.nightsBetween(pending.from, pending.to); steps.push(pending); pending = null; }
       steps.push(...seg);
