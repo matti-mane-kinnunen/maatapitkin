@@ -76,7 +76,7 @@ def main() -> None:
     date = a.date or (dt.date.today() + dt.timedelta(days=(1 - dt.date.today().weekday()) % 7 or 7)).isoformat()
     payload = {"data": export(net), "date": date, "time": a.start, "leave": a.leave, "night": not a.no_night,
                "start": name(a.places[0]), "end": name(a.places[-1]), "stops": stops}
-    node = shutil.which("node") or sys.exit("needs node")
+    node = shutil.which("node") or sys.exit("trip.py runs src/router.js in Node, which was not found. On a Mac: brew install node")
     p = subprocess.run([node, "-e", JS, str(ROOT)], input=json.dumps(payload), text=True)
     sys.exit(p.returncode)
 
