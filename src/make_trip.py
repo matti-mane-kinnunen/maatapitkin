@@ -54,6 +54,30 @@ def vocab(data: Path) -> list:
     return out
 
 
+TITLE = "Trip planner – Maata pitkin"
+OG_TITLE = "Plan a train trip across Europe in one sentence"
+DESC = ("Write your trip in one sentence - \"From Stockholm to London via Amsterdam, Lyon and Paris and back\" - and get it "
+        "day by day by train, ferry and bus, with a rough answer to: is an Interrail pass cheaper than separate tickets?")
+
+
+def head_tags(root: Path, data: Path) -> str:
+    """<title>, description and Open Graph tags for link previews (as make_map.head_tags for the maps, IDEA-11).
+    The picture is static/preview-trip.png (made by hand); without it the preview has no picture."""
+    import html
+    e = lambda x: html.escape(x, quote=True)
+    tags = [f"<title>{e(TITLE)}</title>", f'<meta name="description" content="{e(DESC)}">',
+            '<meta property="og:type" content="website">', f'<meta property="og:title" content="{e(OG_TITLE)}">',
+            f'<meta property="og:description" content="{e(DESC)}">', '<meta name="twitter:card" content="summary_large_image">']
+    base = ((yaml.safe_load((data / "places.yaml").read_text()).get("settings") or {}).get("site_url") or "").rstrip("/") + "/"
+    if base != "/":
+        tags += [f'<meta property="og:url" content="{e(base + "trip.html")}">', f'<link rel="canonical" href="{e(base + "trip.html")}">']
+        if (root / "static" / "preview-trip.png").exists():
+            tags += [f'<meta property="og:image" content="{e(base + "preview-trip.png")}">',
+                     '<meta property="og:image:width" content="1200">', '<meta property="og:image:height" content="630">',
+                     '<meta property="og:image:alt" content="The trip planner: a trip from Stockholm via Amsterdam, Lyon, Paris and London drawn on a map of Europe">']
+    return "\n".join(tags)
+
+
 def build(root: Path, site: Path, data: Path | None = None) -> Path:
     data = data or root / "data"
     P = yaml.safe_load((data / "places.yaml").read_text())["places"]
@@ -70,7 +94,7 @@ def build(root: Path, site: Path, data: Path | None = None) -> Path:
     page_data = {"places": places, "vocab": vocab(data), "fares": yaml.safe_load((data / "fares.yaml").read_text()),
                  "examples": EXAMPLES,
                  "goatcounter": (yaml.safe_load((data / "places.yaml").read_text()).get("settings") or {}).get("goatcounter")}
-    tpl = (root / "src" / "trip_template.html").read_text()
+    tpl = (root / "src" / "trip_template.html").read_text().replace("<!--__HEAD__-->", head_tags(root, data))
     src = {k: (root / "src" / f).read_text() for k, f in
            (("ROUTER", "router.js"), ("FARES", "fares.js"), ("PARSE", "trip_parse.js"))}
     page = (tpl.replace("/*__ROUTER__*/", src["ROUTER"]).replace("/*__FARES__*/", src["FARES"])
