@@ -3885,3 +3885,16 @@ legs:
   - {from: Holyhead, to: Dublin, dep: "07:30", arr: "11:00", service: "Irish Ferries 07:30", mode: ferry, checked: 2026-12-11, source: manual}
   - {from: Holyhead, to: Dublin, dep: "13:15", arr: "16:45", service: "Irish Ferries 13:15", mode: ferry, checked: 2026-12-11, source: manual}
   - {from: Holyhead, to: Dublin, dep: "19:30", arr: "23:00", service: "Irish Ferries 19:30", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Ankara, to: Istanbul, dep: "07:35", arr: "11:18", service: "YHT 81005", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Ankara, to: Istanbul, dep: "08:40", arr: "12:39", service: "YHT 81007", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Ankara, to: Istanbul, dep: "09:20", arr: "13:09", service: "YHT 81009", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Ankara, to: Istanbul, dep: "10:50", arr: "14:44", service: "YHT 81011", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Ankara, to: Istanbul, dep: "12:05", arr: "15:51", service: "YHT 81013", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Ankara, to: Istanbul, dep: "12:35", arr: "16:31", service: "YHT 81015", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Ankara, to: Istanbul, dep: "14:25", arr: "18:07", service: "YHT 81017", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Ankara, to: Istanbul, dep: "15:44", arr: "19:28", service: "YHT 81459", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Ankara, to: Istanbul, dep: "16:55", arr: "20:40", service: "YHT 81031", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Ankara, to: Istanbul, dep: "17:25", arr: "21:22", service: "YHT 81033", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Ankara, to: Istanbul, dep: "18:30", arr: "22:25", service: "YHT 81021", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Ankara, to: Istanbul, dep: "19:50", arr: "23:31", service: "YHT 81023", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Ankara, to: Istanbul, dep: "22:00", arr: "05:39", service: "Ankara Ekspresi 22001", mode: train, night: true, checked: 2026-12-11, source: manual}

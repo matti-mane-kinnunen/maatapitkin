@@ -325,6 +325,19 @@ Sofia -> Istanbul : 493 / 12504 night 18:40-06:34   # 2023 times - Transitous ha
 Sofia -> Istanbul : Kamil Koç 11:00 bus 11:00-20:30          # Matti, Nov 2026 (bus booking site): daily, direct, to Esenler bus station; local times (Istanbul +1 h)
 Sofia -> Istanbul : Kamil Koç 23:00 bus night 23:00-08:00    # Matti, Nov 2026: direct night bus, arrives 08:00 next day
 Istanbul -> Ankara : IC81006 08:40-13:16   # 2023 times - Transitous has no trains here; check by hand
+Ankara -> Istanbul : YHT 81005 07:35-11:18   # daily?; the way back (IDEA-29) (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
+Ankara -> Istanbul : YHT 81007 08:40-12:39   # daily? (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
+Ankara -> Istanbul : YHT 81009 09:20-13:09   # daily? (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
+Ankara -> Istanbul : YHT 81011 10:50-14:44   # daily? (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
+Ankara -> Istanbul : YHT 81013 12:05-15:51   # daily? (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
+Ankara -> Istanbul : YHT 81015 12:35-16:31   # daily? (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
+Ankara -> Istanbul : YHT 81017 14:25-18:07   # daily? (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
+Ankara -> Istanbul : YHT 81459 15:44-19:28   # daily? (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
+Ankara -> Istanbul : YHT 81031 16:55-20:40   # daily? (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
+Ankara -> Istanbul : YHT 81033 17:25-21:22   # daily? (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
+Ankara -> Istanbul : YHT 81021 18:30-22:25   # daily? (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
+Ankara -> Istanbul : YHT 81023 19:50-23:31   # daily? (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
+Ankara -> Istanbul : Ankara Ekspresi 22001 night 22:00-05:39   # daily?; night train (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
 Split -> Zagreb : *
 Bucharest -> Chisinau : 402 night 19:20-08:10   # 2023 times - Transitous has no trains here; check by hand
 Sofia -> Varna : *
