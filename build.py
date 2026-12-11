@@ -116,6 +116,9 @@ def main():
     # the whole network for the in-browser router (IDEA-21), shared by every map; a page loads it
     # only when a visitor asks for their own settings (date, time, change time, no ferries/buses)
     write_router_data(net)
+    if not args.network:                     # the trip planner (IDEA-28, D-75), beside the maps; Europe only
+        import make_trip
+        make_trip.build(ROOT, SITE)
     # Two rounds on the machine's cores (FIX-17): first the journeys of every map and travel day -
     # the slow part, and independent of each other - then each map's page from its days. Splitting
     # by day as well as by map keeps all cores busy even when one map is much slower than the others

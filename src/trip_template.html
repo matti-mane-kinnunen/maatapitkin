@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--__HEAD__-->
+<style>
+:root { --bg:#fff; --fg:#1d232a; --muted:#5f6b76; --line:#d9dee3; --soft:#f3f5f7; --land:#eef0ea; --sea:#dfe9f1;
+  --edge:#c3c9cf; --dot:#7d8a96; --cap:#2b5d8a; --route:#e0661b; --stop:#e0661b; --warn:#9a5b00; --ok:#1f7a45; }
+@media (prefers-color-scheme: dark) { :root { --bg:#14181c; --fg:#e7ebef; --muted:#9aa6b1; --line:#2c343c; --soft:#1c2228;
+  --land:#232a30; --sea:#171d22; --edge:#3a444d; --dot:#7d8a96; --cap:#7fb2e0; --route:#ff8a3d; --stop:#ff8a3d; --warn:#e0a54a; --ok:#5cc489; } }
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--fg); background: var(--bg); }
+header, main, footer { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+header { padding-top: 14px; }
+h1 { font-size: 22px; margin: 0 0 2px; }
+.sub { color: var(--muted); margin: 0 0 12px; }
+.sub a { color: inherit; }
+textarea { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--fg); resize: vertical; min-height: 64px; }
+.qwrap { position: relative; }
+.exw { position: absolute; right: 8px; bottom: 10px; }
+#exbtn { font-size: 13px; background: var(--bg); }
+#exlist { position: absolute; right: 0; top: calc(100% + 4px); z-index: 10; width: min(560px, 92vw); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 6px 24px rgba(0,0,0,.15); padding: 10px 12px; font-size: 14px; }
+#exlist ul { list-style: none; margin: 6px 0; padding: 0; }
+#exlist li button { display: block; width: 100%; text-align: left; border: 0; background: none; padding: 5px 6px; border-radius: 6px; }
+#exlist li button:hover, #exlist li button:focus { background: var(--soft); }
+#exlist .tips { margin: 6px 0 0; padding-left: 18px; color: var(--muted); font-size: 13px; }
+#exlist code { font: inherit; color: var(--fg); }
+#found { min-height: 1.4em; color: var(--muted); font-size: 13.5px; margin: 6px 0 10px; }
+#found .unk { color: var(--warn); }
+.cols { display: grid; grid-template-columns: 340px 1fr; gap: 16px; align-items: start; }
+@media (max-width: 820px) { .cols { grid-template-columns: 1fr; } }
+.panel { border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: var(--bg); }
+.row { display: flex; align-items: center; gap: 6px; padding: 5px 0; border-bottom: 1px solid var(--soft); }
+.row:last-child { border-bottom: 0; }
+.row .nm { flex: 1; min-width: 0; }
+.row .tag { font-size: 12px; color: var(--muted); width: 38px; }
+.srow { display: grid; grid-template-columns: 26px 1fr auto auto; gap: 4px 6px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--soft); }
+.srow .ctl { grid-column: 2 / -1; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13.5px; }
+.srow input.nm { width: 100%; min-width: 0; }
+.row input[type=text] { width: 100%; }
+input, select, button { font: inherit; color: var(--fg); }
+input[type=text], input[type=date], input[type=time], select { padding: 4px 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); }
+input[type=time] { width: 84px; }
+button { border: 1px solid var(--line); background: var(--soft); border-radius: 6px; padding: 3px 8px; cursor: pointer; }
+button:hover { border-color: var(--muted); }
+button.x { padding: 3px 7px; }
+.n { display: inline-flex; align-items: center; gap: 2px; }
+.n span { min-width: 18px; text-align: center; }
+.num { display: inline-block; width: 20px; height: 20px; border-radius: 50%; background: var(--stop); color: #fff; font-size: 12px; text-align: center; line-height: 20px; }
+.opts { display: grid; grid-template-columns: auto 1fr; gap: 6px 8px; align-items: center; margin-top: 10px; font-size: 14px; }
+#plan { margin-top: 12px; width: 100%; padding: 8px; font-weight: 600; background: var(--route); color: #fff; border: 0; border-radius: 8px; }
+#plan:disabled { opacity: .5; cursor: default; }
+#mapbox { position: relative; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--sea); touch-action: none; }
+#map { display: block; width: 100%; height: auto; max-height: 72vh; cursor: grab; }
+#map .land path { fill: var(--land); stroke: var(--line); stroke-width: .5; vector-effect: non-scaling-stroke; }
+#map .edges line { stroke: var(--edge); stroke-width: .8; vector-effect: non-scaling-stroke; }
+#map .route line { stroke: var(--route); stroke-width: 3; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#map .dot { fill: var(--dot); }
+#map .dot.cap { fill: var(--cap); }
+#map .stop circle { fill: var(--stop); stroke: var(--bg); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+#map .stop text { fill: #fff; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+#map .lab { fill: var(--fg); paint-order: stroke; stroke: var(--bg); stroke-width: 3px; stroke-linejoin: round; font-weight: 600; }
+.zoom { position: absolute; right: 8px; top: 8px; display: flex; flex-direction: column; gap: 4px; }
+.zoom button { width: 30px; height: 30px; padding: 0; background: var(--bg); }
+#result { margin: 16px auto 24px; }
+#result.stale { opacity: .45; }
+.summary { font-size: 17px; font-weight: 600; margin: 0 0 10px; }
+.err { color: var(--warn); font-weight: 600; }
+table.t { border-collapse: collapse; width: 100%; max-width: 760px; font-size: 14px; }
+table.t th, table.t td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.t td.r, table.t th.r { text-align: right; white-space: nowrap; }
+table.t tr.best td { font-weight: 600; }
+.muted { color: var(--muted); }
+.verdict { margin: 10px 0; font-weight: 600; }
+.note { color: var(--warn); font-size: 13.5px; margin: 4px 0; }
+.note.hint { color: var(--fg); background: var(--soft); border-left: 3px solid var(--stop); padding: 6px 10px; border-radius: 4px; }
+.note.hint button { margin-left: 4px; }
+details { margin: 10px 0; max-width: 760px; }
+summary { cursor: pointer; color: var(--muted); }
+h2 { font-size: 18px; margin: 22px 0 8px; }
+.day h3 { font-size: 15px; margin: 14px 0 4px; display: flex; gap: 8px; align-items: baseline; }
+.day h3 .pd { font-size: 12px; font-weight: 500; color: var(--ok); border: 1px solid var(--ok); border-radius: 10px; padding: 0 6px; }
+.day ul { list-style: none; margin: 0; padding: 0; }
+.day li { padding: 3px 0 3px 12px; border-left: 3px solid var(--line); }
+.day li.leg { border-color: var(--route); }
+.day li.stay { color: var(--muted); }
+.day li.visit { font-weight: 600; border-color: var(--stop); background: var(--soft); }
+.t1 { font-variant-numeric: tabular-nums; display: inline-block; min-width: 46px; }
+footer { color: var(--muted); font-size: 13px; padding-bottom: 30px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Trip planner</h1>
+  <p class="sub">Say where you'd like to go – get a train trip across Europe, and a rough answer to "Interrail pass or separate tickets?". A sketch: check and book with the train and ferry companies. <a href="index.html">The maps</a></p>
+  <div class="qwrap">
+    <textarea id="q" rows="2" placeholder="e.g. From Stockholm to London via Amsterdam, Lyon and Paris and back"></textarea>
+    <div class="exw" id="exw">
+      <button id="exbtn" type="button" aria-expanded="false" aria-controls="exlist">Examples</button>
+      <div id="exlist" hidden>
+        <div class="muted">Pick one to try – then change it to your own trip.</div>
+        <ul id="exul"></ul>
+        <ul class="tips">
+          <li><code>From X to Y via A, B and C</code> – ends in Y; add <code>and back</code> to return to X</li>
+          <li>Nights: <code>2 nights in Paris</code>, <code>Paris 2</code>, <code>one night in each</code> – 1 night if not said</li>
+          <li>Just changing trains: <code>change in Turin</code> or <code>through Turin</code></li>
+          <li><code>no night trains</code>, a date: <code>on 3 May</code> or <code>3.5.</code></li>
+          <li>Anything not understood can be fixed in the list below.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div id="found"></div>
+</header>
+<main>
+  <div class="cols">
+    <div class="panel" id="listpanel">
+      <div id="list"></div>
+      <div class="row"><span class="tag"></span><input type="text" id="add" list="placelist" placeholder="+ add a city" class="nm"></div>
+      <div class="opts">
+        <label for="date">Leave</label><span><input type="date" id="date"> <input type="time" id="time" value="06:00"></span>
+        <label for="leave">Go on at</label><span><input type="time" id="leave" value="09:00"> <span class="muted">after each stay</span></span>
+        <label for="night">Night trains</label><span><input type="checkbox" id="night" checked> <span class="muted">allowed</span></span>
+        <label for="res">I live in</label><select id="res"></select>
+      </div>
+      <button id="plan">Plan the trip</button>
+    </div>
+    <div id="mapbox">
+      <svg id="map" viewBox="0 0 __W__ __H__" xmlns="http://www.w3.org/2000/svg">
+        <g class="land">__BASEMAP__</g><g class="edges"></g><g class="dots"></g><g class="route"></g><g class="stops"></g><g class="labs"></g>
+      </svg>
+      <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zfit" aria-label="Show all">⤢</button></div>
+    </div>
+  </div>
+  <section id="result"></section>
+</main>
+<footer>
+  <p>Trains and times come from the network behind the <a href="index.html">Maata pitkin maps</a> (a typical week's timetable). Prices are rough: Interrail Global Pass list prices (adult, 2nd class), Interrail's reservation fees, and for separate tickets average prices per km from <a href="https://www.greenpeace.org/eu-unit/issues/climate-energy/47717/low-cost-flights-up-to-26-times-cheaper-than-trains/" target="_blank" rel="noopener">Greenpeace's 2025 Europe-wide study of plane and train fares</a> – thank you, Greenpeace. Nothing you type leaves your browser. Visits and the use of "Plan the trip" are counted anonymously with GoatCounter – no cookies, nothing you type or choose; not counted when your browser asks not to be tracked.</p>
+</footer>
+<datalist id="placelist"></datalist>
+<script src="router-data.js"></script>
+<script>
+/*__ROUTER__*/
+</script>
+<script>
+/*__FARES__*/
+</script>
+<script>
+/*__PARSE__*/
+</script>
+<script>
+(function () {
+"use strict";
+const D = /*__DATA__*/null;
+const R = self.MPRouter, F = self.MPFares, P = self.MPTripParse;
+const $ = id => document.getElementById(id);
+const SVGNS = "http://www.w3.org/2000/svg";
+const V = P.makeVocab(D.vocab);
+const keys = Object.keys(D.places).sort((a, b) => a.localeCompare(b));
+const el = (tag, attrs = {}, text) => { const e = document.createElement(tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
+const sv = (tag, attrs = {}, text) => { const e = document.createElementNS(SVGNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
+const pad = n => String(n).padStart(2, "0");
+const todayIso = () => { const d = new Date(); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; };
+function nextMonday() { const d = new Date(); d.setDate(d.getDate() + ((8 - d.getDay()) % 7 || 7)); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; }
+const placeOf = s => { const n = P.norm(s); if (!n) return null; const e = V.byName.get(n); return e ? e.place : null; };
+
+// ---- state --------------------------------------------------------------------------------
+const S = { start: null, end: null, stops: [], resTouched: false, endTouched: false };
+let planned = null;
+
+// ---- the list ---------------------------------------------------------------------------------
+const dl = $("placelist");
+for (const k of keys) dl.appendChild(el("option", { value: k }));
+const countries = [...new Set(Object.values(D.places).map(p => p.c).filter(Boolean))].sort();
+const resSel = $("res");
+resSel.appendChild(el("option", { value: "" }, "–"));             // until a start city sets it
+for (const c of countries) resSel.appendChild(el("option", { value: c }, c));
+resSel.appendChild(el("option", { value: "-" }, "outside Europe"));
+resSel.value = "";
+const residence = () => resSel.value && resSel.value !== "-" ? resSel.value : null;
+resSel.addEventListener("change", () => { S.resTouched = true; stale(); });
+$("date").value = nextMonday(); $("date").min = todayIso();
+["date", "time", "leave", "night"].forEach(id => $(id).addEventListener("change", stale));
+
+function placeInput(value, onSet) {
+  const i = el("input", { type: "text", list: "placelist", class: "nm" });
+  i.value = value || "";
+  i.addEventListener("change", () => {
+    const p = placeOf(i.value);
+    if (p) { i.value = p; i.style.borderColor = ""; onSet(p); } else i.style.borderColor = "var(--warn)";
+  });
+  return i;
+}
+function renderList() {
+  const box = $("list"); box.textContent = "";
+  const r0 = el("div", { class: "row" }); r0.append(el("span", { class: "tag" }, "Start"), placeInput(S.start, p => { S.start = p; if (!S.endTouched) S.end = p; afterEdit(); }));
+  box.append(r0);
+  S.stops.forEach((s, i) => {
+    const r = el("div", { class: "srow" });
+    const n = el("span", { class: "n", title: "nights" });
+    const minus = el("button", { "aria-label": "one night less" }, "−"), plus = el("button", { "aria-label": "one night more" }, "+");
+    n.append(minus, el("span", {}, String(s.nights)), plus, el("span", { class: "muted" }, s.nights === 1 ? "night" : "nights"));
+    minus.onclick = () => { s.nights = Math.max(0, s.nights - 1); afterEdit(); };
+    plus.onclick = () => { s.nights = Math.min(14, s.nights + 1); afterEdit(); };
+    const lv = el("input", { type: "time", title: "leave at (empty: the trip's time)" }); lv.value = s.leave || ""; lv.style.width = "78px";
+    lv.onchange = () => { s.leave = lv.value || null; stale(); };
+    const up = el("button", { "aria-label": "move up" }, "↑"); up.onclick = () => { if (i) { [S.stops[i - 1], S.stops[i]] = [S.stops[i], S.stops[i - 1]]; afterEdit(); } };
+    const x = el("button", { class: "x", "aria-label": "remove" }, "×"); x.onclick = () => { S.stops.splice(i, 1); afterEdit(); };
+    const ctl = el("div", { class: "ctl" }), lvl = el("label", { class: "muted" }, "go on at ");
+    lvl.append(lv); ctl.append(n, lvl);
+    r.append(el("span", { class: "num" }, String(i + 1)), placeInput(s.place, p => { s.place = p; afterEdit(); }), up, x, ctl);
+    box.append(r);
+  });
+  const re = el("div", { class: "row" }); re.append(el("span", { class: "tag" }, "End"), placeInput(S.end, p => { S.end = p; S.endTouched = true; afterEdit(); }));
+  box.append(re);
+  $("plan").disabled = !(S.start && S.end && S.stops.length);
+}
+$("add").addEventListener("change", e => {
+  const p = placeOf(e.target.value);
+  if (!p) { e.target.style.borderColor = "var(--warn)"; return; }
+  e.target.value = ""; e.target.style.borderColor = "";
+  if (!S.start) { S.start = p; if (!S.endTouched) S.end = p; } else S.stops.push({ place: p, nights: 1, leave: null });
+  afterEdit();
+});
+function afterEdit() {
+  if (!S.resTouched && S.start && D.places[S.start]) resSel.value = D.places[S.start].c || "";
+  renderList(); drawStops(); stale();
+}
+function stale() { if (planned) $("result").classList.add("stale"); }
+
+// ---- examples ---------------------------------------------------------------------------------
+const exw = $("exw"), exbtn = $("exbtn"), exlist = $("exlist");
+let exBy = null;                                 // "hover" or "click": a list opened by a click stays until a pick, Esc or a click outside
+const showEx = (on, by = null) => { exlist.hidden = !on; exBy = on ? by : null; exbtn.setAttribute("aria-expanded", String(on)); };
+for (const t of D.examples || []) {
+  const b = el("button", { type: "button" }, t);
+  b.onclick = () => { $("q").value = t; showEx(false); readSentence(); $("q").focus(); };
+  const li = el("li"); li.append(b); $("exul").append(li);
+}
+exbtn.onclick = () => showEx(exlist.hidden || exBy === "hover", "click");
+if (window.matchMedia && matchMedia("(hover: hover)").matches) {
+  exw.addEventListener("mouseenter", () => { if (exlist.hidden) showEx(true, "hover"); });
+  exw.addEventListener("mouseleave", () => { if (exBy === "hover") showEx(false); });
+}
+document.addEventListener("keydown", e => { if (e.key === "Escape") showEx(false); });
+document.addEventListener("click", e => { if (!exw.contains(e.target)) showEx(false); });
+
+// ---- the sentence ---------------------------------------------------------------------------
+let tmr = null;
+$("q").addEventListener("input", () => { clearTimeout(tmr); tmr = setTimeout(readSentence, 300); });
+function readSentence() {
+  const r = P.parse($("q").value, V, todayIso());
+  const f = $("found"); f.textContent = "";
+  if (!r.start) { f.textContent = $("q").value.trim() ? "No places found yet." : ""; return; }
+  S.start = r.start; S.end = r.end; S.endTouched = r.end !== r.start;
+  S.stops = r.stops.map(s => ({ place: s.place, nights: s.nights, leave: null }));
+  if (r.date) $("date").value = r.date;
+  if (r.night !== null) $("night").checked = r.night;
+  const parts = [`${r.start} → ${r.stops.map(s => `${s.place} (${s.nights})`).join(" → ") || "…"} → ${r.end}`];
+  f.append(el("span", {}, "Found: " + parts[0] + (r.date ? ` · leaving ${r.date}` : "") + (r.night === false ? " · no night trains" : "")));
+  for (const n of r.notes) f.append(el("div", {}, n));
+  if (r.unknown.length) f.append(el("div", { class: "unk" }, `Not found: ${r.unknown.join(", ")} – add the nearest city on the list.`));
+  afterEdit();
+}
+
+// ---- the map ----------------------------------------------------------------------------------
+const map = $("map"), W = __W__, H = __H__;
+let vb = [0, 0, W, H];
+const setVB = () => { map.setAttribute("viewBox", vb.join(" ")); const k = vb[2] / W; map.style.setProperty("--k", k); drawStops(); drawLabels(); };
+const xy = p => D.places[p] ? [D.places[p].x, D.places[p].y] : null;
+let net = null;
+function network() { if (!net) net = R.loadNetwork(self.MP_ROUTER_DATA); return net; }
+function drawBase() {
+  const seen = new Set(), g = map.querySelector(".edges");
+  for (const l of network().legs) {
+    const k = [l.frm, l.to].sort().join("|");
+    if (seen.has(k)) continue; seen.add(k);
+    const a = xy(l.frm), b = xy(l.to); if (!a || !b) continue;
+    g.appendChild(sv("line", { x1: a[0], y1: a[1], x2: b[0], y2: b[1] }));
+  }
+  const d = map.querySelector(".dots");
+  for (const k of keys) {
+    const p = D.places[k], c = sv("circle", { cx: p.x, cy: p.y, r: p.cap ? 2.6 : 1.6, class: "dot" + (p.cap ? " cap" : "") });
+    c.appendChild(sv("title", {}, k)); d.appendChild(c);
+  }
+}
+function tripPlaces() { return [S.start, ...S.stops.map(s => s.place), S.end].filter(Boolean); }
+function drawStops() {
+  const g = map.querySelector(".stops"); g.textContent = "";
+  const k = vb[2] / W, r = 8 * k, fs = 10 * k;
+  const seq = [[S.start, "S"], ...S.stops.map((s, i) => [s.place, String(i + 1)])];
+  if (S.end && S.end !== S.start) seq.push([S.end, "E"]);
+  const at = new Map();
+  for (const [p, lab] of seq) { const a = xy(p); if (!a) continue; const key = p; at.set(key, (at.get(key) ? at.get(key) + "," : "") + lab); }
+  for (const [p, lab] of at) {
+    const a = xy(p), gg = sv("g", { class: "stop" });
+    gg.append(sv("circle", { cx: a[0], cy: a[1], r: lab.length > 2 ? r * 1.3 : r }), sv("text", { x: a[0], y: a[1], "font-size": lab.length > 2 ? fs * .8 : fs }, lab));
+    g.appendChild(gg);
+  }
+  drawLabels();
+}
+function drawLabels() {
+  const g = map.querySelector(".labs"); g.textContent = "";
+  const k = vb[2] / W, fs = 11 * k;
+  const names = new Set(tripPlaces());
+  if (planned && planned.legs) planned.legs.forEach(l => { names.add(l.leg.frm); names.add(l.leg.to); });
+  for (const p of names) { const a = xy(p); if (!a) continue; g.appendChild(sv("text", { x: a[0] + 10 * k, y: a[1] + 4 * k, "font-size": tripPlaces().includes(p) ? fs * 1.15 : fs * .9, class: "lab" }, p)); }
+}
+function drawRoute(legs) {
+  const g = map.querySelector(".route"); g.textContent = "";
+  for (const s of legs || []) { const a = xy(s.leg.frm), b = xy(s.leg.to); if (a && b) g.appendChild(sv("line", { x1: a[0], y1: a[1], x2: b[0], y2: b[1] })); }
+}
+function zoom(f, cx, cy) {
+  cx = cx ?? vb[0] + vb[2] / 2; cy = cy ?? vb[1] + vb[3] / 2;
+  const w = Math.min(W, Math.max(W / 12, vb[2] * f)), h = w * H / W;
+  vb = [cx - (cx - vb[0]) * w / vb[2], cy - (cy - vb[1]) * h / vb[3], w, h]; setVB();
+}
+$("zin").onclick = () => zoom(1 / 1.6); $("zout").onclick = () => zoom(1.6); $("zfit").onclick = () => { vb = [0, 0, W, H]; setVB(); };
+const toMap = e => { const r = map.getBoundingClientRect(); return [vb[0] + (e.clientX - r.left) / r.width * vb[2], vb[1] + (e.clientY - r.top) / r.height * vb[3]]; };
+map.addEventListener("wheel", e => { e.preventDefault(); const [x, y] = toMap(e); zoom(e.deltaY > 0 ? 1.25 : 0.8, x, y); }, { passive: false });
+let drag = null;
+map.addEventListener("pointerdown", e => { drag = [e.clientX, e.clientY, vb[0], vb[1]]; map.setPointerCapture(e.pointerId); });
+map.addEventListener("pointermove", e => {
+  if (!drag) return; const r = map.getBoundingClientRect();
+  vb[0] = drag[2] - (e.clientX - drag[0]) / r.width * vb[2]; vb[1] = drag[3] - (e.clientY - drag[1]) / r.height * vb[3]; setVB();
+});
+map.addEventListener("pointerup", () => { drag = null; });
+function fitTo(places) {
+  const pts = places.map(xy).filter(Boolean); if (!pts.length) return;
+  const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+  let w = Math.max(...xs) - Math.min(...xs) + 120, h = Math.max(...ys) - Math.min(...ys) + 120;
+  if (w / h < W / H) w = h * W / H; else h = w * H / W;
+  w = Math.min(W, w); h = w * H / W;
+  vb = [(Math.min(...xs) + Math.max(...xs)) / 2 - w / 2, (Math.min(...ys) + Math.max(...ys)) / 2 - h / 2, w, h]; setVB();
+}
+
+// ---- planning ------------------------------------------------------------------------------------
+const WD = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+const dayNo = t => Math.floor(t / R.DAY);
+const clk = t => { const m = ((t % R.DAY) + R.DAY) % R.DAY; return pad(Math.floor(m / 60)) + ":" + pad(m % 60); };
+const eur = x => "€" + Math.round(x);
+function dateOf(router, t) { const d = new Date((router.startDay + dayNo(t)) * 864e5); return `${WD[d.getUTCDay()]} ${d.getUTCDate()}.${d.getUTCMonth() + 1}.`; }
+
+$("plan").addEventListener("click", plan);
+function plan() {
+  const box = $("result"); box.classList.remove("stale"); box.textContent = "";
+  box.append(el("p", { class: "muted" }, "Working it out…"));
+  setTimeout(() => {
+    try { planNow(); } catch (e) { box.textContent = ""; box.append(el("p", { class: "err" }, "Something went wrong: " + e.message)); }
+  }, 20);
+}
+function planNow() {
+  const box = $("result"); box.textContent = "";
+  const n = network(), date = $("date").value || nextMonday();
+  const router = new R.Router(n, date, { nightTrains: $("night").checked });
+  const res = router.trip(S.start, S.stops.map(s => ({ place: s.place, nights: s.nights, leave: s.leave ? R.hm(s.leave) : undefined })),
+    S.end, R.hm($("time").value || "06:00"), { leave: R.hm($("leave").value || "09:00") });
+  writeLink(date);
+  if (res.fail !== undefined) {
+    const seq = [S.start, ...S.stops.map(s => s.place), S.end], to = seq[res.fail + 1], from = seq[res.fail];
+    planned = { legs: res.steps.filter(s => s.kind === "leg") }; drawRoute(planned.legs); drawLabels();
+    box.append(el("p", { class: "err" }, `No connection from ${from} to ${to} in our data yet.`));
+    box.append(el("p", { class: "muted" }, res.fail === S.stops.length
+      ? "Many connections are in our data one way only – we are adding the way back. Try ending the trip somewhere else for now."
+      : (!$("night").checked ? "Try allowing night trains, or " : "Try ") + "another city on the way."));
+    return;
+  }
+  const legs = res.steps.filter(s => s.kind === "leg");
+  planned = { legs }; drawRoute(legs); fitTo(legs.flatMap(s => [s.leg.frm, s.leg.to])); drawLabels();
+  const f = F.analyse(res.steps, n.places, D.fares, router.startDay, residence(), Math.round(Date.parse(todayIso() + "T00:00:00Z") / 864e5));
+  const end = legs[legs.length - 1].arr, start = legs[0].dep;
+  const hotels = res.steps.filter(s => s.kind === "stay").reduce((k, s) => k + s.nights, 0);
+  box.append(el("p", { class: "summary" },
+    `${dayNo(end) - dayNo(start) + 1} days · leave ${dateOf(router, start)} ${clk(start)} · back in ${S.end} ${dateOf(router, end)} ${clk(end)} · ${f.days.length} Interrail travel days` +
+    (hotels ? ` · ${hotels} hotel night${hotels > 1 ? "s" : ""} on the way` : "")));
+  // "Go on earlier?" (Matti): a stay that leaves a day later than planned, because nothing leaves
+  // after the chosen time that day (Valletta: ferries only at 05:00 and 07:30). Offer the latest earlier
+  // departure that day - if planning with it really gets the trip home sooner.
+  const leaveOf = i => R.hm(S.stops[i].leave || $("leave").value || "09:00");
+  const endOf = r2 => { const l = r2.steps.filter(x => x.kind === "leg"); return l[l.length - 1].arr; };
+  let si = -1;
+  for (const st of res.steps) {
+    if (st.kind !== "stopover") continue;
+    si++;
+    if (!st.asked) continue;
+    const want = Math.max((Math.floor((st.from - router.nightPoint) / R.DAY) + st.asked + st.added) * R.DAY + leaveOf(si), st.from);
+    if (dayNo(st.to) <= dayNo(want)) continue;
+    const day = dayNo(want), earliest = Math.max(day * R.DAY + router.morningAt(st.place), st.from + router.minStay);
+    let best = null;
+    for (const l of router.out.get(st.place) || []) {
+      if (!l.timed) continue;
+      const t = day * R.DAY + l.dep;
+      if (t >= want || t < earliest || !R.runsOn(l, router.startDay + day)) continue;
+      if (!best || t > best.t) best = { t, leg: l };
+    }
+    if (!best) continue;
+    const stops2 = S.stops.map((x, j) => ({ place: x.place, nights: x.nights, leave: j === si ? best.t % R.DAY : (x.leave ? R.hm(x.leave) : undefined) }));
+    const r2 = new R.Router(n, date, { nightTrains: $("night").checked })
+      .trip(S.start, stops2, S.end, R.hm($("time").value || "06:00"), { leave: R.hm($("leave").value || "09:00") });
+    if (r2.fail !== undefined || endOf(r2) >= end) continue;
+    const what = best.leg.mode === "ferry" ? "ferry" : best.leg.mode === "bus" ? "bus" : "train";
+    const saved = Math.round((end - endOf(r2)) / 60), idx = si, at = clk(best.t);
+    const hint = el("p", { class: "note hint" },
+      `Nothing takes you on from ${st.place} after ${clk(want)} on ${dateOf(router, want)} – the last ${what} that day leaves at ${at} (${best.leg.service}). Going on then gets you home about ${saved} h sooner. `);
+    const b = el("button", { type: "button" }, `Go on from ${st.place} at ${at}`);
+    b.onclick = () => { S.stops[idx].leave = at; renderList(); plan(); };
+    hint.append(b);
+    box.append(hint);
+  }
+  // tickets
+  box.append(el("h2", {}, "Tickets: pass or separate?"));
+  const t = el("table", { class: "t" }), hd = el("tr");
+  ["Option", "Pass", "Total (typical)", "Range"].forEach((h, i) => hd.append(el("th", i ? { class: "r" } : {}, h)));
+  t.append(hd);
+  f.options.forEach((o, i) => {
+    const tr = el("tr", i === 0 ? { class: "best" } : {}), td = el("td", {}, o.name);
+    if (o.paidDays && o.paidDays.length) td.append(el("div", { class: "muted" }, `+ separate tickets on ${o.paidDays.map(d => d.slice(8) + "." + +d.slice(5, 7) + ".").join(", ")}`));
+    tr.append(td, el("td", { class: "r" }, o.price ? eur(o.price) : "–"), el("td", { class: "r" }, eur(o.typical)), el("td", { class: "r muted" }, `${eur(o.low)}–${eur(o.high)}`));
+    t.append(tr);
+  });
+  box.append(t);
+  if (f.options.length) box.append(el("p", { class: "verdict" }, f.close
+    ? `Too close to call between ${f.options[0].name} and ${f.options[1].name} – it depends on when you book.`
+    : `Cheapest: ${f.best.name}.`));
+  if (f.uncovered.length) box.append(el("p", { class: "note" },
+    `Not included above: ${f.uncovered.map(l => `${l.from}–${l.to} (${l.mode === "ferry" ? "ferry" : "bus"})`).join(", ")} – about ${eur(f.uncoveredEstimate[0])}–${eur(f.uncoveredEstimate[2])}, the same with or without a pass.`));
+  for (const nt of f.notes) box.append(el("p", { class: "note" }, nt));
+  const how = el("details"); how.append(el("summary", {}, "How is this worked out?"));
+  [`Interrail travel days: each date on which you board a train the pass covers (a night train boarded before midnight counts once). Buses and most ferries need their own tickets.`,
+   `Pass prices: Interrail Global Pass list prices 2026, adult, 2nd class (sales are common). Reservation fees: Interrail's own fee tables (e.g. Eurostar, TGV, Frecciarossa, AVE); night-train berths are an estimate (€${D.fares.separate.night_berth}).`,
+   (() => { const R = D.fares.rates, p = el("p", { class: "muted" });
+     if (!R) { p.append(`Separate tickets: about €${(D.fares.separate.per_km * 100).toFixed(0)} per 100 km, shown from ×${D.fares.separate.low} to ×${D.fares.separate.high}. Real prices vary much more – check before you buy.`); return p; }
+     p.append("Separate tickets: average prices per km from ", el("a", { href: R.url, target: "_blank", rel: "noopener" }, R.credit),
+       ` (the cheapest train fares found on ${R.routes_used} of their routes, booked a month or more ahead) – inside a country its own average, across a border the two countries' average; distance: straight line × ${D.fares.separate.route_factor}. ` +
+       `Trains within a week of today: ×${R.soon_factor} (bought late)${f.legs.some(l => l.soon) ? " – used above" : ""}. Shown from ×${R.low} to ×${R.high}, as their fares spread. Real prices vary more – check before you buy. Thank you, Greenpeace!`);
+     return p; })(),
+   `A Flexi pass may cover only the dearest days: on cheap days a separate ticket can cost less than using a pass day. The ${residence() ? "country you live in (" + residence() + ")" : "home country"}: a Global Pass covers one journey out of it and one back.`]
+    .forEach(s => how.append(typeof s === "string" ? el("p", { class: "muted" }, s) : s));
+  box.append(how);
+  // days
+  box.append(el("h2", {}, "Day by day"));
+  const passDays = new Map(f.days.map((d, i) => [d.day - router.startDay, i + 1]));
+  let cur = null, ul = null;
+  const head = t0 => {
+    const d = dayNo(t0); if (d === cur) return; cur = d;
+    const sec = el("div", { class: "day" }), h = el("h3", {}, `Day ${d - dayNo(start) + 1} · ${dateOf(router, t0)}`);
+    if (passDays.has(d)) h.append(el("span", { class: "pd" }, `pass day ${passDays.get(d)}`));
+    ul = el("ul"); sec.append(h, ul); box.append(sec);
+  };
+  for (const s of res.steps) {
+    if (s.kind === "leg") {
+      head(s.dep);
+      const li = el("li", { class: "leg" });
+      li.append(el("span", { class: "t1" }, clk(s.dep)), document.createTextNode(` ${s.leg.frm} → ${s.leg.to} `),
+        el("span", { class: "t1" }, clk(s.arr) + (dayNo(s.arr) > dayNo(s.dep) ? " +" + (dayNo(s.arr) - dayNo(s.dep)) : "")),
+        el("span", { class: "muted" }, ` · ${s.leg.service}${s.leg.mode !== "train" ? " (" + s.leg.mode + ")" : ""}${s.leg.night ? " · overnight" : ""}`));
+      ul.append(li);
+    } else if (s.kind === "stay") { head(s.from); ul.append(el("li", { class: "stay" }, `Hotel night in ${s.place} on the way`)); }
+    else if (s.kind === "change" && s.to - s.from >= 120) { head(s.from); ul.append(el("li", { class: "stay" }, `Wait in ${s.place} until ${clk(s.to)}`)); }
+    else if (s.kind === "stopover") {
+      head(s.from);
+      ul.append(el("li", { class: "visit" }, s.asked === 0 ? `Change in ${s.place}`
+        : `${s.place} · ${s.nights} night${s.nights === 1 ? "" : "s"} – arrive ${clk(s.from)}, go on ${dateOf(router, s.to)} ${clk(s.to)}` +
+          (s.added ? " (a night added: late arrival)" : "")));
+    }
+  }
+  box.append(el("p", { class: "muted" }, "Times are local. Times come from a typical week; check the exact trains and buy tickets with the operators (e.g. bahn.de for most trains)."));
+}
+
+// ---- link ---------------------------------------------------------------------------------------
+const slug = p => encodeURIComponent(p.toLowerCase().replace(/ /g, "_"));
+const unslug = s => { const k = decodeURIComponent(s).replace(/_/g, " "); return keys.find(p => p.toLowerCase() === k) || null; };
+function writeLink(date) {
+  const st = S.stops.map(s => `${slug(s.place)}.${s.nights}${s.leave ? "@" + s.leave.replace(":", "") : ""}`);
+  const h = [slug(S.start), ...st, slug(S.end), date, ($("time").value || "06:00").replace(":", ""), ($("leave").value || "09:00").replace(":", ""),
+    $("night").checked ? "night" : "no-night", residence() ? residence().toLowerCase() : "x"].join("/");
+  history.replaceState(null, "", "#" + h);
+}
+function readLink() {
+  const parts = location.hash.replace(/^#/, "").split("/").filter(Boolean);
+  if (parts.length < 8) return false;                 // start, at least one stop, end + date, time, leave, night trains, residence
+  const [res, night, leave, time, date] = [parts.pop(), parts.pop(), parts.pop(), parts.pop(), parts.pop()];
+  const start = unslug(parts.shift()), end = unslug(parts.pop());
+  const stops = parts.map(x => { const m = /^(.*)\.(\d+)(?:@(\d{4}))?$/.exec(x); return m && { place: unslug(m[1]), nights: +m[2], leave: m[3] ? m[3].slice(0, 2) + ":" + m[3].slice(2) : null }; });
+  if (!start || !end || stops.some(s => !s || !s.place) || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return false;
+  Object.assign(S, { start, end, stops, endTouched: end !== start, resTouched: true });
+  $("date").value = date; $("time").value = time.slice(0, 2) + ":" + time.slice(2); $("leave").value = leave.slice(0, 2) + ":" + leave.slice(2);
+  $("night").checked = night !== "no-night"; resSel.value = res === "x" ? "-" : res.toUpperCase();
+  return true;
+}
+
+// ---- visitor counts (as the maps, D-56 / D-72) -------------------------------------------------
+// One GoatCounter request per page view and a "trip-plan" event the first time the visitor clicks
+// Plan the trip - no cookies, no script of theirs, never what was typed or chosen. Only on the
+// published site (github.io), never in tests, automated browsers, Do Not Track or Global Privacy Control.
+const COUNTING = (() => {
+  try {
+    return !!D.goatcounter && /\.github\.io$/.test(location.hostname) &&
+      !(navigator.webdriver || navigator.doNotTrack === "1" || navigator.globalPrivacyControl);
+  } catch (e) { return false; }
+})();
+function gc(params) {
+  if (!COUNTING) return;
+  try { new Image().src = D.goatcounter + "?" + new URLSearchParams({ ...params, rnd: Math.random().toString(36).slice(2) }); }
+  catch (e) { /* counting must never break the page */ }
+}
+gc({ p: location.pathname, t: document.title, r: document.referrer, s: String(screen.width) });
+let planCounted = false;
+$("plan").addEventListener("click", e => {
+  if (!e.isTrusted || planCounted) return;
+  planCounted = true; window.__uiEvents = (window.__uiEvents || []).concat("trip-plan");
+  gc({ p: "ui-trip-plan", t: "Trip planner", e: "true" });
+});
+
+// ---- start --------------------------------------------------------------------------------------
+drawBase(); setVB(); renderList();
+if (readLink()) { renderList(); drawStops(); plan(); }
+})();
+</script>
+</body>
+</html>
