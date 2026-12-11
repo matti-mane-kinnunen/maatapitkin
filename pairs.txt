@@ -536,6 +536,8 @@ Oslo -> Stavanger : *
 # -- Tunisia --
 Palermo -> Tunis : Ferry 02:30 ferry night 02:30-14:00 tue   # operator timetable, Nov 2026; board around midnight
 Palermo -> Tunis : Ferry 10:30 ferry 10:30-22:30 sat      # operator timetable, Nov 2026
+Tunis -> Palermo : Ferry 16:30 ferry night 16:30-06:30 thu   # Thursday overnight, arrives Friday; timetable 1.2.-14.3.2027 (Matti, operator site 11.12.2026); the way back (IDEA-29)
+Tunis -> Palermo : Ferry 03:30 ferry night 03:30-16:30 sun   # Sunday; leaves inside the quiet hours, so marked night (board around midnight, as Palermo -> Tunis 02:30); timetable 1.2.-14.3.2027 (Matti, operator site 11.12.2026)
 
 # -- Islands: Sardinia, Corsica, Mallorca, Crete --
 Genoa -> Porto Torres : Moby Lines ferry night 20:30-07:30 daily   # Nov 2026

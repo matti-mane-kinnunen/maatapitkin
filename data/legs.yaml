@@ -3875,3 +3875,5 @@ legs:
   - {from: Rome, to: Syracuse, dep: "07:24", arr: "21:01", service: "IC 723 / LP721", mode: train, checked: 2026-12-11, source: manual}
   - {from: Rome, to: Syracuse, dep: "11:26", arr: "00:56", service: "IC 727 / LP727", mode: train, checked: 2026-12-11, source: manual}
   - {from: Rome, to: Syracuse, dep: "12:00", arr: "00:56", service: "FR 9519 / IC 727 / LP727", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Tunis, to: Palermo, dep: "16:30", arr: "06:30", service: "Ferry 16:30", mode: ferry, night: true, runs: "thu", checked: 2026-12-11, source: manual}
+  - {from: Tunis, to: Palermo, dep: "03:30", arr: "16:30", service: "Ferry 03:30", mode: ferry, night: true, runs: "sun", checked: 2026-12-11, source: manual}
