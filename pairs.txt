@@ -760,3 +760,4 @@ Udine -> Venice : *
 Udine -> Vienna : *
 Vienna -> Udine : *
 Prague -> Vienna : *
+Vienna -> Berlin : *              # only Berlin -> Vienna existed; northbound through trains (11.12.2026)
