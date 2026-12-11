@@ -3845,3 +3845,8 @@ legs:
   - {from: Sarajevo, to: Zagreb, dep: "09:30", arr: "17:00", service: "Globtour 09:30", mode: bus, checked: 2026-12-11, source: manual}
   - {from: Sarajevo, to: Zagreb, dep: "12:30", arr: "20:55", service: "Croatia Buses 12:30", mode: bus, checked: 2026-12-11, source: manual}
   - {from: Sarajevo, to: Zagreb, dep: "22:00", arr: "06:00", service: "Centrotrans 22:00", mode: bus, night: true, checked: 2026-12-11, source: manual}
+  - {from: Skopje, to: Belgrade, dep: "07:45", arr: "15:05", service: "Niš Ekspres 07:45", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Skopje, to: Belgrade, dep: "09:25", arr: "16:45", service: "Coach 09:25", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Skopje, to: Belgrade, dep: "13:10", arr: "20:30", service: "Niš Ekspres 13:10", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Skopje, to: Belgrade, dep: "16:45", arr: "00:05", service: "Niš Ekspres 16:45", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Skopje, to: Belgrade, dep: "23:59", arr: "06:20", service: "Fudeks 23:59", mode: bus, night: true, checked: 2026-12-11, source: manual}

@@ -661,6 +661,11 @@ Belgrade -> Pristina : Adio 21:30 bus night 21:30-04:00
 
 # -- North Macedonia: daily bus Belgrade (Novi Beograd bus station) - Skopje (Transporten Centar) (Matti, booking site, Nov 2026; EUR 36)
 Belgrade -> Skopje : Coach 15:30 bus 15:30-21:45
+Skopje -> Belgrade : Niš Ekspres 07:45 bus 07:45-15:05   # daily, direct, €37 (Matti, bus booking site 11.12.2026); the way back (IDEA-29)
+Skopje -> Belgrade : Coach 09:25 bus 09:25-16:45   # daily, direct; operator not shown, fully booked on the day checked (Matti, bus booking site 11.12.2026)
+Skopje -> Belgrade : Niš Ekspres 13:10 bus 13:10-20:30   # daily, direct, €37 (Matti, bus booking site 11.12.2026)
+Skopje -> Belgrade : Niš Ekspres 16:45 bus 16:45-00:05   # daily, direct, arrives after midnight, €37 (Matti, bus booking site 11.12.2026)
+Skopje -> Belgrade : Fudeks 23:59 bus night 23:59-06:20   # daily, direct night bus, €31 (Matti, bus booking site 11.12.2026)
 
 # -- Missing pairs (Matti, 16.11.2026); new places set by hand in places.yaml
 Przemyśl -> Lviv : *          # if nothing is found: UZ Intercity 09:49-12:26 (Seat61, Nov 2026, the Kyiv train above)
