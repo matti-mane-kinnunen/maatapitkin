@@ -1,9 +1,9 @@
 # City texts in 'da' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
 Aarhus:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12320777
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12429933
   source: wikipedia
   text: Aarhus eller Århus er Danmarks næststørste og Jyllands største byområde med 305.227 indbyggere (2026). I
     Aarhus Kommune bor der 378.361 indbyggere (2026). Midtbyen i Aarhus rummer ca 90.000 indbyggere og er det centrale
@@ -11,17 +11,17 @@ Aarhus:
   title: Aarhus
   url: https://da.wikipedia.org/wiki/Aarhus
 Abrantes:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 10162466
   source: wikipedia
   text: Abrantes er en kommune i Centro Region, Portugal. Byen ligger på højre bred af Tagus ved krydsningen af
-    Madrid-Badajoz-Lisbon- og Guarda-Abrantes-jernbanenerne. Komnunens har et areal på 715 km² og har 39.325(2011)
+    Madrid-Badajoz-Lisbon- og Guarda-Abrantes-jernbanenerne. Komnunens har et areal på 715 km² og har 36.106(2025)
     indbyggere.
   title: Abrantes
   url: https://da.wikipedia.org/wiki/Abrantes
 Aix en Provence:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11129412
   source: wikipedia
@@ -29,7 +29,7 @@ Aix en Provence:
   title: Aix-en-Provence
   url: https://da.wikipedia.org/wiki/Aix-en-Provence
 Algeciras:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12323414
   source: wikipedia
@@ -38,7 +38,7 @@ Algeciras:
   title: Algeciras
   url: https://da.wikipedia.org/wiki/Algeciras
 Algiers:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11490069
   source: wikipedia
@@ -59,9 +59,9 @@ Alicante:
   title: Alicante
   url: https://da.wikipedia.org/wiki/Alicante
 Amsterdam:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12359603
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12413820
   source: wikipedia
   text: Amsterdam er Nederlandenes (Hollands) hovedstad og største by. Den nederlandske forfatning anerkender Amsterdam
     som landets hovedstad, men ikke som regeringsby. Den rolle har byen Haag. Amsterdam har 921.468 (2023) indbyggere,
@@ -69,7 +69,7 @@ Amsterdam:
   title: Amsterdam
   url: https://da.wikipedia.org/wiki/Amsterdam
 Ancona:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 10776785
   source: wikipedia
@@ -79,7 +79,7 @@ Ancona:
   title: Ancona
   url: https://da.wikipedia.org/wiki/Ancona
 Andorra la Vella:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12350725
   source: wikipedia
@@ -90,7 +90,7 @@ Andorra la Vella:
   title: Andorra la Vella
   url: https://da.wikipedia.org/wiki/Andorra_la_Vella
 Ankara:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11762610
   source: wikipedia
@@ -110,9 +110,9 @@ Antwerp:
   title: Antwerpen
   url: https://da.wikipedia.org/wiki/Antwerpen
 Athens:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12372774
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12414311
   source: wikipedia
   text: Athen er hovedstad i Grækenland og landets største by med 643.452(2021) indbyggere. Athens metropolområde
     har 3.773.559(2017) indbyggere. Byen er domineret af Akropolis med templet Parthenon. Athen er vokset meget
@@ -120,7 +120,7 @@ Athens:
   title: Athen
   url: https://da.wikipedia.org/wiki/Athen
 Avignon:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12250780
   source: wikipedia
@@ -131,7 +131,7 @@ Avignon:
   title: Avignon
   url: https://da.wikipedia.org/wiki/Avignon
 Ayr:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11529758
   source: wikipedia
@@ -141,7 +141,7 @@ Ayr:
   title: Ayr
   url: https://da.wikipedia.org/wiki/Ayr
 Badajoz:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11352164
   source: wikipedia
@@ -162,38 +162,38 @@ Bar:
   title: Bar (Montenegro)
   url: https://da.wikipedia.org/wiki/Bar_%28Montenegro%29
 Barcelona:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 11975948
   source: wikipedia
   text: Barcelona er hovedstad i den spanske region Catalonien i det nordøstlige Spanien ved Middelhavet. Byen er
-    landets næststørste med 1.731.649(2025) med forstæder 4,8 mio.(2013) indbyggere, kun overgået af hovedstaden
+    landets næststørste med 1.717.247(2025) med forstæder 4,8 mio.(2013) indbyggere, kun overgået af hovedstaden
     Madrid.
   title: Barcelona
   url: https://da.wikipedia.org/wiki/Barcelona
 Bari:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 11898594
   source: wikipedia
-  text: Bari er en af de største byer i den sydlige del af Italien med 315.473(2025) indbyggere. Byen er hovedstad
+  text: Bari er en af de største byer i den sydlige del af Italien med 315.985(2026) indbyggere. Byen er hovedstad
     i regionen Apulien. Bari ligger ud til Adriaterhavet. Bari har færgeforbindelse til bl.a. Igoumenitsa i Grækenland
     samt til Durrës i Albanien.
   title: Bari
   url: https://da.wikipedia.org/wiki/Bari
 Basel:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 11795870
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12429765
   source: wikipedia
-  text: Basel er Schweiz' tredjestørste by med 176.329(2024) indbyggere, mens byen har 690.000, hvis man medregner
-    forstæder. Basel ligger i det nordvestlige Schweiz ved bredden af Rhinen. Byen er et stort industricenter for
-    kemisk og farmaceutisk industri. Basel grænser op til både Tyskland og Frankrig. Basel betragtes almindeligvis
-    som den kulturelle hovedstad i Schweiz.
+  text: Basel (fransk Bâle, italiensk og spansk Basilea, engelsk Basel eller Basle) er den tredjestørste by i Schweiz
+    og ligger i landets nordvestlige del. Byen har 176.329(2024) indbyggere og ligger ved Rhinen nær grænserne til
+    Tyskland og Frankrig og er hovedbyen i kantonen Basel-Stadt. Basel er et centrum for kemisk industri og farmaceutisk
+    industri og har Schweiz' ældste universitet.
   title: Basel
   url: https://da.wikipedia.org/wiki/Basel
 Bastia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 10180475
   source: wikipedia
@@ -201,9 +201,9 @@ Bastia:
   title: Bastia
   url: https://da.wikipedia.org/wiki/Bastia
 Belfast:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12341029
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12414567
   source: wikipedia
   text: Belfast er hovedstaden og den største by i Nordirland. Den ligger omkring floden Lagan på østsiden af Nordirdland.
     Det er den 12. største by i Storbritannien og den næststørste på øen Irland. Belfast havde 341.877 indbyggere
@@ -211,7 +211,7 @@ Belfast:
   title: Belfast
   url: https://da.wikipedia.org/wiki/Belfast
 Belgrade:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12270713
   source: wikipedia
@@ -222,7 +222,7 @@ Belgrade:
   title: Beograd
   url: https://da.wikipedia.org/wiki/Beograd
 Bergen:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12391810
   source: wikipedia
@@ -233,7 +233,7 @@ Bergen:
   title: Bergen
   url: https://da.wikipedia.org/wiki/Bergen
 Berlin:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12373119
   source: wikipedia
@@ -243,7 +243,7 @@ Berlin:
   title: Berlin
   url: https://da.wikipedia.org/wiki/Berlin
 Bern:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12391815
   source: wikipedia
@@ -285,7 +285,7 @@ Bochum:
   title: Bochum
   url: https://da.wikipedia.org/wiki/Bochum
 Boden:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11992369
   source: wikipedia
@@ -294,18 +294,18 @@ Boden:
   title: Boden (Sverige)
   url: https://da.wikipedia.org/wiki/Boden_%28Sverige%29
 Bologna:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 12155933
   source: wikipedia
   text: Denne artikel omhandler byen. Opslagsordet har også en anden betydning, se Bologna (provins). Bologna er
-    hovedstad i Emilia-Romagna-regionen i det centrale Italien. Bologna har 387.971(2023) indbyggere, og ligger
+    hovedstad i Emilia-Romagna-regionen i det centrale Italien. Bologna har 391.806(2026) indbyggere, og ligger
     i Bologna metroområde, der har 1.010.389 indbyggere. Byen er grundlagt af etruskerne omkring 534 f.Kr. under
     navnet Felsina. I det 16. århundrede kom byen under Pavestaten.
   title: Bologna
   url: https://da.wikipedia.org/wiki/Bologna
 Bonn:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12153983
   source: wikipedia
@@ -315,7 +315,7 @@ Bonn:
   title: Bonn
   url: https://da.wikipedia.org/wiki/Bonn
 Bordeaux:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12394391
   source: wikipedia
@@ -336,9 +336,9 @@ Bradford:
   title: Bradford (West Yorkshire)
   url: https://da.wikipedia.org/wiki/Bradford_%28West_Yorkshire%29
 Bratislava:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12318220
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12414884
   source: wikipedia
   text: Denne side handler om byen Bratislava. For regionen, se Bratislava (region). Bratislava er hovedstad og
     største by i Slovakiet med 480.902(2025) indbyggere. Byen ligger i den sydvestlige del af Slovakiet på begge
@@ -357,17 +357,17 @@ Bremen:
   title: Bremen
   url: https://da.wikipedia.org/wiki/Bremen
 Brescia:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 12047418
   source: wikipedia
-  text: Brescia er en by i regionen Lombardiet i det nordlige Italien med 196.446 (2023) indbyggere. Den er hovedstaden
+  text: Brescia er en by i regionen Lombardiet i det nordlige Italien med 202.135 (2026) indbyggere. Den er hovedstaden
     i provinsen Brescia (900.000 indbyggere, en af Italiens største), og er Lombardiets største by efter Milano.
     Byen hed Brixia i antikken og har eksisteret før Romerriget. Meget er bevaret i byen fra romertiden og middelalderen.
   title: Brescia
   url: https://da.wikipedia.org/wiki/Brescia
 Brest:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12353245
   source: wikipedia
@@ -399,7 +399,7 @@ Brno:
   title: Brno
   url: https://da.wikipedia.org/wiki/Brno
 Brussels:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12099658
   source: wikipedia
@@ -409,7 +409,7 @@ Brussels:
   title: Bruxelles (kommune)
   url: https://da.wikipedia.org/wiki/Bruxelles_%28kommune%29
 Bucharest:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12028284
   source: wikipedia
@@ -419,7 +419,7 @@ Bucharest:
   title: Bukarest
   url: https://da.wikipedia.org/wiki/Bukarest
 Budapest:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11287571
   source: wikipedia
@@ -429,9 +429,9 @@ Budapest:
   title: Budapest
   url: https://da.wikipedia.org/wiki/Budapest
 Cardiff:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12325363
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12415597
   source: wikipedia
   text: Cardiff er hovedstad og største by i Wales. Cardiff havde et indbyggertal på 383.536(2023) i 2024 og udgør
     et hovedområde med det officielle navn City and County of Cardiff (Dinas a Sir Caerdydd). Byen er den ellevtestørste
@@ -440,7 +440,7 @@ Cardiff:
   title: Cardiff
   url: https://da.wikipedia.org/wiki/Cardiff
 Casablanca:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11765476
   source: wikipedia
@@ -451,7 +451,7 @@ Casablanca:
   title: Casablanca
   url: https://da.wikipedia.org/wiki/Casablanca
 Chania:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12340704
   source: wikipedia
@@ -459,7 +459,7 @@ Chania:
   title: Chania
   url: https://da.wikipedia.org/wiki/Chania
 Chisinau:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11739755
   source: wikipedia
@@ -469,9 +469,9 @@ Chisinau:
   title: Chișinău
   url: https://da.wikipedia.org/wiki/Chi%C8%99in%C4%83u
 Copenhagen:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12407014
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12430596
   source: wikipedia
   text: Denne artikel handler om selve byen København. Ordet København bruges ofte også som en kort betegnelse for
     Københavns Kommune. København er Danmarks hovedstad og med 1.408.575 indbyggere (2026) landets største by, som
@@ -489,7 +489,7 @@ Cádiz:
   title: Cádiz
   url: https://da.wikipedia.org/wiki/C%C3%A1diz
 Donostia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11472000
   source: wikipedia
@@ -519,9 +519,9 @@ Dresden:
   title: Dresden
   url: https://da.wikipedia.org/wiki/Dresden
 Dublin:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 11775688
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12417921
   source: wikipedia
   text: Dublin er Irlands største by og republikken Irlands hovedstad efter landets uafhængighed i 1922. Dublin
     ligger gennemsnitligt 20 m over havet på Irlands østkyst ved mundingen af floden Liffey. Byen er grundlagt som
@@ -540,7 +540,7 @@ Duisburg:
   title: Duisburg
   url: https://da.wikipedia.org/wiki/Duisburg
 Durrës:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12297025
   source: wikipedia
@@ -559,7 +559,7 @@ Düsseldorf:
   title: Düsseldorf
   url: https://da.wikipedia.org/wiki/D%C3%BCsseldorf
 Edinburgh:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12395575
   source: wikipedia
@@ -580,7 +580,7 @@ Essen:
   title: Essen
   url: https://da.wikipedia.org/wiki/Essen
 Faro:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 10593668
   source: wikipedia
@@ -591,7 +591,7 @@ Faro:
   title: Faro
   url: https://da.wikipedia.org/wiki/Faro
 Florence:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12376182
   source: wikipedia
@@ -602,16 +602,16 @@ Florence:
   title: Firenze
   url: https://da.wikipedia.org/wiki/Firenze
 Foggia:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 11597070
   source: wikipedia
-  text: Foggia er en af de største byer i den sydlige del af Italien med 145.348(2023) indbyggere. Foggia har færgeforbindelse
+  text: Foggia er en af de største byer i den sydlige del af Italien med 144.826(2026) indbyggere. Foggia har færgeforbindelse
     til bl.a. Igoumenitsa i Grækenland.
   title: Foggia
   url: https://da.wikipedia.org/wiki/Foggia
 Frankfurt:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12270940
   source: wikipedia
@@ -621,7 +621,7 @@ Frankfurt:
   title: Frankfurt am Main
   url: https://da.wikipedia.org/wiki/Frankfurt_am_Main
 Galway:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12380409
   source: wikipedia
@@ -631,7 +631,7 @@ Galway:
   title: Galway
   url: https://da.wikipedia.org/wiki/Galway
 Gdansk:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12101492
   source: wikipedia
@@ -642,7 +642,7 @@ Gdansk:
   title: Gdańsk
   url: https://da.wikipedia.org/wiki/Gda%C5%84sk
 Geneve:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12226071
   source: wikipedia
@@ -653,7 +653,7 @@ Geneve:
   title: Genève
   url: https://da.wikipedia.org/wiki/Gen%C3%A8ve
 Genoa:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11156860
   source: wikipedia
@@ -663,7 +663,7 @@ Genoa:
   title: Genova
   url: https://da.wikipedia.org/wiki/Genova
 Glasgow:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12269229
   source: wikipedia
@@ -673,7 +673,7 @@ Glasgow:
   title: Glasgow
   url: https://da.wikipedia.org/wiki/Glasgow
 Granada:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12102494
   source: wikipedia
@@ -684,7 +684,7 @@ Granada:
   title: Granada
   url: https://da.wikipedia.org/wiki/Granada
 Göteborg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12332214
   source: wikipedia
@@ -695,7 +695,7 @@ Göteborg:
   title: Göteborg
   url: https://da.wikipedia.org/wiki/G%C3%B6teborg
 Hamburg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12301937
   source: wikipedia
@@ -706,9 +706,9 @@ Hamburg:
   title: Hamborg
   url: https://da.wikipedia.org/wiki/Hamborg
 Hannover:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12377266
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12420536
   source: wikipedia
   text: Hannover er hovedstaden i delstaten Niedersachsen ved floden Leine i det nordvestlige Tyskland, og byen
     havde i 2013 518.386 indbyggere. Hannover er beliggende 285 km vest for Berlin, 151 km syd for Hamborg, 631
@@ -727,7 +727,7 @@ Haparanda:
   title: Haparanda
   url: https://da.wikipedia.org/wiki/Haparanda
 Helsinki:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12399841
   source: wikipedia
@@ -738,7 +738,7 @@ Helsinki:
   title: Helsinki
   url: https://da.wikipedia.org/wiki/Helsinki
 Holyhead:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11988711
   source: wikipedia
@@ -749,7 +749,7 @@ Holyhead:
   title: Holyhead
   url: https://da.wikipedia.org/wiki/Holyhead
 Iasi:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11396001
   source: wikipedia
@@ -758,7 +758,7 @@ Iasi:
   title: Iași
   url: https://da.wikipedia.org/wiki/Ia%C8%99i
 Innsbruck:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12272051
   source: wikipedia
@@ -768,7 +768,7 @@ Innsbruck:
   title: Innsbruck
   url: https://da.wikipedia.org/wiki/Innsbruck
 Irun:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12309826
   source: wikipedia
@@ -778,7 +778,7 @@ Irun:
   title: Irun
   url: https://da.wikipedia.org/wiki/Irun
 Istanbul:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12379111
   source: wikipedia
@@ -799,7 +799,7 @@ Ivalo:
   title: Ivalo (by)
   url: https://da.wikipedia.org/wiki/Ivalo_%28by%29
 Izmir:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11930157
   source: wikipedia
@@ -809,7 +809,7 @@ Izmir:
   title: Izmir
   url: https://da.wikipedia.org/wiki/Izmir
 Kaunas:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12054555
   source: wikipedia
@@ -819,7 +819,7 @@ Kaunas:
   title: Kaunas
   url: https://da.wikipedia.org/wiki/Kaunas
 Koblenz:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11044558
   source: wikipedia
@@ -829,9 +829,9 @@ Koblenz:
   title: Koblenz
   url: https://da.wikipedia.org/wiki/Koblenz
 Kolding:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12373904
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12431344
   source: wikipedia
   text: Denne artikel handler om selve byen Kolding. Ordet Kolding bruges ofte også som en kort betegnelse for Kolding
     Kommune. Kolding er en fjordby i Sydjylland og er med sine 63.664 indbyggere (2026) Danmarks 8. største by.
@@ -840,7 +840,7 @@ Kolding:
   title: Kolding
   url: https://da.wikipedia.org/wiki/Kolding
 Krakow:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12345075
   source: wikipedia
@@ -851,7 +851,7 @@ Krakow:
   title: Kraków
   url: https://da.wikipedia.org/wiki/Krak%C3%B3w
 Kuopio:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 10843329
   source: wikipedia
@@ -862,7 +862,7 @@ Kuopio:
   title: Kuopio
   url: https://da.wikipedia.org/wiki/Kuopio
 Kyiv:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12380349
   source: wikipedia
@@ -872,7 +872,7 @@ Kyiv:
   title: Kyiv
   url: https://da.wikipedia.org/wiki/Kyiv
 Köln:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12201311
   source: wikipedia
@@ -893,7 +893,7 @@ Las Palmas:
   title: Las Palmas de Gran Canaria
   url: https://da.wikipedia.org/wiki/Las_Palmas_de_Gran_Canaria
 Lecce:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12132266
   source: wikipedia
@@ -934,7 +934,7 @@ Leipzig:
   title: Leipzig
   url: https://da.wikipedia.org/wiki/Leipzig
 Lille:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 10951387
   source: wikipedia
@@ -945,9 +945,9 @@ Lille:
   title: Lille
   url: https://da.wikipedia.org/wiki/Lille
 Lisbon:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12275508
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12411405
   source: wikipedia
   text: Lissabon er Portugals hovedstad og største by med 545.796(2021) indbyggere inden for det administrative
     område, der dækker 100,05 km2. Byområdet er større end byens administrative grænser, og har en samlet befolkning
@@ -966,7 +966,7 @@ Liverpool:
   title: Liverpool
   url: https://da.wikipedia.org/wiki/Liverpool
 Liège:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11509777
   source: wikipedia
@@ -976,7 +976,7 @@ Liège:
   title: Liège
   url: https://da.wikipedia.org/wiki/Li%C3%A8ge
 Ljubljana:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12313189
   source: wikipedia
@@ -985,7 +985,7 @@ Ljubljana:
   title: Ljubljana
   url: https://da.wikipedia.org/wiki/Ljubljana
 London:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12405674
   source: wikipedia
@@ -996,7 +996,7 @@ London:
   title: London
   url: https://da.wikipedia.org/wiki/London
 Lugano:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11525716
   source: wikipedia
@@ -1005,7 +1005,7 @@ Lugano:
   title: Lugano
   url: https://da.wikipedia.org/wiki/Lugano
 Luxembourg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12334721
   source: wikipedia
@@ -1027,7 +1027,7 @@ Lviv:
   title: Lviv
   url: https://da.wikipedia.org/wiki/Lviv
 Lyon:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12338980
   source: wikipedia
@@ -1037,9 +1037,9 @@ Lyon:
   title: Lyon
   url: https://da.wikipedia.org/wiki/Lyon
 Madrid:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12405799
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12421781
   source: wikipedia
   text: Madrid er Spaniens hovedstad og landets største by. Den har et indbyggertal på 3.506.730 (2025) indbyggere,
     og hovedstadsområdet (byen med forstæder) har over 6 millioner indbyggere. Målt på befolkningstal er selve byen
@@ -1048,7 +1048,7 @@ Madrid:
   title: Madrid
   url: https://da.wikipedia.org/wiki/Madrid
 Malaga:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11916684
   source: wikipedia
@@ -1059,9 +1059,9 @@ Malaga:
   title: Málaga
   url: https://da.wikipedia.org/wiki/M%C3%A1laga
 Malmö:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12381044
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12421846
   source: wikipedia
   text: Malmø er en storby i Skåne i det sydlige Sverige. Den er Skånes største og Sveriges tredjestørste by med
     et indbyggertal på 367.924 i Malmø Kommune (2025). Byen blev grundlagt i 1353 og var i flere hundrede år Danmarks
@@ -1070,7 +1070,7 @@ Malmö:
   title: Malmø
   url: https://da.wikipedia.org/wiki/Malm%C3%B8
 Manchester:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12276187
   source: wikipedia
@@ -1081,7 +1081,7 @@ Manchester:
   title: Manchester
   url: https://da.wikipedia.org/wiki/Manchester
 Marrakech:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12381215
   source: wikipedia
@@ -1092,7 +1092,7 @@ Marrakech:
   title: Marrakech
   url: https://da.wikipedia.org/wiki/Marrakech
 Marseille:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11907251
   source: wikipedia
@@ -1102,17 +1102,17 @@ Marseille:
   title: Marseille
   url: https://da.wikipedia.org/wiki/Marseille
 Messina:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 10809344
   source: wikipedia
   text: Messina er den tredjestørste by på den italienske ø Sicilien og hovedstaden i provinsen Messina. Byen har
-    218.786(2023)indbyggere. Messina blev grundlagt af græske kolonister i det 8. århundrede f.Kr. Nær Messina ligger
+    216.103(2026)indbyggere. Messina blev grundlagt af græske kolonister i det 8. århundrede f.Kr. Nær Messina ligger
     vulkanen Etna.
   title: Messina
   url: https://da.wikipedia.org/wiki/Messina
 Milan:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12346368
   source: wikipedia
@@ -1123,7 +1123,7 @@ Milan:
   title: Milano
   url: https://da.wikipedia.org/wiki/Milano
 Monaco:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12406661
   source: wikipedia
@@ -1134,7 +1134,7 @@ Monaco:
   title: Monaco
   url: https://da.wikipedia.org/wiki/Monaco
 Montpellier:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12337410
   source: wikipedia
@@ -1144,7 +1144,7 @@ Montpellier:
   title: Montpellier
   url: https://da.wikipedia.org/wiki/Montpellier
 Munich:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12365119
   source: wikipedia
@@ -1165,7 +1165,7 @@ Murcia:
   title: Murcia
   url: https://da.wikipedia.org/wiki/Murcia
 Nantes:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11672405
   source: wikipedia
@@ -1176,11 +1176,11 @@ Nantes:
   title: Nantes
   url: https://da.wikipedia.org/wiki/Nantes
 Naples:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 12369770
   source: wikipedia
-  text: Napoli er den største by i Syditalien og hovedstad i regionen Campania. Byen har 913.462(2023) indbyggere.
+  text: Napoli er den største by i Syditalien og hovedstad i regionen Campania. Byen har 901.747(2026) indbyggere.
     I nærheden ligger vulkanen Vesuv. Byen blev oprindelig grundlagt som en græsk koloni, først under navnet Parthenope,
     men senere blev den kaldt Neapolis, der betyder "ny by" på græsk. I mange år var Napoli hovedstad i et selvstændigt
     kongerige indtil Italiens samling, den såkaldte Risorgimento, i 1800-tallet.
@@ -1197,7 +1197,7 @@ Narva:
   title: Narva
   url: https://da.wikipedia.org/wiki/Narva
 Narvik:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11797149
   source: wikipedia
@@ -1208,7 +1208,7 @@ Narvik:
   title: Narvik
   url: https://da.wikipedia.org/wiki/Narvik
 Newcastle:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12303467
   source: wikipedia
@@ -1219,7 +1219,7 @@ Newcastle:
   title: Newcastle upon Tyne
   url: https://da.wikipedia.org/wiki/Newcastle_upon_Tyne
 Nice:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12335793
   source: wikipedia
@@ -1259,7 +1259,7 @@ Odesa:
   title: Odesa
   url: https://da.wikipedia.org/wiki/Odesa
 Offenburg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11248141
   source: wikipedia
@@ -1268,7 +1268,7 @@ Offenburg:
   title: Offenburg
   url: https://da.wikipedia.org/wiki/Offenburg
 Oslo:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12384312
   source: wikipedia
@@ -1279,7 +1279,7 @@ Oslo:
   title: Oslo
   url: https://da.wikipedia.org/wiki/Oslo
 Osnabrück:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12312860
   source: wikipedia
@@ -1290,7 +1290,7 @@ Osnabrück:
   title: Osnabrück
   url: https://da.wikipedia.org/wiki/Osnabr%C3%BCck
 Oulu:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12225998
   source: wikipedia
@@ -1300,7 +1300,7 @@ Oulu:
   title: Oulu
   url: https://da.wikipedia.org/wiki/Oulu
 Palermo:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 10810008
   source: wikipedia
@@ -1309,7 +1309,7 @@ Palermo:
   title: Palermo
   url: https://da.wikipedia.org/wiki/Palermo
 Palma:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11927516
   source: wikipedia
@@ -1320,9 +1320,9 @@ Palma:
   title: Palma de Mallorca
   url: https://da.wikipedia.org/wiki/Palma_de_Mallorca
 Paris:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12332685
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12407977
   source: wikipedia
   text: Paris er Frankrigs hovedstad og ligger ved Seinen i det nordlige Frankrig, i hjertet af regionen Île-de-France.
     Paris har en anslået befolkning på 2.2 mio. (2016) inden for sine administrative grænser. Det ubrudt bebyggede
@@ -1331,7 +1331,7 @@ Paris:
   title: Paris
   url: https://da.wikipedia.org/wiki/Paris
 Patras:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 10893807
   source: wikipedia
@@ -1341,7 +1341,7 @@ Patras:
   title: Patras
   url: https://da.wikipedia.org/wiki/Patras
 Penzance:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 10548481
   source: wikipedia
@@ -1361,9 +1361,9 @@ Podgorica:
   title: Podgorica
   url: https://da.wikipedia.org/wiki/Podgorica
 Porto:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12268848
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12421682
   source: wikipedia
   text: Porto eller Oporto er en by i det nordlige Portugal. Den ligger ved Douro-flodens udmunding i Atlanterhavet
     og er med sine 2,1 mill. indbyggere (hele byområdet) (2011) Portugals næststørste by. Selve bykernen har 273.476(2025)
@@ -1371,7 +1371,7 @@ Porto:
   title: Porto
   url: https://da.wikipedia.org/wiki/Porto
 Porto Torres:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 10997158
   source: wikipedia
@@ -1391,15 +1391,15 @@ Poznań:
   title: Poznań
   url: https://da.wikipedia.org/wiki/Pozna%C5%84
 Pozzallo:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 10822082
   source: wikipedia
-  text: Pozzallo er en italiensk by (og kommune) i regionen Sicilien i Italien, med omkring 18.879(2023) indbyggere.
+  text: Pozzallo er en italiensk by (og kommune) i regionen Sicilien i Italien, med omkring 19.033(2026) indbyggere.
   title: Pozzallo
   url: https://da.wikipedia.org/wiki/Pozzallo
 Prague:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12384710
   source: wikipedia
@@ -1419,7 +1419,7 @@ Pristina:
   title: Pristina
   url: https://da.wikipedia.org/wiki/Pristina
 Przemyśl:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11732813
   source: wikipedia
@@ -1428,7 +1428,7 @@ Przemyśl:
   title: Przemysl
   url: https://da.wikipedia.org/wiki/Przemysl
 Rabat:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12051805
   source: wikipedia
@@ -1438,18 +1438,18 @@ Rabat:
   title: Rabat (Marokko)
   url: https://da.wikipedia.org/wiki/Rabat_%28Marokko%29
 Reggio di Calabria:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 9483493
   source: wikipedia
   text: Reggio di Calabria, beliggende på tåen af Italiens "støvle", er hovedbyen i provinsen Reggio Calabria. Reggio
-    var hovedby i Calabrien indtil 1970, hvor Catanzaro overtog værdigheden. Reggio har 170.951(2023)indbyggere.
+    var hovedby i Calabrien indtil 1970, hvor Catanzaro overtog værdigheden. Reggio har 167.440(2026)indbyggere.
   title: Reggio di Calabria
   url: https://da.wikipedia.org/wiki/Reggio_di_Calabria
 Riga:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12337672
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12425066
   source: wikipedia
   text: 'Riga (lettisk: Rīga er hovedstaden i Letland. Byen ligger i Rigabugten ved Østersøen og har 588.911(2026)
     indbyggere. Det er den største by i de baltiske stater. Letlands nationalforsamling Saeima, samt regering og
@@ -1458,29 +1458,29 @@ Riga:
   title: Riga
   url: https://da.wikipedia.org/wiki/Riga
 Rimini:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 11523097
   source: wikipedia
   text: Rimini er en italiensk by ved Adriaterhavet, beliggende 50 km sydøst for Ravenna i regionen Emilia-Romagna.
-    Rimini har 149.211(2023)indbyggere. Rimini rummer mange vidnesbyrd om dens betydning allerede i romertiden,
+    Rimini har 151.025(2026)indbyggere. Rimini rummer mange vidnesbyrd om dens betydning allerede i romertiden,
     bl.a. den spektakulære Tiberiusbro, der stadig anvendes, og resterne af det store amfiteater, som rummede op
     mod 15.000 tilskuere. Under 2. verdenskrig fandt et stort slag sted i byen.
   title: Rimini
   url: https://da.wikipedia.org/wiki/Rimini
 Rome:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 12330829
   source: wikipedia
-  text: Rom er hovedstad i Italien og landets største og mest befolkningsrige by og comune (kommune) med 2.748.109(2023)
+  text: Rom er hovedstad i Italien og landets største og mest befolkningsrige by og comune (kommune) med 2.743.851(2026)
     indbyggere. Den er også administrativt centrum for Lazio-regionen og for Roms storbyområde. Det er tredje mest
     befolkede by i EU efter indbyggertal inden for bygrænserne. Storbyområdet Rom er med en befolkning på 4.223.885,
     den mest befolkede storby i landet.
   title: Rom
   url: https://da.wikipedia.org/wiki/Rom
 Rostock:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12054642
   source: wikipedia
@@ -1501,7 +1501,7 @@ Rotterdam:
   title: Rotterdam
   url: https://da.wikipedia.org/wiki/Rotterdam
 Rovaniemi:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12337885
   source: wikipedia
@@ -1512,7 +1512,7 @@ Rovaniemi:
   title: Rovaniemi
   url: https://da.wikipedia.org/wiki/Rovaniemi
 Ruse:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 10475749
   source: wikipedia
@@ -1523,18 +1523,18 @@ Ruse:
   title: Ruse (by)
   url: https://da.wikipedia.org/wiki/Ruse_%28by%29
 Salerno:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 10774363
   source: wikipedia
-  text: Salerno er en italiensk by og kommune i regionen Campania. Byen har 127.186(2023)indbyggere og er hovedby
+  text: Salerno er en italiensk by og kommune i regionen Campania. Byen har 124.968(2026)indbyggere og er hovedby
     i Salerno-provinsen. Den ligger ved Salernobugten ud mod Det Tyrrhenske Hav.
   title: Salerno
   url: https://da.wikipedia.org/wiki/Salerno
 San Marino:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12364960
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12411395
   source: wikipedia
   text: Republikken San Marino er verdens femtemindste land. Det er helt omsluttet af Italien og ligger mellem regionerne
     Emilia-Romagna og Marche, tæt ved den adriatiske kyst og Rimini. Oven på fjeldklippen Monte Titano ligger fæstningsværket
@@ -1553,7 +1553,7 @@ Santa Cruz de Tenerife:
   title: Santa Cruz de Tenerife
   url: https://da.wikipedia.org/wiki/Santa_Cruz_de_Tenerife
 Santiago de Compostela:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11865581
   source: wikipedia
@@ -1564,9 +1564,9 @@ Santiago de Compostela:
   title: Santiago de Compostela
   url: https://da.wikipedia.org/wiki/Santiago_de_Compostela
 Sarajevo:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12322872
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12425451
   source: wikipedia
   text: Sarajevo er hovedstaden og det største byområde i Bosnien og Hercegovina med 275.524(2013) indbyggere. Sammen
     med de nærliggende kommuner er Sarajevo hjemsted for 555.210 indbyggere. Byen er også hovedstad i Føderationen
@@ -1574,7 +1574,7 @@ Sarajevo:
   title: Sarajevo
   url: https://da.wikipedia.org/wiki/Sarajevo
 Seinäjoki:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11235167
   source: wikipedia
@@ -1584,7 +1584,7 @@ Seinäjoki:
   title: Seinäjoki
   url: https://da.wikipedia.org/wiki/Sein%C3%A4joki
 Sevilla:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12101575
   source: wikipedia
@@ -1617,7 +1617,7 @@ Skopje:
   title: Skopje
   url: https://da.wikipedia.org/wiki/Skopje
 Sofia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12296052
   source: wikipedia
@@ -1628,7 +1628,7 @@ Sofia:
   title: Sofia
   url: https://da.wikipedia.org/wiki/Sofia
 Split:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11928658
   source: wikipedia
@@ -1637,7 +1637,7 @@ Split:
   title: Split
   url: https://da.wikipedia.org/wiki/Split
 Stavanger:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12323935
   source: wikipedia
@@ -1648,9 +1648,9 @@ Stavanger:
   title: Stavanger
   url: https://da.wikipedia.org/wiki/Stavanger
 Stockholm:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12404998
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12407958
   source: wikipedia
   text: 'Denne artikel omhandler Sveriges hovedstad. Stockholm (latin Holmia) er hovedstad i Sverige, og Skandinaviens
     største by. Navnet stammer formodentlig fra de forsvarsanordninger af stokke, som lå ved nogle små holme, hvor
@@ -1659,7 +1659,7 @@ Stockholm:
   title: Stockholm
   url: https://da.wikipedia.org/wiki/Stockholm
 Storlien:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 10978698
   source: wikipedia
@@ -1670,7 +1670,7 @@ Storlien:
   title: Storlien
   url: https://da.wikipedia.org/wiki/Storlien
 Strasbourg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11629746
   source: wikipedia
@@ -1681,7 +1681,7 @@ Strasbourg:
   title: Strasbourg
   url: https://da.wikipedia.org/wiki/Strasbourg
 Stuttgart:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12098415
   source: wikipedia
@@ -1691,7 +1691,7 @@ Stuttgart:
   title: Stuttgart
   url: https://da.wikipedia.org/wiki/Stuttgart
 Subotica:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11928610
   source: wikipedia
@@ -1701,7 +1701,7 @@ Subotica:
   title: Subotica
   url: https://da.wikipedia.org/wiki/Subotica
 Sundsvall:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12301787
   source: wikipedia
@@ -1711,11 +1711,11 @@ Sundsvall:
   title: Sundsvall
   url: https://da.wikipedia.org/wiki/Sundsvall
 Syracuse:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 10822114
   source: wikipedia
-  text: Siracusa er en italiensk by beliggende på østkysten af Sicilien. Byen har 115.515(2025)indbyggere. Siracusa
+  text: Siracusa er en italiensk by beliggende på østkysten af Sicilien. Byen har 115.358(2026)indbyggere. Siracusa
     er forbundet med jernbane nordpå til Catania og Messina og vestpå til byerne i Val di Noto. Siracusa blev grundlagt
     som en græsk koloni med navnet Syrakus i 734 f.Kr. og blev i løbet af de følgende århundreder til en af de største
     byer i datidens verden på højde med Athen og Sparta.
@@ -1732,7 +1732,7 @@ Szczecin:
   title: Stettin
   url: https://da.wikipedia.org/wiki/Stettin
 Szeged:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 10165351
   source: wikipedia
@@ -1741,7 +1741,7 @@ Szeged:
   title: Szeged
   url: https://da.wikipedia.org/wiki/Szeged
 Tallinn:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12296945
   source: wikipedia
@@ -1752,7 +1752,7 @@ Tallinn:
   title: Tallinn
   url: https://da.wikipedia.org/wiki/Tallinn
 Tampere:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12226000
   source: wikipedia
@@ -1762,7 +1762,7 @@ Tampere:
   title: Tampere
   url: https://da.wikipedia.org/wiki/Tampere
 Tanger:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11301153
   source: wikipedia
@@ -1773,7 +1773,7 @@ Tanger:
   title: Tanger
   url: https://da.wikipedia.org/wiki/Tanger
 Taormina:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 10809351
   source: wikipedia
@@ -1784,7 +1784,7 @@ Taormina:
   title: Taormina
   url: https://da.wikipedia.org/wiki/Taormina
 Tarifa:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11907502
   source: wikipedia
@@ -1805,7 +1805,7 @@ The Hague:
   title: Haag
   url: https://da.wikipedia.org/wiki/Haag
 Thessaloniki:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12284439
   source: wikipedia
@@ -1816,7 +1816,7 @@ Thessaloniki:
   title: Thessaloniki
   url: https://da.wikipedia.org/wiki/Thessaloniki
 Tirana:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12309362
   source: wikipedia
@@ -1826,7 +1826,7 @@ Tirana:
   title: Tirana
   url: https://da.wikipedia.org/wiki/Tirana
 Torino:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12388101
   source: wikipedia
@@ -1837,7 +1837,7 @@ Torino:
   title: Torino
   url: https://da.wikipedia.org/wiki/Torino
 Toulouse:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12324688
   source: wikipedia
@@ -1848,20 +1848,20 @@ Toulouse:
   title: Toulouse
   url: https://da.wikipedia.org/wiki/Toulouse
 Trieste:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 11501412
   source: wikipedia
   text: Der er for få eller ingen kildehenvisninger i denne artikel, hvilket er et problem. Du kan hjælpe ved at
     angive troværdige kilder til de påstande, som fremføres i artiklen. Trieste er en havneby i det nordøstlige
-    hjørne af Italien med 198.417(2023) indbyggere. Byen ligger ved grænsen til Slovenien og er hovedstad i den
+    hjørne af Italien med 198.611(2026) indbyggere. Byen ligger ved grænsen til Slovenien og er hovedstad i den
     selvstyrende region Friuli-Venezia Giulia og i Provinsen Trieste.
   title: Trieste
   url: https://da.wikipedia.org/wiki/Trieste
 Trondheim:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12306041
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12411738
   source: wikipedia
   text: Trondheim eller Trondhjem (tidligere Nidaros) er en bykommune i Trøndelag. Det er den tredje folkerigeste
     kommune i Norge med 207.015 indbyggere i 2020. Kommunen blev i 1964 slået sammen med nabokommunerne Byneset,
@@ -1870,7 +1870,7 @@ Trondheim:
   title: Trondheim
   url: https://da.wikipedia.org/wiki/Trondheim
 Tunis:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 10832107
   source: wikipedia
@@ -1878,7 +1878,7 @@ Tunis:
   title: Tunis
   url: https://da.wikipedia.org/wiki/Tunis
 Turku:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12225992
   source: wikipedia
@@ -1888,8 +1888,18 @@ Turku:
     sproglige status er "tosproget" med finsk som majoritetssprog.
   title: Turku
   url: https://da.wikipedia.org/wiki/Turku
+Udine:
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 10782187
+  source: wikipedia
+  text: Udine er en by i det nordøstlige Italien. Byen er provinshovedstad i Udineprovinsen i Friuli-Venezia Giulia.
+    Udine kommune har 98.837(2026) indbyggere og der bor omkring 175.000 med opland. Udinese er byens fodboldhold
+    og har hjemme på Stadio Friuli.
+  title: Udine
+  url: https://da.wikipedia.org/wiki/Udine
 Umeå:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12368549
   source: wikipedia
@@ -1909,7 +1919,7 @@ Utrecht:
   title: Utrecht
   url: https://da.wikipedia.org/wiki/Utrecht
 Vaasa:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12142468
   source: wikipedia
@@ -1920,7 +1930,7 @@ Vaasa:
   title: Vaasa
   url: https://da.wikipedia.org/wiki/Vaasa
 Valencia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12114768
   source: wikipedia
@@ -1931,7 +1941,7 @@ Valencia:
   title: Valencia
   url: https://da.wikipedia.org/wiki/Valencia
 Valga:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11787918
   source: wikipedia
@@ -1941,7 +1951,7 @@ Valga:
   title: Valga
   url: https://da.wikipedia.org/wiki/Valga
 Valletta:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 10975429
   source: wikipedia
@@ -1952,7 +1962,7 @@ Valletta:
   title: Valletta
   url: https://da.wikipedia.org/wiki/Valletta
 Varna:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11245651
   source: wikipedia
@@ -1963,7 +1973,7 @@ Varna:
   title: Varna
   url: https://da.wikipedia.org/wiki/Varna
 Vatican:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12044695
   source: wikipedia
@@ -1974,29 +1984,29 @@ Vatican:
   title: Vatikanstaten
   url: https://da.wikipedia.org/wiki/Vatikanstaten
 Venice:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12388401
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12411399
   source: wikipedia
   text: Venedig er en by i det nordøstlige Italien og er hovedby i regionen Veneto. Den ligger ved en lagune i Adriaterhavet
-    og er spredt over 118 øer. Der er 250.369(2023)indbyggere. Byen er mest kendt for sine kanaler. Venedig blev
+    og er spredt over 118 øer. Der er 249.881(2026)indbyggere. Byen er mest kendt for sine kanaler. Venedig blev
     grundlagt i det 5. århundrede, og var allerede i det 11. århundrede en stor sømagt og blev i det 14. århundrede
     den førende italienske bystat.
   title: Venedig
   url: https://da.wikipedia.org/wiki/Venedig
 Verona:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
   revid: 11496191
   source: wikipedia
-  text: Verona er en italiensk by med 255.588(2023)indbyggere. Byen er hovedstad i provinsen af samme navn og er
+  text: Verona er en italiensk by med 255.335(2026)indbyggere. Byen er hovedstad i provinsen af samme navn og er
     beliggende i regionen Veneto. Verona er et trafikknudepunkt, hvor jernbanen gennem Brennerpasset videre til
     Bologna mødes med Jernbanen mellem Milano og Venezia. Floden Adige løber igennem Verona. Byen er på UNESCOs
     verdensarvsliste.
   title: Verona
   url: https://da.wikipedia.org/wiki/Verona
 Vienna:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12277641
   source: wikipedia
@@ -2007,7 +2017,7 @@ Vienna:
   title: Wien
   url: https://da.wikipedia.org/wiki/Wien
 Vilnius:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12248462
   source: wikipedia
@@ -2018,7 +2028,7 @@ Vilnius:
   title: Vilnius
   url: https://da.wikipedia.org/wiki/Vilnius
 Vitoria-Gasteiz:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 11861908
   source: wikipedia
@@ -2029,7 +2039,7 @@ Vitoria-Gasteiz:
   title: Vitoria-Gasteiz
   url: https://da.wikipedia.org/wiki/Vitoria-Gasteiz
 Warsaw:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12286288
   source: wikipedia
@@ -2040,7 +2050,7 @@ Warsaw:
   title: Warszawa
   url: https://da.wikipedia.org/wiki/Warszawa
 Wroclaw:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12054602
   source: wikipedia
@@ -2051,7 +2061,7 @@ Wroclaw:
   title: Wrocław
   url: https://da.wikipedia.org/wiki/Wroc%C5%82aw
 Zagreb:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12375282
   source: wikipedia
@@ -2072,7 +2082,7 @@ Zaragoza:
   title: Zaragoza
   url: https://da.wikipedia.org/wiki/Zaragoza
 Zürich:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 12221838
   source: wikipedia
@@ -2082,9 +2092,9 @@ Zürich:
   title: Zürich
   url: https://da.wikipedia.org/wiki/Z%C3%BCrich
 Östersund:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 12174282
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 12428285
   source: wikipedia
   text: Östersund er et byområde (købstad) i Jämtland, Sverige. Den er residensby i Jämtlands län samt hovedby i
     Östersunds kommune. Byen ligger ved Storsjön, og er Storsjöbygdens og Jämtlands eneste købstad. Östersund er

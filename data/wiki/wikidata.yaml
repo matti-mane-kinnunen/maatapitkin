@@ -1142,6 +1142,12 @@ Turku:
   km: 3.2
   label: Turku
   wd: Q38511
+Udine:
+  checked: '2026-12-11'
+  description: Italian comune
+  km: 1.4
+  label: Udine
+  wd: Q2790
 Umeå:
   checked: '2026-11-13'
   description: urban area in Umeå Municipality, Sweden

@@ -1,6 +1,6 @@
 # Journeys from Helsinki
 
-_leave Helsinki Tue 15.12.2026 from 17:00 · generated 8.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
+_leave Helsinki Tue 15.12.2026 from 17:00 · generated 11.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -224,6 +224,7 @@ Not reachable without night trains: Valletta, Podgorica
 | Brno | Thu 17.12. 12:41 | 44 h 06 min | 6 | 0 |
 | Nantes | Thu 17.12. 12:54 | 44 h 19 min | 8 | 0 |
 | Lyon | Thu 17.12. 12:56 | 44 h 21 min | 8 | 0 |
+| Verona | Thu 17.12. 12:56 | 44 h 21 min | 5 | 0 |
 | Bordeaux | Thu 17.12. 13:14 | 44 h 39 min | 8 | 0 |
 | Brescia | Thu 17.12. 13:21 | 44 h 46 min | 9 | 0 |
 | Bologna | Thu 17.12. 13:42 | 45 h 07 min | 9 | 0 |
@@ -238,7 +239,6 @@ Not reachable without night trains: Valletta, Podgorica
 | Hendaye | Thu 17.12. 14:47 | 46 h 12 min | 7 | 0 |
 | Aix en Provence | Thu 17.12. 14:47 | 46 h 12 min | 9 | 0 |
 | Brest | Thu 17.12. 14:50 | 46 h 15 min | 8 | 0 |
-| Verona | Thu 17.12. 14:58 | 46 h 23 min | 10 | 0 |
 | Leicester | Thu 17.12. 14:06 | 46 h 31 min | 9 | 0 |
 | Venice | Thu 17.12. 15:12 | 46 h 37 min | 9 | 0 |
 | Kaunas | Thu 17.12. 16:20 | 46 h 45 min | 9 | 0 |
@@ -259,6 +259,7 @@ Not reachable without night trains: Valletta, Podgorica
 | Bradford | Thu 17.12. 16:01 | 48 h 26 min | 10 | 0 |
 | Nice | Thu 17.12. 17:40 | 49 h 05 min | 9 | 0 |
 | Naples | Thu 17.12. 18:08 | 49 h 33 min | 10 | 0 |
+| Udine | Thu 17.12. 18:16 | 49 h 41 min | 5 | 0 |
 | Trieste | Thu 17.12. 18:37 | 50 h 02 min | 10 | 0 |
 | Przemyśl | Thu 17.12. 18:48 | 50 h 13 min | 6 | 0 |
 | Ventimiglia | Thu 17.12. 18:59 | 50 h 24 min | 10 | 0 |

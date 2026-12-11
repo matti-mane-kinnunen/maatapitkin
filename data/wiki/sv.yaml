@@ -1,7 +1,7 @@
 # City texts in 'sv' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
 Aarhus:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59658606
   source: wikipedia
@@ -12,7 +12,7 @@ Aarhus:
   title: Århus
   url: https://sv.wikipedia.org/wiki/%C3%85rhus
 Abrantes:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 58973863
   source: wikipedia
@@ -22,7 +22,7 @@ Abrantes:
   title: Abrantes
   url: https://sv.wikipedia.org/wiki/Abrantes
 Aix en Provence:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 56199502
   source: wikipedia
@@ -32,7 +32,7 @@ Aix en Provence:
   title: Aix-en-Provence
   url: https://sv.wikipedia.org/wiki/Aix-en-Provence
 Algeciras:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59550973
   source: wikipedia
@@ -42,7 +42,7 @@ Algeciras:
   title: Algeciras
   url: https://sv.wikipedia.org/wiki/Algeciras
 Algiers:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 56880073
   source: wikipedia
@@ -63,7 +63,7 @@ Alicante:
   title: Alicante
   url: https://sv.wikipedia.org/wiki/Alicante
 Amsterdam:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 92517
   source: wikivoyage
@@ -73,7 +73,7 @@ Amsterdam:
   title: Amsterdam
   url: https://sv.wikivoyage.org/wiki/Amsterdam
 Ancona:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 55408265
   source: wikipedia
@@ -84,7 +84,7 @@ Ancona:
   title: Ancona
   url: https://sv.wikipedia.org/wiki/Ancona
 Andorra la Vella:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59615911
   source: wikipedia
@@ -95,7 +95,7 @@ Andorra la Vella:
   title: Andorra la Vella
   url: https://sv.wikipedia.org/wiki/Andorra_la_Vella
 Ankara:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 56026969
   source: wikipedia
@@ -116,7 +116,7 @@ Antwerp:
   title: Antwerpen
   url: https://sv.wikipedia.org/wiki/Antwerpen
 Athens:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96431
   section: Fakta om Aten
@@ -127,7 +127,7 @@ Athens:
   title: Aten
   url: https://sv.wikivoyage.org/wiki/Aten
 Avignon:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 57408286
   source: wikipedia
@@ -138,7 +138,7 @@ Avignon:
   title: Avignon
   url: https://sv.wikipedia.org/wiki/Avignon
 Ayr:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 58341297
   source: wikipedia
@@ -147,7 +147,7 @@ Ayr:
   title: Ayr
   url: https://sv.wikipedia.org/wiki/Ayr
 Badajoz:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 54932661
   source: wikipedia
@@ -169,7 +169,7 @@ Bar:
   title: Bar, Montenegro
   url: https://sv.wikipedia.org/wiki/Bar%2C_Montenegro
 Barcelona:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 92489
   source: wikivoyage
@@ -180,7 +180,7 @@ Barcelona:
   title: Barcelona
   url: https://sv.wikivoyage.org/wiki/Barcelona
 Bari:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59410098
   source: wikipedia
@@ -191,7 +191,7 @@ Bari:
   title: Bari
   url: https://sv.wikipedia.org/wiki/Bari
 Basel:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96496
   source: wikivoyage
@@ -202,7 +202,7 @@ Basel:
   title: Basel
   url: https://sv.wikivoyage.org/wiki/Basel
 Bastia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 57339774
   source: wikipedia
@@ -211,7 +211,7 @@ Bastia:
   title: Bastia
   url: https://sv.wikipedia.org/wiki/Bastia
 Belfast:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59215509
   source: wikipedia
@@ -222,9 +222,9 @@ Belfast:
   title: Belfast
   url: https://sv.wikipedia.org/wiki/Belfast
 Belgrade:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 59810427
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 59959738
   source: wikipedia
   text: Belgrad är Serbiens huvudstad samt ekonomiska och kulturella centrum. Staden är belägen vid sammanflödet
     av floderna Sava och Donau i den nordcentrala delen av landet. Belgrad är Serbiens historiska största stad och
@@ -233,7 +233,7 @@ Belgrade:
   title: Belgrad
   url: https://sv.wikipedia.org/wiki/Belgrad
 Bergen:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59531584
   source: wikipedia
@@ -244,7 +244,7 @@ Bergen:
   title: Bergen
   url: https://sv.wikipedia.org/wiki/Bergen
 Berlin:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 92178
   source: wikivoyage
@@ -255,7 +255,7 @@ Berlin:
   title: Berlin
   url: https://sv.wikivoyage.org/wiki/Berlin
 Bern:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 57498497
   source: wikipedia
@@ -297,7 +297,7 @@ Bochum:
   title: Bochum
   url: https://sv.wikipedia.org/wiki/Bochum
 Boden:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 97743
   source: wikivoyage
@@ -306,7 +306,7 @@ Boden:
   title: Boden
   url: https://sv.wikivoyage.org/wiki/Boden
 Bologna:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59050972
   source: wikipedia
@@ -317,7 +317,7 @@ Bologna:
   title: Bologna
   url: https://sv.wikipedia.org/wiki/Bologna
 Bonn:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59106870
   source: wikipedia
@@ -328,7 +328,7 @@ Bonn:
   title: Bonn
   url: https://sv.wikipedia.org/wiki/Bonn
 Bordeaux:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59530906
   source: wikipedia
@@ -349,9 +349,9 @@ Bradford:
   title: Bradford
   url: https://sv.wikipedia.org/wiki/Bradford
 Bratislava:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 59443096
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 59928258
   source: wikipedia
   text: Bratislava är huvudstad i Slovakien och har omkring 462 000 invånare (2012). Staden ligger vid Donaus strand,
     nära gränsen till Österrike. Avståndet till Wien är endast omkring 60 kilometer och utgör därmed den kortaste
@@ -369,7 +369,7 @@ Bremen:
   title: Bremen
   url: https://sv.wikipedia.org/wiki/Bremen
 Brescia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 57252020
   source: wikipedia
@@ -378,7 +378,7 @@ Brescia:
   title: Brescia
   url: https://sv.wikipedia.org/wiki/Brescia
 Brest:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 56121784
   source: wikipedia
@@ -409,7 +409,7 @@ Brno:
   title: Brno
   url: https://sv.wikipedia.org/wiki/Brno
 Brussels:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 90763
   source: wikivoyage
@@ -419,7 +419,7 @@ Brussels:
   title: Bryssel
   url: https://sv.wikivoyage.org/wiki/Bryssel
 Bucharest:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59446510
   source: wikipedia
@@ -430,7 +430,7 @@ Bucharest:
   title: Bukarest
   url: https://sv.wikipedia.org/wiki/Bukarest
 Budapest:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59327770
   source: wikipedia
@@ -441,7 +441,7 @@ Budapest:
   title: Budapest
   url: https://sv.wikipedia.org/wiki/Budapest
 Cardiff:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59841393
   source: wikipedia
@@ -452,7 +452,7 @@ Cardiff:
   title: Cardiff
   url: https://sv.wikipedia.org/wiki/Cardiff
 Casablanca:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59104950
   source: wikipedia
@@ -463,7 +463,7 @@ Casablanca:
   title: Casablanca
   url: https://sv.wikipedia.org/wiki/Casablanca
 Chania:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 92040
   section: Fakta om Chania
@@ -474,7 +474,7 @@ Chania:
   title: Chania
   url: https://sv.wikivoyage.org/wiki/Chania
 Chisinau:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 58944284
   source: wikipedia
@@ -485,7 +485,7 @@ Chisinau:
   title: Chișinău
   url: https://sv.wikipedia.org/wiki/Chi%C8%99in%C4%83u
 Copenhagen:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59097832
   source: wikipedia
@@ -506,7 +506,7 @@ Cádiz:
   title: Cádiz
   url: https://sv.wikipedia.org/wiki/C%C3%A1diz
 Donostia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96467
   section: Fakta om San Sebastián
@@ -539,7 +539,7 @@ Dresden:
   title: Dresden
   url: https://sv.wikipedia.org/wiki/Dresden
 Dublin:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59110191
   source: wikipedia
@@ -560,7 +560,7 @@ Duisburg:
   title: Duisburg
   url: https://sv.wikipedia.org/wiki/Duisburg
 Durrës:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59768581
   source: wikipedia
@@ -582,7 +582,7 @@ Düsseldorf:
   title: Düsseldorf
   url: https://sv.wikivoyage.org/wiki/D%C3%BCsseldorf
 Edinburgh:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59458088
   source: wikipedia
@@ -602,7 +602,7 @@ Essen:
   title: Essen
   url: https://sv.wikipedia.org/wiki/Essen
 Faro:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 57185838
   source: wikipedia
@@ -613,7 +613,7 @@ Faro:
   title: Faro
   url: https://sv.wikipedia.org/wiki/Faro
 Florence:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59189967
   source: wikipedia
@@ -624,7 +624,7 @@ Florence:
   title: Florens
   url: https://sv.wikipedia.org/wiki/Florens
 Foggia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 55894307
   source: wikipedia
@@ -634,7 +634,7 @@ Foggia:
   title: Foggia
   url: https://sv.wikipedia.org/wiki/Foggia
 Frankfurt:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 90844
   section: Fakta om Frankfurt am Main
@@ -645,7 +645,7 @@ Frankfurt:
   title: Frankfurt am Main
   url: https://sv.wikivoyage.org/wiki/Frankfurt_am_Main
 Galway:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 90848
   section: Fakta om Galway
@@ -657,7 +657,7 @@ Galway:
   title: Galway
   url: https://sv.wikivoyage.org/wiki/Galway
 Gdansk:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 94479
   source: wikivoyage
@@ -668,7 +668,7 @@ Gdansk:
   title: Gdańsk
   url: https://sv.wikivoyage.org/wiki/Gda%C5%84sk
 Geneve:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59834817
   source: wikipedia
@@ -679,7 +679,7 @@ Geneve:
   title: Genève
   url: https://sv.wikipedia.org/wiki/Gen%C3%A8ve
 Genoa:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59771394
   source: wikipedia
@@ -689,7 +689,7 @@ Genoa:
   title: Genua
   url: https://sv.wikipedia.org/wiki/Genua
 Glasgow:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96787
   section: Fakta om Glasgow
@@ -701,7 +701,7 @@ Glasgow:
   title: Glasgow
   url: https://sv.wikivoyage.org/wiki/Glasgow
 Granada:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 58210753
   source: wikipedia
@@ -711,7 +711,7 @@ Granada:
   title: Granada
   url: https://sv.wikipedia.org/wiki/Granada
 Göteborg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96410
   section: Fakta om Göteborg
@@ -722,7 +722,7 @@ Göteborg:
   title: Göteborg
   url: https://sv.wikivoyage.org/wiki/G%C3%B6teborg
 Hamburg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 90886
   section: Fakta om Hamburg
@@ -733,7 +733,7 @@ Hamburg:
   title: Hamburg
   url: https://sv.wikivoyage.org/wiki/Hamburg
 Hannover:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59372159
   source: wikipedia
@@ -753,7 +753,7 @@ Haparanda:
   title: Haparanda
   url: https://sv.wikivoyage.org/wiki/Haparanda
 Helsinki:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 92728
   source: wikivoyage
@@ -763,7 +763,7 @@ Helsinki:
   title: Helsingfors
   url: https://sv.wikivoyage.org/wiki/Helsingfors
 Hendaye:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 56232170
   source: wikipedia
@@ -774,7 +774,7 @@ Hendaye:
   title: Hendaye
   url: https://sv.wikipedia.org/wiki/Hendaye
 Holyhead:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 54086025
   source: wikipedia
@@ -785,17 +785,17 @@ Holyhead:
   title: Holyhead
   url: https://sv.wikipedia.org/wiki/Holyhead
 Iasi:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 59765260
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 59937249
   source: wikipedia
   text: Iași är en stad (municipiu) i det historiska landskapet Moldova i nordöstra Rumänien. Staden är belägen
-    vid floden Bahlui, nära gränsen till dagens Moldavien. Den utgör residensstad i länet Iași och hade 290 422
-    invånare enligt folkräkningen i oktober 2011.
+    vid floden Bahlui, nära gränsen till Moldavien. Den utgör residensstad i länet Iași och hade 290 422 invånare
+    enligt folkräkningen i oktober 2011.
   title: Iași
   url: https://sv.wikipedia.org/wiki/Ia%C8%99i
 Innsbruck:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96848
   source: wikivoyage
@@ -805,7 +805,7 @@ Innsbruck:
   title: Innsbruck
   url: https://sv.wikivoyage.org/wiki/Innsbruck
 Irun:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 57571786
   source: wikipedia
@@ -816,7 +816,7 @@ Irun:
   title: Irun
   url: https://sv.wikipedia.org/wiki/Irun
 Istanbul:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96416
   source: wikivoyage
@@ -837,7 +837,7 @@ Ivalo:
   title: Ivalo
   url: https://sv.wikipedia.org/wiki/Ivalo
 Izmir:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 58123824
   source: wikipedia
@@ -848,7 +848,7 @@ Izmir:
   title: Izmir
   url: https://sv.wikipedia.org/wiki/Izmir
 Kaisiadorys:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 51406732
   source: wikipedia
@@ -856,7 +856,7 @@ Kaisiadorys:
   title: Kaišiadorys
   url: https://sv.wikipedia.org/wiki/Kai%C5%A1iadorys
 Kaunas:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 58497704
   source: wikipedia
@@ -867,7 +867,7 @@ Kaunas:
   title: Kaunas
   url: https://sv.wikipedia.org/wiki/Kaunas
 Koblenz:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59773769
   source: wikipedia
@@ -878,7 +878,7 @@ Koblenz:
   title: Koblenz
   url: https://sv.wikipedia.org/wiki/Koblenz
 Kolding:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59402560
   source: wikipedia
@@ -887,7 +887,7 @@ Kolding:
   title: Kolding
   url: https://sv.wikipedia.org/wiki/Kolding
 Krakow:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 90983
   source: wikivoyage
@@ -897,7 +897,7 @@ Krakow:
   title: Kraków
   url: https://sv.wikivoyage.org/wiki/Krak%C3%B3w
 Kuopio:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59540149
   source: wikipedia
@@ -907,7 +907,7 @@ Kuopio:
   title: Kuopio
   url: https://sv.wikipedia.org/wiki/Kuopio
 Kyiv:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96453
   section: Fakta om Kiev
@@ -919,7 +919,7 @@ Kyiv:
   title: Kiev
   url: https://sv.wikivoyage.org/wiki/Kiev
 Köln:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59563000
   source: wikipedia
@@ -929,7 +929,7 @@ Köln:
   title: Köln
   url: https://sv.wikipedia.org/wiki/K%C3%B6ln
 L'Hospitalet:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 56847916
   source: wikipedia
@@ -950,7 +950,7 @@ Las Palmas:
   title: Las Palmas de Gran Canaria
   url: https://sv.wikipedia.org/wiki/Las_Palmas_de_Gran_Canaria
 Lecce:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 55894319
   source: wikipedia
@@ -990,7 +990,7 @@ Leipzig:
   title: Leipzig
   url: https://sv.wikipedia.org/wiki/Leipzig
 Lille:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 57705685
   source: wikipedia
@@ -1001,7 +1001,7 @@ Lille:
   title: Lille
   url: https://sv.wikipedia.org/wiki/Lille
 Lisbon:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 91027
   section: Fakta om Lissabon
@@ -1023,7 +1023,7 @@ Liverpool:
   title: Liverpool
   url: https://sv.wikivoyage.org/wiki/Liverpool
 Liège:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 49193055
   source: wikipedia
@@ -1033,7 +1033,7 @@ Liège:
   title: Liège
   url: https://sv.wikipedia.org/wiki/Li%C3%A8ge
 Ljubljana:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59445974
   source: wikipedia
@@ -1043,7 +1043,7 @@ Ljubljana:
   title: Ljubljana
   url: https://sv.wikipedia.org/wiki/Ljubljana
 London:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 97253
   source: wikivoyage
@@ -1053,7 +1053,7 @@ London:
   title: London (Storbritannien)
   url: https://sv.wikivoyage.org/wiki/London_%28Storbritannien%29
 Lugano:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59167770
   source: wikipedia
@@ -1062,7 +1062,7 @@ Lugano:
   title: Lugano
   url: https://sv.wikipedia.org/wiki/Lugano
 Luxembourg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59795708
   source: wikipedia
@@ -1084,7 +1084,7 @@ Lviv:
   title: Lviv
   url: https://sv.wikipedia.org/wiki/Lviv
 Lyon:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59583803
   source: wikipedia
@@ -1095,7 +1095,7 @@ Lyon:
   title: Lyon
   url: https://sv.wikipedia.org/wiki/Lyon
 Madrid:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59224133
   source: wikipedia
@@ -1105,7 +1105,7 @@ Madrid:
   title: Madrid
   url: https://sv.wikipedia.org/wiki/Madrid
 Malaga:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59672795
   source: wikipedia
@@ -1116,7 +1116,7 @@ Malaga:
   title: Málaga
   url: https://sv.wikipedia.org/wiki/M%C3%A1laga
 Malmö:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96836
   source: wikivoyage
@@ -1126,7 +1126,7 @@ Malmö:
   title: Malmö
   url: https://sv.wikivoyage.org/wiki/Malm%C3%B6
 Manchester:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 92442
   source: wikivoyage
@@ -1137,7 +1137,7 @@ Manchester:
   title: Manchester
   url: https://sv.wikivoyage.org/wiki/Manchester
 Marrakech:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59321914
   source: wikipedia
@@ -1147,7 +1147,7 @@ Marrakech:
   title: Marrakech
   url: https://sv.wikipedia.org/wiki/Marrakech
 Marseille:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 91065
   section: Fakta om Marseille
@@ -1159,7 +1159,7 @@ Marseille:
   title: Marseille
   url: https://sv.wikivoyage.org/wiki/Marseille
 Messina:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 58940922
   source: wikipedia
@@ -1169,7 +1169,7 @@ Messina:
   title: Messina
   url: https://sv.wikipedia.org/wiki/Messina
 Milan:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59182511
   source: wikipedia
@@ -1180,7 +1180,7 @@ Milan:
   title: Milano
   url: https://sv.wikipedia.org/wiki/Milano
 Monaco:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96338
   section: Fakta om Monaco
@@ -1191,7 +1191,7 @@ Monaco:
   title: Monaco
   url: https://sv.wikivoyage.org/wiki/Monaco
 Montpellier:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59578469
   source: wikipedia
@@ -1201,7 +1201,7 @@ Montpellier:
   title: Montpellier
   url: https://sv.wikipedia.org/wiki/Montpellier
 Munich:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59175890
   source: wikipedia
@@ -1221,7 +1221,7 @@ Murcia:
   title: Murcia
   url: https://sv.wikipedia.org/wiki/Murcia
 Nantes:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 55884933
   source: wikipedia
@@ -1232,7 +1232,7 @@ Nantes:
   title: Nantes
   url: https://sv.wikipedia.org/wiki/Nantes
 Naples:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 58789250
   source: wikipedia
@@ -1254,7 +1254,7 @@ Narva:
   title: Narva
   url: https://sv.wikipedia.org/wiki/Narva
 Narvik:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59210714
   source: wikipedia
@@ -1262,7 +1262,7 @@ Narvik:
   title: Narvik
   url: https://sv.wikipedia.org/wiki/Narvik
 Newcastle:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 91108
   section: Fakta om Newcastle-upon-Tyne
@@ -1273,7 +1273,7 @@ Newcastle:
   title: Newcastle upon Tyne
   url: https://sv.wikivoyage.org/wiki/Newcastle_upon_Tyne
 Nice:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 91110
   source: wikivoyage
@@ -1314,7 +1314,7 @@ Odesa:
   title: Odessa
   url: https://sv.wikipedia.org/wiki/Odessa
 Offenburg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 55964978
   source: wikipedia
@@ -1325,7 +1325,7 @@ Offenburg:
   title: Offenburg
   url: https://sv.wikipedia.org/wiki/Offenburg
 Oslo:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 92396
   source: wikivoyage
@@ -1335,7 +1335,7 @@ Oslo:
   title: Oslo
   url: https://sv.wikivoyage.org/wiki/Oslo
 Osnabrück:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59270263
   source: wikipedia
@@ -1346,7 +1346,7 @@ Osnabrück:
   title: Osnabrück
   url: https://sv.wikipedia.org/wiki/Osnabr%C3%BCck
 Oulu:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 91336
   section: Fakta om Uleåborg
@@ -1357,7 +1357,7 @@ Oulu:
   title: Uleåborg
   url: https://sv.wikivoyage.org/wiki/Ule%C3%A5borg
 Palermo:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 56042541
   source: wikipedia
@@ -1367,18 +1367,18 @@ Palermo:
   title: Palermo
   url: https://sv.wikipedia.org/wiki/Palermo
 Palma:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 59404745
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 59951453
   source: wikipedia
-  text: Palma de Mallorca är en stad och kommun i comarcan Palma vid Palmabukten på Mallorcas södra kust. Den är
-    huvudstad i den autonoma regionen Balearerna. Kommunen har cirka 400 000 invånare och hela storstadsområdet
+  text: Palma, eller Palma de Mallorca, är en stad och kommun i comarcan Palma vid Palmabukten på Mallorcas södra
+    kust. Den är huvudstad i den autonoma regionen Balearerna. Kommunen har cirka 400 000 invånare och hela storstadsområdet
     över en halv miljon invånare. Palmas största näring är turismen. I april 1955 landade den första svenska charterresan
     på Mallorca.
   title: Palma de Mallorca
   url: https://sv.wikipedia.org/wiki/Palma_de_Mallorca
 Paris:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 91152
   source: wikivoyage
@@ -1388,7 +1388,7 @@ Paris:
   title: Paris
   url: https://sv.wikivoyage.org/wiki/Paris
 Patras:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59795841
   source: wikipedia
@@ -1399,7 +1399,7 @@ Patras:
   title: Patras
   url: https://sv.wikipedia.org/wiki/Patras
 Penzance:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 56115994
   source: wikipedia
@@ -1420,9 +1420,9 @@ Podgorica:
   title: Podgorica
   url: https://sv.wikipedia.org/wiki/Podgorica
 Porto:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 59652581
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 59962881
   source: wikipedia
   text: Porto är den näst största staden i Portugal, belägen i den norra delen av landet, cirka 6 km från floden
     Douros mynning i Atlanten. Den har 237 600 invånare (2011) i den centrala kommunen och 1,4 miljoner invånare
@@ -1430,7 +1430,7 @@ Porto:
   title: Porto
   url: https://sv.wikipedia.org/wiki/Porto
 Porto Torres:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 55120588
   source: wikipedia
@@ -1449,7 +1449,7 @@ Poznań:
   title: Poznan
   url: https://sv.wikivoyage.org/wiki/Poznan
 Pozzallo:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 50015706
   source: wikipedia
@@ -1458,7 +1458,7 @@ Pozzallo:
   title: Pozzallo
   url: https://sv.wikipedia.org/wiki/Pozzallo
 Prague:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 94497
   source: wikivoyage
@@ -1480,7 +1480,7 @@ Pristina:
   title: Pristina
   url: https://sv.wikipedia.org/wiki/Pristina
 Przemyśl:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59795692
   source: wikipedia
@@ -1491,7 +1491,7 @@ Przemyśl:
   title: Przemyśl
   url: https://sv.wikipedia.org/wiki/Przemy%C5%9Bl
 Rabat:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 58944587
   source: wikipedia
@@ -1502,7 +1502,7 @@ Rabat:
   title: Rabat
   url: https://sv.wikipedia.org/wiki/Rabat
 Reggio di Calabria:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59608282
   source: wikipedia
@@ -1512,7 +1512,7 @@ Reggio di Calabria:
   title: Reggio di Calabria
   url: https://sv.wikipedia.org/wiki/Reggio_di_Calabria
 Riga:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 92070
   source: wikivoyage
@@ -1522,7 +1522,7 @@ Riga:
   title: Riga
   url: https://sv.wikivoyage.org/wiki/Riga
 Rimini:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59401920
   source: wikipedia
@@ -1532,7 +1532,7 @@ Rimini:
   title: Rimini
   url: https://sv.wikipedia.org/wiki/Rimini
 Rome:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59405462
   source: wikipedia
@@ -1543,7 +1543,7 @@ Rome:
   title: Rom
   url: https://sv.wikipedia.org/wiki/Rom
 Rostock:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59002856
   source: wikipedia
@@ -1564,7 +1564,7 @@ Rotterdam:
   title: Rotterdam
   url: https://sv.wikipedia.org/wiki/Rotterdam
 Rovaniemi:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59659233
   source: wikipedia
@@ -1574,7 +1574,7 @@ Rovaniemi:
   title: Rovaniemi
   url: https://sv.wikipedia.org/wiki/Rovaniemi
 Ruse:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59795739
   source: wikipedia
@@ -1585,7 +1585,7 @@ Ruse:
   title: Ruse
   url: https://sv.wikipedia.org/wiki/Ruse
 Salerno:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 55909754
   source: wikipedia
@@ -1596,7 +1596,7 @@ Salerno:
   title: Salerno
   url: https://sv.wikipedia.org/wiki/Salerno
 San Marino:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96316
   section: Fakta om San Marino
@@ -1618,9 +1618,9 @@ Santa Cruz de Tenerife:
   title: Santa Cruz de Tenerife (kommun)
   url: https://sv.wikipedia.org/wiki/Santa_Cruz_de_Tenerife_%28kommun%29
 Santiago de Compostela:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 57903260
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 59903806
   source: wikipedia
   text: Santiago de Compostela är en kommun. Den ligger i provinsen A Coruña i den autonoma regionen Galicien i
     nordvästra delen av landet, 500 km väster om huvudstaden Madrid. Antalet invånare är 100 965 (2025). Staden
@@ -1628,7 +1628,7 @@ Santiago de Compostela:
   title: Santiago de Compostela
   url: https://sv.wikipedia.org/wiki/Santiago_de_Compostela
 Sarajevo:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 58104648
   source: wikipedia
@@ -1638,7 +1638,7 @@ Sarajevo:
   title: Sarajevo
   url: https://sv.wikipedia.org/wiki/Sarajevo
 Seinäjoki:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59664073
   source: wikipedia
@@ -1648,7 +1648,7 @@ Seinäjoki:
   title: Seinäjoki
   url: https://sv.wikipedia.org/wiki/Sein%C3%A4joki
 Sevilla:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 91220
   source: wikivoyage
@@ -1681,7 +1681,7 @@ Skopje:
   title: Skopje
   url: https://sv.wikipedia.org/wiki/Skopje
 Sofia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59585591
   source: wikipedia
@@ -1691,7 +1691,7 @@ Sofia:
   title: Sofia
   url: https://sv.wikipedia.org/wiki/Sofia
 Split:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 91251
   section: Fakta om Split
@@ -1703,7 +1703,7 @@ Split:
   title: Split
   url: https://sv.wikivoyage.org/wiki/Split
 Stavanger:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59248476
   source: wikipedia
@@ -1714,9 +1714,9 @@ Stavanger:
   title: Stavangers kommun
   url: https://sv.wikipedia.org/wiki/Stavangers_kommun
 Stockholm:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 96379
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 97794
   section: Fakta om Stockholm
   source: wikivoyage
   text: Stockholm är Sveriges största stad och huvudstad. Det är även den största staden i Norden och man marknadsför
@@ -1725,7 +1725,7 @@ Stockholm:
   title: Stockholm
   url: https://sv.wikivoyage.org/wiki/Stockholm
 Storlien:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 58554193
   source: wikipedia
@@ -1736,7 +1736,7 @@ Storlien:
   title: Storlien
   url: https://sv.wikipedia.org/wiki/Storlien
 Stranraer:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59093714
   source: wikipedia
@@ -1747,7 +1747,7 @@ Stranraer:
   title: Stranraer
   url: https://sv.wikipedia.org/wiki/Stranraer
 Strasbourg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59842706
   source: wikipedia
@@ -1758,7 +1758,7 @@ Strasbourg:
   title: Strasbourg
   url: https://sv.wikipedia.org/wiki/Strasbourg
 Stuttgart:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 55769540
   source: wikipedia
@@ -1769,7 +1769,7 @@ Stuttgart:
   title: Stuttgart
   url: https://sv.wikipedia.org/wiki/Stuttgart
 Subotica:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59488379
   source: wikipedia
@@ -1780,9 +1780,9 @@ Subotica:
   title: Subotica
   url: https://sv.wikipedia.org/wiki/Subotica
 Sundsvall:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 96471
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 97805
   source: wikivoyage
   text: Sundsvall är en stad i Medelpad och centralort i Sundsvalls kommun. Näringslivet domineras av skogsindustri,
     banker, försäkringsbolag och myndigheters IT-konsulter. Största arbetsgivaren är SCA. Sundsvall marknadsförs
@@ -1791,7 +1791,7 @@ Sundsvall:
   title: Sundsvall
   url: https://sv.wikivoyage.org/wiki/Sundsvall
 Syracuse:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59447517
   source: wikipedia
@@ -1813,7 +1813,7 @@ Szczecin:
   title: Szczecin
   url: https://sv.wikivoyage.org/wiki/Szczecin
 Szeged:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59233434
   source: wikipedia
@@ -1824,7 +1824,7 @@ Szeged:
   title: Szeged
   url: https://sv.wikipedia.org/wiki/Szeged
 Tallinn:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 92048
   source: wikivoyage
@@ -1835,7 +1835,7 @@ Tallinn:
   title: Tallinn
   url: https://sv.wikivoyage.org/wiki/Tallinn
 Tampere:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 91293
   section: Fakta om Tammerfors
@@ -1847,7 +1847,7 @@ Tampere:
   title: Tammerfors
   url: https://sv.wikivoyage.org/wiki/Tammerfors
 Tanger:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59795690
   source: wikipedia
@@ -1858,7 +1858,7 @@ Tanger:
   title: Tanger
   url: https://sv.wikipedia.org/wiki/Tanger
 Tanger Med:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 58518794
   source: wikipedia
@@ -1869,7 +1869,7 @@ Tanger Med:
   title: Tanger Med
   url: https://sv.wikipedia.org/wiki/Tanger_Med
 Taormina:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59656867
   source: wikipedia
@@ -1880,7 +1880,7 @@ Taormina:
   title: Taormina
   url: https://sv.wikipedia.org/wiki/Taormina
 Tarifa:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 55179796
   source: wikipedia
@@ -1900,7 +1900,7 @@ The Hague:
   title: Haag
   url: https://sv.wikivoyage.org/wiki/Haag
 Thessaloniki:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59284754
   source: wikipedia
@@ -1911,7 +1911,7 @@ Thessaloniki:
   title: Thessaloniki
   url: https://sv.wikipedia.org/wiki/Thessaloniki
 Tirana:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 91523
   source: wikivoyage
@@ -1922,7 +1922,7 @@ Tirana:
   title: Tirana
   url: https://sv.wikivoyage.org/wiki/Tirana
 Torino:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59560852
   source: wikipedia
@@ -1933,7 +1933,7 @@ Torino:
   title: Turin
   url: https://sv.wikipedia.org/wiki/Turin
 Toulouse:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59576349
   source: wikipedia
@@ -1944,7 +1944,7 @@ Toulouse:
   title: Toulouse
   url: https://sv.wikipedia.org/wiki/Toulouse
 Trieste:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59588538
   source: wikipedia
@@ -1955,7 +1955,7 @@ Trieste:
   title: Trieste
   url: https://sv.wikipedia.org/wiki/Trieste
 Trondheim:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96479
   section: Fakta om Trondheim
@@ -1967,7 +1967,7 @@ Trondheim:
   title: Trondheim
   url: https://sv.wikivoyage.org/wiki/Trondheim
 Tunis:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 57951169
   source: wikipedia
@@ -1977,7 +1977,7 @@ Tunis:
   title: Tunis
   url: https://sv.wikipedia.org/wiki/Tunis
 Turku:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96414
   section: Fakta om Åbo
@@ -1988,10 +1988,21 @@ Turku:
     byggdes den upp på nytt efter en modern stadsplan med breda gator i rutnätsmönster.
   title: Åbo
   url: https://sv.wikivoyage.org/wiki/%C3%85bo
+Udine:
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 55894362
+  source: wikipedia
+  text: För provinsen, se Udine (provins). Udine är en stad och kommun i norra Italien i regionen Friuli-Venezia
+    Giulia, nära den slovenska gränsen. Den var huvudort i provinsen Udine som upphörde 2018. Kommunen, som hade
+    99 377 invånare 2018, gränsar till kommunerna Campoformido, Martignacco, Pagnacco, Pasian di Prato, Pavia di
+    Udine, Povoletto, Pozzuolo del Friuli, Pradamano, Reana del Rojale, Remanzacco och Tavagnacco.
+  title: Udine
+  url: https://sv.wikipedia.org/wiki/Udine
 Umeå:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 91339
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 97815
   section: Fakta om Umeå
   source: wikivoyage
   text: Umeå är en stad i Västerbotten och centralort i Umeå kommun. Umeå kallades tidigare Björkarnas stad, med
@@ -2011,7 +2022,7 @@ Utrecht:
   title: Utrecht
   url: https://sv.wikipedia.org/wiki/Utrecht
 Vaasa:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59700694
   source: wikipedia
@@ -2021,7 +2032,7 @@ Vaasa:
   title: Vasa
   url: https://sv.wikipedia.org/wiki/Vasa
 Valencia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 55974046
   source: wikipedia
@@ -2032,7 +2043,7 @@ Valencia:
   title: Valencia
   url: https://sv.wikipedia.org/wiki/Valencia
 Valga:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 51530861
   source: wikipedia
@@ -2043,7 +2054,7 @@ Valga:
   title: Valga
   url: https://sv.wikipedia.org/wiki/Valga
 Valletta:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 91348
   section: Fakta om Valletta
@@ -2054,7 +2065,7 @@ Valletta:
   title: Valletta
   url: https://sv.wikivoyage.org/wiki/Valletta
 Varna:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59565806
   source: wikipedia
@@ -2065,7 +2076,7 @@ Varna:
   title: Varna
   url: https://sv.wikipedia.org/wiki/Varna
 Vatican:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 81626
   source: wikivoyage
@@ -2074,7 +2085,7 @@ Vatican:
   title: Vatikanstaten
   url: https://sv.wikivoyage.org/wiki/Vatikanstaten
 Venice:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96359
   source: wikivoyage
@@ -2083,7 +2094,7 @@ Venice:
   title: Venedig
   url: https://sv.wikivoyage.org/wiki/Venedig
 Ventimiglia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 55442258
   source: wikipedia
@@ -2093,7 +2104,7 @@ Ventimiglia:
   title: Ventimiglia
   url: https://sv.wikipedia.org/wiki/Ventimiglia
 Verona:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59074729
   source: wikipedia
@@ -2104,7 +2115,7 @@ Verona:
   title: Verona
   url: https://sv.wikipedia.org/wiki/Verona
 Vienna:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59598259
   source: wikipedia
@@ -2115,7 +2126,7 @@ Vienna:
   title: Wien
   url: https://sv.wikipedia.org/wiki/Wien
 Villa San Giovanni:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 57189291
   source: wikipedia
@@ -2125,7 +2136,7 @@ Villa San Giovanni:
   title: Villa San Giovanni
   url: https://sv.wikipedia.org/wiki/Villa_San_Giovanni
 Vilnius:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96912
   section: Fakta om Vilnius
@@ -2136,7 +2147,7 @@ Vilnius:
   title: Vilnius
   url: https://sv.wikivoyage.org/wiki/Vilnius
 Vitoria-Gasteiz:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 58681785
   source: wikipedia
@@ -2147,7 +2158,7 @@ Vitoria-Gasteiz:
   title: Vitoria-Gasteiz
   url: https://sv.wikipedia.org/wiki/Vitoria-Gasteiz
 Warsaw:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 59752086
   source: wikipedia
@@ -2158,7 +2169,7 @@ Warsaw:
   title: Warszawa
   url: https://sv.wikipedia.org/wiki/Warszawa
 Wroclaw:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 91822
   source: wikivoyage
@@ -2169,7 +2180,7 @@ Wroclaw:
   title: Wrocław
   url: https://sv.wikivoyage.org/wiki/Wroc%C5%82aw
 Zagreb:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 96482
   source: wikivoyage
@@ -2190,7 +2201,7 @@ Zaragoza:
   title: Zaragoza
   url: https://sv.wikipedia.org/wiki/Zaragoza
 Zürich:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 58955083
   source: wikipedia
@@ -2201,9 +2212,9 @@ Zürich:
   title: Zürich
   url: https://sv.wikipedia.org/wiki/Z%C3%BCrich
 Östersund:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 59746630
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 59973689
   source: wikipedia
   text: Östersund är en tätort som är centralort i Östersunds kommun och residensstad i Jämtlands län. I tätorten
     ingår delar av de två kommunerna Östersunds och Krokoms kommun. Östersund ligger vid Storsjön och är Storsjöbygdens,

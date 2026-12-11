@@ -1,7 +1,7 @@
 # City texts in 'it' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
 Aarhus:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922758
   section: Da sapere
@@ -13,7 +13,7 @@ Aarhus:
   title: Aarhus
   url: https://it.wikivoyage.org/wiki/Aarhus
 Abrantes:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 143084484
   source: wikipedia
@@ -24,7 +24,7 @@ Abrantes:
   title: Abrantes
   url: https://it.wikipedia.org/wiki/Abrantes
 Aix en Provence:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 933260
   section: Da sapere
@@ -36,7 +36,7 @@ Aix en Provence:
   title: Aix-en-Provence
   url: https://it.wikivoyage.org/wiki/Aix-en-Provence
 Algeciras:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 918255
   section: Da sapere
@@ -47,7 +47,7 @@ Algeciras:
   title: Algeciras
   url: https://it.wikivoyage.org/wiki/Algeciras
 Algiers:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 950816
   section: Da sapere
@@ -69,7 +69,7 @@ Alicante:
   title: Alicante
   url: https://it.wikivoyage.org/wiki/Alicante
 Amsterdam:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 940847
   section: Da sapere
@@ -81,7 +81,7 @@ Amsterdam:
   title: Amsterdam
   url: https://it.wikivoyage.org/wiki/Amsterdam
 Ancona:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922857
   section: Da sapere
@@ -92,7 +92,7 @@ Ancona:
   title: Ancona
   url: https://it.wikivoyage.org/wiki/Ancona
 Andorra la Vella:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 913935
   section: Da sapere
@@ -102,7 +102,7 @@ Andorra la Vella:
   title: Andorra la Vella
   url: https://it.wikivoyage.org/wiki/Andorra_la_Vella
 Ankara:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 911434
   section: Da sapere
@@ -126,7 +126,7 @@ Antwerp:
   title: Anversa
   url: https://it.wikivoyage.org/wiki/Anversa
 Athens:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 949549
   section: Da sapere
@@ -138,7 +138,7 @@ Athens:
   title: Atene
   url: https://it.wikivoyage.org/wiki/Atene
 Avignon:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 943131
   section: Da sapere
@@ -150,7 +150,7 @@ Avignon:
   title: Avignone
   url: https://it.wikivoyage.org/wiki/Avignone
 Ayr:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 151801496
   source: wikipedia
@@ -160,7 +160,7 @@ Ayr:
   title: Ayr (Regno Unito)
   url: https://it.wikipedia.org/wiki/Ayr_%28Regno_Unito%29
 Badajoz:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 935527
   section: Da sapere
@@ -180,9 +180,9 @@ Bar:
   title: Antivari
   url: https://it.wikipedia.org/wiki/Antivari
 Barcelona:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 949769
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 953862
   section: Da sapere
   source: wikivoyage
   text: Barcellona è una città della Spagna, capoluogo della Catalogna. Barcellona è il capoluogo della Catalogna,
@@ -192,7 +192,7 @@ Barcelona:
   title: Barcellona
   url: https://it.wikivoyage.org/wiki/Barcellona
 Bari:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 950809
   section: Da sapere
@@ -204,7 +204,7 @@ Bari:
   title: Bari
   url: https://it.wikivoyage.org/wiki/Bari
 Basel:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922921
   section: Da sapere
@@ -215,7 +215,7 @@ Basel:
   title: Basilea
   url: https://it.wikivoyage.org/wiki/Basilea
 Bastia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 923025
   section: Da sapere
@@ -227,7 +227,7 @@ Bastia:
   title: Bastia
   url: https://it.wikivoyage.org/wiki/Bastia
 Belfast:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 923089
   section: Da sapere
@@ -239,9 +239,9 @@ Belfast:
   title: Belfast
   url: https://it.wikivoyage.org/wiki/Belfast
 Belgrade:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 933485
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 953050
   section: Da sapere
   source: wikivoyage
   text: Belgrado è la capitale della Serbia. La capitale serba vanta una storia tanto tumultuosa quanto affascinante.
@@ -251,9 +251,9 @@ Belgrade:
   title: Belgrado
   url: https://it.wikivoyage.org/wiki/Belgrado
 Bergen:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 922904
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 953813
   section: Da sapere
   source: wikivoyage
   text: Bergen è una città dell'Hordaland. Bergen è la seconda città più grande della Norvegia nonché il porto di
@@ -262,9 +262,9 @@ Bergen:
   title: Bergen
   url: https://it.wikivoyage.org/wiki/Bergen
 Berlin:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 936182
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 952883
   section: Da sapere
   source: wikivoyage
   text: Berlino è la capitale della Germania e si trova nella Germania orientale. Berlino ha un'atmosfera più rilassata
@@ -274,7 +274,7 @@ Berlin:
   title: Berlino
   url: https://it.wikivoyage.org/wiki/Berlino
 Bern:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922977
   section: Da sapere
@@ -318,7 +318,7 @@ Bochum:
   title: Bochum
   url: https://it.wikivoyage.org/wiki/Bochum
 Boden:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 149073933
   source: wikipedia
@@ -328,9 +328,9 @@ Boden:
   title: Boden (Svezia)
   url: https://it.wikipedia.org/wiki/Boden_%28Svezia%29
 Bologna:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 949627
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 952974
   section: Da sapere
   source: wikivoyage
   text: Bologna è il capoluogo dell'Emilia-Romagna. Ci sono tre parole che vengono usate per descrivere Bologna.
@@ -339,9 +339,9 @@ Bologna:
   title: Bologna
   url: https://it.wikivoyage.org/wiki/Bologna
 Bonn:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 928071
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 951603
   section: Da sapere
   source: wikivoyage
   text: Bonn è una città della Germania, nello stato federato della Renania Settentrionale-Vestfalia. Nota per essere
@@ -352,7 +352,7 @@ Bonn:
   title: Bonn
   url: https://it.wikivoyage.org/wiki/Bonn
 Bordeaux:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 947761
   section: Da sapere
@@ -375,7 +375,7 @@ Bradford:
   title: Bradford
   url: https://it.wikivoyage.org/wiki/Bradford
 Bratislava:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 939327
   section: Da sapere
@@ -399,9 +399,9 @@ Bremen:
   title: Brema
   url: https://it.wikivoyage.org/wiki/Brema
 Brescia:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 946939
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 951788
   section: Da sapere
   source: wikivoyage
   text: 'Brescia è una città della Lombardia. Brescia è il secondo centro abitato della Lombardia per numero di
@@ -412,9 +412,9 @@ Brescia:
   title: Brescia
   url: https://it.wikivoyage.org/wiki/Brescia
 Brest:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 151686034
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 153600200
   source: wikipedia
   text: Brest è una città portuale francese situata nel dipartimento di Finistère nella regione della Bretagna,
     sulla costa occidentale. Brest è un importante porto commerciale e il secondo porto militare francese dopo Tolone.
@@ -445,7 +445,7 @@ Brno:
   title: Brno
   url: https://it.wikivoyage.org/wiki/Brno
 Brussels:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 940851
   section: Da sapere
@@ -457,9 +457,9 @@ Brussels:
   title: Bruxelles
   url: https://it.wikivoyage.org/wiki/Bruxelles
 Bucharest:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 943745
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 952273
   section: Da sapere
   source: wikivoyage
   text: Bucarest è la capitale della Romania. Bucarest giace al centro sud della Muntenia, una regione di pianura
@@ -469,7 +469,7 @@ Bucharest:
   title: Bucarest
   url: https://it.wikivoyage.org/wiki/Bucarest
 Budapest:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 930323
   section: Da sapere
@@ -481,9 +481,9 @@ Budapest:
   title: Budapest
   url: https://it.wikivoyage.org/wiki/Budapest
 Cardiff:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 923034
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 951306
   section: Da sapere
   source: wikivoyage
   text: Cardiff (in gallese Caerdydd) è la capitale e la città più importante del Galles. Cardiff sorge sulla foce
@@ -492,9 +492,9 @@ Cardiff:
   title: Cardiff
   url: https://it.wikivoyage.org/wiki/Cardiff
 Casablanca:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 950819
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 954155
   section: Da sapere
   source: wikivoyage
   text: Casablanca è una città del Marocco, situata sulla costa atlantica. Casablanca si trova nella pianura di
@@ -504,7 +504,7 @@ Casablanca:
   title: Casablanca
   url: https://it.wikivoyage.org/wiki/Casablanca
 Chania:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 150368436
   source: wikipedia
@@ -515,7 +515,7 @@ Chania:
   title: La Canea
   url: https://it.wikipedia.org/wiki/La_Canea
 Chisinau:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 923090
   section: Da sapere
@@ -526,9 +526,9 @@ Chisinau:
   title: Chișinău
   url: https://it.wikivoyage.org/wiki/Chi%C8%99in%C4%83u
 Copenhagen:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 930913
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 953462
   section: Da sapere
   source: wikivoyage
   text: Copenaghen è la capitale della Danimarca. Copenaghen è una cornucopia. Offre tutto ciò che si desidera,
@@ -548,7 +548,7 @@ Cádiz:
   title: Cadice
   url: https://it.wikivoyage.org/wiki/Cadice
 Donostia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 946819
   section: Da sapere
@@ -583,9 +583,9 @@ Dresden:
   title: Dresda
   url: https://it.wikivoyage.org/wiki/Dresda
 Dublin:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 947070
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 953067
   section: Da sapere
   source: wikivoyage
   text: Dublino (Baile Átha Cliath in irlandese, Dublin in inglese) è la capitale dell'Irlanda e la città più popolosa
@@ -606,7 +606,7 @@ Duisburg:
   title: Duisburg
   url: https://it.wikivoyage.org/wiki/Duisburg
 Durrës:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 923096
   section: Da sapere
@@ -629,7 +629,7 @@ Düsseldorf:
   title: Düsseldorf
   url: https://it.wikivoyage.org/wiki/D%C3%BCsseldorf
 Edinburgh:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 947729
   section: Da sapere
@@ -641,7 +641,7 @@ Edinburgh:
   title: Edimburgo
   url: https://it.wikivoyage.org/wiki/Edimburgo
 Entroncamento:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 143084416
   source: wikipedia
@@ -660,7 +660,7 @@ Essen:
   title: Essen
   url: https://it.wikivoyage.org/wiki/Essen
 Faro:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 935213
   section: Da sapere
@@ -672,7 +672,7 @@ Faro:
   title: Faro (Portogallo)
   url: https://it.wikivoyage.org/wiki/Faro_%28Portogallo%29
 Florence:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 949916
   section: Da sapere
@@ -685,7 +685,7 @@ Florence:
   title: Firenze
   url: https://it.wikivoyage.org/wiki/Firenze
 Foggia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922899
   section: Da sapere
@@ -696,7 +696,7 @@ Foggia:
   title: Foggia
   url: https://it.wikivoyage.org/wiki/Foggia
 Frankfurt:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 926487
   section: Da sapere
@@ -707,7 +707,7 @@ Frankfurt:
   title: Francoforte sul Meno
   url: https://it.wikivoyage.org/wiki/Francoforte_sul_Meno
 Galway:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 911135
   section: Da sapere
@@ -719,7 +719,7 @@ Galway:
   title: Galway
   url: https://it.wikivoyage.org/wiki/Galway
 Gdansk:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 907955
   section: Da sapere
@@ -731,7 +731,7 @@ Gdansk:
   title: Danzica
   url: https://it.wikivoyage.org/wiki/Danzica
 Geneve:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922912
   section: Da sapere
@@ -742,9 +742,9 @@ Geneve:
   title: Ginevra
   url: https://it.wikivoyage.org/wiki/Ginevra
 Genoa:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 922832
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 953346
   section: Da sapere
   source: wikivoyage
   text: Genova è il capoluogo della Liguria. È una storica città portuale nel nord Italia, la capitale della regione
@@ -753,7 +753,7 @@ Genoa:
   title: Genova
   url: https://it.wikivoyage.org/wiki/Genova
 Glasgow:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 950544
   section: Da sapere
@@ -765,7 +765,7 @@ Glasgow:
   title: Glasgow
   url: https://it.wikivoyage.org/wiki/Glasgow
 Granada:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 936255
   section: Da sapere
@@ -776,9 +776,9 @@ Granada:
   title: Granada
   url: https://it.wikivoyage.org/wiki/Granada
 Göteborg:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 943662
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 951200
   section: Da sapere
   source: wikivoyage
   text: Göteborg (Iotebori) è una città nel Götaland settentrionale, in Svezia. Göteborg è la seconda città della
@@ -788,7 +788,7 @@ Göteborg:
   title: Göteborg
   url: https://it.wikivoyage.org/wiki/G%C3%B6teborg
 Hamburg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 910760
   section: Da sapere
@@ -799,7 +799,7 @@ Hamburg:
   title: Amburgo
   url: https://it.wikivoyage.org/wiki/Amburgo
 Hannover:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 153261889
   source: wikipedia
@@ -820,7 +820,7 @@ Haparanda:
   title: Haparanda
   url: https://it.wikipedia.org/wiki/Haparanda
 Helsinki:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 910691
   section: Da sapere
@@ -832,7 +832,7 @@ Helsinki:
   title: Helsinki
   url: https://it.wikivoyage.org/wiki/Helsinki
 Hendaye:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 143091951
   source: wikipedia
@@ -842,7 +842,7 @@ Hendaye:
   title: Hendaye
   url: https://it.wikipedia.org/wiki/Hendaye
 Holyhead:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 152182739
   source: wikipedia
@@ -853,7 +853,7 @@ Holyhead:
   title: Holyhead
   url: https://it.wikipedia.org/wiki/Holyhead
 Iasi:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 911070
   section: Da sapere
@@ -865,7 +865,7 @@ Iasi:
   title: Iași
   url: https://it.wikivoyage.org/wiki/Ia%C8%99i
 Innsbruck:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 937130
   section: Da sapere
@@ -877,7 +877,7 @@ Innsbruck:
   title: Innsbruck
   url: https://it.wikivoyage.org/wiki/Innsbruck
 Irun:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 150000692
   source: wikipedia
@@ -888,9 +888,9 @@ Irun:
   title: Irun
   url: https://it.wikipedia.org/wiki/Irun
 Istanbul:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 950170
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 953958
   source: wikivoyage
   text: İstanbul, è odierna provincia (İl), comune metropolitano (büyükşehir belediyesi) e la maggiore città commerciale
     della Turchia. La cosmopolita Istanbul incarna un patrimonio antico combinato con aree moderne che la rendono
@@ -909,7 +909,7 @@ Ivalo:
   title: Ivalo
   url: https://it.wikivoyage.org/wiki/Ivalo
 Izmir:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 943955
   section: Da sapere
@@ -921,7 +921,7 @@ Izmir:
   title: Smirne
   url: https://it.wikivoyage.org/wiki/Smirne
 Kaunas:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 910913
   section: Da sapere
@@ -933,7 +933,7 @@ Kaunas:
   title: Kaunas
   url: https://it.wikivoyage.org/wiki/Kaunas
 Koblenz:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 913484
   section: Da sapere
@@ -944,7 +944,7 @@ Koblenz:
   title: Coblenza
   url: https://it.wikivoyage.org/wiki/Coblenza
 Kolding:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 150764961
   source: wikipedia
@@ -955,7 +955,7 @@ Kolding:
   title: Kolding
   url: https://it.wikipedia.org/wiki/Kolding
 Krakow:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922952
   section: Da sapere
@@ -967,7 +967,7 @@ Krakow:
   title: Cracovia
   url: https://it.wikivoyage.org/wiki/Cracovia
 Kuopio:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 914949
   section: Da sapere
@@ -978,7 +978,7 @@ Kuopio:
   title: Kuopio
   url: https://it.wikivoyage.org/wiki/Kuopio
 Kyiv:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 945432
   section: Da sapere
@@ -990,7 +990,7 @@ Kyiv:
   title: Kiev
   url: https://it.wikivoyage.org/wiki/Kiev
 Köln:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 937033
   section: Da sapere
@@ -1001,7 +1001,7 @@ Köln:
   title: Colonia (Germania)
   url: https://it.wikivoyage.org/wiki/Colonia_%28Germania%29
 L'Hospitalet:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 146752735
   source: wikipedia
@@ -1022,9 +1022,9 @@ Las Palmas:
   title: Las Palmas de Gran Canaria
   url: https://it.wikivoyage.org/wiki/Las_Palmas_de_Gran_Canaria
 Lecce:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 950857
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 954085
   section: Da sapere
   source: wikivoyage
   text: Lecce è una città della Puglia. Lecce è stata nominata Capitale italiana della cultura per il 2015, assieme
@@ -1068,7 +1068,7 @@ Leipzig:
   title: Lipsia
   url: https://it.wikivoyage.org/wiki/Lipsia
 Lille:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 946311
   section: Da sapere
@@ -1080,7 +1080,7 @@ Lille:
   title: Lilla (Francia)
   url: https://it.wikivoyage.org/wiki/Lilla_%28Francia%29
 Lisbon:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922880
   section: Da sapere
@@ -1102,7 +1102,7 @@ Liverpool:
   title: Liverpool
   url: https://it.wikipedia.org/wiki/Liverpool
 Liège:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 152987576
   source: wikipedia
@@ -1113,9 +1113,9 @@ Liège:
   title: Liegi
   url: https://it.wikipedia.org/wiki/Liegi
 Ljubljana:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 949795
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 953569
   section: Da sapere
   source: wikivoyage
   text: Lubiana è la capitale della Slovenia ed è la città più grande del Paese. Lubiana si trova nella zona centrale
@@ -1126,9 +1126,9 @@ Ljubljana:
   title: Lubiana
   url: https://it.wikivoyage.org/wiki/Lubiana
 London:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 946266
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 951817
   section: Da sapere
   source: wikivoyage
   text: Londra è la capitale del Regno Unito. Rumorosa, vibrante e multiculturale, Londra è una megalopoli, fatta
@@ -1138,7 +1138,7 @@ London:
   title: Londra
   url: https://it.wikivoyage.org/wiki/Londra
 Lugano:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 928671
   section: Da sapere
@@ -1150,7 +1150,7 @@ Lugano:
   title: Lugano
   url: https://it.wikivoyage.org/wiki/Lugano
 Luxembourg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 152434636
   source: wikipedia
@@ -1171,7 +1171,7 @@ Lviv:
   title: Leopoli
   url: https://it.wikivoyage.org/wiki/Leopoli
 Lyon:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922906
   section: Da sapere
@@ -1184,7 +1184,7 @@ Lyon:
   title: Lione
   url: https://it.wikivoyage.org/wiki/Lione
 Madrid:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 930185
   section: Da sapere
@@ -1196,7 +1196,7 @@ Madrid:
   title: Madrid
   url: https://it.wikivoyage.org/wiki/Madrid
 Malaga:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 936951
   section: Da sapere
@@ -1207,9 +1207,9 @@ Malaga:
   title: Malaga
   url: https://it.wikivoyage.org/wiki/Malaga
 Malmö:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 153305644
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 153569793
   source: wikipedia
   text: Malmö, talvolta citata in italiano come Malmò, è un comune e una città svedese di 350 000 abitanti (al 31
     dicembre 2020), capoluogo della contea della Scania. Situata nella parte più meridionale della Svezia, è la
@@ -1217,7 +1217,7 @@ Malmö:
   title: Malmö
   url: https://it.wikipedia.org/wiki/Malm%C3%B6
 Manchester:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922930
   section: Da sapere
@@ -1229,9 +1229,9 @@ Manchester:
   title: Manchester
   url: https://it.wikivoyage.org/wiki/Manchester
 Marrakech:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 923027
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 951809
   section: Da sapere
   source: wikivoyage
   text: Marrakech è una città del Marocco, situata nella regione dell'Alto Atlante. Soprannominata "la città ocra",
@@ -1240,7 +1240,7 @@ Marrakech:
   title: Marrakech
   url: https://it.wikivoyage.org/wiki/Marrakech
 Marseille:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 943134
   section: Da sapere
@@ -1252,7 +1252,7 @@ Marseille:
   title: Marsiglia
   url: https://it.wikivoyage.org/wiki/Marsiglia
 Messina:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 944710
   section: Da sapere
@@ -1265,9 +1265,9 @@ Messina:
   title: Messina
   url: https://it.wikivoyage.org/wiki/Messina
 Milan:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 946739
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 953796
   section: Da sapere
   source: wikivoyage
   text: Milano è il capoluogo dell'omonima città metropolitana e della Lombardia. È la seconda città più popolosa
@@ -1277,7 +1277,7 @@ Milan:
   title: Milano
   url: https://it.wikivoyage.org/wiki/Milano
 Monaco:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 949631
   section: Da sapere
@@ -1288,17 +1288,18 @@ Monaco:
   title: Principato di Monaco
   url: https://it.wikivoyage.org/wiki/Principato_di_Monaco
 Montpellier:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 917794
-  section: Da sapere
-  source: wikivoyage
-  text: Montpellier è il capoluogo della regione Linguadoca-Rossiglione. Montpellier è una città universitaria.
-    Gli studenti ammontano al 21% della popolazione. È dunque una città vivace.
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 153669589
+  source: wikipedia
+  text: Montpellier è una città del sud della Francia, capoluogo del dipartimento dell'Hérault nella regione Occitania.
+    L'etimologia del nome della città è stato scoperto et rivelato da Christine Marichy, dottore nelle Scienze del
+    lingagio, in un articolo che si puo leggere nella Nouvelle Revue d'Onomastique, n° 68, pp. 85-117, 2026. Oppure
+    si deve seguire Toponymie de Montpellier — Wikipédia per une lettura in francese.
   title: Montpellier
-  url: https://it.wikivoyage.org/wiki/Montpellier
+  url: https://it.wikipedia.org/wiki/Montpellier
 Munich:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922858
   section: Da sapere
@@ -1320,7 +1321,7 @@ Murcia:
   title: Murcia
   url: https://it.wikipedia.org/wiki/Murcia
 Nantes:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 152933264
   source: wikipedia
@@ -1331,9 +1332,9 @@ Nantes:
   title: Nantes
   url: https://it.wikipedia.org/wiki/Nantes
 Naples:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 947637
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 954122
   section: Da sapere
   source: wikivoyage
   text: Napoli è il capoluogo della Regione Campania. Il suo centro storico è Patrimonio dell'UNESCO. Napoli sorge
@@ -1355,7 +1356,7 @@ Narva:
   title: Narva (città)
   url: https://it.wikivoyage.org/wiki/Narva_%28citt%C3%A0%29
 Narvik:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 943697
   section: Da sapere
@@ -1366,7 +1367,7 @@ Narvik:
   title: Narvik
   url: https://it.wikivoyage.org/wiki/Narvik
 Newcastle:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 946134
   source: wikivoyage
@@ -1377,7 +1378,7 @@ Newcastle:
   title: Newcastle upon Tyne
   url: https://it.wikivoyage.org/wiki/Newcastle_upon_Tyne
 Nice:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 949682
   section: Da sapere
@@ -1423,7 +1424,7 @@ Odesa:
   title: Odessa
   url: https://it.wikivoyage.org/wiki/Odessa
 Offenburg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 152165171
   source: wikipedia
@@ -1431,7 +1432,7 @@ Offenburg:
   title: Offenburg
   url: https://it.wikipedia.org/wiki/Offenburg
 Oslo:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 942582
   section: Da sapere
@@ -1443,7 +1444,7 @@ Oslo:
   title: Oslo
   url: https://it.wikivoyage.org/wiki/Oslo
 Osnabrück:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 923939
   section: Da sapere
@@ -1455,7 +1456,7 @@ Osnabrück:
   title: Osnabrück
   url: https://it.wikivoyage.org/wiki/Osnabr%C3%BCck
 Oulu:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 923183
   section: Da sapere
@@ -1467,7 +1468,7 @@ Oulu:
   title: Oulu
   url: https://it.wikivoyage.org/wiki/Oulu
 Palermo:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 951144
   section: Da sapere
@@ -1479,7 +1480,7 @@ Palermo:
   title: Palermo
   url: https://it.wikivoyage.org/wiki/Palermo
 Palma:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 923059
   section: Da sapere
@@ -1490,7 +1491,7 @@ Palma:
   title: Palma di Maiorca
   url: https://it.wikivoyage.org/wiki/Palma_di_Maiorca
 Paris:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 940853
   section: Da sapere
@@ -1501,7 +1502,7 @@ Paris:
   title: Parigi
   url: https://it.wikivoyage.org/wiki/Parigi
 Patras:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 918908
   section: Da sapere
@@ -1513,13 +1514,13 @@ Patras:
   title: Patrasso
   url: https://it.wikivoyage.org/wiki/Patrasso
 Penzance:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 152171478
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 153589942
   source: wikipedia
-  text: Penzance è una città del Regno Unito, in Cornovaglia. Città natale del celebre chimico e fisico Humphry
-    Davy e di Maria Branwell, moglie del reverendo Patrick Brontë e madre delle sorelle Brontë, la città è stata
-    l'ispirazione per l'operetta The Pirates of Penzance di Gilbert e Sullivan.
+  text: Penzance è nel Regno Unito in Cornovaglia. Luogo natale del celebre chimico e fisico Humphry Davy e di Maria
+    Branwell, moglie del reverendo Patrick Brontë e madre delle sorelle Brontë, è stata l'ispirazione per l'operetta
+    The Pirates of Penzance di Gilbert e Sullivan.
   title: Penzance
   url: https://it.wikipedia.org/wiki/Penzance
 Podgorica:
@@ -1533,9 +1534,9 @@ Podgorica:
   title: Podgorica
   url: https://it.wikivoyage.org/wiki/Podgorica
 Porto:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 922938
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 953859
   section: Da sapere
   source: wikivoyage
   text: Porto (in italiano Oporto) è una città del Portogallo settentrionale. Il suo centro storico è stato dichiarato
@@ -1545,7 +1546,7 @@ Porto:
   title: Porto (Portogallo)
   url: https://it.wikivoyage.org/wiki/Porto_%28Portogallo%29
 Porto Torres:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 935109
   section: Da sapere
@@ -1566,7 +1567,7 @@ Poznań:
   title: Poznań
   url: https://it.wikivoyage.org/wiki/Pozna%C5%84
 Pozzallo:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 923110
   section: Da sapere
@@ -1578,7 +1579,7 @@ Pozzallo:
   title: Pozzallo
   url: https://it.wikivoyage.org/wiki/Pozzallo
 Prague:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 950189
   source: wikivoyage
@@ -1598,7 +1599,7 @@ Pristina:
   title: Pristina
   url: https://it.wikivoyage.org/wiki/Pristina
 Przemyśl:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 152144058
   source: wikipedia
@@ -1608,7 +1609,7 @@ Przemyśl:
   title: Przemyśl
   url: https://it.wikipedia.org/wiki/Przemy%C5%9Bl
 Rabat:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 933129
   section: Da sapere
@@ -1620,7 +1621,7 @@ Rabat:
   title: Rabat
   url: https://it.wikivoyage.org/wiki/Rabat
 Reggio di Calabria:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 927785
   section: Da sapere
@@ -1631,7 +1632,7 @@ Reggio di Calabria:
   title: Reggio Calabria
   url: https://it.wikivoyage.org/wiki/Reggio_Calabria
 Riga:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 944465
   section: Da sapere
@@ -1643,7 +1644,7 @@ Riga:
   title: Riga
   url: https://it.wikivoyage.org/wiki/Riga
 Rimini:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 948376
   section: Da sapere
@@ -1655,7 +1656,7 @@ Rimini:
   title: Rimini
   url: https://it.wikivoyage.org/wiki/Rimini
 Rome:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 950107
   section: Da sapere
@@ -1667,7 +1668,7 @@ Rome:
   title: Roma
   url: https://it.wikivoyage.org/wiki/Roma
 Rostock:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 944034
   section: Da sapere
@@ -1692,7 +1693,7 @@ Rotterdam:
   title: Rotterdam
   url: https://it.wikivoyage.org/wiki/Rotterdam
 Rovaniemi:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 944088
   section: Da sapere
@@ -1703,7 +1704,7 @@ Rovaniemi:
   title: Rovaniemi
   url: https://it.wikivoyage.org/wiki/Rovaniemi
 Ruse:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 928503
   section: Da sapere
@@ -1715,7 +1716,7 @@ Ruse:
   title: Ruse
   url: https://it.wikivoyage.org/wiki/Ruse
 Salerno:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 912031
   section: Da sapere
@@ -1727,7 +1728,7 @@ Salerno:
   title: Salerno
   url: https://it.wikivoyage.org/wiki/Salerno
 San Marino:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922861
   section: Da sapere
@@ -1750,7 +1751,7 @@ Santa Cruz de Tenerife:
   title: Santa Cruz de Tenerife
   url: https://it.wikipedia.org/wiki/Santa_Cruz_de_Tenerife
 Santiago de Compostela:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922976
   section: Da sapere
@@ -1762,7 +1763,7 @@ Santiago de Compostela:
   title: Santiago di Compostela
   url: https://it.wikivoyage.org/wiki/Santiago_di_Compostela
 Sarajevo:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 946760
   section: Da sapere
@@ -1773,7 +1774,7 @@ Sarajevo:
   title: Sarajevo
   url: https://it.wikivoyage.org/wiki/Sarajevo
 Seinäjoki:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 943968
   section: Da sapere
@@ -1785,7 +1786,7 @@ Seinäjoki:
   title: Seinäjoki
   url: https://it.wikivoyage.org/wiki/Sein%C3%A4joki
 Sevilla:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922924
   section: Da sapere
@@ -1821,9 +1822,9 @@ Skopje:
   title: Skopje
   url: https://it.wikivoyage.org/wiki/Skopje
 Sofia:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 932779
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 952160
   section: Da sapere
   source: wikivoyage
   text: Sofia è la capitale della Bulgaria. Sofia giace in una larga vallata ad un'altitudine media di 550 m s.l.m.
@@ -1832,7 +1833,7 @@ Sofia:
   title: Sofia
   url: https://it.wikivoyage.org/wiki/Sofia
 Split:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 944714
   section: Da sapere
@@ -1844,7 +1845,7 @@ Split:
   title: Spalato
   url: https://it.wikivoyage.org/wiki/Spalato
 Stavanger:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 912961
   section: Da sapere
@@ -1856,7 +1857,7 @@ Stavanger:
   title: Stavanger
   url: https://it.wikivoyage.org/wiki/Stavanger
 Stockholm:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 943654
   section: Da sapere
@@ -1868,7 +1869,7 @@ Stockholm:
   title: Stoccolma
   url: https://it.wikivoyage.org/wiki/Stoccolma
 Storlien:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 943701
   section: Da sapere
@@ -1880,7 +1881,7 @@ Storlien:
   title: Storlien
   url: https://it.wikivoyage.org/wiki/Storlien
 Stranraer:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 148705227
   source: wikipedia
@@ -1891,7 +1892,7 @@ Stranraer:
   title: Stranraer
   url: https://it.wikipedia.org/wiki/Stranraer
 Strasbourg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 926381
   section: Da sapere
@@ -1902,7 +1903,7 @@ Strasbourg:
   title: Strasburgo
   url: https://it.wikivoyage.org/wiki/Strasburgo
 Stuttgart:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 927755
   section: Da sapere
@@ -1914,7 +1915,7 @@ Stuttgart:
   title: Stoccarda
   url: https://it.wikivoyage.org/wiki/Stoccarda
 Subotica:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 914149
   section: Da sapere
@@ -1926,7 +1927,7 @@ Subotica:
   title: Subotica
   url: https://it.wikivoyage.org/wiki/Subotica
 Sundsvall:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 133652132
   source: wikipedia
@@ -1936,9 +1937,9 @@ Sundsvall:
   title: Sundsvall
   url: https://it.wikipedia.org/wiki/Sundsvall
 Syracuse:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 911855
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 953823
   section: Da sapere
   source: wikivoyage
   text: Siracusa è una città costiera della Sicilia, capoluogo della provincia omonima. Viene spesso appellata la
@@ -1958,9 +1959,9 @@ Szczecin:
   title: Stettino
   url: https://it.wikivoyage.org/wiki/Stettino
 Szeged:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 923315
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 952925
   section: Da sapere
   source: wikivoyage
   text: Seghedino (Szeged) è una città dell'Ungheria, situata nella parte meridionale della Grande pianura ungherese
@@ -1969,9 +1970,9 @@ Szeged:
   title: Seghedino
   url: https://it.wikivoyage.org/wiki/Seghedino
 Tallinn:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 949809
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 952953
   section: Da sapere
   source: wikivoyage
   text: Tallinn è la capitale dell'Estonia L'odierna Tallinn è una vivace e moderna città di quasi mezzo milione
@@ -1980,16 +1981,16 @@ Tallinn:
   title: Tallinn
   url: https://it.wikivoyage.org/wiki/Tallinn
 Tampere:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 151752404
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 153717027
   source: wikipedia
   text: Tampere (in svedese Tammerfors) è una città finlandese di 249009 abitanti, situata nella regione del Pirkanmaa.
     È la terza città più popolosa del paese nonché la più popolosa città nordica priva di accessi sul mare.
   title: Tampere
   url: https://it.wikipedia.org/wiki/Tampere
 Tanger:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 937693
   section: Da sapere
@@ -2001,7 +2002,7 @@ Tanger:
   title: Tangeri
   url: https://it.wikivoyage.org/wiki/Tangeri
 Tanger Med:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 149164383
   source: wikipedia
@@ -2012,7 +2013,7 @@ Tanger Med:
   title: Tangeri Med
   url: https://it.wikipedia.org/wiki/Tangeri_Med
 Taormina:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 940684
   section: Da sapere
@@ -2023,7 +2024,7 @@ Taormina:
   title: Taormina
   url: https://it.wikivoyage.org/wiki/Taormina
 Tarifa:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 921497
   section: Da sapere
@@ -2045,7 +2046,7 @@ The Hague:
   title: L'Aia
   url: https://it.wikivoyage.org/wiki/L%27Aia
 Thessaloniki:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 927752
   section: Da sapere
@@ -2056,7 +2057,7 @@ Thessaloniki:
   title: Salonicco
   url: https://it.wikivoyage.org/wiki/Salonicco
 Tirana:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 911662
   section: Da sapere
@@ -2067,7 +2068,7 @@ Tirana:
   title: Tirana
   url: https://it.wikivoyage.org/wiki/Tirana
 Torino:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 950306
   section: Da sapere
@@ -2078,7 +2079,7 @@ Torino:
   title: Torino
   url: https://it.wikivoyage.org/wiki/Torino
 Toulouse:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 928695
   section: Da sapere
@@ -2090,9 +2091,9 @@ Toulouse:
   title: Tolosa
   url: https://it.wikivoyage.org/wiki/Tolosa
 Trieste:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 922860
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 952045
   section: Da sapere
   source: wikivoyage
   text: Trieste (Trst in sloveno, croato e serbo, Triest in tedesco, Terst in ceco) è il capoluogo della regione
@@ -2102,7 +2103,7 @@ Trieste:
   title: Trieste
   url: https://it.wikivoyage.org/wiki/Trieste
 Trondheim:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 911537
   section: Da sapere
@@ -2114,7 +2115,7 @@ Trondheim:
   title: Trondheim
   url: https://it.wikivoyage.org/wiki/Trondheim
 Tunis:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922936
   section: Da sapere
@@ -2126,9 +2127,9 @@ Tunis:
   title: Tunisi
   url: https://it.wikivoyage.org/wiki/Tunisi
 Turku:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 944076
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 952934
   section: Da sapere
   source: wikivoyage
   text: Turku (in svedese Åbo) è una città della Finlandia. Turku è stata nominata Capitale europea della cultura
@@ -2136,8 +2137,19 @@ Turku:
     търгъ (tŭrgŭ), che significa "mercato". Il nome svedese della città è Åbo, la cui origine non è chiara.
   title: Turku
   url: https://it.wikivoyage.org/wiki/Turku
+Udine:
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 922868
+  section: Da sapere
+  source: wikivoyage
+  text: Udine (in friulano Udin) è il capoluogo dell'omonima provincia nella regione Friuli-Venezia Giulia. È considerata
+    la capitale della regione storico-geografica del Friuli, assieme ad Aquileia e Cividale del Friuli, l'antica
+    Forum Iulii.
+  title: Udine
+  url: https://it.wikivoyage.org/wiki/Udine
 Umeå:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 943418
   section: Da sapere
@@ -2160,9 +2172,9 @@ Utrecht:
   title: Utrecht
   url: https://it.wikivoyage.org/wiki/Utrecht
 Vaasa:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 943876
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 953827
   section: Da sapere
   source: wikivoyage
   text: Vaasa è una città della Costa occidentale finlandese, capoluogo della regione dell'Ostrobotnia. Il comune
@@ -2172,7 +2184,7 @@ Vaasa:
   title: Vaasa
   url: https://it.wikivoyage.org/wiki/Vaasa
 Valencia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922974
   section: Da sapere
@@ -2184,7 +2196,7 @@ Valencia:
   title: Valencia
   url: https://it.wikivoyage.org/wiki/Valencia
 Valga:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 149101855
   source: wikipedia
@@ -2194,7 +2206,7 @@ Valga:
   title: Valga (Estonia)
   url: https://it.wikipedia.org/wiki/Valga_%28Estonia%29
 Valletta:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 923006
   section: Da sapere
@@ -2206,7 +2218,7 @@ Valletta:
   title: La Valletta
   url: https://it.wikivoyage.org/wiki/La_Valletta
 Varna:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 931754
   section: Da sapere
@@ -2217,7 +2229,7 @@ Varna:
   title: Varna
   url: https://it.wikivoyage.org/wiki/Varna
 Vatican:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 944447
   section: Da sapere
@@ -2228,9 +2240,9 @@ Vatican:
   title: Città del Vaticano
   url: https://it.wikivoyage.org/wiki/Citt%C3%A0_del_Vaticano
 Venice:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 942408
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 952047
   section: Da sapere
   source: wikivoyage
   text: Venezia è il capoluogo del Veneto ed una delle maggiori destinazioni del turismo internazionale. Già capitale
@@ -2239,7 +2251,7 @@ Venice:
   title: Venezia
   url: https://it.wikivoyage.org/wiki/Venezia
 Ventimiglia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 922756
   source: wikivoyage
@@ -2250,7 +2262,7 @@ Ventimiglia:
   title: Ventimiglia
   url: https://it.wikivoyage.org/wiki/Ventimiglia
 Verona:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 943896
   section: Da sapere
@@ -2262,9 +2274,9 @@ Verona:
   title: Verona
   url: https://it.wikivoyage.org/wiki/Verona
 Vienna:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 922838
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 953178
   section: Da sapere
   source: wikivoyage
   text: Vienna è la capitale dell'Austria. Si va a Vienna per rivivere le glorie e i fasti dei vari rappresentanti
@@ -2273,7 +2285,7 @@ Vienna:
   title: Vienna
   url: https://it.wikivoyage.org/wiki/Vienna
 Villa San Giovanni:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 883722
   section: Da sapere
@@ -2285,9 +2297,9 @@ Villa San Giovanni:
   title: Villa San Giovanni
   url: https://it.wikivoyage.org/wiki/Villa_San_Giovanni
 Vilnius:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 922978
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 953481
   section: Da sapere
   source: wikivoyage
   text: Vilnius (Vilna in italiano, Wilna in polacco) è la capitale della Lituania. Nel 2009 Vilnius è stata, insieme
@@ -2297,7 +2309,7 @@ Vilnius:
   title: Vilnius
   url: https://it.wikivoyage.org/wiki/Vilnius
 Vitoria-Gasteiz:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 915777
   section: Da sapere
@@ -2309,7 +2321,7 @@ Vitoria-Gasteiz:
   title: Vitoria
   url: https://it.wikivoyage.org/wiki/Vitoria
 Warsaw:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 951033
   section: Da sapere
@@ -2320,7 +2332,7 @@ Warsaw:
   title: Varsavia
   url: https://it.wikivoyage.org/wiki/Varsavia
 Wroclaw:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 923040
   section: Da sapere
@@ -2332,9 +2344,9 @@ Wroclaw:
   title: Breslavia
   url: https://it.wikivoyage.org/wiki/Breslavia
 Zagreb:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 948442
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 952817
   section: Da sapere
   source: wikivoyage
   text: Zagabria (Zagreb in croato) è la capitale della Croazia. Zagabria è situata nel nord-ovest della Croazia,
@@ -2355,7 +2367,7 @@ Zaragoza:
   title: Saragozza
   url: https://it.wikivoyage.org/wiki/Saragozza
 Zürich:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 943357
   source: wikivoyage
@@ -2366,7 +2378,7 @@ Zürich:
   title: Zurigo
   url: https://it.wikivoyage.org/wiki/Zurigo
 Östersund:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 141076440
   source: wikipedia

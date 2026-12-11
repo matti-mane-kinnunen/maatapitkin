@@ -1,9 +1,9 @@
 # City texts in 'en' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
 Aarhus:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5428584
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5450637
   source: wikivoyage
   text: 'Aarhus is the main city on the Jutland peninsula in Denmark. "City of Cafés" is a moniker the city wears
     with pride: its roster of coffeeshops exemplifies Aarhus'' elegant mix of cosmopolitan city life and quaint
@@ -12,9 +12,9 @@ Aarhus:
   title: Aarhus
   url: https://en.wikivoyage.org/wiki/Aarhus
 Abrantes:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 1382781899
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 1389211442
   source: wikipedia
   text: Abrantes is a municipality in the central Médio Tejo subregion of Portugal. The population as of 2011 was
     39,325, in an area of 714.69 square kilometres (275.94 sq mi). The municipality includes several parishes divided
@@ -22,7 +22,7 @@ Abrantes:
   title: Abrantes
   url: https://en.wikipedia.org/wiki/Abrantes
 Aix en Provence:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5423746
   source: wikivoyage
@@ -33,7 +33,7 @@ Aix en Provence:
   title: Aix-en-Provence
   url: https://en.wikivoyage.org/wiki/Aix-en-Provence
 Algeciras:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5419147
   source: wikivoyage
@@ -43,9 +43,9 @@ Algeciras:
   title: Algeciras
   url: https://en.wikivoyage.org/wiki/Algeciras
 Algiers:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5428598
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5447073
   source: wikivoyage
   text: Algiers is the capital and largest city of Algeria, set along the Mediterranean coast. Known for its striking
     French colonial architecture, the city reveals layers of history shaped by Ottoman rule, French colonialism
@@ -64,9 +64,9 @@ Alicante:
   title: Alicante
   url: https://en.wikivoyage.org/wiki/Alicante
 Amsterdam:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5424101
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5454576
   source: wikivoyage
   text: 'Amsterdam is the capital of the Netherlands. It is known for the canals that cross the city, its impressive
     architecture, museums and art galleries, its notorious red light district, and more than 1,500 bridges. The
@@ -75,7 +75,7 @@ Amsterdam:
   title: Amsterdam
   url: https://en.wikivoyage.org/wiki/Amsterdam
 Ancona:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5424130
   section: Understand
@@ -87,9 +87,9 @@ Ancona:
   title: Ancona
   url: https://en.wikivoyage.org/wiki/Ancona
 Andorra la Vella:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5424144
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5433470
   source: wikivoyage
   text: Andorra la Vella is the capital of Andorra. It is a small alpine city that draws visitors primarily for
     skiing, hiking and tax-free shopping. Even if those activities don't appeal to you, there is enough in the city
@@ -98,9 +98,9 @@ Andorra la Vella:
   title: Andorra la Vella
   url: https://en.wikivoyage.org/wiki/Andorra_la_Vella
 Ankara:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5424167
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5433475
   source: wikivoyage
   text: Ankara is the capital of Turkey, central within the country on the plateau of Central Anatolia. It's a sprawling
     modern place around an ancient citadel, and in 2022 had a population of almost 5.2 million (second in size to
@@ -119,9 +119,9 @@ Antwerp:
   title: Antwerp
   url: https://en.wikivoyage.org/wiki/Antwerp
 Athens:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5428639
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5451104
   source: wikivoyage
   text: Athens is the capital city of Greece. It was the major cultural, political and religious centre of Classical
     Greece, a place that deeply influenced the course of Western civilization. But don't come expecting a philosopher's
@@ -130,9 +130,9 @@ Athens:
   title: Athens
   url: https://en.wikivoyage.org/wiki/Athens
 Avignon:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5401121
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5448218
   source: wikivoyage
   text: Avignon is the capital of the French department of Vaucluse in Provence-Alpes-Côte d'Azur, and is on the
     banks of the Rhône river. Avignon was one of the European Cities of Culture in 2000 and its historical centre
@@ -141,7 +141,7 @@ Avignon:
   title: Avignon
   url: https://en.wikivoyage.org/wiki/Avignon
 Ayr:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5394123
   source: wikivoyage
@@ -152,9 +152,9 @@ Ayr:
   title: Ayr (Scotland)
   url: https://en.wikivoyage.org/wiki/Ayr_%28Scotland%29
 Badajoz:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5424283
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5450834
   source: wikivoyage
   text: Badajoz is a city in Extremadura on the western border of Spain, looking across into Portugal. Its sprawling
     surrounds are industrial and residential, with a population of 151,565 in 2011, but the old city centre has
@@ -174,9 +174,9 @@ Bar:
   title: Bar
   url: https://en.wikivoyage.org/wiki/Bar
 Barcelona:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5428682
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5450919
   source: wikivoyage
   text: Barcelona is Spain's second largest city, with a population of nearly two million people, and the capital
     of Catalonia. A major port on the northeastern Mediterranean coast of Spain, Barcelona has a wide variety of
@@ -185,7 +185,7 @@ Barcelona:
   title: Barcelona
   url: https://en.wikivoyage.org/wiki/Barcelona
 Bari:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5428692
   source: wikivoyage
@@ -195,9 +195,9 @@ Bari:
   title: Bari
   url: https://en.wikivoyage.org/wiki/Bari
 Basel:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5428698
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5433724
   source: wikivoyage
   text: One of Switzerland's underrated tourist destinations, Basel has a beautiful medieval old town centre, a
     fascinating carnival, and several world class art museums built by architects like Renzo Piano, Mario Botta
@@ -205,7 +205,7 @@ Basel:
   title: Basel
   url: https://en.wikivoyage.org/wiki/Basel
 Bastia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5394520
   section: Understand
@@ -217,7 +217,7 @@ Bastia:
   title: Bastia
   url: https://en.wikivoyage.org/wiki/Bastia
 Belfast:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5424386
   source: wikivoyage
@@ -228,9 +228,9 @@ Belfast:
   title: Belfast
   url: https://en.wikivoyage.org/wiki/Belfast
 Belgrade:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5424387
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5452624
   source: wikivoyage
   text: Belgrade is the capital of the Republic of Serbia. It stands at the confluence of the Danube and Sava rivers,
     where the rolling Pannonian Plain fetches up against the rugged Balkan peninsula, and in 2022 had a population
@@ -239,9 +239,9 @@ Belgrade:
   title: Belgrade
   url: https://en.wikivoyage.org/wiki/Belgrade
 Bergen:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5428771
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5447243
   source: wikivoyage
   text: Bergen is Norway's second largest city and the most popular gateway to the fjords of West Norway. The city
     is renowned for its great location amidst mountains, fjords, and the ocean. Steep mountains and highlands within
@@ -250,9 +250,9 @@ Bergen:
   title: Bergen
   url: https://en.wikivoyage.org/wiki/Bergen
 Berlin:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5406663
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5443309
   source: wikivoyage
   text: Berlin is Germany's capital and largest city. Within the city limits, Berlin in 2022 had a population of
     3.7 million. Berlin is coming into its own again as a cosmopolitan capital of one of Europe's wealthiest nations.
@@ -261,9 +261,9 @@ Berlin:
   title: Berlin
   url: https://en.wikivoyage.org/wiki/Berlin
 Bern:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5403875
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5443317
   source: wikivoyage
   text: Although Bern is the seat of most of the institutions of the Swiss Confederation, the remarkable design
     coherence of Bern's old town has earned it a place on the UNESCO World Heritage List. It has 6.4 km (4 miles)
@@ -305,9 +305,9 @@ Bochum:
   title: Bochum
   url: https://en.wikivoyage.org/wiki/Bochum
 Boden:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5408432
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5434023
   section: Understand
   source: wikivoyage
   text: Boden is a town of around 28 000 inhabitants located along the Lule River in Norrbotten County, 35 kilometres
@@ -317,9 +317,9 @@ Boden:
   title: Boden
   url: https://en.wikivoyage.org/wiki/Boden
 Bologna:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5395537
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5440219
   source: wikivoyage
   text: Bologna is a beautiful and historic city in the Emilia-Romagna region of Northeast Italy. It has the oldest
     university in the Western world, a lively student population, excellent food, a striking brick terracotta-roofed
@@ -327,9 +327,9 @@ Bologna:
   title: Bologna
   url: https://en.wikivoyage.org/wiki/Bologna
 Bonn:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5395585
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5451021
   source: wikivoyage
   text: The federal city of Bonn is one of the largest cities in the Cologne Lowland, second only to Cologne in
     population, with 330,000 residents in 2020. Despite the size, it maintains a cosy, relaxed atmosphere of a small
@@ -338,7 +338,7 @@ Bonn:
   title: Bonn
   url: https://en.wikivoyage.org/wiki/Bonn
 Bordeaux:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5395633
   source: wikivoyage
@@ -359,9 +359,9 @@ Bradford:
   title: Bradford
   url: https://en.wikivoyage.org/wiki/Bradford
 Bratislava:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5428908
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5443182
   source: wikivoyage
   text: Bratislava, is the capital and largest city of Slovakia. It has a population of more than 475,000 (2021),
     and is the administrative, cultural and economic centre of the country. For most visitors, it is the entry point
@@ -380,7 +380,7 @@ Bremen:
   title: Bremen
   url: https://en.wikivoyage.org/wiki/Bremen
 Brescia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5395868
   source: wikivoyage
@@ -391,7 +391,7 @@ Brescia:
   title: Brescia
   url: https://en.wikivoyage.org/wiki/Brescia
 Brest:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 1382389456
   source: wikipedia
@@ -422,7 +422,7 @@ Brno:
   title: Brno
   url: https://en.wikivoyage.org/wiki/Brno
 Brussels:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5396029
   source: wikivoyage
@@ -433,9 +433,9 @@ Brussels:
   title: Brussels
   url: https://en.wikivoyage.org/wiki/Brussels
 Bucharest:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5428942
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5443453
   source: wikivoyage
   text: 'Bucharest is Romania''s capital and largest city. Bucharest has a very interesting mix of old and new:
     finding a 300-year-old church near a steel-and-glass tower that sits next to a communist-style building is commonplace
@@ -444,9 +444,9 @@ Bucharest:
   title: Bucharest
   url: https://en.wikivoyage.org/wiki/Bucharest
 Budapest:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5396074
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5443464
   source: wikivoyage
   text: Budapest is the capital city of Hungary. With a unique, youthful atmosphere, world-class classical music
     scene, a pulsating nightlife increasingly appreciated among European youth, and last but not least, an exceptional
@@ -455,9 +455,9 @@ Budapest:
   title: Budapest
   url: https://en.wikivoyage.org/wiki/Budapest
 Cardiff:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5396915
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5451176
   source: wikivoyage
   text: Cardiff is the capital and largest city of Wales. It used to be an industrial city, but is now a lively
     and modern capital city and a tourism hot spot. The city is friendly to pedestrians, and summer is by far the
@@ -465,9 +465,9 @@ Cardiff:
   title: Cardiff
   url: https://en.wikivoyage.org/wiki/Cardiff
 Casablanca:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5423289
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5429107
   source: wikivoyage
   text: Casablanca may be the cosmopolitan, industrial and economic heart of Morocco, and its largest city, but
     it is one of the less endearing of the country's sights. With a small, unassuming medina and a traffic-congested
@@ -475,9 +475,9 @@ Casablanca:
   title: Casablanca
   url: https://en.wikivoyage.org/wiki/Casablanca
 Chania:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5424749
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5436631
   section: Understand
   source: wikivoyage
   text: Chania is a beautiful port town on the northwest coast of Crete, with an atmosphere reflecting its Venetian
@@ -487,9 +487,9 @@ Chania:
   title: Chania
   url: https://en.wikivoyage.org/wiki/Chania
 Chisinau:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5427023
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5443692
   source: wikivoyage
   text: Chișinău, pronounced "Kishinau" with "nau" as in the English word "now", is the capital of Moldova with
     a population of around 780,000 in the metro area (2018), and 250,000 people coming each day for work and entertainment.
@@ -498,9 +498,9 @@ Chisinau:
   title: Chișinău
   url: https://en.wikivoyage.org/wiki/Chi%C8%99in%C4%83u
 Copenhagen:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5425945
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5438423
   source: wikivoyage
   text: Copenhagen is the capital city of Denmark and forms the moderate conurbation that one million Danes call
     home. It is big enough to form a small Danish metropolis, with shopping, culture and nightlife par excellence,
@@ -519,7 +519,7 @@ Cádiz:
   title: Cádiz
   url: https://en.wikivoyage.org/wiki/C%C3%A1diz
 Donostia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5417221
   source: wikivoyage
@@ -550,9 +550,9 @@ Dresden:
   title: Dresden
   url: https://en.wikivoyage.org/wiki/Dresden
 Dublin:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5425054
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5447781
   source: wikivoyage
   text: Dublin is the capital city of Ireland. Its vibrancy, nightlife and tourist attractions are world renowned
     and it's the most popular entry point for international visitors to Ireland. As a city, it is disproportionately
@@ -571,9 +571,9 @@ Duisburg:
   title: Duisburg
   url: https://en.wikivoyage.org/wiki/Duisburg
 Durrës:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5416613
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5443966
   section: Understand
   source: wikivoyage
   text: Durrës is Albania's chief port. Located on the shores of the Adriatic, Durrës is a lively town, organized
@@ -593,7 +593,7 @@ Düsseldorf:
   title: Düsseldorf
   url: https://en.wikivoyage.org/wiki/D%C3%BCsseldorf
 Edinburgh:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5426572
   source: wikivoyage
@@ -603,7 +603,7 @@ Edinburgh:
   title: Edinburgh
   url: https://en.wikivoyage.org/wiki/Edinburgh
 Entroncamento:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5350757
   section: Understand
@@ -623,9 +623,9 @@ Essen:
   title: Essen
   url: https://en.wikivoyage.org/wiki/Essen
 Faro:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5401953
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5451799
   section: Understand
   source: wikivoyage
   text: For the island in Sweden, see Fårö. For the ancient lighthouse, see Alexandria. Faro is a city in the Algarve
@@ -634,9 +634,9 @@ Faro:
   title: Faro
   url: https://en.wikivoyage.org/wiki/Faro
 Florence:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5425320
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5447890
   source: wikivoyage
   text: ² Florence is the capital of the region of Tuscany in Italy, with a population of about 367,000 (2022).
     The city is a cultural, artistic and architectural gem, and is inscribed on the UNESCO World Heritage list.
@@ -645,7 +645,7 @@ Florence:
   title: Florence
   url: https://en.wikivoyage.org/wiki/Florence
 Foggia:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5402108
   section: Understand
@@ -656,9 +656,9 @@ Foggia:
   title: Foggia
   url: https://en.wikivoyage.org/wiki/Foggia
 Frankfurt:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5402244
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5453092
   source: wikivoyage
   text: Frankfurt is the largest city in the German state of Hesse, and is considered the business and financial
     centre of Germany. It is the fifth largest city in Germany after Berlin, Hamburg, Munich and Cologne. The city
@@ -667,9 +667,9 @@ Frankfurt:
   title: Frankfurt
   url: https://en.wikivoyage.org/wiki/Frankfurt
 Galway:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5402579
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5435434
   source: wikivoyage
   text: Galway is the county town of County Galway on the west coast of Ireland. It's Ireland's fourth-largest city,
     with a population in 2024 of 85,000, but its historic centre on the east bank of the River Corrib is compact.
@@ -678,9 +678,9 @@ Galway:
   title: Galway
   url: https://en.wikivoyage.org/wiki/Galway
 Gdansk:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5402675
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5435445
   section: Understand
   source: wikivoyage
   text: Gdańsk is a city in northern Poland by the Baltic Sea. There are many colourful buildings and many boats
@@ -690,9 +690,9 @@ Gdansk:
   title: Gdańsk
   url: https://en.wikivoyage.org/wiki/Gda%C5%84sk
 Geneve:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5402710
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5451888
   source: wikivoyage
   text: Geneva, Switzerland's second-most populous city and the largest French-speaking city in Switzerland, is
     one of the world's major centres of international diplomacy, having served as the site of the headquarters of
@@ -700,9 +700,9 @@ Geneve:
   title: Geneva
   url: https://en.wikivoyage.org/wiki/Geneva
 Genoa:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5402718
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5444255
   source: wikivoyage
   text: Genoa is a historic port city in northern Italy, the capital of the Liguria region. As a tourist attraction,
     it is often overshadowed by cities such as Rome or Venice, even though it has a long history as a rich and powerful
@@ -710,9 +710,9 @@ Genoa:
   title: Genoa
   url: https://en.wikivoyage.org/wiki/Genoa
 Glasgow:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5424954
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5451953
   source: wikivoyage
   text: Glasgow is the largest city in Scotland on Clydeside in the Central Belt. Glasgow reinvented itself from
     the 1990s, one of the most successful examples in Britain, with a range of developments in industry, culture,
@@ -721,9 +721,9 @@ Glasgow:
   title: Glasgow
   url: https://en.wikivoyage.org/wiki/Glasgow
 Granada:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5402985
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5444304
   source: wikivoyage
   text: Granada is a city in Granada Province in the Andalucia region of Spain. Rich in history and culture, Granada
     is a very worthwhile city in Spain for a tourist. In addition to a rich multicultural history, the Alhambra
@@ -732,9 +732,9 @@ Granada:
   title: Granada
   url: https://en.wikivoyage.org/wiki/Granada
 Göteborg:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5418614
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5446488
   source: wikivoyage
   text: Gothenburg is Sweden's second largest city with 600,000 inhabitants, and about 1 million in the metropolitan
     area. The city lies on Sweden's West Coast, at the outlet of the Göta River. Gothenburg has a long industrial
@@ -742,7 +742,7 @@ Göteborg:
   title: Gothenburg
   url: https://en.wikivoyage.org/wiki/Gothenburg
 Hamburg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5410580
   source: wikivoyage
@@ -752,14 +752,14 @@ Hamburg:
   title: Hamburg
   url: https://en.wikivoyage.org/wiki/Hamburg
 Hannover:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5403674
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5431990
   source: wikivoyage
   text: Hanover is the capital of Lower Saxony in Germany, with a population of around 558,000. Hanover built a
     huge exhibition complex for the World Expo in 2000 and has been host to several of the biggest exhibitions in
     the world. Consequently, it calls itself the "Expo City" or "Exhibition City". Hanover also played host to the
-    2006 Association Football World Cup. The major language spoken is German.
+    2006 FIFA World Cup. The major language spoken is German.
   title: Hanover
   url: https://en.wikivoyage.org/wiki/Hanover
 Haparanda:
@@ -774,9 +774,9 @@ Haparanda:
   title: Haparanda
   url: https://en.wikivoyage.org/wiki/Haparanda
 Helsinki:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5423683
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5435824
   source: wikivoyage
   text: Helsinki is Finland's capital and largest city. Helsinki combines modern and historic architectural styles
     with beautiful open spaces. The city is surrounded by hundreds of tiny islands, and is a cultural bridge between
@@ -785,16 +785,16 @@ Helsinki:
   title: Helsinki
   url: https://en.wikivoyage.org/wiki/Helsinki
 Hendaye:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5330355
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5430122
   source: wikivoyage
   text: Hendaye (Hendaia in Basque) is the furthest point in the South West of France you can go, a frontier town
     with Hondarribia, Spain and confined on the edge of both the Atlantic Ocean and Pyrenees Mountains.
   title: Hendaye
   url: https://en.wikivoyage.org/wiki/Hendaye
 Holyhead:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5273239
   source: wikivoyage
@@ -804,9 +804,9 @@ Holyhead:
   title: Holyhead
   url: https://en.wikivoyage.org/wiki/Holyhead
 Iasi:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5422000
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5450171
   source: wikivoyage
   text: Iaşi is the second city of Romania after Bucharest, the national capital, by population and in cultural,
     historical and academic importance. It is the second largest university centre in Romania. Tourism in the city
@@ -815,7 +815,7 @@ Iasi:
   title: Iași
   url: https://en.wikivoyage.org/wiki/Ia%C8%99i
 Innsbruck:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5405211
   source: wikivoyage
@@ -826,7 +826,7 @@ Innsbruck:
   title: Innsbruck
   url: https://en.wikivoyage.org/wiki/Innsbruck
 Irun:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5397440
   section: Understand
@@ -838,9 +838,9 @@ Irun:
   title: Irun
   url: https://en.wikivoyage.org/wiki/Irun
 Istanbul:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5425832
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5452341
   source: wikivoyage
   text: Istanbul is a very large city of fantastic history, culture and beauty. Called Byzantium in ancient times,
     the city's name was changed to Constantinople in 324 CE when it was rebuilt by the first Christian Roman Emperor,
@@ -861,7 +861,7 @@ Ivalo:
   title: Ivalo
   url: https://en.wikivoyage.org/wiki/Ivalo
 Izmir:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5405572
   section: Understand
@@ -873,7 +873,7 @@ Izmir:
   title: Izmir
   url: https://en.wikivoyage.org/wiki/Izmir
 Kaisiadorys:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 1376269031
   source: wikipedia
@@ -883,9 +883,9 @@ Kaisiadorys:
   title: Kaišiadorys
   url: https://en.wikipedia.org/wiki/Kai%C5%A1iadorys
 Kaunas:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5406397
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5447818
   source: wikivoyage
   text: Kaunas at the edge of Sūduva region is the second-largest city in Lithuania, with a population of 304,000
     in 2024. The main reason to visit is its Old Town, connected to the 19th-century New Town along Laisvės alėja.
@@ -893,9 +893,9 @@ Kaunas:
   title: Kaunas
   url: https://en.wikivoyage.org/wiki/Kaunas
 Koblenz:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5413504
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5444940
   source: wikivoyage
   text: Koblenz is a major city in the state of Rhineland-Palatinate (northern), Germany. It has about 114,000 inhabitants
     in 2026. The city is the northmost point of the Upper Middle Rhine Valley within UNESCO World Heritage site.
@@ -903,7 +903,7 @@ Koblenz:
   title: Koblenz
   url: https://en.wikivoyage.org/wiki/Koblenz
 Kolding:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5407496
   source: wikivoyage
@@ -913,9 +913,9 @@ Kolding:
   title: Kolding
   url: https://en.wikivoyage.org/wiki/Kolding
 Krakow:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5426114
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5436380
   source: wikivoyage
   text: Kraków is the chief city of Małopolskie Province in the south of Poland and was the capital of the country
     during the Middle Ages. At its core is a beautifully-preserved medieval town on the banks of the River Wisła
@@ -924,9 +924,9 @@ Krakow:
   title: Kraków
   url: https://en.wikivoyage.org/wiki/Krak%C3%B3w
 Kuopio:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5426217
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5434224
   source: wikivoyage
   text: Kuopio is the capital and largest city of North Savonia. The city is surrounded by lakes from three sides,
     which supplies loads of beaches and the feeling of water being always close. Some of the wooden houses arranged
@@ -934,18 +934,18 @@ Kuopio:
   title: Kuopio
   url: https://en.wikivoyage.org/wiki/Kuopio
 Kyiv:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5413110
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5442372
   source: wikivoyage
   text: Kyiv is the capital of Ukraine, as well as the country's largest and most vibrant city. It is a city where
     the golden domes of Orthodox cathedrals sit amidst royal palaces and the grey concrete of Soviet Brutalist buildings.
   title: Kyiv
   url: https://en.wikivoyage.org/wiki/Kyiv
 Köln:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5400339
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5434643
   source: wikivoyage
   text: Cologne is a city on the Rhine river in North Rhine-Westphalia. It is the fourth largest city in Germany
     with around 1.1 million residents (2025). It is one of the nation's media, tourism and business hotspots, and
@@ -954,7 +954,7 @@ Köln:
   title: Cologne
   url: https://en.wikivoyage.org/wiki/Cologne
 L'Hospitalet:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 1381857991
   source: wikipedia
@@ -975,9 +975,9 @@ Las Palmas:
   title: Las Palmas
   url: https://en.wikivoyage.org/wiki/Las_Palmas
 Lecce:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5408603
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5452758
   source: wikivoyage
   text: Lecce is a city in the Apulia region of Italy. Lecce has been dubbed "the Florence of the south". Whereas
     many people skip it in favour of the nearby beach towns of the Salento peninsula, this city, distinguished by
@@ -1017,9 +1017,9 @@ Leipzig:
   title: Leipzig
   url: https://en.wikivoyage.org/wiki/Leipzig
 Lille:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5409144
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5445200
   source: wikivoyage
   text: Lille is the core of one of the largest metropolitan agglomerations in France. It has a large and handsome
     historic centre with beautiful, Flemish-influenced architecture. As a major economic and academic centre, with
@@ -1027,15 +1027,15 @@ Lille:
   title: Lille
   url: https://en.wikivoyage.org/wiki/Lille
 Lisbon:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5409287
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5439697
   source: wikivoyage
-  text: Lisbon is the capital of Portugal situated on seven hills at the wide mouth of the river Tagus (Tejo) where
-    it meets the Atlantic Ocean. With 545,000 residents in the city and 3.0 million in the Lisbon Region (2024)
-    and a thriving mix of Portugal's rich history and vivid contemporary culture, Lisbon enchants travellers with
-    its white bleached limestone buildings, intimate alleyways, and an easy going charm that makes it a popular
-    year round destination.
+  text: Lisbon is the capital of Portugal on seven hills at the wide mouth of the river Tagus (Tejo) where it meets
+    the Atlantic Ocean. There are 545,000 residents in the city and 3.0 million in the Lisbon Region (2024). Lisbon
+    has a thriving mix of Portugal's rich history and vivid contemporary culture, and enchants travellers with its
+    white bleached limestone buildings, intimate alleyways, and an easy going charm that makes it a popular year
+    round destination.
   title: Lisbon
   url: https://en.wikivoyage.org/wiki/Lisbon
 Liverpool:
@@ -1051,9 +1051,9 @@ Liverpool:
   title: Liverpool
   url: https://en.wikivoyage.org/wiki/Liverpool
 Liège:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5409384
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5436606
   source: wikivoyage
   text: Liège is the largest city of Wallonia. This industrial city is actually quite green, with wide boulevards,
     an interesting, if a bit disorderly, mix of architecture from different periods, much greenery and picturesque
@@ -1062,9 +1062,9 @@ Liège:
   title: Liège
   url: https://en.wikivoyage.org/wiki/Li%C3%A8ge
 Ljubljana:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5409389
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5452821
   source: wikivoyage
   text: Ljubljana ("lee-oo-blee-AH-nuh") is the small but delightful capital of Slovenia. While the city's population
     had grown to 295,500 in 2020, the sights and amenities are concentrated in the charming old centre. It's full
@@ -1073,9 +1073,9 @@ Ljubljana:
   title: Ljubljana
   url: https://en.wikivoyage.org/wiki/Ljubljana
 London:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5426796
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5451756
   source: wikivoyage
   text: Vibrant and truly multicultural, London is a megalopolis of people, ideas and frenetic energy. The capital
     and largest city of the United Kingdom sits on the River Thames in South-East England. Greater London has a
@@ -1084,9 +1084,9 @@ London:
   title: London
   url: https://en.wikivoyage.org/wiki/London
 Lugano:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5409890
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5452887
   source: wikivoyage
   text: Lugano is a lakeside city in Ticino, the Italian-speaking part of southern Switzerland, and is the largest
     Italian-speaking city in Switzerland and outside Italy. Part of a temperate micro-climate, Lugano offers palm
@@ -1095,9 +1095,9 @@ Lugano:
   title: Lugano
   url: https://en.wikivoyage.org/wiki/Lugano
 Luxembourg:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5409934
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5445277
   source: wikivoyage
   text: The city of Luxembourg is the capital of the namesake country, and with a population just under 135,000
     (2024), it is the second smallest national capital of the European Union, after Malta's Valletta. Very different
@@ -1117,9 +1117,9 @@ Lviv:
   title: Lviv
   url: https://en.wikivoyage.org/wiki/Lviv
 Lyon:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5410011
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5436734
   source: wikivoyage
   text: Lyon is the capital of the French administrative region of Auvergne-Rhône-Alpes. A city of half a million,
     Lyon alone is the country's third-largest city, but its metropolitan area is only second in population to Paris.
@@ -1128,9 +1128,9 @@ Lyon:
   title: Lyon
   url: https://en.wikivoyage.org/wiki/Lyon
 Madrid:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5410094
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5430841
   source: wikivoyage
   text: Madrid is Spain's capital and largest city. A city that has been marked by Spain's varied and tumultuous
     history, Madrid has some of Europe's most impressive cultural and architectural heritage, which includes grand
@@ -1139,9 +1139,9 @@ Madrid:
   title: Madrid
   url: https://en.wikivoyage.org/wiki/Madrid
 Malaga:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5411982
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5437112
   source: wikivoyage
   text: Málaga is a city of 590,000 people (2024) in the southern Spanish region of Andalucia, and the largest city
     on the Costa del Sol. The city offers beaches, hiking, architectural sites, art museums, and excellent shopping
@@ -1150,9 +1150,9 @@ Malaga:
   title: Málaga
   url: https://en.wikivoyage.org/wiki/M%C3%A1laga
 Malmö:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5418622
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5436774
   source: wikivoyage
   text: Malmö is Sweden's third largest city with a population of about 352,000 (2021), and the capital of the province
     of Scania (Skåne) on the southern tip of the country. Malmö is a port city on the Öresund strait, facing Copenhagen
@@ -1161,9 +1161,9 @@ Malmö:
   title: Malmö
   url: https://en.wikivoyage.org/wiki/Malm%C3%B6
 Manchester:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5411968
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5445184
   source: wikivoyage
   text: Manchester is a vibrant, post-industrial gem at the heart of North West England. The city that used to be
     nicknamed 'Cottonopolis' (a reference to its most famous export) has hung up its clogs and, thanks to successive
@@ -1172,9 +1172,9 @@ Manchester:
   title: Manchester
   url: https://en.wikivoyage.org/wiki/Manchester
 Marrakech:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5415021
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5452905
   source: wikivoyage
   text: 'Marrakech, also spelt Marrakesh, is one of the imperial cities of Morocco. Marrakech is the main tourist
     destination in Morocco. The city is divided into two parts: the Medina, the historical city, and the new European
@@ -1182,9 +1182,9 @@ Marrakech:
   title: Marrakech
   url: https://en.wikivoyage.org/wiki/Marrakech
 Marseille:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5428950
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5436856
   source: wikivoyage
   text: With 1.6 million people in its urban area (2019), Marseille is the second most populated city of France
     (and third urban area) the biggest Mediterranean port and the economic center of the Provence-Alpes-Côte d'Azur
@@ -1193,7 +1193,7 @@ Marseille:
   title: Marseille
   url: https://en.wikivoyage.org/wiki/Marseille
 Messina:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5411059
   source: wikivoyage
@@ -1204,9 +1204,9 @@ Messina:
   title: Messina
   url: https://en.wikivoyage.org/wiki/Messina
 Milan:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5411179
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5436984
   source: wikivoyage
   text: Milan is financially the most important city in Italy, and home to the Borsa Italiana stock exchange. It
     is the second most populous city proper in the country, but sits at the centre of Italy's largest urban and
@@ -1214,7 +1214,7 @@ Milan:
   title: Milan
   url: https://en.wikivoyage.org/wiki/Milan
 Mockava:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 1377765968
   source: wikipedia
@@ -1224,9 +1224,9 @@ Mockava:
   title: Mockava
   url: https://en.wikipedia.org/wiki/Mockava
 Monaco:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5427085
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5445555
   source: wikivoyage
   text: 'The Principality of Monaco is a wealthy city-state on the Mediterranean Sea, bounded by the French Riviera.
     Though tiny, the country is packed with entertainment for those with money to burn: think yachts and casinos,
@@ -1234,7 +1234,7 @@ Monaco:
   title: Monaco
   url: https://en.wikivoyage.org/wiki/Monaco
 Montpellier:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5411417
   source: wikivoyage
@@ -1244,9 +1244,9 @@ Montpellier:
   title: Montpellier
   url: https://en.wikivoyage.org/wiki/Montpellier
 Munich:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5411779
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5443379
   source: wikivoyage
   text: Munich is the capital of the federal state of Bavaria in the south of Germany. Within the city limits, Munich
     in 2024 has a population of just under 1.6 million, the third most populous city in Germany. Greater Munich
@@ -1265,9 +1265,9 @@ Murcia:
   title: Murcia (city)
   url: https://en.wikivoyage.org/wiki/Murcia_%28city%29
 Nantes:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5412240
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5437150
   source: wikivoyage
   text: Nantes is the capital of Pays de la Loire region in northwest France. Historically it was part of Brittany,
     whose dukes built up its castle and made the town their capital. It was also a major port on the Loire. Nowadays
@@ -1275,9 +1275,9 @@ Nantes:
   title: Nantes
   url: https://en.wikivoyage.org/wiki/Nantes
 Naples:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5412277
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5451034
   source: wikivoyage
   text: Naples in Italy is an ancient port on the Mediterranean sea. With just short of a million citizens, is the
     third most populous municipality. Metropolitan Naples is one of Italy's largest metropolitan areas, at three
@@ -1295,9 +1295,9 @@ Narva:
   title: Narva
   url: https://en.wikivoyage.org/wiki/Narva
 Narvik:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5424735
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5431275
   source: wikivoyage
   text: Narvik is a city in Nordland in northern Norway. The town of Narvik has a population of about 14,000, while
     the entire municipality has a population of about 18,000. The city sits along the southern shore of the Ofot
@@ -1305,9 +1305,9 @@ Narvik:
   title: Narvik
   url: https://en.wikivoyage.org/wiki/Narvik
 Newcastle:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5412575
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5437192
   source: wikivoyage
   text: Newcastle upon Tyne is a city in Tyne and Wear in the north-east of England. It's an industrial but lively,
     cultural place on the north bank of the River Tyne, with a population of just over 300,000 in 2019, and another
@@ -1316,9 +1316,9 @@ Newcastle:
   title: Newcastle upon Tyne
   url: https://en.wikivoyage.org/wiki/Newcastle_upon_Tyne
 Nice:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5426019
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5449463
   source: wikivoyage
   text: Nice is a large city in France on the French Riviera. It's a popular destination for vacationers young and
     old, with something to offer nearly everyone. It is well known for the beautiful view on the Promenade des Anglais,
@@ -1359,7 +1359,7 @@ Odesa:
   title: Odesa
   url: https://en.wikivoyage.org/wiki/Odesa
 Offenburg:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5413122
   source: wikivoyage
@@ -1370,9 +1370,9 @@ Offenburg:
   title: Offenburg
   url: https://en.wikivoyage.org/wiki/Offenburg
 Oslo:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5413481
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5438513
   source: wikivoyage
   text: Oslo is Norway's capital and largest city, with 700,000 citizens in the city proper and about 1.5 million
     inhabitants in greater Oslo. It is in the East of the country in the Oslofjorden fjord, extending over an inlet
@@ -1381,9 +1381,9 @@ Oslo:
   title: Oslo
   url: https://en.wikivoyage.org/wiki/Oslo
 Osnabrück:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5413515
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5437445
   source: wikivoyage
   text: Osnabrück is a city of 165,000 people (2018) in Lower Saxony. It is one of the four largest cities in Lower
     Saxony, and sits in a valley penned between the Wiehen Hills and the northern tip of the Teutoburg Forest. After
@@ -1392,9 +1392,9 @@ Osnabrück:
   title: Osnabrück
   url: https://en.wikivoyage.org/wiki/Osnabr%C3%BCck
 Oulu:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5419897
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5437464
   source: wikivoyage
   text: Oulu is the biggest city in Northern Finland, with about 210,000 inhabitants (in 2021). Once known for wood
     tar and salmon, Oulu has become a major high-tech centre, particularly in IT and wellness technology. Oulu has
@@ -1402,9 +1402,9 @@ Oulu:
   title: Oulu
   url: https://en.wikivoyage.org/wiki/Oulu
 Palermo:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5421947
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5437524
   source: wikivoyage
   text: Palermo is on the northern coast of the Italian island of Sicily. It is a city with a thousand years of
     history, beautiful Arab-Norman architecture, amazing food, and lively neighbourhoods. It is a bit scruffy around
@@ -1412,7 +1412,7 @@ Palermo:
   title: Palermo
   url: https://en.wikivoyage.org/wiki/Palermo
 Palma:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5413753
   source: wikivoyage
@@ -1423,9 +1423,9 @@ Palma:
   title: Palma de Mallorca
   url: https://en.wikivoyage.org/wiki/Palma_de_Mallorca
 Paris:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5427625
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5453926
   source: wikivoyage
   text: Paris, the cosmopolitan capital of France, has the reputation of being the most beautiful and romantic of
     all cities, brimming with historic associations and remaining vastly influential in the realms of culture, art,
@@ -1433,9 +1433,9 @@ Paris:
   title: Paris
   url: https://en.wikivoyage.org/wiki/Paris
 Patras:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5414035
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5453941
   source: wikivoyage
   text: Patras is the third largest city of Greece, after Athens and Thessaloniki. It is the capital of the Prefecture
     of Achaea on the Peloponnese and the western gateway into the country, thanks to numerous ferry connections
@@ -1443,9 +1443,9 @@ Patras:
   title: Patras
   url: https://en.wikivoyage.org/wiki/Patras
 Penzance:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5414156
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5449589
   source: wikivoyage
   text: Penzance is the most south-westerly town in West Cornwall. Famous for its association with the Gilbert and
     Sullivan opera (now often played as a musical) The Pirates of Penzance, the town is an ideal base for exploring
@@ -1465,9 +1465,9 @@ Podgorica:
   title: Podgorica
   url: https://en.wikivoyage.org/wiki/Podgorica
 Porto:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5424721
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5449642
   source: wikivoyage
   text: Porto is Portugal's second largest city and the capital of the Northern region, and a busy industrial and
     commercial centre. The city isn't very populous (about 238,000 inhabitants in 2024), but the Porto metropolitan
@@ -1476,7 +1476,7 @@ Porto:
   title: Porto
   url: https://en.wikivoyage.org/wiki/Porto
 Porto Torres:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5414850
   source: wikivoyage
@@ -1496,7 +1496,7 @@ Poznań:
   title: Poznań
   url: https://en.wikivoyage.org/wiki/Pozna%C5%84
 Pozzallo:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5247469
   source: wikivoyage
@@ -1506,9 +1506,9 @@ Pozzallo:
   title: Pozzallo
   url: https://en.wikivoyage.org/wiki/Pozzallo
 Prague:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5414909
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5446151
   source: wikivoyage
   text: Prague is the capital and largest city of the Czech Republic. The city's historic buildings and narrow,
     winding streets are testament to its centuries-old role as capital of the historic region of Bohemia. Prague
@@ -1527,7 +1527,7 @@ Pristina:
   title: Pristina
   url: https://en.wikivoyage.org/wiki/Pristina
 Przemyśl:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5415103
   source: wikivoyage
@@ -1536,7 +1536,7 @@ Przemyśl:
   title: Przemyśl
   url: https://en.wikivoyage.org/wiki/Przemy%C5%9Bl
 Rabat:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5415477
   section: Understand
@@ -1548,7 +1548,7 @@ Rabat:
   title: Rabat
   url: https://en.wikivoyage.org/wiki/Rabat
 Reggio di Calabria:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5415651
   source: wikivoyage
@@ -1559,9 +1559,9 @@ Reggio di Calabria:
   title: Reggio Calabria
   url: https://en.wikivoyage.org/wiki/Reggio_Calabria
 Riga:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5425540
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5438068
   source: wikivoyage
   text: Riga is the financial, creative, and cultural centre of Latvia. It is the capital and the largest city in
     Latvia, it is also the second largest city in the Baltic States after the Lithuanian capital Vilnius. The city
@@ -1570,9 +1570,9 @@ Riga:
   title: Riga
   url: https://en.wikivoyage.org/wiki/Riga
 Rimini:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5427742
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5441519
   source: wikivoyage
   text: Rimini is a resort town in Emilia-Romagna, on Italy's east coast. Rimini is a thriving, bustling resort
     on the Italian Riviera that boasts "over a thousand hotels". It is one of the least pretentious towns in Italy.
@@ -1581,9 +1581,9 @@ Rimini:
   title: Rimini
   url: https://en.wikivoyage.org/wiki/Rimini
 Rome:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5427803
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5438158
   source: wikivoyage
   text: Rome, the 'Eternal City', is the capital and largest city of Italy and of the Lazio region. It's the famed
     city of the Roman Empire, the Seven Hills, La Dolce Vita, the Vatican City and Three Coins in the Fountain.
@@ -1592,7 +1592,7 @@ Rome:
   title: Rome
   url: https://en.wikivoyage.org/wiki/Rome
 Rostock:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5416053
   source: wikivoyage
@@ -1613,9 +1613,9 @@ Rotterdam:
   title: Rotterdam
   url: https://en.wikivoyage.org/wiki/Rotterdam
 Rovaniemi:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5427058
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5438205
   source: wikivoyage
   text: Rovaniemi, on the Arctic Circle, is the capital, transport hub and main commercial centre of Lapland, Finland's
     northernmost province. The city is 2,613 km (1,623 mi) south of the North Pole. It is a highly popular tourist
@@ -1623,9 +1623,9 @@ Rovaniemi:
   title: Rovaniemi
   url: https://en.wikivoyage.org/wiki/Rovaniemi
 Ruse:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5416230
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5450740
   source: wikivoyage
   text: Ruse is a port city on the Danube in North Bulgaria. It is the sixth largest city in Bulgaria, and one of
     the two main river crossings to Romania. It has a rich legacy of fin-de-siècle European architecture that calls
@@ -1633,7 +1633,7 @@ Ruse:
   title: Ruse
   url: https://en.wikivoyage.org/wiki/Ruse
 Salerno:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5416810
   source: wikivoyage
@@ -1643,9 +1643,9 @@ Salerno:
   title: Salerno
   url: https://en.wikivoyage.org/wiki/Salerno
 San Marino:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5417169
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5454615
   source: wikivoyage
   text: San Marino, completely surrounded by Italy, is one of the world's smallest countries, and claims to be the
     world's oldest republic. Most cultural attractions are in the capital city, which is also named San Marino.
@@ -1665,9 +1665,9 @@ Santa Cruz de Tenerife:
   title: Santa Cruz de Tenerife
   url: https://en.wikivoyage.org/wiki/Santa_Cruz_de_Tenerife
 Santiago de Compostela:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5417427
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5438391
   source: wikivoyage
   text: Santiago de Compostela is the capital city of Galicia in northwest Spain. It's named for Saint James, one
     of the twelve Apostles of Christ, and in legend is his burial site. It's therefore become a pilgrimage destination,
@@ -1676,9 +1676,9 @@ Santiago de Compostela:
   title: Santiago de Compostela
   url: https://en.wikivoyage.org/wiki/Santiago_de_Compostela
 Sarajevo:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5422169
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5438404
   source: wikivoyage
   text: Sarajevo is the capital of Bosnia and Herzegovina, and its largest city. Sarajevo is very tourist friendly,
     especially pedestrian area in the Old Town in the centre of the city. Sarajevo is a cosmopolitan European capital
@@ -1687,9 +1687,9 @@ Sarajevo:
   title: Sarajevo
   url: https://en.wikivoyage.org/wiki/Sarajevo
 Seinäjoki:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5417708
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5438466
   source: wikivoyage
   text: Seinäjoki is a city in Southern Ostrobothnia. Seinäjoki is the biggest city and the centre of the Region
     of South Ostrobothnia, in western Finland. It is in the junction of five railways and at the intersection of
@@ -1698,9 +1698,9 @@ Seinäjoki:
   title: Seinäjoki
   url: https://en.wikivoyage.org/wiki/Sein%C3%A4joki
 Sevilla:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5427990
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5446561
   source: wikivoyage
   text: Seville is Andalusia's capital. With heritage from the Arabs and from the Age of Discovery, as well as the
     flamenco scene, Seville is a diverse destination. Tourist facilities are top-notch and the city is buzzing with
@@ -1729,9 +1729,9 @@ Skopje:
   title: Skopje
   url: https://en.wikipedia.org/wiki/Skopje
 Sofia:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5418393
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5450220
   source: wikivoyage
   text: Sofia is the capital and largest city of Bulgaria, with about 2 million citizens (including suburbs). It
     is a dynamic European capital, distinguished by its unique combination of European and communist-style architecture
@@ -1740,9 +1740,9 @@ Sofia:
   title: Sofia
   url: https://en.wikivoyage.org/wiki/Sofia
 Split:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5418713
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5432242
   source: wikivoyage
   text: Split is a city in Central Dalmatia, Croatia, and the seat of the Split-Dalmatia county. The city was built
     around the Diocletian palace where the locals sought refuge centuries ago. Wandering the historic centre of
@@ -1750,9 +1750,9 @@ Split:
   title: Split
   url: https://en.wikivoyage.org/wiki/Split
 Stavanger:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5426558
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5438805
   source: wikivoyage
   text: Stavanger is Norway's fourth largest city, at almost 150,000 residents (2023). It is the largest city in,
     and the administrative centre of, Rogaland county in West Norway. Stavanger is the centre of the Norwegian oil
@@ -1761,9 +1761,9 @@ Stavanger:
   title: Stavanger
   url: https://en.wikivoyage.org/wiki/Stavanger
 Stockholm:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5423698
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5449822
   source: wikivoyage
   text: Stockholm is Sweden's capital and largest city, with nearly a million inhabitants in the city, and 2.4 million
     within Stockholm County (as of 2021). The inner city is made up of 14 islands across Lake Mälaren and three
@@ -1771,7 +1771,7 @@ Stockholm:
   title: Stockholm
   url: https://en.wikivoyage.org/wiki/Stockholm
 Storlien:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5418990
   section: Understand
@@ -1783,9 +1783,9 @@ Storlien:
   title: Storlien
   url: https://en.wikivoyage.org/wiki/Storlien
 Stranraer:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5419009
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5446733
   source: wikivoyage
   text: Stranraer is a town in Dumfries and Galloway near the tip of southwest Scotland. It's a port with ferries
     to Northern Ireland, though nowadays these all sail from Cairnryan a few miles north. The town itself (population
@@ -1794,9 +1794,9 @@ Stranraer:
   title: Stranraer
   url: https://en.wikivoyage.org/wiki/Stranraer
 Strasbourg:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5419011
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5438862
   source: wikivoyage
   text: Strasbourg, in Alsace, is the capital of the Grand-Est region of France and is most widely known for hosting
     a number of important European institutions. It is also famous for its beautiful historical centre - the Grande
@@ -1804,9 +1804,9 @@ Strasbourg:
   title: Strasbourg
   url: https://en.wikivoyage.org/wiki/Strasbourg
 Stuttgart:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5428504
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5438876
   source: wikivoyage
   text: Stuttgart is known as a centre of mechanical and automobile engineering with the headquarters of the world-famous
     Bosch, Mercedes and Porsche within its metropolitan area. It does not, however, resemble most other industry
@@ -1815,7 +1815,7 @@ Stuttgart:
   title: Stuttgart
   url: https://en.wikivoyage.org/wiki/Stuttgart
 Subotica:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5428119
   source: wikivoyage
@@ -1826,7 +1826,7 @@ Subotica:
   title: Subotica
   url: https://en.wikivoyage.org/wiki/Subotica
 Sundsvall:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5419138
   source: wikivoyage
@@ -1837,9 +1837,9 @@ Sundsvall:
   title: Sundsvall
   url: https://en.wikivoyage.org/wiki/Sundsvall
 Syracuse:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5419309
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5438919
   source: wikivoyage
   text: Syracuse is a city of 122,000 people (2017) on the eastern coast of Sicily. The city has a rich Greek and
     Roman history, culture, amphitheatres, and architecture. Syracuse is a good base for exploring south-east Sicily,
@@ -1858,7 +1858,7 @@ Szczecin:
   title: Szczecin
   url: https://en.wikivoyage.org/wiki/Szczecin
 Szeged:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5419315
   source: wikivoyage
@@ -1868,9 +1868,9 @@ Szeged:
   title: Szeged
   url: https://en.wikivoyage.org/wiki/Szeged
 Tallinn:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5425488
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5450114
   source: wikivoyage
   text: Tallinn is Estonia's capital and largest city. Tallinn is an important port of the Baltic Sea, with the
     busy passenger section of the port reaching the foothill of the picturesque medieval Old Town, which has been
@@ -1878,9 +1878,9 @@ Tallinn:
   title: Tallinn
   url: https://en.wikivoyage.org/wiki/Tallinn
 Tampere:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5421776
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5442397
   source: wikivoyage
   text: Tampere is the third largest city in Finland with around 260,000 inhabitants, and around 410,000 in the
     metropolitan area. Located 170 km north of the Finnish coastal capital Helsinki, it is also the most populous
@@ -1889,9 +1889,9 @@ Tampere:
   title: Tampere
   url: https://en.wikivoyage.org/wiki/Tampere
 Tanger:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5419499
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5432384
   source: wikivoyage
   text: Tangier is an important port city in Morocco. The third most populous city in the country, it's a popular
     entry point to Morocco and Africa as a whole due to its proximity to Spain, and an interesting destination in
@@ -1899,7 +1899,7 @@ Tanger:
   title: Tangier
   url: https://en.wikivoyage.org/wiki/Tangier
 Tanger Med:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 1385135775
   source: wikipedia
@@ -1910,9 +1910,9 @@ Tanger Med:
   title: Tanger Med
   url: https://en.wikipedia.org/wiki/Tanger_Med
 Taormina:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5426414
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5449940
   section: Understand
   source: wikivoyage
   text: Taormina is a town in the province of Messina on the east coast of Sicily. Taormina is a charming hillside
@@ -1921,9 +1921,9 @@ Taormina:
   title: Taormina
   url: https://en.wikivoyage.org/wiki/Taormina
 Tarifa:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5411915
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5432388
   source: wikivoyage
   text: Tarifa is a small town in the Province of Cádiz in Andalusia. It's the southernmost point of mainland Europe
     and the closest to Africa, just 14 km away across the Strait of Gibraltar. That line between continents is taken
@@ -1943,9 +1943,9 @@ The Hague:
   title: The Hague
   url: https://en.wikivoyage.org/wiki/The_Hague
 Thessaloniki:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5428620
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5451571
   source: wikivoyage
   text: Thessaloniki is the capital of Macedonia, and with one million inhabitants (2025), the second largest city
     in Greece. It is a city with a continuous 3,000-year history, preserving relics of its Roman, Byzantine and
@@ -1954,9 +1954,9 @@ Thessaloniki:
   title: Thessaloniki
   url: https://en.wikivoyage.org/wiki/Thessaloniki
 Tirana:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5420205
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5449720
   source: wikivoyage
   text: Tirana is the bustling and relatively modernised capital of Albania. It is the most important economic,
     financial, political and trade centre in the country. Tourists often find the city charming, with both cosmopolitan
@@ -1964,9 +1964,9 @@ Tirana:
   title: Tirana
   url: https://en.wikivoyage.org/wiki/Tirana
 Torino:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5420671
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5450180
   source: wikivoyage
   text: Turin is a city in the Piedmont region of northwestern Italy, with a population of about 844,000 in 2023,
     and another 1.5 million across its metropolitan area. For many visitors it's simply the place where their budget
@@ -1974,9 +1974,9 @@ Torino:
   title: Turin
   url: https://en.wikivoyage.org/wiki/Turin
 Toulouse:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5420441
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5442470
   source: wikivoyage
   text: Toulouse is the chief city of Haute-Garonne in the Occitanie region of France. It stands north of the Pyrenees
     on the River Garonne, halfway between the Atlantic and the Mediterranean. Toulouse is the fourth largest city
@@ -1984,9 +1984,9 @@ Toulouse:
   title: Toulouse
   url: https://en.wikivoyage.org/wiki/Toulouse
 Trieste:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5420511
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5429157
   source: wikivoyage
   text: Trieste (Triest in German, Trst in Slovenian and Croatian) is a city in North-East Italy that was once a
     very influential and powerful centre of politics, literature, music, art and culture under Austrian-Hungarian
@@ -1995,9 +1995,9 @@ Trieste:
   title: Trieste
   url: https://en.wikivoyage.org/wiki/Trieste
 Trondheim:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5426561
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5446874
   source: wikivoyage
   text: Trondheim, formerly Trondhjem or Nidaros, is an old city in central Norway. It is a key city in Norway,
     its skyline dominated by the lovely cathedral and its city life dominated by the university. Central Trondheim
@@ -2005,7 +2005,7 @@ Trondheim:
   title: Trondheim
   url: https://en.wikivoyage.org/wiki/Trondheim
 Tunis:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5428276
   source: wikivoyage
@@ -2016,9 +2016,9 @@ Tunis:
   title: Tunis
   url: https://en.wikivoyage.org/wiki/Tunis
 Turku:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5427083
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5444976
   source: wikivoyage
   text: Turku is Finland's oldest city, and used to be the country's largest until the mid-19th century. Believed
     to have been founded in the early 13th century, it is the cradle of modern Finnish culture and has extensively
@@ -2026,10 +2026,20 @@ Turku:
     and the city has been called "Finland's gateway to the West".
   title: Turku
   url: https://en.wikivoyage.org/wiki/Turku
+Udine:
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5420794
+  source: wikivoyage
+  text: Udine is the capital of the Province of Udine in the Italian Region of Friuli-Venezia Giulia. Friuli is
+    known as a region of wines, prosciutto di San Daniele and Montasio cheese. Udine is an excellent location to
+    taste these products and to start a visit to this less traveled part of Italy.
+  title: Udine
+  url: https://en.wikivoyage.org/wiki/Udine
 Umeå:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5428316
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5436260
   source: wikivoyage
   text: Umeå, called Ume by locals, is a city near the mouth of the Ume River. It is the capital of Västerbotten
     County in northern Sweden, and with about 110,000 citizens it is the largest city in Norrland. Umeå is known
@@ -2047,9 +2057,9 @@ Utrecht:
   title: Utrecht
   url: https://en.wikivoyage.org/wiki/Utrecht
 Vaasa:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5421569
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5450245
   section: Understand
   source: wikivoyage
   text: Vaasa is the capital of the administrative region Ostrobothnia, Western Finland. The surrounding municipality
@@ -2058,9 +2068,9 @@ Vaasa:
   title: Vaasa
   url: https://en.wikivoyage.org/wiki/Vaasa
 Valencia:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5421033
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5452894
   source: wikivoyage
   text: Valencia is a charming old city and the capital of the Valencian Community. With just over 830,000 inhabitants
     in 2023, it is Spain’s third-largest city and, after Barcelona, the most significant cultural centre along the
@@ -2069,7 +2079,7 @@ Valencia:
   title: Valencia
   url: https://en.wikivoyage.org/wiki/Valencia
 Valga:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5426633
   section: Understand
@@ -2081,7 +2091,7 @@ Valga:
   title: Valga
   url: https://en.wikivoyage.org/wiki/Valga
 Valletta:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5421062
   source: wikivoyage
@@ -2091,7 +2101,7 @@ Valletta:
   title: Valletta
   url: https://en.wikivoyage.org/wiki/Valletta
 Varna:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5421981
   source: wikivoyage
@@ -2102,7 +2112,7 @@ Varna:
   title: Varna
   url: https://en.wikivoyage.org/wiki/Varna
 Vatican:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5415991
   source: wikivoyage
@@ -2113,7 +2123,7 @@ Vatican:
   title: Rome/Vatican
   url: https://en.wikivoyage.org/wiki/Rome/Vatican
 Venice:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5421501
   source: wikivoyage
@@ -2124,9 +2134,9 @@ Venice:
   title: Venice
   url: https://en.wikivoyage.org/wiki/Venice
 Ventimiglia:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 1384109667
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 1390095155
   source: wikipedia
   text: Ventimiglia is a resort town in the province of Imperia, Liguria, on the Italian Riviera in northern Italy.
     It is located 130 km (81 mi) west of Genoa, and 7 km (4.3 mi) from the French-Italian border, on the Gulf of
@@ -2135,7 +2145,7 @@ Ventimiglia:
   title: Ventimiglia
   url: https://en.wikipedia.org/wiki/Ventimiglia
 Verona:
-  checked: '2026-11-13'
+  checked: '2026-12-11'
   fetched: '2026-11-13'
   revid: 5421317
   section: Understand
@@ -2147,9 +2157,9 @@ Verona:
   title: Verona
   url: https://en.wikivoyage.org/wiki/Verona
 Vienna:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5421378
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5450282
   source: wikivoyage
   text: Vienna is the capital of Austria and by far its most populous city, with an urban population of 2 million
     and a metropolitan population of 2.9 million (2023). It is the country's artistic, cultural, economic and political
@@ -2157,9 +2167,9 @@ Vienna:
   title: Vienna
   url: https://en.wikivoyage.org/wiki/Vienna
 Villa San Giovanni:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 1383729323
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 1386831332
   source: wikipedia
   text: Villa San Giovanni is a port city and a municipality in the Metropolitan City of Reggio Calabria of Calabria,
     Italy. In 2025 its population was 12,676 with a decrease of 2.5% until 2016 and in 2020 an increase of 3.7%.
@@ -2168,9 +2178,9 @@ Villa San Giovanni:
   title: Villa San Giovanni
   url: https://en.wikipedia.org/wiki/Villa_San_Giovanni
 Vilnius:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5421497
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5439210
   source: wikivoyage
   text: Vilnius is the capital and largest city of Lithuania. It has a beautiful baroque Old Town, listed as a UNESCO
     World Heritage Site, and excellent tourist facilities in all price ranges. It stands on the River Neris in the
@@ -2178,9 +2188,9 @@ Vilnius:
   title: Vilnius
   url: https://en.wikivoyage.org/wiki/Vilnius
 Vitoria-Gasteiz:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5362330
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5432900
   source: wikivoyage
   text: Vitoria-Gasteiz is in the heart of the Basque Country in Spain. The old town has some of the best preserved
     medieval streets and plazas in the region and it is one of very few cities with two cathedrals. The city also
@@ -2189,9 +2199,9 @@ Vitoria-Gasteiz:
   title: Vitoria-Gasteiz
   url: https://en.wikivoyage.org/wiki/Vitoria-Gasteiz
 Warsaw:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5421915
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5442918
   source: wikivoyage
   text: Warsaw is Poland's capital and largest city. Warsaw is a bustling metropolis and one of the European Union's
     fastest-developing capitals and the Union's ninth most populous urban centre. It has a mixture of new and old
@@ -2200,9 +2210,9 @@ Warsaw:
   title: Warsaw
   url: https://en.wikivoyage.org/wiki/Warsaw
 Wroclaw:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5422759
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5450473
   source: wikivoyage
   text: Wrocław is the largest city in Lower Silesia in Poland. It is home to 674,000 people within the city limits
     (2022) and the metropolitan area has a population of 1.3 million making it the largest city in Western Poland.
@@ -2210,9 +2220,9 @@ Wroclaw:
   title: Wrocław
   url: https://en.wikivoyage.org/wiki/Wroc%C5%82aw
 Zagreb:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5428550
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5452765
   section: Understand
   source: wikivoyage
   text: Zagreb is a city in Central Croatia and the capital of Croatia. The city has a charming medieval 'old city'
@@ -2232,9 +2242,9 @@ Zaragoza:
   title: Zaragoza
   url: https://en.wikivoyage.org/wiki/Zaragoza
 Zürich:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5423286
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5450602
   source: wikivoyage
   text: Zurich is the largest city in Switzerland and an international financial centre. Zurich is close to some
     excellent skiing resorts and many people headed for the Swiss Alps don't spend much time in Zurich itself, but
@@ -2242,9 +2252,9 @@ Zürich:
   title: Zurich
   url: https://en.wikivoyage.org/wiki/Zurich
 Östersund:
-  checked: '2026-11-13'
-  fetched: '2026-11-13'
-  revid: 5423366
+  checked: '2026-12-11'
+  fetched: '2026-12-11'
+  revid: 5450632
   section: Understand
   source: wikivoyage
   text: Östersund is the seat of Jämtland County in Norrland in Sweden. It was founded in 1786, as the only Swedish

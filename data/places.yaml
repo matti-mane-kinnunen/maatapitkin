@@ -257,6 +257,7 @@ places:
   Narva: {lat: 59.369, lon: 28.197, country: EE}  # station, set by hand
   Ivalo: {lat: 68.658, lon: 27.540, country: FI}  # Lapland; bus station (Petsamontie 7), set by hand
   Odesa: {lat: 46.487, lon: 30.729, country: UA, aliases: [Odessa, Одеса, Одесса], no_flights: true}  # Starosinna bus station, set by hand; no_flights: Ukrainian airspace closed (as Kyiv)
+  Udine: {lat: 46.056, lon: 13.242, country: "IT", db: 8300115}  # added by add_leg.py
 
 # European capitals with no legs yet — reported by the build as coverage gaps.
 not_yet_covered:
