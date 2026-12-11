@@ -17,7 +17,7 @@ const out = cases.map(c => {
   const j = res.steps, legs = j.filter(s => s.kind === "leg");
   let fares = {};
   if (c.fares) {                                  // src/fares.js on the trip
-    const f = F.analyse(j, r.net.places, c.fares, r.startDay, c.residence ?? null, c.today == null ? null : r.startDay + c.today);
+    const f = F.analyse(j, r.net.places, c.fares, r.startDay, c.residence ?? null, c.today == null ? null : r.startDay + c.today, c.traveller);
     fares = { pass_days: f.days.map(d => `day ${d.day - r.startDay + 1}`), best: f.best.name,
               costs: Object.fromEntries(f.options.map(o => [o.name, Math.round(o.typical)])),
               separate_only: f.separateOnly.map(l => [l.from, l.to]) };

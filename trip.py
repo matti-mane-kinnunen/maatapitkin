@@ -48,15 +48,15 @@ const legs = res.steps.filter(s => s.kind === "leg"), end = legs[legs.length - 1
 console.log(`\nHome ${day(end)} ${clk(end)} - ${Math.floor(end / R.DAY) + 1} days, ${legs.length} legs, ` +
   `${res.steps.filter(s => s.kind === "stay").reduce((n, s) => n + s.nights, 0)} hotel nights on the way`);
 const F = require(process.argv[1] + "/src/fares.js");
-const f = F.analyse(res.steps, net.places, a.fares, r.startDay, a.residence, Math.round(Date.parse(a.today + "T00:00:00Z") / 864e5));
+const f = F.analyse(res.steps, net.places, a.fares, r.startDay, a.residence, Math.round(Date.parse(a.today + "T00:00:00Z") / 864e5), a.traveller);
 const eur = x => "€" + Math.round(x);
-console.log(`\nInterrail travel days: ${f.days.length} (residence ${a.residence})`);
+console.log(`\nInterrail travel days: ${f.days.length} (residence ${a.residence}, ${a.traveller})`);
 for (const d of f.days) console.log(`  ${d.date}  ${d.legs.map(l => l.from + "-" + l.to).join(", ")}  ` +
   `separate ~${eur(d.sep[1])}, reservations ${d.res[0] === d.res[1] ? eur(d.res[0]) : eur(d.res[0]) + "-" + eur(d.res[1])}`);
 for (const l of f.separateOnly) console.log(`  own ticket needed: ${l.from}-${l.to} ${l.service} ~${eur(l.price[1])}`);
 if (f.uncovered.length) console.log(`Not included: ${f.uncovered.map(l => `${l.from}-${l.to} (${l.mode})`).join(", ")}` +
   ` - about ${eur(f.uncoveredEstimate[0])}-${eur(f.uncoveredEstimate[2])}`);
-console.log("\nTickets (adult, 2nd class; rough):");
+console.log(`\nTickets (${a.traveller}, 2nd class; rough):`);
 for (const o of f.options) console.log(`  ${(o.name + (o.price ? " (" + eur(o.price) + ")" : "")).padEnd(38)} ${eur(o.typical).padStart(6)}   ${eur(o.low)}-${eur(o.high)}` +
   (o.paidDays && o.paidDays.length ? `   + separate tickets on ${o.paidDays.join(", ")}` : ""));
 console.log(f.close ? `\nToo close to call between ${f.options[0].name} and ${f.options[1].name}.` : `\nCheapest: ${f.best.name}.`);
@@ -72,6 +72,7 @@ def main() -> None:
     ap.add_argument("--leave", default="09:00", help="leave each stop at (default 09:00)")
     ap.add_argument("--no-night", action="store_true", help="no night trains")
     ap.add_argument("--residence", default=None, help="country of residence, e.g. SE (default: the start's country)")
+    ap.add_argument("--traveller", default="adult", choices=["adult", "youth", "senior"], help="pass price and separate-ticket factor (data/fares.yaml)")
     a = ap.parse_args()
     if len(a.places) < 3:
         ap.error("give a start, at least one stop and an end")
@@ -95,7 +96,7 @@ def main() -> None:
     payload = {"data": export(net), "date": date, "time": a.start, "leave": a.leave, "night": not a.no_night,
                "start": name(a.places[0]), "end": name(a.places[-1]), "stops": stops,
                "fares": make_trip.fares(ROOT / "data"), "today": dt.date.today().isoformat(),
-               "residence": a.residence or net.places[name(a.places[0])]["country"]}
+               "residence": a.residence or net.places[name(a.places[0])]["country"], "traveller": a.traveller}
     node = shutil.which("node") or sys.exit("trip.py runs src/router.js in Node, which was not found. On a Mac: brew install node")
     p = subprocess.run([node, "-e", JS, str(ROOT)], input=json.dumps(payload), text=True)
     sys.exit(p.returncode)
