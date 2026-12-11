@@ -602,6 +602,9 @@ Barcelona -> Madrid : IRY 6200 19:40-22:42      # Iryo, not in Transitous; run d
 Madrid -> Badajoz : A 190 08:51-13:38           # Alvia (Chamartín 08:30, Atocha 08:51); daily (Matti, bahn.de)
 Madrid -> Badajoz : A 192 16:17-21:15           # Alvia, from Chamartín (Matti, bahn.de); daily (Matti, bahn.de)
 Madrid -> Badajoz : A 194 18:20-23:12           # Alvia, from Chamartín (Matti, bahn.de); daily (Matti, bahn.de)
+Badajoz -> Madrid : A 291 06:29-10:46   # daily, Alvia to Atocha (Matti, bahn.de 11.12.2026; current notices on bahn.de); the way back (IDEA-29)
+Badajoz -> Madrid : A 293 07:21-11:51   # daily, Alvia to Atocha (Matti, bahn.de 11.12.2026; current notices on bahn.de)
+Badajoz -> Madrid : A 295 17:38-22:17   # daily, Alvia to Atocha (Matti, bahn.de 11.12.2026; current notices on bahn.de)
 Badajoz -> Entroncamento : R 482 14:09-15:55    # via Elvas and Abrantes; run days not checked, entered as daily
 Entroncamento -> Lisbon : IC 512 15:59-17:00    # run days not checked, entered as daily
 
