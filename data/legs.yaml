@@ -3842,3 +3842,6 @@ legs:
   - {from: Tarifa, to: Algeciras, dep: "18:30", arr: "19:00", service: "FRS shuttle 18:30", mode: bus, checked: 2026-12-11, source: manual}
   - {from: Tarifa, to: Algeciras, dep: "20:30", arr: "21:00", service: "FRS shuttle 20:30", mode: bus, checked: 2026-12-11, source: manual}
   - {from: Tarifa, to: Algeciras, dep: "22:30", arr: "23:00", service: "FRS shuttle 22:30", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Sarajevo, to: Zagreb, dep: "09:30", arr: "17:00", service: "Globtour 09:30", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Sarajevo, to: Zagreb, dep: "12:30", arr: "20:55", service: "Croatia Buses 12:30", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Sarajevo, to: Zagreb, dep: "22:00", arr: "06:00", service: "Centrotrans 22:00", mode: bus, night: true, checked: 2026-12-11, source: manual}

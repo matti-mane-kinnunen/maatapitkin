@@ -494,6 +494,9 @@ Barcelona -> Andorra la Vella : Alsa 19:30 bus 19:30-22:50
 # -- Sarajevo: no trains across the Croatia-Bosnia border, and a gap inside Bosnia since 2025 (Seat61) --
 Zagreb -> Sarajevo : Coach 12:30 bus 12:30-20:55          # Seat61, Nov 2026: usually daily; bus station is an 18-min walk from Zagreb station
 Zagreb -> Sarajevo : Coach 16:45 bus 16:45-23:55          # Seat61, Nov 2026
+Sarajevo -> Zagreb : Globtour 09:30 bus 09:30-17:00   # daily, direct, €47 (Matti, bus booking site 11.12.2026); the way back (IDEA-29)
+Sarajevo -> Zagreb : Croatia Buses 12:30 bus 12:30-20:55   # daily, direct, €48 (Matti, bus booking site 11.12.2026)
+Sarajevo -> Zagreb : Centrotrans 22:00 bus night 22:00-06:00   # daily, direct night bus, €52 (Matti, bus booking site 11.12.2026)
 
 # -- San Marino --
 Rimini -> San Marino : Bonelli bus every 60 08:10-19:10 0:50   # Seat61, Nov 2026: 'every hour or so' 08:10-19:25 in winter (06:45-20:30 in summer), fewer on winter Sundays; from outside Rimini station
