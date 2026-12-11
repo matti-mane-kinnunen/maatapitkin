@@ -396,7 +396,6 @@ legs:
   - {from: Stockholm, to: Malmö, service: "519", mode: train, runs: "sun", times: ["19:21-23:59"], query: "*", checked: 2026-12-07, source: transitous}
   - {from: Bucharest, to: Ruse, dep: "10:46", arr: "13:40", service: "1095", mode: train, checked: 2026-10-30, source: manual}
   - {from: Ruse, to: Sofia, dep: "14:25", arr: "20:41", service: "IC463", mode: train, checked: 2026-10-30, source: manual}
-  - {from: Holyhead, to: Dublin, dep: "07:30", arr: "11:00", service: "IrishFerry", mode: ferry, checked: 2026-10-30, source: manual}
   - {from: Patras, to: Athens, dep: "14:30", arr: "17:30", service: "?", mode: bus, checked: 2026-10-30, source: manual}
   - {from: Durrës, to: Tirana, dep: "10:00", arr: "12:40", service: "?", mode: bus, checked: 2026-10-30, source: manual}
   - {from: Lisbon, to: Faro, service: "IC", mode: train, times: ["08:31-11:27", "10:14-13:31", "14:14-17:39", "17:31-20:23", "18:44-22:03"], query: "*", checked: 2026-12-07, source: transitous}
@@ -3882,3 +3881,7 @@ legs:
   - {from: Dublin, to: Holyhead, dep: "07:30", arr: "11:00", service: "Irish Ferries 07:30", mode: ferry, checked: 2026-12-11, source: manual}
   - {from: Dublin, to: Holyhead, dep: "13:45", arr: "17:15", service: "Irish Ferries 13:45", mode: ferry, checked: 2026-12-11, source: manual}
   - {from: Dublin, to: Holyhead, dep: "19:45", arr: "23:15", service: "Irish Ferries 19:45", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Holyhead, to: Dublin, dep: "01:30", arr: "05:00", service: "Irish Ferries 01:30", mode: ferry, night: true, checked: 2026-12-11, source: manual}
+  - {from: Holyhead, to: Dublin, dep: "07:30", arr: "11:00", service: "Irish Ferries 07:30", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Holyhead, to: Dublin, dep: "13:15", arr: "16:45", service: "Irish Ferries 13:15", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Holyhead, to: Dublin, dep: "19:30", arr: "23:00", service: "Irish Ferries 19:30", mode: ferry, checked: 2026-12-11, source: manual}
