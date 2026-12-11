@@ -264,3 +264,31 @@
   fares: *rates
   costs: {"Separate tickets": 278}
 
+# Travellers: the pass price for the age group; separate tickets x the traveller's factor (not a berth).
+- name: fares - youth - the youth pass price and cheaper separate tickets
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "09:00", arr: "11:00", service: T2}
+    - {from: C, to: A, dep: "09:00", arr: "12:00", service: T4}
+  stops: [[B, 1], [C, 1]]
+  residence: FI
+  traveller: youth
+  fares: &ages
+    separate: {per_km: 1.0, route_factor: 1.0, low: 1.0, high: 1.0, night_berth: 40}
+    travellers: {adult: {label: Adult, separate: 1.0}, youth: {label: Youth, separate: 0.5}, senior: {label: Senior, separate: 0.9}}
+    passes:
+      - {name: Flexi 2, days: 2, window: 1m, price: 150, youth: 100, senior: 140}
+    rules:
+      - {service: "^NJ", night: true, fee: night_berth}
+  costs: {"Separate tickets": 222, "Flexi 2": 156}
+
+- name: fares - senior - a berth is not discounted
+  legs:
+    - {from: A, to: B, dep: "20:00", arr: "07:00", service: NJ 1, night: true}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  residence: FI
+  traveller: senior
+  fares: *ages
+  costs: {"Separate tickets": 240, "Flexi 2": 180}
+

@@ -59,25 +59,28 @@ function rate(ca, cb, cfg) {
 }
 
 /* The separate-ticket price of a leg: [low, typical, high]. soon: the train leaves within
-   rates.soon_days of today (bought late: rates.soon_factor dearer). */
-function separatePrice(leg, places, cfg, berth = false, soon = false) {
+   rates.soon_days of today (bought late: rates.soon_factor dearer). factor: the traveller's
+   (cfg.travellers[...].separate), on the ticket, not on a berth. */
+function separatePrice(leg, places, cfg, berth = false, soon = false, factor = 1) {
   // a berth only on the trains the night-train rule names (a seat train running at night has none)
   const s = cfg.separate, r = cfg.rates, a = places[leg.frm], b = places[leg.to];
   const f = soon && r ? r.soon_factor : 1;
-  const typ = (a && b ? km(a, b) * s.route_factor * rate(a.country, b.country, cfg) * f : 0) + (berth ? s.night_berth : 0);
+  const typ = (a && b ? km(a, b) * s.route_factor * rate(a.country, b.country, cfg) * f * factor : 0) + (berth ? s.night_berth : 0);
   return [typ * (r ? r.low : s.low), typ, typ * (r ? r.high : s.high)];
 }
 
 /* steps: Router.trip's steps; startDay: the router's startDay; residence: a country code;
-   today: today's day number (as startDay), for the bought-late factor (null: none).
+   today: today's day number (as startDay), for the bought-late factor (null: none);
+   traveller: a key of cfg.travellers (adult, youth, senior) - the pass price and the separate-ticket factor.
    Returns {legs, days, uncovered, separateOnly, options, best, close, notes}. */
-function analyse(steps, places, cfg, startDay, residence, today = null) {
+function analyse(steps, places, cfg, startDay, residence, today = null, traveller = "adult") {
+  const factor = ((cfg.travellers || {})[traveller] || {}).separate ?? 1;
   const legs = steps.filter(s => s.kind === "leg").map(s => {
     const c = classify(s.leg, places, cfg);
     const dep = places[s.leg.frm] || {}, arr = places[s.leg.to] || {}, day = startDay + fdiv(s.dep, DAY);
     const soon = today != null && cfg.rates != null && day - today < cfg.rates.soon_days;
     return { from: s.leg.frm, to: s.leg.to, service: s.leg.service, mode: s.leg.mode || "train", night: !!s.leg.night,
-             day, dep: s.dep, soon, ...c, price: separatePrice(s.leg, places, cfg, c.berth, soon),
+             day, dep: s.dep, soon, ...c, price: separatePrice(s.leg, places, cfg, c.berth, soon, factor),
              home: residence != null && (dep.country === residence || arr.country === residence) };
   });
   const notes = [];
@@ -130,7 +133,7 @@ function analyse(steps, places, cfg, startDay, residence, today = null) {
                  low: fixed[0] + sum(days, d => d.sep[0]), typical: fixed[1] + sum(days, d => d.sep[1]), high: fixed[2] + sum(days, d => d.sep[2]) });
   const sale = 1 - (cfg.sale_pct || 0) / 100;
   if (days.length) for (const p of cfg.passes || []) {
-    const k = p.days || Infinity, price = Math.round(p.price * sale * 100) / 100;
+    const k = p.days || Infinity, price = Math.round((traveller === "adult" ? p.price : p[traveller] ?? p.price) * sale * 100) / 100;
     // best set of days: for each window start, the k days in it that save most (only those that save)
     let best = null;
     for (const s of days) {

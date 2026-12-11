@@ -3,7 +3,14 @@
 # Every number has a source; `placeholder` marks a guess to replace with real data.
 
 currency: EUR
-traveller: adult, 2nd class            # v1 (Matti, Q-7)
+# 2nd class only (Matti, Q-7; 1st class left out 11.12.2026). Travellers (Matti, 11.12.2026): the pass
+# price is the list price for the age group (`passes` below); separate tickets are the adult rates
+# x `separate` - a flat guess (Claude's, from memory, unverified: youth and senior discounts on
+# ordinary tickets differ by country and often need a railcard). Ages as Interrail's conditions.
+travellers:
+  adult:  {label: "Adult (28-59)", separate: 1.0}
+  youth:  {label: "Youth (12-27)", separate: 0.75}
+  senior: {label: "Senior (60+)",  separate: 0.9}
 
 # Separate tickets: per-country EUR/km rates, the range and the bought-late factor come from
 # data/fares_rates.yaml (fares_from_greenpeace.py, Greenpeace's 2025 fare survey; D-76), on the CO2
@@ -16,21 +23,23 @@ separate:
   high: 1.5
   night_berth: 40                     # placeholder: couchette on a night train, both with a pass and without
 
-# Interrail Global Pass, adult 2nd class. Source: Interrail Global Pass price list 2026 (CFR Calatori,
-# cfrcalatori.ro/wp-content/uploads/2026/01/Interrail-Global-Pass-iunie-2026-EN.pdf), read 11.12.2026.
+# Interrail Global Pass, 2nd class: price = adult, youth, senior. Source: Interrail Global Pass price list
+# 2026 (CFR Calatori, cfrcalatori.ro/wp-content/uploads/2026/01/Interrail-Global-Pass-iunie-2026-EN.pdf),
+# read 11.12.2026; youth and senior from HZPP "Eurail / Interrail Pass: Prices 2026" (hzpp.hr), read
+# 11.12.2026 - its adult column is the same as CFR's.
 # Interrail often runs sales; set sale_pct by hand when one is on.
 sale_pct: 0
 passes:
-  - {name: "Flexi 4 days in 1 month",  days: 4,  window: 1m, price: 283}
-  - {name: "Flexi 5 days in 1 month",  days: 5,  window: 1m, price: 318}
-  - {name: "Flexi 7 days in 1 month",  days: 7,  window: 1m, price: 381}
-  - {name: "Flexi 10 days in 2 months", days: 10, window: 2m, price: 447}
-  - {name: "Flexi 15 days in 2 months", days: 15, window: 2m, price: 553}
-  - {name: "15 days continuous",       window: 15d, price: 476}
-  - {name: "22 days continuous",       window: 22d, price: 586}
-  - {name: "1 month continuous",       window: 1m,  price: 696}
-  - {name: "2 months continuous",      window: 2m,  price: 826}
-  - {name: "3 months continuous",      window: 3m,  price: 956}
+  - {name: "Flexi 4 days in 1 month",  days: 4,  window: 1m, price: 283, youth: 212, senior: 255}
+  - {name: "Flexi 5 days in 1 month",  days: 5,  window: 1m, price: 318, youth: 239, senior: 286}
+  - {name: "Flexi 7 days in 1 month",  days: 7,  window: 1m, price: 381, youth: 286, senior: 343}
+  - {name: "Flexi 10 days in 2 months", days: 10, window: 2m, price: 447, youth: 335, senior: 402}
+  - {name: "Flexi 15 days in 2 months", days: 15, window: 2m, price: 553, youth: 415, senior: 498}
+  - {name: "15 days continuous",       window: 15d, price: 476, youth: 357, senior: 428}
+  - {name: "22 days continuous",       window: 22d, price: 586, youth: 440, senior: 527}
+  - {name: "1 month continuous",       window: 1m,  price: 696, youth: 522, senior: 626}
+  - {name: "2 months continuous",      window: 2m,  price: 826, youth: 620, senior: 743}
+  - {name: "3 months continuous",      window: 3m,  price: 956, youth: 717, senior: 860}
 
 # What a pass does for a leg. The first rule that matches wins; a train that matches nothing is
 # covered with no fee. service: a regular expression on the service name (case-insensitive);

@@ -1798,6 +1798,26 @@ dear west, Britain dearest) that a single rate missed.
 range and "check before you buy". To refresh: run the script on a newer sheet. Places in the survey
 that we lack (e.g. Salzburg, Graz, Cluj) could be added as aliases to use more of it.
 
+## D-77 Youth and senior travellers in the trip planner; 1st class left out
+**Date:** 11.12.2026 · **Status:** Accepted
+
+**Context.** The planner compared passes and separate tickets for an adult in 2nd class only (D-75, Q-7).
+
+**Decision.** A "Traveller" choice: adult (28-59), youth (12-27), senior (60+), 2nd class. The pass price is
+Interrail's 2026 list price for the age group (CFR Calatori's list for adults, HZPP's for youth and senior;
+their adult columns agree). Separate tickets: the adult rates (D-76) × a flat factor - youth 0.75, senior
+0.9 - a rough guess shown as such in "How?", applied to the ticket, not to a night-train berth. The choice
+is kept in the trip's link (an extra last part, only when not adult; older links still open as adult).
+1st class is left out for now (Matti): there is no data for separate 1st-class tickets.
+
+**Why.** Youth and seniors ask the same question in the FB groups, and the pass prices are exact. Real
+youth/senior discounts on ordinary tickets differ by country and often need a railcard, so a single
+factor is the honest level of detail for now.
+
+**Consequences.** Per-country youth/senior rules could replace the factors later; 1st class would need
+1st-class fares and 1st-class reservation fees. Next: the cheapest route (up to a day slower, hotel
+nights on the way counted at a rough price).
+
 ---
 
 ## Template for a new decision
