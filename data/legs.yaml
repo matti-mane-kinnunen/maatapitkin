@@ -400,7 +400,6 @@ legs:
   - {from: Ruse, to: Sofia, dep: "14:25", arr: "20:41", service: "IC463", mode: train, checked: 2026-10-30, source: manual}
   - {from: Holyhead, to: Dublin, dep: "07:30", arr: "11:00", service: "IrishFerry", mode: ferry, checked: 2026-10-30, source: manual}
   - {from: Patras, to: Athens, dep: "14:30", arr: "17:30", service: "?", mode: bus, checked: 2026-10-30, source: manual}
-  - {from: Bari, to: Durrës, dep: "22:00", arr: "07:00", service: "?", mode: ferry, night: true, checked: 2026-10-30, source: manual}
   - {from: Durrës, to: Tirana, dep: "10:00", arr: "12:40", service: "?", mode: bus, checked: 2026-10-30, source: manual}
   - {from: Lisbon, to: Faro, service: "IC", mode: train, times: ["08:31-11:27", "10:14-13:31", "14:14-17:39", "17:31-20:23", "18:44-22:03"], query: "*", checked: 2026-12-07, source: transitous}
   - {from: Lisbon, to: Faro, service: "IC", mode: train, runs: "sun", times: ["08:23-11:27"], query: "*", checked: 2026-12-07, source: transitous}
@@ -3856,3 +3855,5 @@ legs:
   - {from: Tirana, to: Durrës, service: "Riki Trans", mode: bus, every: 60, first: "07:00", last: "21:00", duration: "0:40", checked: 2026-12-11, source: manual}
   - {from: Durrës, to: Bari, dep: "22:00", arr: "08:00", service: "Ferry 22:00", mode: ferry, night: true, checked: 2026-12-11, source: manual}
   - {from: Durrës, to: Bari, dep: "23:00", arr: "08:00", service: "Ferry 23:00", mode: ferry, night: true, checked: 2026-12-11, source: manual}
+  - {from: Bari, to: Durrës, dep: "22:00", arr: "08:00", service: "Ferry 22:00", mode: ferry, night: true, checked: 2026-12-11, source: manual}
+  - {from: Bari, to: Durrës, dep: "23:00", arr: "08:00", service: "Ferry 23:00", mode: ferry, night: true, checked: 2026-12-11, source: manual}
