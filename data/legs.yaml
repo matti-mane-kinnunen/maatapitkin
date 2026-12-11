@@ -48,7 +48,6 @@ legs:
 
   # --- Balkans, Greece, Turkey ---------------------------------------------
   - {from: Sofia,     to: Istanbul,  dep: "18:40", arr: "06:34", service: 493 / 12504, mode: train, night: true}
-  - {from: Istanbul,  to: Ankara,    dep: "08:40", arr: "13:16", service: IC81006, mode: train}
   - {from: Bari, to: Patras, dep: "19:30", arr: "13:00", service: "Anek Superfast", mode: ferry, night: true, runs: "mon-sat", checked: 2026-10-31, source: manual}
   - {from: Ancona, to: Split, dep: "19:45", arr: "07:00", service: "Jadrolinija 53", mode: ferry, night: true, runs: "tue,fri", checked: 2026-10-31, source: manual}
   - {from: Bucharest, to: Chisinau,  dep: "19:20", arr: "08:10", service: "402", mode: train, night: true}
@@ -3898,3 +3897,17 @@ legs:
   - {from: Ankara, to: Istanbul, dep: "18:30", arr: "22:25", service: "YHT 81021", mode: train, checked: 2026-12-11, source: manual}
   - {from: Ankara, to: Istanbul, dep: "19:50", arr: "23:31", service: "YHT 81023", mode: train, checked: 2026-12-11, source: manual}
   - {from: Ankara, to: Istanbul, dep: "22:00", arr: "05:39", service: "Ankara Ekspresi 22001", mode: train, night: true, checked: 2026-12-11, source: manual}
+  - {from: Istanbul, to: Ankara, dep: "07:48", arr: "11:32", service: "YHT 81032", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Istanbul, to: Ankara, dep: "08:53", arr: "12:59", service: "YHT 81030", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Istanbul, to: Ankara, dep: "09:29", arr: "13:16", service: "YHT 81458", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Istanbul, to: Ankara, dep: "11:40", arr: "15:41", service: "YHT 81006", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Istanbul, to: Ankara, dep: "12:18", arr: "16:17", service: "YHT 81008", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Istanbul, to: Ankara, dep: "12:48", arr: "16:36", service: "YHT 81010", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Istanbul, to: Ankara, dep: "13:35", arr: "17:36", service: "YHT 81012", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Istanbul, to: Ankara, dep: "15:03", arr: "18:54", service: "YHT 81014", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Istanbul, to: Ankara, dep: "16:10", arr: "20:15", service: "YHT 81016", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Istanbul, to: Ankara, dep: "16:43", arr: "20:30", service: "YHT 81018", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Istanbul, to: Ankara, dep: "18:49", arr: "22:51", service: "YHT 81020", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Istanbul, to: Ankara, dep: "19:29", arr: "23:27", service: "YHT 81022", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Istanbul, to: Ankara, dep: "20:08", arr: "23:59", service: "YHT 81024", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Istanbul, to: Ankara, dep: "23:17", arr: "06:40", service: "Ankara Ekspresi 12002", mode: train, night: true, checked: 2026-12-11, source: manual}

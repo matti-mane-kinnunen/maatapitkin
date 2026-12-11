@@ -324,7 +324,20 @@ Budapest -> Bucharest : *
 Sofia -> Istanbul : 493 / 12504 night 18:40-06:34   # 2023 times - Transitous has no trains here; check by hand
 Sofia -> Istanbul : Kamil Koç 11:00 bus 11:00-20:30          # Matti, Nov 2026 (bus booking site): daily, direct, to Esenler bus station; local times (Istanbul +1 h)
 Sofia -> Istanbul : Kamil Koç 23:00 bus night 23:00-08:00    # Matti, Nov 2026: direct night bus, arrives 08:00 next day
-Istanbul -> Ankara : IC81006 08:40-13:16   # 2023 times - Transitous has no trains here; check by hand
+Istanbul -> Ankara : YHT 81032 07:48-11:32   # daily?; replaces the 2023 train IC81006 08:40-13:16 (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
+Istanbul -> Ankara : YHT 81030 08:53-12:59   # daily? (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
+Istanbul -> Ankara : YHT 81458 09:29-13:16   # daily? (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
+Istanbul -> Ankara : YHT 81006 11:40-15:41   # daily? (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
+Istanbul -> Ankara : YHT 81008 12:18-16:17   # daily? (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
+Istanbul -> Ankara : YHT 81010 12:48-16:36   # daily? (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
+Istanbul -> Ankara : YHT 81012 13:35-17:36   # daily? (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
+Istanbul -> Ankara : YHT 81014 15:03-18:54   # daily? (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
+Istanbul -> Ankara : YHT 81016 16:10-20:15   # daily? (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
+Istanbul -> Ankara : YHT 81018 16:43-20:30   # daily? (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
+Istanbul -> Ankara : YHT 81020 18:49-22:51   # daily? (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
+Istanbul -> Ankara : YHT 81022 19:29-23:27   # daily? (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
+Istanbul -> Ankara : YHT 81024 20:08-23:59   # daily? (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
+Istanbul -> Ankara : Ankara Ekspresi 12002 night 23:17-06:40   # daily?; night train (Matti, TCDD e-bilet, Thu 17.12.2026; from Istanbul Pendik)
 Ankara -> Istanbul : YHT 81005 07:35-11:18   # daily?; the way back (IDEA-29) (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
 Ankara -> Istanbul : YHT 81007 08:40-12:39   # daily? (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
 Ankara -> Istanbul : YHT 81009 09:20-13:09   # daily? (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
