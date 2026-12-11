@@ -3878,3 +3878,7 @@ legs:
   - {from: Tunis, to: Palermo, dep: "16:30", arr: "06:30", service: "Ferry 16:30", mode: ferry, night: true, runs: "thu", checked: 2026-12-11, source: manual}
   - {from: Tunis, to: Palermo, dep: "03:30", arr: "16:30", service: "Ferry 03:30", mode: ferry, night: true, runs: "sun", checked: 2026-12-11, source: manual}
   - {from: Algiers, to: Marseille, dep: "10:00", arr: "16:00", days: 1, service: "Corsica Linea", mode: ferry, night: true, runs: "wed", checked: 2026-12-11, source: manual}
+  - {from: Dublin, to: Holyhead, dep: "01:15", arr: "04:45", service: "Irish Ferries 01:15", mode: ferry, night: true, checked: 2026-12-11, source: manual}
+  - {from: Dublin, to: Holyhead, dep: "07:30", arr: "11:00", service: "Irish Ferries 07:30", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Dublin, to: Holyhead, dep: "13:45", arr: "17:15", service: "Irish Ferries 13:45", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Dublin, to: Holyhead, dep: "19:45", arr: "23:15", service: "Irish Ferries 19:45", mode: ferry, checked: 2026-12-11, source: manual}

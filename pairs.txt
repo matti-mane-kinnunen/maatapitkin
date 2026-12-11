@@ -185,6 +185,10 @@ Pozzallo -> Valletta : Virtu 20:30 Sun ferry 20:30-22:15 sun   # (Matti, virtufe
 Bucharest -> Ruse : 1095 10:46-13:40
 Ruse -> Sofia : IC463 14:25-20:41
 Holyhead -> Dublin : IrishFerry ferry 07:30-11:00
+Dublin -> Holyhead : Irish Ferries 01:15 ferry night 01:15-04:45   # daily cruise ferry; leaves inside the quiet hours, so marked night (Matti, irishferries.com 11.12.2026); the way back (IDEA-29)
+Dublin -> Holyhead : Irish Ferries 07:30 ferry 07:30-11:00   # daily cruise ferry (Matti, irishferries.com 11.12.2026)
+Dublin -> Holyhead : Irish Ferries 13:45 ferry 13:45-17:15   # daily cruise ferry (Matti, irishferries.com 11.12.2026)
+Dublin -> Holyhead : Irish Ferries 19:45 ferry 19:45-23:15   # daily cruise ferry (Matti, irishferries.com 11.12.2026)
 Patras -> Athens : ? bus 14:30-17:30
 Athens -> Patras : KTEL 09:00 bus 09:00-12:00   # every day of the week; 3 h (Matti, KTEL Athens-Patras timetable 11.12.2026); the way back (IDEA-29)
 Athens -> Patras : KTEL 11:00 bus 11:00-14:00   # every day of the week; 3 h (Matti, KTEL Athens-Patras timetable 11.12.2026); the way back (IDEA-29)
