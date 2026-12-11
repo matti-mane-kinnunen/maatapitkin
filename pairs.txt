@@ -251,6 +251,8 @@ Sevilla -> Granada : *
 # Madrid -> Badajoz : MD 10:55-16:11 – 2023 times, no longer runs (bahn.de 12.11.2026: three direct Alvias, below)
 Badajoz -> Abrantes : R 482 14:09-15:22   # daily (Matti, bahn.de 12.11.2026); Transitous has no trains here
 Badajoz -> Abrantes : R 486 19:41-20:53   # daily (Matti, bahn.de 12.11.2026); replaces the 2023 time R 19:41-20:52
+Abrantes -> Badajoz : R 481 09:38-12:54   # daily (Matti, bahn.de 11.12.2026); the way back (IDEA-29)
+Abrantes -> Badajoz : R 485 14:08-17:30   # daily (Matti, bahn.de 11.12.2026); the way back (IDEA-29)
 Abrantes -> Lisbon : IC 21:02-22:20   # 2023 times - Transitous has no trains here; check by hand
 Dublin -> Belfast : *
 Dublin -> Galway : *
