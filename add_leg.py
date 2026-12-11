@@ -28,6 +28,7 @@ with a list of times, so you type them once.
 from __future__ import annotations
 
 import argparse
+import copy
 import difflib
 import datetime as dt
 import fnmatch
@@ -100,13 +101,27 @@ def q(s: str) -> str:
 
 
 # --- places -------------------------------------------------------------------
+_PLACES: tuple = (None, None)
+
+
 def load_places() -> tuple[dict, dict]:
-    d = yaml.safe_load(PLACES.read_text())
+    """(places, not yet covered) from places.yaml, with names.yaml as aliases. Parsed once for each
+    version of the two files (it was parsed 4 times for every pairs.txt line); a fresh copy each time,
+    so a caller may change what it gets."""
+    global _PLACES
+    names_file = PLACES.parent / "names.yaml"
+    key = (PLACES.read_text(), names_file.read_text() if names_file.exists() else None)
+    if _PLACES[0] != key:
+        _PLACES = (key, _load_places(key[0], key[1]))
+    return copy.deepcopy(_PLACES[1])
+
+
+def _load_places(text: str, names_text: str | None) -> tuple[dict, dict]:
+    d = yaml.safe_load(text)
     places, missing = d["places"], d.get("not_yet_covered") or {}
     # local names (data/names.yaml, D-50) count as aliases: "Tukholma -> Turku" means Stockholm
-    names_file = PLACES.parent / "names.yaml"
-    if names_file.exists():
-        for key, v in (yaml.safe_load(names_file.read_text()) or {}).items():
+    if names_text is not None:
+        for key, v in (yaml.safe_load(names_text) or {}).items():
             for pool in (places, missing):
                 if key in pool and isinstance(v, dict):
                     p = dict(pool[key] or {})
@@ -283,19 +298,35 @@ def _norm(x) -> str:
     return re.sub(r"\s+", "", str(x or "")).casefold()
 
 
+_PARSED: tuple[str, list] = ("", [])
+
+
+def parsed_blocks(text: str) -> list:
+    """legs.yaml's entries as [(match, dict)], parsed once for each version of the file. Parsing all
+    ~2,500 entries took ~0.6 s and was done for every pairs.txt line (11.12.2026: some 15 minutes a
+    run); the text is read every time, so a file written in between is parsed again."""
+    global _PARSED
+    if _PARSED[0] != text:
+        out = []
+        for m in BLOCK_RE.finditer(text):
+            try:
+                d = yaml.safe_load(m.group(0).strip()[2:])
+            except yaml.YAMLError:
+                continue
+            if isinstance(d, dict):
+                out.append((m, d))
+        _PARSED = (text, out)
+    return _PARSED[1]
+
+
 def existing_all(frm: str, to: str, service: str, query: str | None = None) -> list:
     """The legs.yaml entries a lookup replaces: same places and the same request (`query`,
     e.g. '*' or 'FR*'), or - for a single train - the same service name. One request can
     have several entries (daily, Mon-Fri, Sat ...). Matching on the request means you can
     rename a '*' entry by hand and a rerun still finds it."""
-    text = LEGS.read_text()
     found = []
-    for m in BLOCK_RE.finditer(text):
-        try:
-            d = yaml.safe_load(m.group(0).strip()[2:])
-        except yaml.YAMLError:
-            continue
-        if not isinstance(d, dict) or d.get("from") != frm or d.get("to") != to:
+    for m, d in parsed_blocks(LEGS.read_text()):
+        if d.get("from") != frm or d.get("to") != to:
             continue
         if query:
             if _norm(d.get("query")) == _norm(query) or \
