@@ -779,3 +779,4 @@ Palermo -> Rome : *
 Pozzallo -> Syracuse : *
 Subotica -> Szeged : *
 Szeged -> Budapest : *
+Barcelona -> Paris : *            # the way back for trips (IDEA-28); only Paris -> Barcelona existed
