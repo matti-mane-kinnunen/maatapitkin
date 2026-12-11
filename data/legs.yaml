@@ -3913,3 +3913,4 @@ legs:
   - {from: Istanbul, to: Ankara, dep: "23:17", arr: "06:40", service: "Ankara Ekspresi 12002", mode: train, night: true, checked: 2026-12-11, source: manual}
   - {from: Istanbul, to: Sofia, dep: "23:13", arr: "10:28", service: "12503", mode: train, night: true, checked: 2026-12-11, source: manual}
   - {from: Chisinau, to: Bucharest, dep: "16:50", arr: "06:38", service: "INT 401 Prietenia", mode: train, night: true, checked: 2026-12-11, source: manual}
+  - {from: Ruse, to: Bucharest, dep: "14:15", arr: "16:53", service: "1094", mode: train, checked: 2026-12-11, source: manual}
