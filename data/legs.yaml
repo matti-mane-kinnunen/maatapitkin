@@ -3916,3 +3916,4 @@ legs:
   - {from: Ruse, to: Bucharest, dep: "14:15", arr: "16:53", service: "1094", mode: train, checked: 2026-12-11, source: manual}
   - {from: Sofia, to: Ruse, dep: "06:45", arr: "13:31", service: "E 201 / IC 462", mode: train, checked: 2026-12-11, source: manual}
   - {from: Sofia, to: Ruse, dep: "15:27", arr: "21:55", service: "IC 4610", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Kyiv, to: Budapest, dep: "12:05", arr: "06:56", service: "D 40749", mode: train, night: true, checked: 2026-12-11, source: manual}

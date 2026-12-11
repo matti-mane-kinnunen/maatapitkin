@@ -535,6 +535,8 @@ Mockava -> Vilnius : *
 Prague -> Przemyśl : RegioJet night 21:48-06:25      # Seat61, Nov 2026: daily; Transitous finds no trains
 Przemyśl -> Kyiv : UZ Intercity 09:49-20:10         # Seat61, Nov 2026: via Lviv (12:26)
 Warsaw -> Kyiv : Kyiv Express night 18:50-09:49     # Seat61, Nov 2026: from Warszawa Wschodnia
+Kyiv -> Budapest : D 40749 night 12:05-06:56   # daily sleeper to Budapest-Kelenföld, reservation needed; with EC 130 Budapest-Nyugati 08:12 -> Warsaw 19:37 it is Kyiv -> Warsaw (Matti, bahn.de 11.12.2026); the way back (IDEA-29)
+Budapest -> Warsaw : *   # EC 130 08:12-19:37 from Budapest-Nyugati (Matti, bahn.de 11.12.2026); only Warsaw -> Budapest existed (IDEA-29)
 Berlin -> Przemyśl : EC 59 08:31-18:48                # Matti, bahn.de, Nov 2026: S5 Berlin Hbf 08:31 -> Lichtenberg 08:50, EC 59 08:57 -> Przemyśl Główny 18:48; reservation required. Transitous misses it because of the S-Bahn start; Hbf time used so the change in Berlin is realistic
 
 # -- Andorra --
