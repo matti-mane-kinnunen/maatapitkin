@@ -82,6 +82,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-72 | Usage counts per control (GoatCounter events) | 4.12.2026 | Accepted |
 | D-73 | A backup schedule for the weekly run | 7.12.2026 | Accepted |
 | D-74 | The same journey on the other travel days, under the journey options | 8.12.2026 | Accepted |
+| D-75 | A trip planner page beside the maps (amends D-37) | 11.12.2026 | Accepted |
 
 ---
 
@@ -1735,6 +1736,41 @@ on Friday (ferry days); Tunis 112 h vs 56 h.
 
 **Consequences.** 3 texts × 7 languages, one bullet in each user guide (and the US guide); the page check clicks
 a day chip (tests/check_pages.py). Translations are Claude's – native-speaker check welcome.
+
+---
+
+## D-75 A trip planner page beside the maps (amends D-37)
+**Date:** 11.12.2026 · **Status:** Accepted (Matti)
+
+**Context.** IDEA-28: a common question in the Facebook groups is "are separate tickets cheaper than
+Interrail, and if not, which pass?". Answering it needs a multi-city trip (start, cities with nights,
+back home) worked out on our data, which D-37 ("not a journey planner") ruled out. Design:
+IDEA-27-trip-planner-design.md in the claude.ai project (written as "IDEA-27" before that number was
+found taken in the repo).
+
+**Decision.**
+- A separate page, `trip.html`: a sentence ("start from Stockholm, visit Paris, Milan, Vienna and
+  Berlin, one night each, back to Stockholm") fills an editable list of cities and nights; the list is
+  the real input. The eight maps stay as they are (D-37 still holds for them).
+- It is a sketch and a rough price comparison, not a booking system: check and book elsewhere
+  (bahn.de links per stretch, D-55).
+- Matti's choices for v1: English only; leave each city at 09:00 by default, changeable per city;
+  1 night when none is given, and a night is added when the arrival is at 22:00 or later (before the
+  night point); the user's order is kept (suggesting a better order later); country of residence asked,
+  defaulting to the start city's; adult 2nd class only; separate tickets at a simple guess (about
+  €10 per 100 km) until a price-collecting system is built after v1; ferries and uncovered buses shown
+  as "not included" with an estimate; the sentence is read by our own parser - never an LLM, since
+  the list is there to fix mistakes.
+- `Router.trip()` in src/router.js only: the weekly build makes no trips, so there is no Python twin;
+  tests/trip_cases.yaml runs it in Node on networks loaded with the real load(). The single journeys it
+  chains are the same code as the maps' (D-62).
+
+**Why.** Reuses the browser router (D-62) and stopovers (D-69): any start city works because
+router-data.js holds the whole network. A deterministic parser keeps the visitor's text in the browser
+and the results testable.
+
+**Consequences.** trip.py tries trips from the command line before the page exists. Next steps: pass
+travel days and the cost comparison, the parser, then the page.
 
 ---
 

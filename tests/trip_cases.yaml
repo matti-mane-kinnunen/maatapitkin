@@ -1,0 +1,112 @@
+# Trip cases (trip planner, IDEA-28): Router.trip in src/router.js only - the weekly build makes
+# no trips, so there is no Python half. tests/test_trip_cases.py loads each network with the real
+# load() (as tests/test_router_cases.py), exports it and runs tests/trip_cases.mjs in Node.
+#
+# A case: legs, places, settings, date, start (default 06:00) as in router_cases.yaml;
+# stops: [[place, nights], [place, nights, "HH:MM" leave], ...]; end (default A); leave (the
+# trip's default leaving time, default 09:00).
+# Answers: arrival ("day N HH:MM" home, or null), departures, stays ([place, nights] hotel
+# nights on the way), stopovers ([place, asked, added, nights, from, to]), fail (null or the
+# index of the first place that cannot be reached; len(stops) = the end).
+
+- name: chain - one night each, leave 09:00
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "09:00", arr: "11:00", service: T2}
+    - {from: B, to: C, dep: "12:00", arr: "14:00", service: T3}
+    - {from: C, to: A, dep: "09:00", arr: "12:00", service: T4}
+  stops: [[B, 1], [C, 1]]
+  arrival: "day 3 12:00"
+  departures: ["day 1 08:00", "day 2 09:00", "day 3 09:00"]
+  stopovers: [[B, 1, 0, 1, "day 1 10:00", "day 2 09:00"], [C, 1, 0, 1, "day 2 11:00", "day 3 09:00"]]
+  fail: null
+
+- name: own leaving time at one stop, two nights at the other
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "09:00", arr: "11:00", service: T2}
+    - {from: B, to: C, dep: "12:00", arr: "14:00", service: T3}
+    - {from: C, to: A, dep: "09:00", arr: "12:00", service: T4}
+  stops: [[B, 1, "11:00"], [C, 2]]
+  arrival: "day 4 12:00"
+  departures: ["day 1 08:00", "day 2 12:00", "day 4 09:00"]
+  stopovers: [[B, 1, 0, 1, "day 1 10:00", "day 2 12:00"], [C, 2, 0, 2, "day 2 14:00", "day 4 09:00"]]
+
+- name: arriving after 22:00 adds a night (Matti)
+  legs:
+    - {from: A, to: B, dep: "20:00", arr: "22:30", service: T1}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  arrival: "day 3 11:00"
+  stopovers: [[B, 1, 1, 2, "day 1 22:30", "day 3 09:00"]]
+
+- name: arriving just after midnight adds a night too
+  legs:
+    - {from: A, to: B, dep: "22:00", arr: "00:30", service: T1}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  arrival: "day 3 11:00"
+  stopovers: [[B, 1, 1, 2, "day 2 00:30", "day 3 09:00"]]
+
+- name: arriving 21:59 does not
+  legs:
+    - {from: A, to: B, dep: "20:00", arr: "21:59", service: T1}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  arrival: "day 2 11:00"
+  stopovers: [[B, 1, 0, 1, "day 1 21:59", "day 2 09:00"]]
+
+- name: 0 nights - only a change, with the change time
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "10:15", arr: "11:00", service: T2}
+    - {from: B, to: C, dep: "10:30", arr: "11:15", service: T3}
+  stops: [[B, 0]]
+  end: C
+  arrival: "day 1 11:15"
+  stopovers: [[B, 0, 0, 0, "day 1 10:00", "day 1 10:30"]]
+
+- name: a night train between stops is not one of the stay's nights
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "20:00", arr: "07:00", service: NJ, night: true}
+    - {from: C, to: A, dep: "09:00", arr: "12:00", service: T4}
+  stops: [[B, 1], [C, 1]]
+  arrival: "day 4 12:00"
+  departures: ["day 1 08:00", "day 2 20:00", "day 4 09:00"]
+  stopovers: [[B, 1, 0, 1, "day 1 10:00", "day 2 20:00"], [C, 1, 0, 1, "day 3 07:00", "day 4 09:00"]]
+  stays: []
+
+- name: a hotel night on the way stays an ordinary stay
+  legs:
+    - {from: A, to: B, dep: "18:00", arr: "20:00", service: T1}
+    - {from: B, to: C, dep: "08:00", arr: "10:00", service: T2}
+    - {from: C, to: A, dep: "09:00", arr: "12:00", service: T4}
+  stops: [[C, 1]]
+  start: "17:00"
+  arrival: "day 3 12:00"
+  stays: [[B, 1]]
+  stopovers: [[C, 1, 0, 1, "day 2 10:00", "day 3 09:00"]]
+
+- name: an unreachable stop fails with its index
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  places: {D: {lat: 52.0, lon: 9.0}}
+  stops: [[B, 1], [D, 1]]
+  arrival: null
+  fail: 1
+
+- name: no way home fails at the end
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+  stops: [[B, 1]]
+  arrival: null
+  fail: 1
+
+- name: the same place twice in a row fails
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+  stops: [[B, 1], [B, 1]]
+  arrival: null
+  fail: 1

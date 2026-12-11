@@ -277,6 +277,41 @@ class Router {
     return { steps: [...a, { kind: "stopover", place: stop, from: arr, to: dep, nights: this.nightsBetween(arr, dep) }, ...b] };
   }
 
+  /* A multi-city trip (trip planner, IDEA-28): start -> stops[0] -> ... -> end, each leg the
+     fastest journey with the usual rules (JS only: the weekly build makes no trips). A stop is
+     {place, nights, leave}: `nights` nights there (0 = only change there), then on from `leave`
+     (minutes; default opt.leave, 09:00 - when people leave their hotel, Matti). Arriving at
+     opt.lateAfter (22:00) or later, before the night point, adds a night (Matti): one night after
+     a 23:40 arrival leaves no time for the city. Hotel nights on the way are ordinary `stay`
+     steps; a stop is a `stopover` step with {asked, added}. {steps} or {fail: i, steps} where i
+     is the index of the first place that cannot be reached (stops.length = the end). */
+  trip(start, stops, end, startTime = 0, opt = {}) {
+    const leaveDefault = opt.leave ?? hm("09:00"), late = opt.lateAfter ?? hm("22:00");
+    const places = [...stops.map(s => s.place), end];
+    const steps = [];
+    let from = start, t = startTime, pending = null;
+    for (let i = 0; i < places.length; i++) {
+      const to = places[i];
+      if (to === from) return { fail: i, steps };
+      this.search(from, t, "fastest");
+      const seg = this.journey(to);
+      if (!seg || !seg.length) return { fail: i, steps };
+      if (pending) { pending.to = seg[0].dep; pending.nights = this.nightsBetween(pending.from, pending.to); steps.push(pending); pending = null; }
+      steps.push(...seg);
+      if (i === stops.length) break;
+      const s = stops[i], arr = seg[seg.length - 1].arr, clk = mod(arr, DAY);
+      const asked = Math.max(0, parseInt(s.nights ?? 1, 10));
+      const added = asked > 0 && (clk >= late || clk < this.nightPoint) ? 1 : 0;
+      const leave = s.leave ?? leaveDefault;
+      // 0 nights: go on as soon as a change allows; else the day after `asked + added` nights
+      t = asked === 0 ? arr + this.minTransfer
+        : Math.max((fdiv(arr - this.nightPoint, DAY) + asked + added) * DAY + leave, arr);
+      pending = { kind: "stopover", place: to, from: arr, to: null, nights: 0, asked, added };
+      from = to;
+    }
+    return { steps };
+  }
+
   /* Every journey not beaten on all of arrival, changes and hotel nights (Router.pareto).
      Returns Map place -> [[c, h, t, label id], ...]. */
   pareto(origin, start = 0, horizonDays = 10) {
