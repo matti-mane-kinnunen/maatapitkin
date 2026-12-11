@@ -142,8 +142,8 @@ Not reachable without night trains: Washington, Toronto, Ottawa, Québec City, W
 | Philadelphia | Wed 16.12. 19:12 | 30 h 32 min | 0 | 0 |
 | St. Louis | Wed 16.12. 19:25 | 29 h 40 min | 1 | 0 |
 | New York | Wed 16.12. 20:39 | 31 h 59 min | 1 | 0 |
-| Detroit | Wed 16.12. 20:40 | 29 h 55 min | 1 | 0 |
-| Pontiac | Wed 16.12. 21:29 | 30 h 44 min | 1 | 0 |
+| Detroit | Wed 16.12. 20:45 | 30 h 00 min | 1 | 0 |
+| Pontiac | Wed 16.12. 21:39 | 30 h 54 min | 1 | 0 |
 | Kansas City | Wed 16.12. 20:53 | 31 h 08 min | 1 | 0 |
 | Norfolk | Wed 16.12. 22:43 | 34 h 03 min | 1 | 0 |
 | Quincy | Wed 16.12. 22:17 | 32 h 32 min | 1 | 0 |

@@ -1083,13 +1083,13 @@ _Fewest hotel nights: 83 h 25 min, arrive Sat 19.12. 04:00, 9 changes, 0 hotel n
 - Wait 10 h 59 min in Stockholm
 - Wed 16.12. 17:29 → Thu 17.12. 05:53  **Stockholm → Hamburg**  IC  (night)
 - Thu 17.12. 06:34 → Thu 17.12. 08:21  **Hamburg → Berlin**  ICE
-- Wait 11 h 52 min in Berlin
-- Thu 17.12. 20:13 → Fri 18.12. 07:29  **Berlin → Vienna**  IC  (night)
-- Fri 18.12. 08:40 → Fri 18.12. 11:29  **Vienna → Budapest**  xpress
-- Fri 18.12. 11:56 → Fri 18.12. 14:23  **Budapest → Szeged**  InterCity
-- Fri 18.12. 15:04 → Fri 18.12. 16:24  **Szeged → Subotica**  SZ
-- Fri 18.12. 17:00 → Fri 18.12. 18:35  **Subotica → Belgrade**  IC
-- Wait 2 h 55 min in Belgrade
+- Thu 17.12. 09:50 → Thu 17.12. 15:02  **Berlin → Warsaw**  IC
+- Wait 3 h 52 min in Warsaw
+- Thu 17.12. 18:54 → Fri 18.12. 08:29  **Warsaw → Budapest**  IC 407  (night)
+- Fri 18.12. 08:56 → Fri 18.12. 11:23  **Budapest → Szeged**  InterCity
+- Fri 18.12. 12:04 → Fri 18.12. 13:24  **Szeged → Subotica**  SZ
+- Fri 18.12. 14:00 → Fri 18.12. 15:15  **Subotica → Belgrade**  IC
+- Wait 6 h 15 min in Belgrade
 - Fri 18.12. 21:30 → Sat 19.12. 04:00  **Belgrade → Pristina**  Adio 21:30  (night)
 
 ### Lisbon
@@ -1238,12 +1238,13 @@ _Fewest hotel nights: 85 h 09 min, arrive Sat 19.12. 05:44, 9 changes, 0 hotel n
 - Wait 10 h 59 min in Stockholm
 - Wed 16.12. 17:29 → Thu 17.12. 05:53  **Stockholm → Hamburg**  IC  (night)
 - Thu 17.12. 06:34 → Thu 17.12. 08:21  **Hamburg → Berlin**  ICE
-- Wait 11 h 52 min in Berlin
-- Thu 17.12. 20:13 → Fri 18.12. 07:29  **Berlin → Vienna**  IC  (night)
-- Fri 18.12. 08:40 → Fri 18.12. 11:29  **Vienna → Budapest**  xpress
-- Fri 18.12. 11:56 → Fri 18.12. 14:23  **Budapest → Szeged**  InterCity
-- Fri 18.12. 15:04 → Fri 18.12. 16:24  **Szeged → Subotica**  SZ
-- Fri 18.12. 17:00 → Fri 18.12. 18:35  **Subotica → Belgrade**  IC
+- Thu 17.12. 09:50 → Thu 17.12. 15:02  **Berlin → Warsaw**  IC
+- Wait 3 h 52 min in Warsaw
+- Thu 17.12. 18:54 → Fri 18.12. 08:29  **Warsaw → Budapest**  IC 407  (night)
+- Fri 18.12. 08:56 → Fri 18.12. 11:23  **Budapest → Szeged**  InterCity
+- Fri 18.12. 12:04 → Fri 18.12. 13:24  **Szeged → Subotica**  SZ
+- Fri 18.12. 14:00 → Fri 18.12. 15:15  **Subotica → Belgrade**  IC
+- Wait 4 h 39 min in Belgrade
 - Fri 18.12. 19:54 → Sat 19.12. 05:44  **Belgrade → Podgorica**  Lovćen 433  (night)
 
 ### Ankara

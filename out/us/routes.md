@@ -142,8 +142,8 @@ Not reachable without night trains: Washington, Toronto, Ottawa, Québec City, W
 | Milwaukee | Tue 15.12. 07:39 | 1 h 29 min | 0 | 0 |
 | St. Louis | Tue 15.12. 12:01 | 4 h 46 min | 0 | 0 |
 | Quincy | Tue 15.12. 12:02 | 4 h 22 min | 0 | 0 |
-| Detroit | Tue 15.12. 13:25 | 5 h 40 min | 0 | 0 |
-| Pontiac | Tue 15.12. 14:11 | 6 h 26 min | 0 | 0 |
+| Detroit | Tue 15.12. 13:30 | 5 h 45 min | 0 | 0 |
+| Pontiac | Tue 15.12. 14:21 | 6 h 36 min | 0 | 0 |
 | Carbondale | Tue 15.12. 13:45 | 5 h 30 min | 0 | 0 |
 | Kansas City | Tue 15.12. 20:51 | 11 h 01 min | 0 | 0 |
 | Port Huron | Tue 15.12. 23:31 | 6 h 31 min | 0 | 0 |
@@ -358,8 +358,8 @@ _Fastest: 37 h 05 min, arrive Wed 16.12. 20:15, 1 changes, 1 hotel nights_
 ### Tallahassee — fewest hotel nights
 _Fewest hotel nights: 36 h 30 min, arrive Wed 16.12. 20:15, 2 changes, 0 hotel nights_
 
-- Tue 15.12. 06:45 → Tue 15.12. 13:25  **Chicago → Detroit**  Wolverine 350
-- Wait 6 h 05 min in Detroit
+- Tue 15.12. 06:45 → Tue 15.12. 13:30  **Chicago → Detroit**  Wolverine 350
+- Wait 6 h 00 min in Detroit
 - Tue 15.12. 19:30 → Wed 16.12. 05:35  **Detroit → Nashville**  Greyhound US0135  (night)
 - Wait 4 h 30 min in Nashville
 - Wed 16.12. 10:05 → Wed 16.12. 20:15  **Nashville → Tallahassee**  Greyhound US0115

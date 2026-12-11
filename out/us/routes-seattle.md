@@ -137,10 +137,10 @@ Not reachable without night trains: Washington, Toronto, Ottawa, Québec City, W
 | San Luis Obispo | Thu 17.12. 15:24 | 53 h 29 min | 0 | 0 |
 | Quincy | Thu 17.12. 22:17 | 51 h 22 min | 1 | 0 |
 | Grand Rapids | Thu 17.12. 23:34 | 51 h 39 min | 1 | 0 |
-| Detroit | Fri 18.12. 00:10 | 52 h 15 min | 1 | 0 |
 | Los Angeles | Thu 17.12. 21:11 | 59 h 16 min | 0 | 0 |
-| Pontiac | Fri 18.12. 01:01 | 53 h 06 min | 1 | 0 |
+| Detroit | Fri 18.12. 00:15 | 52 h 20 min | 1 | 0 |
 | St. Louis | Fri 18.12. 00:09 | 53 h 14 min | 1 | 0 |
+| Pontiac | Fri 18.12. 01:11 | 53 h 16 min | 1 | 0 |
 | Carbondale | Fri 18.12. 01:49 | 54 h 54 min | 1 | 0 |
 | Pittsburgh | Fri 18.12. 05:05 | 57 h 10 min | 1 | 0 |
 | San Diego | Fri 18.12. 05:35 | 67 h 40 min | 1 | 0 |

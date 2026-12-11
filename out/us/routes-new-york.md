@@ -173,9 +173,9 @@ Not reachable without night trains: Winnipeg, Edmonton, Halifax, Regina, Little 
 | Sudbury | Wed 16.12. 16:57 | 33 h 41 min | 1 | 1 |
 | Miami | Wed 16.12. 18:09 | 35 h 59 min | 1 | 0 |
 | Jonquière | Wed 16.12. 18:37 | 34 h 22 min | 1 | 1 |
-| Detroit | Wed 16.12. 20:40 | 29 h 00 min | 1 | 0 |
+| Detroit | Wed 16.12. 20:45 | 29 h 05 min | 1 | 0 |
 | Senneterre | Wed 16.12. 20:47 | 36 h 32 min | 1 | 1 |
-| Pontiac | Wed 16.12. 21:29 | 29 h 49 min | 1 | 0 |
+| Pontiac | Wed 16.12. 21:39 | 29 h 59 min | 1 | 0 |
 | Kansas City | Wed 16.12. 20:51 | 33 h 26 min | 2 | 0 |
 | New Orleans | Wed 16.12. 21:12 | 32 h 12 min | 0 | 0 |
 | Carbondale | Wed 16.12. 21:35 | 30 h 55 min | 1 | 0 |

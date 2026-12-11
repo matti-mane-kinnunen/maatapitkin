@@ -168,8 +168,8 @@ Not reachable without night trains: Winnipeg, Edmonton, Halifax, Regina, Little 
 | Milwaukee | Thu 17.12. 12:42 | 50 h 37 min | 1 | 0 |
 | St. Louis | Thu 17.12. 14:51 | 52 h 46 min | 1 | 0 |
 | Montreal | Thu 17.12. 20:16 | 61 h 11 min | 1 | 1 |
-| Detroit | Thu 17.12. 20:40 | 57 h 35 min | 1 | 0 |
-| Pontiac | Thu 17.12. 21:29 | 58 h 24 min | 1 | 0 |
+| Detroit | Thu 17.12. 20:45 | 57 h 40 min | 1 | 0 |
+| Pontiac | Thu 17.12. 21:39 | 58 h 34 min | 1 | 0 |
 | Kansas City | Thu 17.12. 20:51 | 58 h 46 min | 1 | 0 |
 | New Orleans | Thu 17.12. 21:12 | 63 h 07 min | 1 | 0 |
 | Carbondale | Thu 17.12. 21:35 | 59 h 30 min | 1 | 0 |
