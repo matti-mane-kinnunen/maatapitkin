@@ -197,6 +197,12 @@ Algeciras -> Tanger Med : AML ferry every 180 06:00-21:00 1:30
 Tanger Med -> Tanger : Port shuttle bus every 60 09:00-21:00 1:00   # buses meet the ferries but are unreliable; a taxi may be needed (Matti, Feb 2026)
 Algeciras -> Tarifa : FRS shuttle bus every 120 07:45-19:45 1:00
 Tarifa -> Tanger : FRS ferry every 120 09:00-21:00 1:00
+Tanger -> Tarifa : FRS 08:00 ferry 08:00-10:00   # daily, from Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026)
+Tanger -> Tarifa : FRS 10:00 ferry 10:00-12:00   # daily, from Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026)
+Tanger -> Tarifa : FRS 14:00 ferry 14:00-16:00   # daily, from Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026)
+Tanger -> Tarifa : FRS 16:00 ferry 16:00-18:00   # daily, from Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026)
+Tanger -> Tarifa : FRS 18:00 ferry 18:00-20:00   # daily, from Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026)
+Tanger -> Tarifa : FRS 20:00 ferry 20:00-22:00   # daily, from Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026)
 Turku -> Stockholm : Viking ferry 08:45-18:55
 Stockholm -> Göteborg : X2 every 60 08:17-20:17 3:30
 Amsterdam -> Newcastle : DFDS ferry night 17:30-09:15

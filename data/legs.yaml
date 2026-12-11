@@ -3820,3 +3820,9 @@ legs:
   - {from: Rabat, to: Tanger, dep: "15:21", arr: "17:17", service: "Al Boraq 15:21", mode: train, checked: 2026-12-11, source: manual}
   - {from: Rabat, to: Tanger, dep: "16:21", arr: "18:17", service: "Al Boraq 16:21", mode: train, checked: 2026-12-11, source: manual}
   - {from: Rabat, to: Tanger, dep: "18:21", arr: "20:17", service: "Al Boraq 18:21", mode: train, checked: 2026-12-11, source: manual}
+  - {from: Tanger, to: Tarifa, dep: "08:00", arr: "10:00", service: "FRS 08:00", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Tanger, to: Tarifa, dep: "10:00", arr: "12:00", service: "FRS 10:00", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Tanger, to: Tarifa, dep: "14:00", arr: "16:00", service: "FRS 14:00", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Tanger, to: Tarifa, dep: "16:00", arr: "18:00", service: "FRS 16:00", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Tanger, to: Tarifa, dep: "18:00", arr: "20:00", service: "FRS 18:00", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Tanger, to: Tarifa, dep: "20:00", arr: "22:00", service: "FRS 20:00", mode: ferry, checked: 2026-12-11, source: manual}
