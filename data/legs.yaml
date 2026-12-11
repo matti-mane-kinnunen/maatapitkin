@@ -41,7 +41,6 @@ legs:
   # --- Italy and Malta ------------------------------------------------------
   - {from: Rome,      to: Syracuse,  dep: "23:00", arr: "11:29", service: ICN1959, mode: train, night: true}
   - {from: Syracuse,  to: Pozzallo,  dep: "14:45", arr: "15:58", service: R 12936, mode: train, checked: 2026-10-30}
-  - {from: Pozzallo, to: Valletta, dep: "21:30", arr: "23:15", service: "VirtuFerries", mode: ferry, checked: 2026-10-31, source: manual}
 
   # --- Iberia ---------------------------------------------------------------
   - {from: Abrantes,  to: Lisbon,    dep: "21:02", arr: "22:20", service: IC, mode: train}
@@ -3863,3 +3862,11 @@ legs:
   - {from: Athens, to: Patras, dep: "12:30", arr: "15:30", service: "KTEL 12:30", mode: bus, checked: 2026-12-11, source: manual}
   - {from: Athens, to: Patras, dep: "14:00", arr: "17:00", service: "KTEL 14:00", mode: bus, checked: 2026-12-11, source: manual}
   - {from: Athens, to: Patras, dep: "16:00", arr: "19:00", service: "KTEL 16:00", mode: bus, checked: 2026-12-11, source: manual}
+  - {from: Valletta, to: Pozzallo, dep: "05:00", arr: "06:45", service: "Virtu 05:00", mode: ferry, runs: "mon-sat", checked: 2026-12-11, source: manual}
+  - {from: Valletta, to: Pozzallo, dep: "07:30", arr: "09:15", service: "Virtu 07:30", mode: ferry, runs: "mon-sat", checked: 2026-12-11, source: manual}
+  - {from: Valletta, to: Pozzallo, dep: "06:30", arr: "08:15", service: "Virtu 06:30 Sun", mode: ferry, runs: "sun", checked: 2026-12-11, source: manual}
+  - {from: Valletta, to: Pozzallo, dep: "17:00", arr: "18:45", service: "Virtu 17:00 Sun", mode: ferry, runs: "sun", checked: 2026-12-11, source: manual}
+  - {from: Pozzallo, to: Valletta, dep: "19:30", arr: "21:15", service: "Virtu 19:30", mode: ferry, runs: "mon-sat", checked: 2026-12-11, source: manual}
+  - {from: Pozzallo, to: Valletta, dep: "21:30", arr: "23:15", service: "Virtu 21:30", mode: ferry, runs: "mon-sat", checked: 2026-12-11, source: manual}
+  - {from: Pozzallo, to: Valletta, dep: "18:00", arr: "19:45", service: "Virtu 18:00 Sun", mode: ferry, runs: "sun", checked: 2026-12-11, source: manual}
+  - {from: Pozzallo, to: Valletta, dep: "20:30", arr: "22:15", service: "Virtu 20:30 Sun", mode: ferry, runs: "sun", checked: 2026-12-11, source: manual}

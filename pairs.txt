@@ -174,7 +174,14 @@ Iasi -> Chisinau : SVS 19:30 bus 19:30-23:00   # Matti, Nov 2026: SVS.MD, to Mar
 Toulouse -> L'Hospitalet : *     # TER towards Latour-de-Carol; Andorra by day also needs more buses from L'Hospitalet
 
 # Your own times (not looked up; the run just keeps them)
-Pozzallo -> Valletta : VirtuFerries ferry 21:30-23:15
+Valletta -> Pozzallo : Virtu 05:00 ferry 05:00-06:45 mon-sat   # the way back (IDEA-29); (Matti, virtuferries.com 11.12.2026: Tue 15.12. and Sun 20.12.; other days as Tuesday)
+Valletta -> Pozzallo : Virtu 07:30 ferry 07:30-09:15 mon-sat   # (Matti, virtuferries.com 11.12.2026: Tue 15.12. and Sun 20.12.; other days as Tuesday)
+Valletta -> Pozzallo : Virtu 06:30 Sun ferry 06:30-08:15 sun   # (Matti, virtuferries.com 11.12.2026: Tue 15.12. and Sun 20.12.; other days as Tuesday)
+Valletta -> Pozzallo : Virtu 17:00 Sun ferry 17:00-18:45 sun   # (Matti, virtuferries.com 11.12.2026: Tue 15.12. and Sun 20.12.; other days as Tuesday)
+Pozzallo -> Valletta : Virtu 19:30 ferry 19:30-21:15 mon-sat   # (Matti, virtuferries.com 11.12.2026: Tue 15.12. and Sun 20.12.; other days as Tuesday)
+Pozzallo -> Valletta : Virtu 21:30 ferry 21:30-23:15 mon-sat   # (Matti, virtuferries.com 11.12.2026: Tue 15.12. and Sun 20.12.; other days as Tuesday)
+Pozzallo -> Valletta : Virtu 18:00 Sun ferry 18:00-19:45 sun   # (Matti, virtuferries.com 11.12.2026: Tue 15.12. and Sun 20.12.; other days as Tuesday)
+Pozzallo -> Valletta : Virtu 20:30 Sun ferry 20:30-22:15 sun   # (Matti, virtuferries.com 11.12.2026: Tue 15.12. and Sun 20.12.; other days as Tuesday)
 Bucharest -> Ruse : 1095 10:46-13:40
 Ruse -> Sofia : IC463 14:25-20:41
 Holyhead -> Dublin : IrishFerry ferry 07:30-11:00
