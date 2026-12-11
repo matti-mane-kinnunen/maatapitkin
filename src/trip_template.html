@@ -138,7 +138,7 @@ footer { color: var(--muted); font-size: 13px; padding-bottom: 30px; }
   <section id="result"></section>
 </main>
 <footer>
-  <p>Trains and times come from the network behind the <a href="index.html">Maata pitkin maps</a> (a typical week's timetable). Prices are rough: Interrail Global Pass list prices (adult, 2nd class), Interrail's reservation fees, and about €10 per 100 km for separate tickets. Nothing you type leaves your browser.</p>
+  <p>Trains and times come from the network behind the <a href="index.html">Maata pitkin maps</a> (a typical week's timetable). Prices are rough: Interrail Global Pass list prices (adult, 2nd class), Interrail's reservation fees, and about €10 per 100 km for separate tickets. Nothing you type leaves your browser. Visits and the use of "Plan the trip" are counted anonymously with GoatCounter – no cookies, nothing you type or choose; not counted when your browser asks not to be tracked.</p>
 </footer>
 <datalist id="placelist"></datalist>
 <script src="router-data.js"></script>
@@ -486,6 +486,29 @@ function readLink() {
   $("night").checked = night !== "no-night"; resSel.value = res === "x" ? "-" : res.toUpperCase();
   return true;
 }
+
+// ---- visitor counts (as the maps, D-56 / D-72) -------------------------------------------------
+// One GoatCounter request per page view and a "trip-plan" event the first time the visitor clicks
+// Plan the trip - no cookies, no script of theirs, never what was typed or chosen. Only on the
+// published site (github.io), never in tests, automated browsers, Do Not Track or Global Privacy Control.
+const COUNTING = (() => {
+  try {
+    return !!D.goatcounter && /\.github\.io$/.test(location.hostname) &&
+      !(navigator.webdriver || navigator.doNotTrack === "1" || navigator.globalPrivacyControl);
+  } catch (e) { return false; }
+})();
+function gc(params) {
+  if (!COUNTING) return;
+  try { new Image().src = D.goatcounter + "?" + new URLSearchParams({ ...params, rnd: Math.random().toString(36).slice(2) }); }
+  catch (e) { /* counting must never break the page */ }
+}
+gc({ p: location.pathname, t: document.title, r: document.referrer, s: String(screen.width) });
+let planCounted = false;
+$("plan").addEventListener("click", e => {
+  if (!e.isTrusted || planCounted) return;
+  planCounted = true; window.__uiEvents = (window.__uiEvents || []).concat("trip-plan");
+  gc({ p: "ui-trip-plan", t: "Trip planner", e: "true" });
+});
 
 // ---- start --------------------------------------------------------------------------------------
 drawBase(); setVB(); renderList();

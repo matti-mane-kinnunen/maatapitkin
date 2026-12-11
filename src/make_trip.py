@@ -68,7 +68,8 @@ def build(root: Path, site: Path, data: Path | None = None) -> Path:
             places[k]["cap"] = 1
     w, h = make_map.size()
     page_data = {"places": places, "vocab": vocab(data), "fares": yaml.safe_load((data / "fares.yaml").read_text()),
-                 "examples": EXAMPLES}
+                 "examples": EXAMPLES,
+                 "goatcounter": (yaml.safe_load((data / "places.yaml").read_text()).get("settings") or {}).get("goatcounter")}
     tpl = (root / "src" / "trip_template.html").read_text()
     src = {k: (root / "src" / f).read_text() for k, f in
            (("ROUTER", "router.js"), ("FARES", "fares.js"), ("PARSE", "trip_parse.js"))}
