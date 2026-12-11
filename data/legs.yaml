@@ -3935,3 +3935,16 @@ legs:
   - {from: San Marino, to: Rimini, dep: "18:30", arr: "19:25", service: "Bonelli 18:30 Sun", mode: bus, runs: "sun", checked: 2026-12-11, source: manual}
   - {from: Budapest, to: Warsaw, service: "EC", mode: train, times: ["08:12-19:16"], query: "*", checked: 2026-12-11, source: transitous}
   - {from: Barcelona, to: Paris, service: "TGV INOUI", mode: train, times: ["09:20-16:19", "15:16-22:08"], query: "*", checked: 2026-12-11, source: transitous}
+  - {from: Tallinn, to: Helsinki, dep: "06:00", arr: "08:15", service: "Eckerö 06:00", mode: ferry, runs: "mon-sat", checked: 2026-12-11, source: manual}
+  - {from: Tallinn, to: Helsinki, dep: "07:00", arr: "09:30", service: "Viking 07:00", mode: ferry, runs: "mon-thu,sat,sun", checked: 2026-12-11, source: manual}
+  - {from: Tallinn, to: Helsinki, dep: "07:30", arr: "09:30", service: "Tallink 07:30", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Tallinn, to: Helsinki, dep: "10:30", arr: "12:30", service: "Tallink 10:30", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Tallinn, to: Helsinki, dep: "12:00", arr: "14:15", service: "Eckerö 12:00", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Tallinn, to: Helsinki, dep: "13:30", arr: "15:30", service: "Tallink 13:30", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Tallinn, to: Helsinki, dep: "16:30", arr: "18:30", service: "Tallink 16:30", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Tallinn, to: Helsinki, dep: "17:00", arr: "19:30", service: "Viking 17:00", mode: ferry, runs: "mon-thu,sat", checked: 2026-12-11, source: manual}
+  - {from: Tallinn, to: Helsinki, dep: "18:30", arr: "21:00", service: "Eckerö 18:30", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Tallinn, to: Helsinki, dep: "19:30", arr: "21:30", service: "Tallink 19:30", mode: ferry, checked: 2026-12-11, source: manual}
+  - {from: Tallinn, to: Helsinki, dep: "22:25", arr: "06:00", service: "Tallink 22:25", mode: ferry, night: true, runs: "mon-fri,sun", checked: 2026-12-11, source: manual}
+  - {from: Tallinn, to: Helsinki, dep: "22:30", arr: "00:30", service: "Tallink 22:30", mode: ferry, runs: "mon-fri,sun", checked: 2026-12-11, source: manual}
+  - {from: Helsinki, to: Stockholm, dep: "16:45", arr: "10:00", service: "Silja Line", mode: ferry, night: true, checked: 2026-12-11, source: manual}
