@@ -76,6 +76,8 @@ table.t tr.best td { font-weight: 600; }
 .muted { color: var(--muted); }
 .verdict { margin: 10px 0; font-weight: 600; }
 .note { color: var(--warn); font-size: 13.5px; margin: 4px 0; }
+.note.hint { color: var(--fg); background: var(--soft); border-left: 3px solid var(--stop); padding: 6px 10px; border-radius: 4px; }
+.note.hint button { margin-left: 4px; }
 details { margin: 10px 0; max-width: 760px; }
 summary { cursor: pointer; color: var(--muted); }
 h2 { font-size: 18px; margin: 22px 0 8px; }
@@ -374,6 +376,40 @@ function planNow() {
   box.append(el("p", { class: "summary" },
     `${dayNo(end) - dayNo(start) + 1} days · leave ${dateOf(router, start)} ${clk(start)} · back in ${S.end} ${dateOf(router, end)} ${clk(end)} · ${f.days.length} Interrail travel days` +
     (hotels ? ` · ${hotels} hotel night${hotels > 1 ? "s" : ""} on the way` : "")));
+  // "Go on earlier?" (Matti): a stay that leaves a day later than planned, because nothing leaves
+  // after the chosen time that day (Valletta: ferries only at 05:00 and 07:30). Offer the latest earlier
+  // departure that day - if planning with it really gets the trip home sooner.
+  const leaveOf = i => R.hm(S.stops[i].leave || $("leave").value || "09:00");
+  const endOf = r2 => { const l = r2.steps.filter(x => x.kind === "leg"); return l[l.length - 1].arr; };
+  let si = -1;
+  for (const st of res.steps) {
+    if (st.kind !== "stopover") continue;
+    si++;
+    if (!st.asked) continue;
+    const want = Math.max((Math.floor((st.from - router.nightPoint) / R.DAY) + st.asked + st.added) * R.DAY + leaveOf(si), st.from);
+    if (dayNo(st.to) <= dayNo(want)) continue;
+    const day = dayNo(want), earliest = Math.max(day * R.DAY + router.morningAt(st.place), st.from + router.minStay);
+    let best = null;
+    for (const l of router.out.get(st.place) || []) {
+      if (!l.timed) continue;
+      const t = day * R.DAY + l.dep;
+      if (t >= want || t < earliest || !R.runsOn(l, router.startDay + day)) continue;
+      if (!best || t > best.t) best = { t, leg: l };
+    }
+    if (!best) continue;
+    const stops2 = S.stops.map((x, j) => ({ place: x.place, nights: x.nights, leave: j === si ? best.t % R.DAY : (x.leave ? R.hm(x.leave) : undefined) }));
+    const r2 = new R.Router(n, date, { nightTrains: $("night").checked })
+      .trip(S.start, stops2, S.end, R.hm($("time").value || "06:00"), { leave: R.hm($("leave").value || "09:00") });
+    if (r2.fail !== undefined || endOf(r2) >= end) continue;
+    const what = best.leg.mode === "ferry" ? "ferry" : best.leg.mode === "bus" ? "bus" : "train";
+    const saved = Math.round((end - endOf(r2)) / 60), idx = si, at = clk(best.t);
+    const hint = el("p", { class: "note hint" },
+      `Nothing takes you on from ${st.place} after ${clk(want)} on ${dateOf(router, want)} – the last ${what} that day leaves at ${at} (${best.leg.service}). Going on then gets you home about ${saved} h sooner. `);
+    const b = el("button", { type: "button" }, `Go on from ${st.place} at ${at}`);
+    b.onclick = () => { S.stops[idx].leave = at; renderList(); plan(); };
+    hint.append(b);
+    box.append(hint);
+  }
   // tickets
   box.append(el("h2", {}, "Tickets: pass or separate?"));
   const t = el("table", { class: "t" }), hd = el("tr");
