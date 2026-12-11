@@ -8,6 +8,9 @@
 # Answers: arrival ("day N HH:MM" home, or null), departures, stays ([place, nights] hotel
 # nights on the way), stopovers ([place, asked, added, nights, from, to]), fail (null or the
 # index of the first place that cannot be reached; len(stops) = the end).
+# Fares (src/fares.js): with `fares` (a data/fares.yaml-like table) and `residence`, also
+# pass_days (["day N", ...]), costs ({option name: typical euros, rounded}), best (an option name),
+# separate_only ([[from, to], ...] legs that need their own ticket).
 
 - name: chain - one night each, leave 09:00
   legs:
@@ -110,3 +113,86 @@
   stops: [[B, 1], [B, 1]]
   arrival: null
   fail: 1
+
+# --- fares (src/fares.js) ----------------------------------------------------------------------
+# A, B, C are 111 km apart in a line (C - A 222 km); 1 euro per km, no range, so a leg costs its km.
+
+- name: fares - a 2-day Flexi pass covers the two dearest days
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "09:00", arr: "11:00", service: T2}
+    - {from: C, to: A, dep: "09:00", arr: "12:00", service: T4}
+  stops: [[B, 1], [C, 1]]
+  residence: FI
+  fares: &toy
+    separate: {per_km: 1.0, route_factor: 1.0, low: 1.0, high: 1.0, night_berth: 40}
+    passes:
+      - {name: Flexi 2, days: 2, window: 1m, price: 150}
+      - {name: Continuous 15d, window: 15d, price: 500}
+    rules:
+      - {service: "^NJ", night: true, fee: night_berth}
+      - {service: "^FR", fee: 13}
+      - {service: "^Flix", cover: none}
+  pass_days: ["day 1", "day 2", "day 3"]
+  costs: {"Separate tickets": 445, "Flexi 2": 261, "Continuous 15d": 500}
+  best: Flexi 2
+
+- name: fares - a trip only in the country of residence gets no pass
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "09:00", arr: "11:00", service: T2}
+    - {from: C, to: A, dep: "09:00", arr: "12:00", service: T4}
+  stops: [[B, 1], [C, 1]]
+  residence: DE
+  fares: *toy
+  pass_days: []
+  costs: {"Separate tickets": 445}
+  separate_only: [[A, B], [B, C], [C, A]]
+
+- name: fares - a night train - one pass day, a berth to pay either way
+  legs:
+    - {from: A, to: B, dep: "20:00", arr: "07:00", service: NJ 1, night: true}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  residence: FI
+  fares: *toy
+  pass_days: ["day 1", "day 3"]
+  costs: {"Separate tickets": 262, "Flexi 2": 190, "Continuous 15d": 540}
+
+- name: fares - a reservation fee can make a separate ticket cheaper for that day
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: FR 1}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  residence: FI
+  fares:
+    separate: {per_km: 0.1, route_factor: 1.0, low: 1.0, high: 1.0, night_berth: 40}
+    passes: [{name: Flexi 2, days: 2, window: 1m, price: 5}]
+    rules: [{service: "^FR", fee: 13}]
+  pass_days: ["day 1", "day 2"]
+  costs: {"Flexi 2": 16, "Separate tickets": 22}
+
+- name: fares - a bus is not included, and uses no pass day
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: Flix 1, mode: bus}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  residence: FI
+  fares: *toy
+  pass_days: ["day 2"]
+  costs: {"Separate tickets": 111, "Flexi 2": 150, "Continuous 15d": 500}
+
+- name: fares - home-country trains in the middle need their own tickets
+  places: {A: {country: FI}, B: {country: AT}, E: {country: AT}, C: {country: FI}, D: {country: AT}, F: {country: AT}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: E, dep: "10:30", arr: "11:00", service: T2}
+    - {from: E, to: C, dep: "09:00", arr: "10:00", service: T3}
+    - {from: C, to: D, dep: "09:00", arr: "10:00", service: T4}
+    - {from: D, to: F, dep: "10:30", arr: "11:00", service: T5}
+    - {from: F, to: A, dep: "09:00", arr: "10:00", service: T6}
+  stops: [[B, 0], [E, 1], [C, 1], [D, 0], [F, 1]]
+  residence: FI
+  fares: *toy
+  pass_days: ["day 1", "day 3", "day 4"]
+  separate_only: [[E, C], [C, D]]

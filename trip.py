@@ -20,6 +20,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
+import yaml  # noqa: E402
+
 from journeys import load  # noqa: E402
 from router_data import export  # noqa: E402
 
@@ -44,6 +46,20 @@ if (res.fail !== undefined) { const p = [...a.stops.map(s => s[0]), a.end][res.f
 const legs = res.steps.filter(s => s.kind === "leg"), end = legs[legs.length - 1].arr;
 console.log(`\nHome ${day(end)} ${clk(end)} - ${Math.floor(end / R.DAY) + 1} days, ${legs.length} legs, ` +
   `${res.steps.filter(s => s.kind === "stay").reduce((n, s) => n + s.nights, 0)} hotel nights on the way`);
+const F = require(process.argv[1] + "/src/fares.js");
+const f = F.analyse(res.steps, net.places, a.fares, r.startDay, a.residence);
+const eur = x => "€" + Math.round(x);
+console.log(`\nInterrail travel days: ${f.days.length} (residence ${a.residence})`);
+for (const d of f.days) console.log(`  ${d.date}  ${d.legs.map(l => l.from + "-" + l.to).join(", ")}  ` +
+  `separate ~${eur(d.sep[1])}, reservations ${d.res[0] === d.res[1] ? eur(d.res[0]) : eur(d.res[0]) + "-" + eur(d.res[1])}`);
+for (const l of f.separateOnly) console.log(`  own ticket needed: ${l.from}-${l.to} ${l.service} ~${eur(l.price[1])}`);
+if (f.uncovered.length) console.log(`Not included: ${f.uncovered.map(l => `${l.from}-${l.to} (${l.mode})`).join(", ")}` +
+  ` - about ${eur(f.uncoveredEstimate[0])}-${eur(f.uncoveredEstimate[2])}`);
+console.log("\nTickets (adult, 2nd class; rough):");
+for (const o of f.options) console.log(`  ${(o.name + (o.price ? " (" + eur(o.price) + ")" : "")).padEnd(38)} ${eur(o.typical).padStart(6)}   ${eur(o.low)}-${eur(o.high)}` +
+  (o.paidDays && o.paidDays.length ? `   + separate tickets on ${o.paidDays.join(", ")}` : ""));
+console.log(f.close ? `\nToo close to call between ${f.options[0].name} and ${f.options[1].name}.` : `\nCheapest: ${f.best.name}.`);
+for (const n of f.notes) console.log("Note: " + n);
 """
 
 
@@ -54,6 +70,7 @@ def main() -> None:
     ap.add_argument("--start", default="06:00", help="leave the start from (default 06:00)")
     ap.add_argument("--leave", default="09:00", help="leave each stop at (default 09:00)")
     ap.add_argument("--no-night", action="store_true", help="no night trains")
+    ap.add_argument("--residence", default=None, help="country of residence, e.g. SE (default: the start's country)")
     a = ap.parse_args()
     if len(a.places) < 3:
         ap.error("give a start, at least one stop and an end")
@@ -75,7 +92,9 @@ def main() -> None:
         stops.append([name(s), int(n) if n else 1, leave or None])
     date = a.date or (dt.date.today() + dt.timedelta(days=(1 - dt.date.today().weekday()) % 7 or 7)).isoformat()
     payload = {"data": export(net), "date": date, "time": a.start, "leave": a.leave, "night": not a.no_night,
-               "start": name(a.places[0]), "end": name(a.places[-1]), "stops": stops}
+               "start": name(a.places[0]), "end": name(a.places[-1]), "stops": stops,
+               "fares": yaml.safe_load((ROOT / "data" / "fares.yaml").read_text()),
+               "residence": a.residence or net.places[name(a.places[0])]["country"]}
     node = shutil.which("node") or sys.exit("trip.py runs src/router.js in Node, which was not found. On a Mac: brew install node")
     p = subprocess.run([node, "-e", JS, str(ROOT)], input=json.dumps(payload), text=True)
     sys.exit(p.returncode)

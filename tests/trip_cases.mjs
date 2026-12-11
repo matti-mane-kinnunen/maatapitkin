@@ -4,6 +4,7 @@ import { createRequire } from "node:module";
 import { readFileSync } from "node:fs";
 const require = createRequire(import.meta.url);
 const R = require("../src/router.js");
+const F = require("../src/fares.js");
 
 const clock = t => `day ${Math.floor(t / R.DAY) + 1} ${String(Math.floor((t % R.DAY) / 60)).padStart(2, "0")}:${String(t % 60).padStart(2, "0")}`;
 const cases = JSON.parse(readFileSync(0, "utf8"));
@@ -14,7 +15,14 @@ const out = cases.map(c => {
   const res = r.trip("A", stops, c.end, R.hm(c.start), opt);
   if (res.fail !== undefined) return { arrival: null, fail: res.fail };
   const j = res.steps, legs = j.filter(s => s.kind === "leg");
-  return {
+  let fares = {};
+  if (c.fares) {                                  // src/fares.js on the trip
+    const f = F.analyse(j, r.net.places, c.fares, r.startDay, c.residence ?? null);
+    fares = { pass_days: f.days.map(d => `day ${d.day - r.startDay + 1}`), best: f.best.name,
+              costs: Object.fromEntries(f.options.map(o => [o.name, Math.round(o.typical)])),
+              separate_only: f.separateOnly.map(l => [l.from, l.to]) };
+  }
+  return { ...fares,
     arrival: clock(legs[legs.length - 1].arr), fail: null,
     departures: legs.map(s => clock(s.dep)),
     stays: j.filter(s => s.kind === "stay").map(s => [s.place, s.nights]),

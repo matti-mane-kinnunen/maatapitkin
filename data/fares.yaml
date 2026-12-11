@@ -1,0 +1,66 @@
+# Fares for the trip planner (IDEA-28, D-75): Interrail Global Pass prices, which trains need a
+# paid reservation with a pass, and a rough price for separate tickets. Read by src/fares.js.
+# Every number has a source; `placeholder` marks a guess to replace with real data.
+
+currency: EUR
+traveller: adult, 2nd class            # v1 (Matti, Q-7)
+
+# Separate tickets (v1): Matti's guess, about 10 euros per 100 km on the CO2 distance
+# (straight line x route_factor). Shown as a range: low = x0.7, high = x1.5 (Claude's guess for
+# early / last-minute booking). To be replaced by real samples after v1 (D-75).
+separate:
+  per_km: 0.10
+  route_factor: 1.2
+  low: 0.7
+  high: 1.5
+  night_berth: 40                     # placeholder: couchette on a night train, both with a pass and without
+
+# Interrail Global Pass, adult 2nd class. Source: Interrail Global Pass price list 2026 (CFR Calatori,
+# cfrcalatori.ro/wp-content/uploads/2026/01/Interrail-Global-Pass-iunie-2026-EN.pdf), read 11.12.2026.
+# Interrail often runs sales; set sale_pct by hand when one is on.
+sale_pct: 0
+passes:
+  - {name: "Flexi 4 days in 1 month",  days: 4,  window: 1m, price: 283}
+  - {name: "Flexi 5 days in 1 month",  days: 5,  window: 1m, price: 318}
+  - {name: "Flexi 7 days in 1 month",  days: 7,  window: 1m, price: 381}
+  - {name: "Flexi 10 days in 2 months", days: 10, window: 2m, price: 447}
+  - {name: "Flexi 15 days in 2 months", days: 15, window: 2m, price: 553}
+  - {name: "15 days continuous",       window: 15d, price: 476}
+  - {name: "22 days continuous",       window: 22d, price: 586}
+  - {name: "1 month continuous",       window: 1m,  price: 696}
+  - {name: "2 months continuous",      window: 2m,  price: 826}
+  - {name: "3 months continuous",      window: 3m,  price: 956}
+
+# What a pass does for a leg. The first rule that matches wins; a train that matches nothing is
+# covered with no fee. service: a regular expression on the service name (case-insensitive);
+# countries: [X, Y] the two ends' countries in either order ("*" = any); night: true / false.
+# cover: pass (covered; fee = reservation, a number or [low, high]; optional ones are left out) or
+# none (not covered: shown as "not included" with an estimate). Buses and ferries are `none`
+# unless a rule says otherwise. Fees: interrail.com reservation-fee pages, read 11.12.2026.
+rules:
+  # Eurostar (compulsory)
+  - {service: "^(EST|ES ?\\d|EUR ?\\d|EUROSTAR)", countries: [GB, "*"], fee: 35}
+  - {service: "^(EST|ES ?\\d|EUR ?\\d|EUROSTAR)", countries: [BE, FR], fee: 27}
+  - {service: "^(EST|ES ?\\d|EUR ?\\d|EUROSTAR)", countries: [BE, NL], fee: 22}
+  - {service: "^(EST|ES ?\\d|EUR ?\\d|EUROSTAR)", countries: [BE, DE], fee: 27}
+  - {service: "^(EST|ES ?\\d|EUR ?\\d|EUROSTAR)", fee: 32}                      # Paris - Amsterdam / Cologne
+  # TGV and other French high-speed trains (compulsory)
+  - {service: "^TGV", countries: [FR, IT], fee: 31}
+  - {service: "^(TGV|ICE)", countries: [FR, DE], fee: 19}
+  - {service: "^TGV", countries: [FR, CH], fee: 29}                              # TGV Lyria
+  - {service: "^TGV", countries: [FR, ES], fee: 35}
+  - {service: "^TGV", countries: [FR, BE], fee: 20}
+  - {service: "^TGV", countries: [FR, LU], fee: 20}                              # placeholder: as to Brussels
+  - {service: "^(TGV|OUIGO)", countries: [FR, FR], fee: [10, 20]}
+  # Italy, Spain, Poland (compulsory)
+  - {service: "^(FR|FA)\\b|^FR ?\\d|^Frecciarossa", fee: 13}
+  - {service: "^FB\\b|^FB ?\\d|^Frecciabianca", fee: 10}
+  - {service: "^(AVE|EUROMED|Alvia|ALVIA|Avant|AVANT|AVLO)", countries: [ES, ES], fee: 10}  # AVE 10; the others assumed the same
+  - {service: "^EIP", countries: [PL, PL], fee: 10}
+  # Night trains: a berth to book (placeholder: the separate.night_berth value; the real fees
+  # vary by train and berth, see interrail.com night-train reservation fees)
+  - {service: "^(NJ|EN|ICN|RegioJet|Snälltåget|SJ|TCDD|94|93|Lov|402|493|Kyiv)", night: true, fee: night_berth}
+  # Not covered by Interrail
+  - {service: "^(Flix|Lux|Kamil|Ecolines|Coach)", cover: none}
+  # Swedish SJ long-distance trains: reservation with a pass (Claude, from memory - unverified), fee not collected
+  - {service: "^\\d+$", countries: [SE, SE], fee: null}
