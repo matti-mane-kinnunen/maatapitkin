@@ -185,6 +185,8 @@ Pozzallo -> Valletta : Virtu 20:30 Sun ferry 20:30-22:15 sun   # (Matti, virtufe
 Bucharest -> Ruse : 1095 10:46-13:40
 Ruse -> Bucharest : 1094 14:15-16:53   # daily, to Bucuresti Nord (Matti, bahn.de 11.12.2026); the way back (IDEA-29)
 Ruse -> Sofia : IC463 14:25-20:41
+Sofia -> Ruse : E 201 / IC 462 06:45-13:31   # daily; change at Gorna Oryahovitsa 10:17-11:35 (Matti, bahn.de 11.12.2026); the way back (IDEA-29)
+Sofia -> Ruse : IC 4610 15:27-21:55   # daily; R 20241 to Sofia Sever 15:32, IC 4610 from there 15:40 (Matti, bahn.de 11.12.2026)
 Holyhead -> Dublin : Irish Ferries 01:30 ferry night 01:30-05:00   # daily cruise ferry; leaves inside the quiet hours, so marked night (Matti, irishferries.com 11.12.2026); replaces the single 07:30 line
 Holyhead -> Dublin : Irish Ferries 07:30 ferry 07:30-11:00   # daily cruise ferry (Matti, irishferries.com 11.12.2026)
 Holyhead -> Dublin : Irish Ferries 13:15 ferry 13:15-16:45   # daily cruise ferry (Matti, irishferries.com 11.12.2026)
