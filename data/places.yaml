@@ -81,7 +81,7 @@ places:
   Vienna:     {lat: 48.185, lon: 16.376, capital: true, country: AT, aliases: [Wien, Wenen], db: 8196001}
   Innsbruck:  {lat: 47.263, lon: 11.401, country: AT, db: 8100108}
   Bratislava: {lat: 48.159, lon: 17.106, capital: true, country: SK, db: 5696001}
-  Budapest:   {lat: 47.500, lon: 19.083, capital: true, country: HU, morning_departure: "05:00", db: 5596001}  # the only day train to Bucharest leaves 05:05 (IDEA-03)
+  Budapest:   {lat: 47.500, lon: 19.083, capital: true, country: HU, min_transfer: 30, morning_departure: "05:00", db: 5596001}  # the only day train to Bucharest leaves 05:05 (IDEA-03); min_transfer 30: metro M4 Kelenföld <-> Keleti 13 min, every 5 min (Matti 12.12.2026)
   Basel:      {lat: 47.547, lon: 7.590, country: CH, aliases: [Bâle, Basle], db: 8596001}
   Bern:       {lat: 46.949, lon: 7.439, capital: true, country: CH, aliases: [Berne], db: 8507000}
   Milan:      {lat: 45.486, lon: 9.204, country: IT, aliases: [Milano, Mailand], db: 8396005}
@@ -132,6 +132,7 @@ places:
   Torino: {lat: 45.070, lon: 7.688, country: "IT", aliases: [Turin], db: 8396006}  # added by add_leg.py
   Monaco: {lat: 43.739, lon: 7.420, capital: true, country: "MC", db: 8700174}  # corrected by hand 31.10.2026
   Genoa: {lat: 44.417, lon: 8.921, country: "IT", aliases: [Genova, Gênes], db: 8396002}  # corrected by hand 31.10.2026
+  Livorno: {lat: 43.553, lon: 10.333, country: IT, db: 8300157}  # Livorno Centrale, set by hand 12.12.2026; Corsica ferries leave from the port, ~3 km (the 45-min ferry check-in covers it)
   Porto Torres: {lat: 40.840, lon: 8.401, country: IT, db: 8300037}  # Sardinia; ferry port, set by hand
   Bastia: {lat: 42.700, lon: 9.452, country: FR}  # Corsica; ferry port, set by hand
   Palma: {lat: 39.567, lon: 2.636, country: ES, aliases: [Palma de Mallorca]}  # Mallorca; ferry port, set by hand
@@ -167,11 +168,10 @@ places:
   Hendaye: {lat: 43.353, lon: -1.782, country: "FR", db: 8700149}  # added by add_leg.py
   Irun: {lat: 43.340, lon: -1.801, country: "ES", db: 7100009}  # added by add_leg.py
   Donostia: {lat: 43.317, lon: -1.977, country: "ES", aliases: [San Sebastian, San Sebastián], db: 7100008}  # corrected by hand 31.10.2026
-  Bilbao: {lat: 43.261, lon: -2.927, country: ES, aliases: [Bilbo, "Bilbao Txurdinaga", "Txurdinaga"]}  # city centre (Abando), set by hand 1.12.2026; Euskotren E1 from Donostia ends at Txurdinaga/Matiko
+  Bilbao: {lat: 43.261, lon: -2.927, country: ES, aliases: [Bilbo, "Bilbao Txurdinaga", "Txurdinaga"], db: 7100011}  # city centre (Abando), set by hand 1.12.2026; Euskotren E1 from Donostia ends at Txurdinaga/Matiko
   Gdansk: {lat: 54.410, lon: 18.572, country: "PL", db: 5100009}  # added by add_leg.py
   Tanger: {lat: 35.771, lon: -5.786, country: "MA", aliases: [Tangier, Tanger Ville]}  # city and Tanger Ville port (Tarifa ferry)
   Tanger Med: {lat: 35.887, lon: -5.503, country: "MA", aliases: [Tangier Med]}  # port 40 km east of Tangier; Algeciras ferries land here (FIX-05)
-  Newcastle: {lat: 54.968, lon: -1.616, country: "GB", db: 7001605}  # added by add_leg.py
   Cairnryan: {lat: 54.963, lon: -5.016, country: "GB"}  # added by add_leg.py
   Östersund: {lat: 63.176, lon: 14.639, country: "SE", db: 7400125}  # added by add_leg.py
   Storlien: {lat: 63.316, lon: 12.099, country: "SE", db: 7400093}  # added by add_leg.py
@@ -207,7 +207,7 @@ places:
   Liverpool: {lat: 53.408, lon: -2.977, country: GB, aliases: ["Liverpool Lime Street"], db: 7001372}  # main station, set by hand 17.11.2026 (100 largest cities)
   Bristol: {lat: 51.449, lon: -2.581, country: GB, aliases: ["Bristol Temple Meads"], db: 7000367}  # main station, set by hand 17.11.2026 (100 largest cities)
   Leicester: {lat: 52.631, lon: -1.125, country: GB, db: 7001297}  # main station, set by hand 17.11.2026 (100 largest cities)
-  Cádiz: {lat: 36.529, lon: -6.289, country: ES, aliases: [Cadiz]}  # station; the ferry port is next to it, set by hand
+  Cádiz: {lat: 36.529, lon: -6.289, country: ES, aliases: [Cadiz], db: 7100043}  # station; the ferry port is next to it, set by hand
   Las Palmas: {lat: 28.140, lon: -15.420, country: ES, tz: Atlantic/Canary, aliases: [Las Palmas de Gran Canaria, Gran Canaria]}  # Gran Canaria, ferry port; Canary time (an hour behind Madrid), set by hand
   Santa Cruz de Tenerife: {lat: 28.468, lon: -16.248, country: ES, tz: Atlantic/Canary, aliases: [Tenerife]}  # ferry port; Canary time, set by hand
   Rovaniemi: {lat: 66.498, lon: 25.705, country: "FI", db: 1000086}  # added by add_leg.py

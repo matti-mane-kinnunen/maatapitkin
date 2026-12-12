@@ -640,32 +640,6 @@ legs:
   - {from: Köln, to: Paris, service: "EST DEKOH", mode: train, runs: "mon-fri,sun", times: ["18:39-22:05"], query: "*", checked: 2026-12-07, source: transitous}
   - {from: Köln, to: Paris, service: "EST DEKOH", mode: train, runs: "sun", times: ["14:39-18:05"], query: "*", checked: 2026-12-07, source: transitous}
   - {from: Stockholm, to: Göteborg, service: "X2", mode: train, every: 60, first: "08:17", last: "20:17", duration: "3:30", checked: 2026-10-31, source: manual}
-  - {from: Amsterdam, to: Newcastle, dep: "17:30", arr: "09:15", service: "DFDS", mode: ferry, night: true, checked: 2026-10-31, source: manual}
-  - {from: Newcastle, to: Edinburgh, service: "LNER", mode: train, times: ["13:03-14:27", "16:03-17:32", "19:41-21:09"], query: "*", checked: 2026-12-07, source: transitous}
-  - {from: Newcastle, to: Edinburgh, service: "LNER", mode: train, runs: "mon-fri", times: ["05:26-07:15", "07:37-09:04", "08:05-09:38", "09:12-10:38", "09:39-11:09", "10:11-11:38",
-      "10:39-12:12", "11:03-12:30", "11:12-12:37", "12:40-14:11", "13:08-14:32", "13:14-14:39",
-      "14:12-15:38", "14:40-16:07", "15:08-16:35", "15:15-16:42", "16:11-17:36", "16:40-18:10",
-      "17:04-18:28", "17:40-19:11", "18:14-20:01", "18:40-20:05", "19:03-20:29", "20:14-21:40",
-      "20:43-22:14", "21:04-22:35", "21:12-22:40", "21:19-23:04", "21:34-23:07", "22:02-23:36",
-      "22:15-23:40", "23:05-00:38", "23:10-00:42"], query: "*", checked: 2026-12-07, source: transitous}
-  - {from: Newcastle, to: Edinburgh, service: "LNER", mode: train, runs: "mon-fri,sat", times: ["06:16-07:58", "06:52-08:32", "07:18-09:01", "08:31-09:57", "09:03-10:28", "09:17-11:01",
-      "10:03-11:33", "11:15-12:59", "11:40-13:10", "12:03-13:32", "12:11-13:38", "13:17-14:59",
-      "14:03-15:34", "15:19-17:05", "15:40-17:09", "17:08-18:35", "17:11-18:41", "19:12-20:36"], query: "*", checked: 2026-12-07, source: transitous}
-  - {from: Newcastle, to: Edinburgh, service: "LNER", mode: train, runs: "mon-fri,sun", times: ["13:40-15:10", "15:03-16:27", "18:03-19:33", "18:11-19:36", "20:03-21:34"], query: "*", checked: 2026-12-07, source: transitous}
-  - {from: Newcastle, to: Edinburgh, service: "LNER", mode: train, runs: "sat", times: ["05:28-07:15", "07:40-09:10", "08:05-09:40", "09:12-10:41", "09:40-11:11", "10:12-11:38",
-      "10:42-12:13", "11:03-12:32", "11:12-12:38", "12:40-14:10", "13:08-14:38", "13:14-14:44",
-      "13:40-15:09", "14:11-15:38", "14:40-16:10", "15:03-16:28", "15:08-16:32", "15:15-16:39",
-      "16:10-17:35", "16:40-18:09", "17:03-18:29", "17:40-19:10", "18:03-19:31", "18:11-19:39",
-      "18:15-20:02", "18:41-20:06", "20:03-21:35", "20:13-21:39", "20:42-22:13", "21:08-22:35",
-      "21:15-22:44", "21:20-23:03", "21:35-23:06"], query: "*", checked: 2026-12-07, source: transitous}
-  - {from: Newcastle, to: Edinburgh, service: "LNER", mode: train, runs: "sat,sun", times: ["19:03-20:30", "21:03-22:34"], query: "*", checked: 2026-12-07, source: transitous}
-  - {from: Newcastle, to: Edinburgh, service: "LNER", mode: train, runs: "sun", times: ["08:42-10:25", "09:24-11:06", "10:02-11:31", "10:33-12:06", "11:02-12:29", "11:13-12:39",
-      "11:24-13:06", "11:40-13:11", "12:03-13:31", "12:08-13:33", "12:12-13:39", "12:39-14:09",
-      "13:11-14:38", "13:24-15:05", "14:03-15:31", "14:08-15:32", "14:15-15:41", "14:40-16:13",
-      "15:13-16:41", "15:24-17:06", "15:41-17:11", "16:08-17:33", "16:12-17:41", "16:31-17:59",
-      "17:02-18:27", "17:13-18:40", "17:24-19:05", "17:40-19:08", "18:39-20:10", "19:08-20:32",
-      "19:14-20:40", "19:18-20:58", "20:15-21:39", "20:41-22:10", "21:11-22:40", "21:32-23:01",
-      "21:39-23:13", "21:42-23:24", "22:09-23:36"], query: "*", checked: 2026-12-07, source: transitous}
   - {from: London, to: Edinburgh, service: "LNER", mode: train, times: ["10:03-14:27", "13:03-17:32"], query: "*", checked: 2026-12-07, source: transitous}
   - {from: London, to: Edinburgh, service: "LNER", mode: train, runs: "mon-fri", times: ["06:30-10:38", "08:03-12:30", "08:30-12:37", "10:15-14:32", "10:30-14:39", "12:14-16:35",
       "12:30-16:42", "13:30-17:36", "14:03-18:28", "16:00-20:29", "17:30-21:40", "18:00-22:35",
@@ -680,7 +654,6 @@ legs:
   - {from: London, to: Edinburgh, service: "LNER", mode: train, runs: "sun", times: ["08:30-12:39", "09:03-13:31", "09:20-13:33", "09:30-13:39", "10:30-14:38", "11:03-15:31",
       "11:20-15:32", "11:30-15:41", "12:30-16:41", "13:20-17:33", "13:30-17:41", "14:03-18:27",
       "14:30-18:40", "16:12-20:32", "16:30-20:40", "18:33-23:13", "19:20-23:36"], query: "*", checked: 2026-12-07, source: transitous}
-  - {from: Cairnryan, to: Belfast, dep: "19:05", arr: "22:07", service: "Stenaline", mode: ferry, checked: 2026-10-31, source: manual}
   - {from: Stockholm, to: Östersund, service: "80", mode: train, runs: "mon-fri", times: ["22:40-06:25"], query: "*", checked: 2026-12-01, source: transitous}
   - {from: Stockholm, to: Östersund, service: "80", mode: train, runs: "mon-fri,sat", times: ["07:50-13:17", "12:11-18:18"], query: "*", checked: 2026-12-01, source: transitous}
   - {from: Stockholm, to: Östersund, service: "80", mode: train, runs: "mon-fri,sun", times: ["16:50-22:05"], query: "*", checked: 2026-12-01, source: transitous}
@@ -1033,9 +1006,6 @@ legs:
   - {from: Paris, to: Luxembourg, service: "TGV INOUI", mode: train, runs: "mon-fri", times: ["07:28-09:45"], query: "*", checked: 2026-12-01, source: transitous}
   - {from: Paris, to: Luxembourg, service: "TGV INOUI", mode: train, runs: "mon-fri,sat", times: ["08:14-10:33", "10:40-12:51"], query: "*", checked: 2026-12-01, source: transitous}
   - {from: Paris, to: Luxembourg, service: "TGV INOUI", mode: train, runs: "sun", times: ["10:39-12:51", "15:24-17:37", "20:58-23:08"], query: "*", checked: 2026-12-01, source: transitous}
-  - {from: Madrid, to: Vitoria-Gasteiz, dep: "06:55", arr: "10:38", service: "Alvia 06:55", mode: train, checked: 2026-11-01, source: manual}
-  - {from: Madrid, to: Vitoria-Gasteiz, dep: "14:50", arr: "17:57", service: "Alvia 14:50", mode: train, runs: "mon-fri", checked: 2026-11-01, source: manual}
-  - {from: Madrid, to: Vitoria-Gasteiz, dep: "17:48", arr: "21:13", service: "Alvia 17:48", mode: train, checked: 2026-11-01, source: manual}
   - {from: Madrid, to: Santiago de Compostela, dep: "06:30", arr: "09:56", service: "AVE 06:30", mode: train, checked: 2026-11-01, source: manual}
   - {from: Madrid, to: Santiago de Compostela, dep: "08:26", arr: "11:32", service: "AVE 08:26", mode: train, checked: 2026-11-01, source: manual}
   - {from: Madrid, to: Santiago de Compostela, dep: "14:40", arr: "17:42", service: "AVE 14:40", mode: train, checked: 2026-11-01, source: manual}
@@ -1970,9 +1940,6 @@ legs:
   - {from: L'Hospitalet, to: Andorra la Vella, dep: "10:15", arr: "11:30", service: "Hife", mode: bus, checked: 2026-11-02, source: manual}
   - {from: Zagreb, to: Sarajevo, dep: "12:30", arr: "20:55", service: "Coach 12:30", mode: bus, checked: 2026-11-02, source: manual}
   - {from: Zagreb, to: Sarajevo, dep: "16:45", arr: "23:55", service: "Coach 16:45", mode: bus, checked: 2026-11-02, source: manual}
-  - {from: Prague, to: Przemyśl, dep: "21:48", arr: "06:25", service: "RegioJet", mode: train, night: true, checked: 2026-11-02, source: manual}
-  - {from: Przemyśl, to: Kyiv, dep: "09:49", arr: "20:10", service: "UZ Intercity", mode: train, checked: 2026-11-02, source: manual}
-  - {from: Warsaw, to: Kyiv, dep: "18:50", arr: "09:49", service: "Kyiv Express", mode: train, night: true, checked: 2026-11-02, source: manual}
   - {from: Rimini, to: San Marino, service: "Bonelli", mode: bus, every: 60, first: "08:10", last: "19:10", duration: "0:50", checked: 2026-11-02, source: manual}
   - {from: Kaunas, to: Kaisiadorys, service: "872", mode: train, times: ["05:33-06:00", "07:00-07:29", "07:45-08:12", "09:35-10:07", "11:44-12:13", "13:05-13:33",
       "14:00-14:32", "14:42-15:04", "15:40-16:09", "16:40-17:10", "17:40-18:10", "18:39-19:10",
@@ -2004,15 +1971,11 @@ legs:
   - {from: Palermo, to: Tunis, dep: "02:30", arr: "14:00", service: "Ferry 02:30", mode: ferry, night: true, runs: "tue", checked: 2026-11-02, source: manual}
   - {from: Palermo, to: Tunis, dep: "10:30", arr: "22:30", service: "Ferry 10:30", mode: ferry, runs: "sat", checked: 2026-11-02, source: manual}
   - {from: Genoa, to: Porto Torres, dep: "20:30", arr: "07:30", service: "Moby Lines", mode: ferry, night: true, checked: 2026-11-02, source: manual}
-  - {from: Genoa, to: Bastia, dep: "08:45", arr: "14:15", service: "Moby Lines", mode: ferry, checked: 2026-11-02, source: manual}
   - {from: Barcelona, to: Palma, dep: "22:30", arr: "05:30", service: "Trasmed", mode: ferry, night: true, checked: 2026-11-02, source: manual}
   - {from: Marseille, to: Algiers, dep: "10:00", arr: "09:00", service: "Corsica Linea", mode: ferry, night: true, runs: "tue", checked: 2026-11-02, source: manual}
   - {from: Marseille, to: Algiers, dep: "15:00", arr: "12:00", service: "Algérie Ferries", mode: ferry, night: true, runs: "sat", checked: 2026-11-02, source: manual}
   - {from: Marseille, to: Algiers, dep: "19:00", arr: "17:00", service: "Nouris Elbahr", mode: ferry, night: true, runs: "fri", checked: 2026-11-02, source: manual}
   - {from: Athens, to: Chania, dep: "22:00", arr: "07:00", service: "Blue Star Ferries", mode: ferry, night: true, checked: 2026-11-02, source: manual}
-  - {from: Wroclaw, to: Prague, dep: "09:13", arr: "13:14", service: "IC 261", mode: train, checked: 2026-11-03, source: manual}
-  - {from: Wroclaw, to: Prague, dep: "13:13", arr: "17:14", service: "IC 263", mode: train, checked: 2026-11-03, source: manual}
-  - {from: Wroclaw, to: Prague, dep: "17:13", arr: "21:14", service: "IC 265", mode: train, checked: 2026-11-03, source: manual}
   - {from: London, to: Cardiff, service: "GWR GW4301", mode: train, runs: "fri", times: ["20:48-22:37", "21:48-23:36", "22:49-00:57"], query: "*", checked: 2026-12-07, source: transitous}
   - {from: London, to: Cardiff, service: "GWR GW4301", mode: train, runs: "mon-fri", times: ["05:23-08:06", "06:48-08:39", "07:12-09:08", "07:48-09:36", "08:18-10:12", "08:48-10:37",
       "09:18-11:07", "09:48-11:40", "10:16-12:10", "10:48-12:37", "11:16-13:16", "11:48-13:36",
@@ -2028,8 +1991,8 @@ legs:
       "14:13-16:12", "14:45-16:34", "15:45-17:40", "16:45-18:34", "17:45-19:35", "18:45-20:34",
       "19:45-21:34", "20:45-22:34", "21:45-23:34"], query: "*", checked: 2026-12-07, source: transitous}
   - {from: Tanger, to: Rabat, service: "Al Boraq", mode: train, every: 60, first: "07:00", last: "21:00", duration: "1:22", checked: 2026-11-03, source: manual}
-  - {from: Krakow, to: Budapest, dep: "10:23", arr: "19:49", service: "IC 205", mode: train, checked: 2026-11-03, source: manual}
-  - {from: Krakow, to: Budapest, dep: "20:57", arr: "08:29", service: "IC 417", mode: train, night: true, checked: 2026-11-03, source: manual}
+  - {from: Krakow, to: Budapest, dep: "10:27", arr: "19:49", service: "IC 205", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Krakow, to: Budapest, dep: "20:54", arr: "08:29", service: "IC 417", mode: train, night: true, checked: 2026-12-12, source: manual}
   - {from: Boden, to: Narvik, dep: "06:07", arr: "12:37", service: "IC 98", mode: train, runs: "fri,sat,sun", checked: 2026-11-03, source: manual}
   - {from: Helsinki, to: Kuopio, service: "IC", mode: train, times: ["15:59-21:35", "19:14-23:23"], query: "*", checked: 2026-12-01, source: transitous}
   - {from: Helsinki, to: Kuopio, service: "IC", mode: train, runs: "fri", times: ["09:30-13:55"], query: "*", checked: 2026-12-01, source: transitous}
@@ -4162,3 +4125,123 @@ legs:
       "09:26-12:15", "09:48-13:11", "10:50-13:39", "11:50-14:39", "12:56-15:39", "13:26-16:15",
       "13:50-16:39", "14:50-17:39", "15:50-18:39", "16:26-19:15", "16:56-19:39", "17:50-20:39",
       "18:50-21:39", "19:50-22:39"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Livorno, to: Bastia, dep: "13:45", arr: "18:45", service: "Corsica Ferries", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Bastia, to: Livorno, dep: "08:00", arr: "13:00", service: "Corsica Ferries", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Porto Torres, to: Genoa, dep: "20:30", arr: "07:30", service: "Moby Lines", mode: ferry, night: true, checked: 2026-12-12, source: manual}
+  - {from: Palma, to: Barcelona, dep: "13:00", arr: "19:00", service: "Baleària", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Chania, to: Athens, dep: "21:15", arr: "06:30", service: "Blue Star Ferries", mode: ferry, night: true, checked: 2026-12-12, source: manual}
+  - {from: Las Palmas, to: Cádiz, dep: "09:30", arr: "23:00", days: 1, service: "Baleària Thu", mode: ferry, night: true, runs: "thu", checked: 2026-12-12, source: manual}
+  - {from: Santa Cruz de Tenerife, to: Cádiz, dep: "23:00", arr: "09:00", days: 1, service: "Baleària Sun", mode: ferry, night: true, runs: "sun", checked: 2026-12-12, source: manual}
+  - {from: Ivalo, to: Rovaniemi, dep: "08:05", arr: "12:15", service: "Coach 08:05", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Ivalo, to: Rovaniemi, dep: "12:10", arr: "16:35", service: "Coach 12:10", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Ivalo, to: Rovaniemi, dep: "13:00", arr: "17:15", service: "Coach 13:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Ivalo, to: Rovaniemi, dep: "16:15", arr: "20:20", service: "Express 3011", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Ivalo, to: Rovaniemi, dep: "16:30", arr: "20:45", service: "OnniBus OB42", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Odesa, to: Kyiv, dep: "08:45", arr: "14:25", service: "Ecolines 08:45", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Odesa, to: Kyiv, dep: "12:00", arr: "17:40", service: "Ecolines 12:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Odesa, to: Kyiv, dep: "15:00", arr: "20:40", service: "Ecolines 15:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Odesa, to: Kyiv, dep: "16:00", arr: "21:40", service: "Ecolines 16:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Odesa, to: Kyiv, dep: "23:00", arr: "04:40", service: "Ecolines 23:00", mode: bus, night: true, checked: 2026-12-12, source: manual}
+  - {from: Narva, to: Tallinn, dep: "06:51", arr: "09:28", service: "Elron 06:51", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Narva, to: Tallinn, dep: "09:54", arr: "12:03", service: "Elron 09:54", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Narva, to: Tallinn, dep: "13:13", arr: "15:45", service: "Elron 13:13", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Narva, to: Tallinn, dep: "17:24", arr: "19:58", service: "Elron 17:24", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Narva, to: Tallinn, dep: "20:05", arr: "22:13", service: "Elron 20:05", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Marrakech, to: Casablanca, service: "IC", mode: train, every: 60, first: "06:35", last: "17:35", duration: "2:49", checked: 2026-12-12, source: manual}
+  - {from: Bilbao, to: Donostia, service: "Euskotren E1", mode: train, every: 60, first: "06:53", last: "19:53", duration: "2:54", checked: 2026-12-12, source: manual}
+  - {from: Santiago de Compostela, to: Madrid, dep: "06:51", arr: "09:48", service: "AVE 06:51", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Santiago de Compostela, to: Madrid, dep: "07:43", arr: "10:45", service: "AVE 07:43", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Santiago de Compostela, to: Madrid, dep: "10:49", arr: "14:08", service: "Avlo 10:49", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Santiago de Compostela, to: Madrid, dep: "11:48", arr: "14:50", service: "AVE 11:48", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Santiago de Compostela, to: Madrid, dep: "14:37", arr: "17:37", service: "AVE 14:37", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Santiago de Compostela, to: Madrid, dep: "16:26", arr: "19:51", service: "Avlo 16:26", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Santiago de Compostela, to: Madrid, dep: "20:05", arr: "23:07", service: "AVE 20:05", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Budapest, to: Kyiv, dep: "21:41", arr: "18:10", service: "D 40347", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Budapest, to: Krakow, dep: "08:12", arr: "17:38", service: "EC 130", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Budapest, to: Krakow, dep: "19:30", arr: "07:10", service: "EN 476", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Prague, to: Wroclaw, dep: "06:49", arr: "10:45", service: "EC 261", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Prague, to: Wroclaw, dep: "08:49", arr: "12:45", service: "EC 161", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Prague, to: Wroclaw, dep: "10:49", arr: "14:45", service: "EC 263", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Prague, to: Wroclaw, dep: "14:49", arr: "18:45", service: "EC 265", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Wroclaw, to: Prague, dep: "09:14", arr: "13:10", service: "IC 264", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Wroclaw, to: Prague, dep: "13:14", arr: "17:15", service: "IC 262", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Wroclaw, to: Prague, dep: "15:14", arr: "19:15", service: "IC 160", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Wroclaw, to: Prague, dep: "17:14", arr: "21:10", service: "IC 260", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Vienna, to: Rome, dep: "20:05", arr: "10:05", service: "NJ 235", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Munich, to: Rome, dep: "20:07", arr: "10:05", service: "NJ 295", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Vienna, to: Zürich, dep: "07:28", arr: "15:20", service: "RJX 07:28", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Vienna, to: Zürich, dep: "09:28", arr: "17:20", service: "RJX 09:28", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Vienna, to: Zürich, dep: "13:28", arr: "21:20", service: "RJX 13:28", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Vienna, to: Zürich, dep: "15:28", arr: "23:22", service: "RJX 15:28", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Vienna, to: Zürich, dep: "23:28", arr: "08:20", service: "Nightjet 23:28", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Brussels, to: Berlin, dep: "18:06", arr: "06:07", service: "European Sleeper", mode: train, night: true, runs: "mon,wed,fri", checked: 2026-12-12, source: manual}
+  - {from: Antwerp, to: Berlin, dep: "18:54", arr: "06:07", service: "European Sleeper", mode: train, night: true, runs: "mon,wed,fri", checked: 2026-12-12, source: manual}
+  - {from: Rotterdam, to: Berlin, dep: "20:23", arr: "06:07", service: "European Sleeper", mode: train, night: true, runs: "mon,wed,fri", checked: 2026-12-12, source: manual}
+  - {from: The Hague, to: Berlin, dep: "20:41", arr: "06:07", service: "European Sleeper", mode: train, night: true, runs: "mon,wed,fri", checked: 2026-12-12, source: manual}
+  - {from: Amsterdam, to: Berlin, dep: "21:34", arr: "06:07", service: "European Sleeper", mode: train, night: true, runs: "mon,wed,fri", checked: 2026-12-12, source: manual}
+  - {from: Brussels, to: Prague, dep: "18:06", arr: "12:07", service: "European Sleeper", mode: train, night: true, runs: "mon,wed,fri", checked: 2026-12-12, source: manual}
+  - {from: Amsterdam, to: Prague, dep: "21:34", arr: "12:07", service: "European Sleeper", mode: train, night: true, runs: "mon,wed,fri", checked: 2026-12-12, source: manual}
+  - {from: Vitoria-Gasteiz, to: Madrid, dep: "07:51", arr: "11:04", service: "Intercity 07:51", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Vitoria-Gasteiz, to: Madrid, dep: "10:32", arr: "13:51", service: "Intercity 10:32", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Vitoria-Gasteiz, to: Madrid, dep: "18:43", arr: "22:13", service: "Intercity 18:43", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Madrid, to: Vitoria-Gasteiz, dep: "07:20", arr: "10:46", service: "Intercity 07:20", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Madrid, to: Vitoria-Gasteiz, dep: "14:46", arr: "17:44", service: "Intercity 14:46", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Madrid, to: Vitoria-Gasteiz, dep: "17:37", arr: "20:55", service: "Intercity 17:37", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Casablanca, to: Tanger, service: "TGV", mode: train, every: 60, first: "06:00", last: "21:00", duration: "2:17", checked: 2026-12-12, source: manual}
+  - {from: Stranraer, to: Ayr, dep: "07:04", arr: "08:27", service: "ScotRail 07:04", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Stranraer, to: Ayr, dep: "09:00", arr: "10:20", service: "ScotRail 09:00", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Stranraer, to: Ayr, dep: "13:05", arr: "14:26", service: "ScotRail 13:05", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Stranraer, to: Ayr, dep: "17:08", arr: "18:34", service: "ScotRail 17:08", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Stranraer, to: Ayr, dep: "19:04", arr: "20:24", service: "ScotRail 19:04", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Andorra la Vella, to: Barcelona, dep: "05:50", arr: "09:45", service: "Alsa 05:50", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Andorra la Vella, to: Barcelona, dep: "06:00", arr: "09:20", service: "Alsa 06:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Andorra la Vella, to: Barcelona, dep: "11:00", arr: "14:15", service: "Alsa 11:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Andorra la Vella, to: Barcelona, dep: "14:30", arr: "17:45", service: "Alsa 14:30", mode: bus, runs: "sun", checked: 2026-12-12, source: manual}
+  - {from: Andorra la Vella, to: Barcelona, dep: "14:45", arr: "19:15", service: "Alsa 14:45", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Andorra la Vella, to: Barcelona, dep: "15:00", arr: "18:15", service: "Alsa 15:00", mode: bus, runs: "mon-sat", checked: 2026-12-12, source: manual}
+  - {from: Andorra la Vella, to: Barcelona, dep: "15:50", arr: "20:00", service: "Alsa 15:50", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Andorra la Vella, to: Barcelona, dep: "17:15", arr: "20:15", service: "Alsa 17:15", mode: bus, runs: "mon-fri,sun", checked: 2026-12-12, source: manual}
+  - {from: Andorra la Vella, to: Barcelona, dep: "19:15", arr: "22:30", service: "Alsa 19:15", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Chisinau, to: Iasi, dep: "07:00", arr: "10:00", service: "Coach 07:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Chisinau, to: Iasi, dep: "11:10", arr: "14:10", service: "Coach 11:10", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Chisinau, to: Iasi, dep: "13:00", arr: "16:00", service: "Coach 13:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Ljubljana, to: Trieste, dep: "07:40", arr: "09:10", service: "FlixBus 07:40", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Ljubljana, to: Trieste, dep: "09:15", arr: "10:50", service: "FlixBus 09:15", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Ljubljana, to: Trieste, dep: "09:45", arr: "11:30", service: "FlixBus 09:45", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Ljubljana, to: Trieste, dep: "14:35", arr: "16:10", service: "FlixBus 14:35", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Ljubljana, to: Trieste, dep: "16:00", arr: "17:35", service: "FlixBus 16:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Ljubljana, to: Trieste, dep: "17:10", arr: "18:45", service: "FlixBus 17:10", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Ljubljana, to: Trieste, dep: "19:30", arr: "21:00", service: "FlixBus 19:30", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Ljubljana, to: Trieste, dep: "20:40", arr: "22:05", service: "FlixBus 20:40", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Tanger, to: Tanger Med, service: "Port shuttle", mode: bus, every: 60, first: "09:00", last: "21:00", duration: "1:00", checked: 2026-12-12, source: manual}
+  - {from: Tanger Med, to: Algeciras, dep: "07:30", arr: "10:00", service: "Wasa Express 07:30", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Tanger Med, to: Algeciras, dep: "09:30", arr: "12:00", service: "Morocco Star 09:30", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Tanger Med, to: Algeciras, dep: "12:30", arr: "15:00", service: "Stena Europe 12:30", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Tanger Med, to: Algeciras, dep: "15:00", arr: "17:30", service: "Wasa Express 15:00", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Tanger Med, to: Algeciras, dep: "17:30", arr: "20:00", service: "Morocco Star 17:30", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Tanger Med, to: Algeciras, dep: "20:45", arr: "23:15", service: "Stena Europe 20:45", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Split, to: Ancona, dep: "20:00", arr: "07:00", service: "Jadrolinija", mode: ferry, night: true, runs: "sun,wed", checked: 2026-12-12, source: manual}
+  - {from: Belfast, to: Cairnryan, dep: "07:15", arr: "09:37", service: "Stena 07:15", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Belfast, to: Cairnryan, dep: "11:15", arr: "13:37", service: "Stena 11:15", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Belfast, to: Cairnryan, dep: "15:30", arr: "17:52", service: "Stena 15:30", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Belfast, to: Cairnryan, dep: "19:30", arr: "21:52", service: "Stena 19:30", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Cairnryan, to: Belfast, dep: "07:15", arr: "09:30", service: "Stena 07:15", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Cairnryan, to: Belfast, dep: "11:15", arr: "13:30", service: "Stena 11:15", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Cairnryan, to: Belfast, dep: "15:30", arr: "17:45", service: "Stena 15:30", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Cairnryan, to: Belfast, dep: "19:30", arr: "21:45", service: "Stena 19:30", mode: ferry, checked: 2026-12-12, source: manual}
+  - {from: Messina, to: Villa San Giovanni, service: "Strait boats", mode: ferry, every: 40, first: "06:00", last: "22:00", duration: "0:20", checked: 2026-12-12, source: manual}
+  - {from: Prague, to: Brussels, dep: "18:00", arr: "10:27", service: "ES 452", mode: train, night: true, runs: "tue,thu,sun", checked: 2026-12-12, source: manual}
+  - {from: Prague, to: Amsterdam, dep: "18:00", arr: "07:28", service: "ES 452", mode: train, night: true, runs: "tue,thu,sun", checked: 2026-12-12, source: manual}
+  - {from: Berlin, to: Amsterdam, dep: "23:00", arr: "07:28", service: "ES 452", mode: train, night: true, runs: "tue,thu,sun", checked: 2026-12-12, source: manual}
+  - {from: Berlin, to: The Hague, dep: "23:00", arr: "08:12", service: "ES 452", mode: train, night: true, runs: "tue,thu,sun", checked: 2026-12-12, source: manual}
+  - {from: Berlin, to: Rotterdam, dep: "23:00", arr: "08:30", service: "ES 452", mode: train, night: true, runs: "tue,thu,sun", checked: 2026-12-12, source: manual}
+  - {from: Berlin, to: Antwerp, dep: "23:00", arr: "09:43", service: "ES 452", mode: train, night: true, runs: "tue,thu,sun", checked: 2026-12-12, source: manual}
+  - {from: Berlin, to: Brussels, dep: "23:00", arr: "10:27", service: "ES 452", mode: train, night: true, runs: "tue,thu,sun", checked: 2026-12-12, source: manual}
+  - {from: Milan, to: Köln, dep: "17:12", arr: "07:08", service: "ES 400", mode: train, night: true, runs: "mon,wed", checked: 2026-12-12, source: manual}
+  - {from: Milan, to: Brussels, dep: "17:12", arr: "11:27", service: "ES 400", mode: train, night: true, runs: "mon,wed", checked: 2026-12-12, source: manual}
+  - {from: Milan, to: Antwerp, dep: "17:12", arr: "10:43", service: "ES 400", mode: train, night: true, runs: "mon,wed", checked: 2026-12-12, source: manual}
+  - {from: Lugano, to: Köln, dep: "18:57", arr: "07:08", service: "ES 400", mode: train, night: true, runs: "mon,wed", checked: 2026-12-12, source: manual}
+  - {from: Brussels, to: Milan, dep: "17:22", arr: "11:40", service: "ES 401", mode: train, night: true, runs: "tue,thu", checked: 2026-12-12, source: manual}
+  - {from: Antwerp, to: Milan, dep: "18:02", arr: "11:40", service: "ES 401", mode: train, night: true, runs: "tue,thu", checked: 2026-12-12, source: manual}
+  - {from: Köln, to: Milan, dep: "22:43", arr: "11:40", service: "ES 401", mode: train, night: true, runs: "tue,thu", checked: 2026-12-12, source: manual}
+  - {from: Köln, to: Lugano, dep: "22:43", arr: "09:41", service: "ES 401", mode: train, night: true, runs: "tue,thu", checked: 2026-12-12, source: manual}

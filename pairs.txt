@@ -81,9 +81,12 @@ Subotica -> Belgrade : *
 Kaunas -> Mockava : *
 Mockava -> Kaunas: *
 Stockholm -> Malmö : *
-Madrid -> Vitoria-Gasteiz : Alvia 06:55 06:55-10:38   # Transitous has no direct trains here; times from Rome2Rio (Nov 2026)
-Madrid -> Vitoria-Gasteiz : Alvia 14:50 14:50-17:57 mon-fri
-Madrid -> Vitoria-Gasteiz : Alvia 17:48 17:48-21:13
+Madrid -> Vitoria-Gasteiz : Intercity 07:20 07:20-10:46   # Matti 12.12.2026 (replaces Alvia 06:55 from Rome2Rio); run days not checked, entered as daily
+Madrid -> Vitoria-Gasteiz : Intercity 14:46 14:46-17:44
+Madrid -> Vitoria-Gasteiz : Intercity 17:37 17:37-20:55
+Vitoria-Gasteiz -> Madrid : Intercity 07:51 07:51-11:04   # Matti 12.12.2026; run days not checked, entered as daily
+Vitoria-Gasteiz -> Madrid : Intercity 10:32 10:32-13:51
+Vitoria-Gasteiz -> Madrid : Intercity 18:43 18:43-22:13
 Lisbon -> Faro : *
 Vienna -> Ljubljana : *
 Berlin -> Vienna : *
@@ -111,8 +114,10 @@ Krakow -> Vienna : EN 40417 night 20:57-05:25
 Vienna -> Krakow : EC 204 12:10-17:47
 Vienna -> Krakow : EC 202 16:10-21:28
 Vienna -> Krakow : EN 40416 night 23:19-07:08   # same train as IC 416 (bahn.de lists both)
-Krakow -> Budapest : IC 205 10:23-19:49          # bahn.de, Nov 2026; Transitous finds no direct trains
-Krakow -> Budapest : IC 417 night 20:57-08:29    # bahn.de, Nov 2026; overnight
+Krakow -> Budapest : IC 205 10:27-19:49          # Matti, bahn.de 12.12.2026 (was 10:23); Transitous finds no direct trains
+Krakow -> Budapest : IC 417 night 20:54-08:29    # Matti, bahn.de 12.12.2026 (was 20:57); overnight
+Budapest -> Krakow : EC 130 08:12-17:38          # Matti, bahn.de 12.12.2026; the Warsaw train
+Budapest -> Krakow : EN 476 night 19:30-07:10    # Matti, bahn.de 12.12.2026; the Warsaw night train, reservation required
 Prague -> Budapest : *
 Munich -> Ljubljana : *
 Munich -> Zürich : *
@@ -122,6 +127,13 @@ Madrid -> Santiago de Compostela : AVE 08:26 08:26-11:32
 Madrid -> Santiago de Compostela : AVE 14:40 14:40-17:42
 Madrid -> Santiago de Compostela : AVE 17:10 17:10-20:18
 Madrid -> Santiago de Compostela : AVE 19:17 19:17-22:19
+Santiago de Compostela -> Madrid : AVE 06:51 06:51-09:48   # Matti, Renfe, 12.12.2026; direct trains only (two Avant + AVE changes left out); run days not checked, entered as daily
+Santiago de Compostela -> Madrid : AVE 07:43 07:43-10:45
+Santiago de Compostela -> Madrid : Avlo 10:49 10:49-14:08
+Santiago de Compostela -> Madrid : AVE 11:48 11:48-14:50
+Santiago de Compostela -> Madrid : AVE 14:37 14:37-17:37
+Santiago de Compostela -> Madrid : Avlo 16:26 16:26-19:51
+Santiago de Compostela -> Madrid : AVE 20:05 20:05-23:07
 Madrid -> Valencia : *
 Bordeaux -> Hendaye : *
 Paris -> Hendaye : *
@@ -129,10 +141,10 @@ Hendaye -> Irun : *
 Irun -> Donostia : *
 Vitoria-Gasteiz -> Donostia : *
 Donostia -> Bilbao : Euskotren E1 every 60 06:47-19:47 2:30   # Amara -> Txurdinaga, local train; hourly 06:47-19:47 (Matti, from DB / bahn.de, 1.12.2026)
+Bilbao -> Donostia : Euskotren E1 every 60 06:53-19:53 2:54   # Txurdinaga -> Amara, local train; Matti 12.12.2026, daily
 Paris -> Montpellier : *
 Helsinki -> Turku : *
 Köln -> Paris : *
-Newcastle -> Edinburgh : *
 London -> Edinburgh : *
 London -> Cardiff : *          # GWR, about two an hour (Facebook feedback: all four UK capitals)
 Stockholm -> Östersund : *
@@ -172,6 +184,9 @@ Iasi -> Chisinau : Coach 20:30 bus 20:30-23:50   # Matti, Nov 2026 (Busbud): fro
 Iasi -> Chisinau : SVS 11:10 bus 11:10-14:50   # Matti, Nov 2026: SVS.MD from the stop 'Iași' to Chișinău Gara Nord
 Iasi -> Chisinau : SVS 14:00 bus 14:00-17:00   # Matti, Nov 2026: SVS.MD, to Maraton shopping centre
 Iasi -> Chisinau : SVS 19:30 bus 19:30-23:00   # Matti, Nov 2026: SVS.MD, to Maraton shopping centre
+Chisinau -> Iasi : Coach 07:00 bus 07:00-10:00   # Matti 12.12.2026; same time zone; run days not checked, entered as daily
+Chisinau -> Iasi : Coach 11:10 bus 11:10-14:10
+Chisinau -> Iasi : Coach 13:00 bus 13:00-16:00
 Toulouse -> L'Hospitalet : *     # TER towards Latour-de-Carol; Andorra by day also needs more buses from L'Hospitalet
 
 # Your own times (not looked up; the run just keeps them)
@@ -210,6 +225,7 @@ Durrës -> Tirana : ? bus 10:00-12:40
 Tirana -> Durrës : Riki Trans bus every 60 07:00-21:00 0:40   # daily, hourly, from Garibaldi Square to Plepat station, €3 (Matti, bus booking site 11.12.2026); the way back (IDEA-29)
 Algeciras -> Tanger Med : Balearia ferry 20:30-21:00
 Tanger -> Casablanca : TGV every 60 07:00-21:00 2:17
+Casablanca -> Tanger : TGV every 60 06:00-21:00 2:17   # Al Boraq, Matti 12.12.2026
 Tanger -> Rabat : Al Boraq every 60 07:00-21:00 1:22   # hourly (Matti, Nov 2026)
 Rabat -> Tanger : Al Boraq 08:21 08:21-10:17   # TNR to Kenitra + Al Boraq, 1 h 56; daily? (Matti, oncf-voyages 11.12.2026; times of the other departures assumed like 08:21)
 Rabat -> Tanger : Al Boraq 09:21 09:21-11:17   # TNR to Kenitra + Al Boraq, 1 h 56; daily? (Matti, oncf-voyages 11.12.2026; times of the other departures assumed like 08:21)
@@ -220,8 +236,16 @@ Rabat -> Tanger : Al Boraq 15:21 15:21-17:17   # TNR to Kenitra + Al Boraq, 1 h 
 Rabat -> Tanger : Al Boraq 16:21 16:21-18:17   # TNR to Kenitra + Al Boraq, 1 h 56; daily? (Matti, oncf-voyages 11.12.2026; times of the other departures assumed like 08:21)
 Rabat -> Tanger : Al Boraq 18:21 18:21-20:17   # TNR to Kenitra + Al Boraq, 1 h 56; daily? (Matti, oncf-voyages 11.12.2026; times of the other departures assumed like 08:21)
 Casablanca -> Marrakech : IC every 60 09:54-20:54 2:43
+Marrakech -> Casablanca : IC every 60 06:35-17:35 2:49   # ONCF, Matti 12.12.2026, daily
 Algeciras -> Tanger Med : AML ferry every 180 06:00-21:00 1:30
+Tanger Med -> Algeciras : Wasa Express 07:30 ferry 07:30-10:00   # Matti 12.12.2026; local times as the operator shows them (1 h 30 crossing)
+Tanger Med -> Algeciras : Morocco Star 09:30 ferry 09:30-12:00
+Tanger Med -> Algeciras : Stena Europe 12:30 ferry 12:30-15:00
+Tanger Med -> Algeciras : Wasa Express 15:00 ferry 15:00-17:30
+Tanger Med -> Algeciras : Morocco Star 17:30 ferry 17:30-20:00
+Tanger Med -> Algeciras : Stena Europe 20:45 ferry 20:45-23:15
 Tanger Med -> Tanger : Port shuttle bus every 60 09:00-21:00 1:00   # buses meet the ferries but are unreliable; a taxi may be needed (Matti, Feb 2026)
+Tanger -> Tanger Med : Port shuttle bus every 60 09:00-21:00 1:00   # a guess, mirroring the other way: no reliable timetable exists (Matti 12.12.2026); a taxi takes ~45 min
 Algeciras -> Tarifa : FRS shuttle 07:30 bus 07:30-08:00   # to the ferry from Tarifa 1 h 30 later (Matti, frs.es shuttle bus table 'from 2 July 2026'; about 30 min, Matti 11.12.2026; only the buses for the December sailings)
 Algeciras -> Tarifa : FRS shuttle 09:30 bus 09:30-10:00   # to the ferry from Tarifa 1 h 30 later (Matti, frs.es shuttle bus table 'from 2 July 2026'; about 30 min, Matti 11.12.2026; only the buses for the December sailings)
 Algeciras -> Tarifa : FRS shuttle 13:30 bus 13:30-14:00   # to the ferry from Tarifa 1 h 30 later (Matti, frs.es shuttle bus table 'from 2 July 2026'; about 30 min, Matti 11.12.2026; only the buses for the December sailings)
@@ -248,8 +272,15 @@ Tanger -> Tarifa : FRS 18:00 ferry 18:00-20:00   # daily, from Tanger Ville; loc
 Tanger -> Tarifa : FRS 20:00 ferry 20:00-22:00   # daily, from Tanger Ville; local times, 1 h crossing (Morocco UTC+0, Spain UTC+1 in winter) (Matti, frs.es 11.12.2026)
 Turku -> Stockholm : Viking ferry 08:45-18:55
 Stockholm -> Göteborg : X2 every 60 08:17-20:17 3:30
-Amsterdam -> Newcastle : DFDS ferry night 17:30-09:15
-Cairnryan -> Belfast : Stenaline ferry 19:05-22:07
+Cairnryan -> Belfast : Stena 07:15 ferry 07:15-09:30   # Matti 12.12.2026, Stena Superfast VII/VIII (replaces 19:05-22:07)
+Cairnryan -> Belfast : Stena 11:15 ferry 11:15-13:30
+Cairnryan -> Belfast : Stena 15:30 ferry 15:30-17:45
+Cairnryan -> Belfast : Stena 19:30 ferry 19:30-21:45
+Belfast -> Cairnryan : Stena 07:15 ferry 07:15-09:37   # Matti 12.12.2026, Stena Superfast VII/VIII
+Belfast -> Cairnryan : Stena 11:15 ferry 11:15-13:37
+Belfast -> Cairnryan : Stena 15:30 ferry 15:30-17:52
+Belfast -> Cairnryan : Stena 19:30 ferry 19:30-21:52
+Cairnryan -> Stranraer : * bus   # local bus from the Stena Line port, the way back (FIX-04)
 Budapest -> Zagreb : IC 15:35-22:03
 Villa San Giovanni -> Messina : Bluejet (evening) ferry 18:10-18:30
 Villa San Giovanni -> Messina : Bluejet (late) ferry 23:30-23:40
@@ -270,6 +301,7 @@ Villa San Giovanni -> Messina : Strait M13 ferry 19:40-20:00
 Villa San Giovanni -> Messina : Strait M14 ferry 21:10-21:30
 Villa San Giovanni -> Messina : Strait M15 ferry 22:40-23:00
 Villa San Giovanni -> Messina : Strait M16 ferry 23:50-00:10
+Messina -> Villa San Giovanni : Strait boats ferry every 40 06:00-22:00 0:20   # Matti 12.12.2026: every 40 min 06:00-22:00; crossing ~20 min (estimate)
 
 # --- From the original v1.9 graph (D-35): pairs that only had one old train ---
 Tampere -> Turku : *
@@ -300,6 +332,11 @@ Ayr -> Stranraer : ScotRail 11:36 11:36-12:57
 Ayr -> Stranraer : ScotRail 15:35 15:35-16:56
 Ayr -> Stranraer : ScotRail 17:32 17:32-18:57
 Ayr -> Stranraer : ScotRail 21:39 21:39-23:00
+Stranraer -> Ayr : ScotRail 07:04 07:04-08:27   # Matti, bahn.de 12.12.2026; run days not checked, entered as daily
+Stranraer -> Ayr : ScotRail 09:00 09:00-10:20
+Stranraer -> Ayr : ScotRail 13:05 13:05-14:26
+Stranraer -> Ayr : ScotRail 17:08 17:08-18:34
+Stranraer -> Ayr : ScotRail 19:04 19:04-20:24
 Stranraer -> Cairnryan : * bus   # local bus to the Stena Line port (FIX-04)
 London -> Holyhead : *
 Rome -> Syracuse : IC 723 / LP721 07:24-21:01   # daily; IC 723 to Messina 15:50, replacement bus 16:10 (Matti, bahn.de 11.12.2026; the Catania - Messina railway is closed); replaces the 2023 night train ICN1959
@@ -366,6 +403,7 @@ Turku -> Stockholm : Viking Line ferry night 20:55-06:30
 Bari -> Patras : Anek Superfast ferry night 19:30-13:00 mon-sat
 Patras -> Bari : Anek Superfast ferry night 17:00-10:00   # daily (Matti, ferry timetable site 11.12.2026); the way back (IDEA-29)
 Ancona -> Split : Jadrolinija 53 ferry night 19:45-07:00 tue,fri
+Split -> Ancona : Jadrolinija ferry night 20:00-07:00 sun,wed   # Matti 12.12.2026
 
 # --- Luxembourg: real direct trains (Frankfurt -> Luxembourg has none) ---
 Brussels -> Luxembourg : *
@@ -547,10 +585,11 @@ Mockava -> Vilnius : *
 
 
 # -- Ukraine --
-Prague -> Przemyśl : RegioJet night 21:48-06:25      # Seat61, Nov 2026: daily; Transitous finds no trains
-Przemyśl -> Kyiv : UZ Intercity 09:49-20:10         # Seat61, Nov 2026: via Lviv (12:26)
-Warsaw -> Kyiv : Kyiv Express night 18:50-09:49     # Seat61, Nov 2026: from Warszawa Wschodnia
+#Prague -> Przemyśl : RegioJet night 21:48-06:25     # Seat61, Nov 2026 - unchecked; not needed since Kyiv goes via Budapest (Matti 12.12.2026)
+#Przemyśl -> Kyiv : UZ Intercity 09:49-20:10        # Seat61, Nov 2026 - not running, nor the other way (Matti, bahn.de 12.12.2026): Kyiv goes via Budapest
+#Warsaw -> Kyiv : Kyiv Express night 18:50-09:49    # Seat61, Nov 2026 - wrong per bahn.de (Matti 12.12.2026): Warsaw -> Kyiv goes via Budapest (IC 131 + D 40347)
 Kyiv -> Budapest : D 40749 night 12:05-06:56   # daily sleeper to Budapest-Kelenföld, reservation needed; with EC 130 Budapest-Nyugati 08:12 -> Warsaw 19:37 it is Kyiv -> Warsaw (Matti, bahn.de 11.12.2026); the way back (IDEA-29)
+Budapest -> Kyiv : D 40347 night 21:41-18:10   # daily sleeper from Budapest-Kelenföld, reservation needed; with IC 131 Warsaw 08:54 -> Budapest-Nyugati 19:49 it is Warsaw -> Kyiv in 32 h (Matti, bahn.de 12.12.2026)
 Budapest -> Warsaw : EC 130 08:12-19:37             # Matti, bahn.de 11.12.2026, from Budapest-Nyugati; Transitous had it arriving 19:16 and no night train
 Budapest -> Warsaw : EN 476 night 19:30-08:38       # Matti, bahn.de 11.12.2026; reservation required
 Berlin -> Przemyśl : EC 59 08:31-18:48                # Matti, bahn.de, Nov 2026: S5 Berlin Hbf 08:31 -> Lichtenberg 08:50, EC 59 08:57 -> Przemyśl Główny 18:48; reservation required. Transitous misses it because of the S-Bahn start; Hbf time used so the change in Berlin is realistic
@@ -570,6 +609,15 @@ Barcelona -> Andorra la Vella : Alsa 14:30 bus 14:30-19:00
 Barcelona -> Andorra la Vella : Alsa 15:00 bus 15:00-18:15
 Barcelona -> Andorra la Vella : Alsa 19:00 bus 19:00-22:20
 Barcelona -> Andorra la Vella : Alsa 19:30 bus 19:30-22:50
+Andorra la Vella -> Barcelona : Alsa 05:50 bus 05:50-09:45   # Matti, Alsa timetable 12.12.2026 (a slower 06:00-10:30 left out)
+Andorra la Vella -> Barcelona : Alsa 06:00 bus 06:00-09:20
+Andorra la Vella -> Barcelona : Alsa 11:00 bus 11:00-14:15
+Andorra la Vella -> Barcelona : Alsa 14:30 bus 14:30-17:45 sun
+Andorra la Vella -> Barcelona : Alsa 14:45 bus 14:45-19:15
+Andorra la Vella -> Barcelona : Alsa 15:00 bus 15:00-18:15 mon-sat
+Andorra la Vella -> Barcelona : Alsa 15:50 bus 15:50-20:00
+Andorra la Vella -> Barcelona : Alsa 17:15 bus 17:15-20:15 mon-fri,sun
+Andorra la Vella -> Barcelona : Alsa 19:15 bus 19:15-22:30
 
 # -- Sarajevo: no trains across the Croatia-Bosnia border, and a gap inside Bosnia since 2025 (Seat61) --
 Zagreb -> Sarajevo : Coach 12:30 bus 12:30-20:55          # Seat61, Nov 2026: usually daily; bus station is an 18-min walk from Zagreb station
@@ -598,9 +646,14 @@ San Marino -> Rimini : Bonelli 18:30 Sun bus 18:30-19:25 sun   # Sundays and hol
 # -- small fixes --
 Hamburg -> Kolding : *
 Kolding -> Aarhus : *
-Wroclaw -> Praha : IC 261 09:13-13:14     # bahn.de, Nov 2026; Transitous finds no direct trains
-Wroclaw -> Praha : IC 263 13:13-17:14     # bahn.de, Nov 2026
-Wroclaw -> Praha : IC 265 17:13-21:14     # bahn.de, Nov 2026
+Wroclaw -> Prague : IC 264 09:14-13:10    # Matti, bahn.de 12.12.2026 (replaces Nov entries with wrong numbers); Transitous finds no direct trains
+Wroclaw -> Prague : IC 262 13:14-17:15
+Wroclaw -> Prague : IC 160 15:14-19:15
+Wroclaw -> Prague : IC 260 17:14-21:10
+Prague -> Wroclaw : EC 261 06:49-10:45    # Matti, bahn.de 12.12.2026; reservation required
+Prague -> Wroclaw : EC 161 08:49-12:45
+Prague -> Wroclaw : EC 263 10:49-14:45
+Prague -> Wroclaw : EC 265 14:49-18:45
 Berlin -> Wroclaw : *                                # finds only the night IC (Mon-Thu); EC 59 below by hand
 Berlin -> Wroclaw : EC 59 08:31-12:54                 # Matti, bahn.de, Nov 2026: S5 Berlin Hbf 08:31 -> Lichtenberg 08:50, EC 59 08:57 -> Wrocław Główny 12:54; reservation required; Transitous misses it
 Oslo -> Stavanger : * 
@@ -613,9 +666,12 @@ Tunis -> Palermo : Ferry 03:30 ferry night 03:30-16:30 sun   # Sunday; leaves in
 
 # -- Islands: Sardinia, Corsica, Mallorca, Crete --
 Genoa -> Porto Torres : Moby Lines ferry night 20:30-07:30 daily   # Nov 2026
-Genoa -> Bastia : Moby Lines ferry 08:45-14:15 daily                # Corsica, Nov 2026
+Porto Torres -> Genoa : Moby Lines ferry night 20:30-07:30 daily   # Matti 12.12.2026: daily all year, 11 h
+#Genoa -> Bastia : Moby Lines ferry 08:45-14:15 daily               # Corsica, Nov 2026 - seasonal, not in winter (Matti 12.12.2026); Corsica by the daily Livorno ferry below
 Barcelona -> Palma : Trasmed ferry night 22:30-05:30 daily          # Mallorca, Nov 2026
+Palma -> Barcelona : Baleària ferry 13:00-19:00 daily                # Abel Matutes; Matti 12.12.2026, daily
 Athens -> Chania : Blue Star Ferries ferry night 22:00-07:00 daily   # Crete; from Piraeus, Nov 2026
+Chania -> Athens : Blue Star Ferries ferry night 21:15-06:30 daily   # Crete -> Piraeus; Matti 12.12.2026, daily
 
 # -- Algeria: one sailing a week per operator, times 'around' (Nov 2026) --
 Marseille -> Algiers : Corsica Linea ferry night 10:00-09:00 tue          # ~23 h, arrives Wednesday
@@ -705,6 +761,14 @@ Trieste -> Ljubljana : Coach 13:16 bus 13:16-15:00
 Trieste -> Ljubljana : FlixBus 13:50 bus 13:50-15:20
 Trieste -> Ljubljana : FlixBus 17:05 bus 17:05-18:40
 Trieste -> Ljubljana : Itabus 19:40 bus 19:40-21:10
+Ljubljana -> Trieste : FlixBus 07:40 bus 07:40-09:10   # Matti 12.12.2026, to Trieste Autostazione; run days not checked, entered as daily
+Ljubljana -> Trieste : FlixBus 09:15 bus 09:15-10:50
+Ljubljana -> Trieste : FlixBus 09:45 bus 09:45-11:30
+Ljubljana -> Trieste : FlixBus 14:35 bus 14:35-16:10
+Ljubljana -> Trieste : FlixBus 16:00 bus 16:00-17:35
+Ljubljana -> Trieste : FlixBus 17:10 bus 17:10-18:45
+Ljubljana -> Trieste : FlixBus 19:30 bus 19:30-21:00
+Ljubljana -> Trieste : FlixBus 20:40 bus 20:40-22:05
 Rome -> Trieste : *              # direct Frecciarossa via Venice; Rome -> Ljubljana went Bologna -> Trieste IC with a 6-h wait
 Venice -> Trieste : *
 
@@ -768,18 +832,28 @@ Skopje -> Belgrade : Niš Ekspres 16:45 bus 16:45-00:05   # daily, direct, arriv
 Skopje -> Belgrade : Fudeks 23:59 bus night 23:59-06:20   # daily, direct night bus, €31 (Matti, bus booking site 11.12.2026)
 
 # -- Missing pairs (Matti, 16.11.2026); new places set by hand in places.yaml
-Przemyśl -> Lviv : *          # if nothing is found: UZ Intercity 09:49-12:26 (Seat61, Nov 2026, the Kyiv train above)
+Przemyśl -> Lviv : *          # Transitous finds trains here (Seat61 Kyiv train via Lviv proved wrong, 12.12.2026)
 Tallinn -> Narva : Elron 220 06:25-09:02     # Elron.ee, Nov 2026, daily; not in Transitous or bahn.de
 Tallinn -> Narva : Elron 20 10:08-12:21      # express
 Tallinn -> Narva : Elron 222 12:46-15:25
 Tallinn -> Narva : Elron 22 16:31-18:44      # express
 Tallinn -> Narva : Elron 224 19:22-22:01
+Narva -> Tallinn : Elron 06:51 06:51-09:28     # Matti, Elron, 12.12.2026, daily
+Narva -> Tallinn : Elron 09:54 09:54-12:03     # express
+Narva -> Tallinn : Elron 13:13 13:13-15:45
+Narva -> Tallinn : Elron 17:24 17:24-19:58
+Narva -> Tallinn : Elron 20:05 20:05-22:13     # express
 
 # -- Lapland: daily buses Rovaniemi bus station - Ivalo bus station (Matti, Matkahuolto, Nov 2026)
 Rovaniemi -> Ivalo : Jbus 08:00 bus 08:00-12:00
 Rovaniemi -> Ivalo : OnniBus OB42 bus 11:20-15:15
 Rovaniemi -> Ivalo : Eskelisen 11:45 bus 11:45-16:00
 Rovaniemi -> Ivalo : Eskelisen 17:15 bus 17:15-21:05
+Ivalo -> Rovaniemi : Coach 08:05 bus 08:05-12:15          # Matti, Matkahuolto, 12.12.2026
+Ivalo -> Rovaniemi : Coach 12:10 bus 12:10-16:35
+Ivalo -> Rovaniemi : Coach 13:00 bus 13:00-17:15
+Ivalo -> Rovaniemi : Express 3011 bus 16:15-20:20
+Ivalo -> Rovaniemi : OnniBus OB42 bus 16:30-20:45
 
 # -- Ukraine: daily Ecolines buses Kyiv (Teremky metro station, ~8 km south-west of the main station) - Odesa (Starosinna bus station) (Matti, Ecolines, Nov 2026; EUR 21-23)
 Kyiv -> Odesa : Ecolines 07:50 bus 07:50-13:45
@@ -788,6 +862,11 @@ Kyiv -> Odesa : Ecolines 12:20 bus 12:20-18:00
 Kyiv -> Odesa : Ecolines 14:30 bus 14:30-20:40
 Kyiv -> Odesa : Ecolines 16:25 bus 16:25-22:05
 Kyiv -> Odesa : Ecolines 23:00 bus night 23:00-05:15
+Odesa -> Kyiv : Ecolines 08:45 bus 08:45-14:25          # Matti 12.12.2026: daily, 5 h 40, Starosinna bus station -> Kyiv
+Odesa -> Kyiv : Ecolines 12:00 bus 12:00-17:40
+Odesa -> Kyiv : Ecolines 15:00 bus 15:00-20:40
+Odesa -> Kyiv : Ecolines 16:00 bus 16:00-21:40
+Odesa -> Kyiv : Ecolines 23:00 bus night 23:00-04:40
 
 # -- Sweden - Finland by land via Haparanda (Matti, bahn.de, 16.11.2026): R 7108 Umeå 13:30 -> Boden 16:57, R 7188 Boden 17:31 -> Haparanda 20:10,
 #    IC 408 Haparanda 20:45 -> Oulu 23:20 (Finnish time); back IC 401 Oulu 05:08 -> Haparanda 05:45, R 7183 07:11 -> Boden 08:38, R 7103 09:11 -> Umeå 12:28
@@ -884,7 +963,9 @@ Bristol -> London : *
 Madrid -> Cádiz : *
 Sevilla -> Cádiz : *
 Cádiz -> Las Palmas : Baleària Tue ferry night 16:00-02:30+1 tue        # Marie Curie; Tue 16:00 -> Thu 02:30, 35 h 30
+Las Palmas -> Cádiz : Baleària Thu ferry night 09:30-23:00+1 thu        # Marie Curie; Thu 09:30 (Canary time) -> Fri 23:00, 36 h 30 (Matti 12.12.2026)
 Cádiz -> Santa Cruz de Tenerife : Baleària Sat ferry night 12:00-20:00+1 sat   # Sat 12:00 -> Sun 20:00, about 33 h (Matti)
+Santa Cruz de Tenerife -> Cádiz : Baleària Sun ferry night 23:00-09:00+1 sun   # Marie Curie; Sun 23:00 (Canary time) -> Tue 09:00, 33 h (Matti 12.12.2026)
 
 # --- Faster buses beside the Baltic trains (IDEA-26, D-68): off by default, "Faster buses" in Other date or time ---
 # Lux Express, from Matti's luxexpress.eu screenshots 4.12.2026. Tallinn – Riga and Riga/Vilnius have many more
@@ -988,3 +1069,56 @@ Granada -> Sevilla : *
 Varna -> Sofia : *
 Trondheim -> Storlien : *
 Gdansk -> Warsaw : *
+
+# -- Corsica all year via Livorno (Matti, Corsica Ferries timetable, 12.12.2026): daily --
+Livorno -> Bastia : Corsica Ferries ferry 13:45-18:45 daily
+Bastia -> Livorno : Corsica Ferries ferry 08:00-13:00 daily
+Genoa -> Livorno : *
+Livorno -> Genoa : *
+Florence -> Livorno : *
+Livorno -> Florence : *
+Rome -> Livorno : *
+Livorno -> Rome : *
+
+# -- Nightjets to Rome (Matti, bahn.de 12.12.2026; to Roma Tiburtina; run days not checked, entered as daily) --
+Vienna -> Rome : NJ 235 night 20:05-10:05
+Munich -> Rome : NJ 295 night 20:07-10:05   # reservation required
+
+# -- Vienna -> Zürich (Matti, bahn.de 12.12.2026; Railjets, daily) --
+Vienna -> Zürich : RJX 07:28 07:28-15:20
+Vienna -> Zürich : RJX 09:28 09:28-17:20
+Vienna -> Zürich : RJX 13:28 13:28-21:20
+Vienna -> Zürich : RJX 15:28 15:28-23:22
+Vienna -> Zürich : Nightjet 23:28 night 23:28-08:20
+
+# -- European Sleeper Brussels -> Amsterdam -> Berlin -> Prague (Matti, bahn.de 12.12.2026): Mon, Wed, Fri from Brussels,
+#    14.12.2026-7.7.2027, not 25. and 30.12., 1. and 6.1., 29.3. and 17.-21.5.2027 (those dates cannot be entered; check before booking)
+#    Antwerp is for boarding only; Decin and Usti for leaving only. Does not stop in Bonn or Hamburg.
+Brussels -> Berlin : European Sleeper night 18:06-06:07 mon,wed,fri
+Antwerp -> Berlin : European Sleeper night 18:54-06:07 mon,wed,fri
+Rotterdam -> Berlin : European Sleeper night 20:23-06:07 mon,wed,fri
+The Hague -> Berlin : European Sleeper night 20:41-06:07 mon,wed,fri
+Amsterdam -> Berlin : European Sleeper night 21:34-06:07 mon,wed,fri
+Brussels -> Prague : European Sleeper night 18:06-12:07 mon,wed,fri
+Amsterdam -> Prague : European Sleeper night 21:34-12:07 mon,wed,fri
+#    The way back, ES 452 Prague 18:00 -> Brussels 10:27 (Matti, bahn.de 12.12.2026). Run days Tue, Thu, Sun (confirmed by Matti)
+#    Decin and Usti for boarding only; Antwerp for leaving only.
+Prague -> Brussels : ES 452 night 18:00-10:27 tue,thu,sun
+Prague -> Amsterdam : ES 452 night 18:00-07:28 tue,thu,sun
+Berlin -> Amsterdam : ES 452 night 23:00-07:28 tue,thu,sun
+Berlin -> The Hague : ES 452 night 23:00-08:12 tue,thu,sun
+Berlin -> Rotterdam : ES 452 night 23:00-08:30 tue,thu,sun
+Berlin -> Antwerp : ES 452 night 23:00-09:43 tue,thu,sun
+Berlin -> Brussels : ES 452 night 23:00-10:27 tue,thu,sun
+
+# -- European Sleeper ES 400 Milan -> Lugano -> Köln -> Brussels (Matti, bahn.de / europeansleeper.eu 12.12.2026): Mon, Wed.
+#    From Milano Porta Garibaldi; Como for boarding only, Antwerp for leaving only.
+Milan -> Köln : ES 400 night 17:12-07:08 mon,wed
+Milan -> Brussels : ES 400 night 17:12-11:27 mon,wed
+Milan -> Antwerp : ES 400 night 17:12-10:43 mon,wed
+Lugano -> Köln : ES 400 night 18:57-07:08 mon,wed
+#    The way back, ES 401 Brussels 17:22 -> Milano Porta Garibaldi 11:40: Tue, Thu. Antwerp for boarding only, Como for leaving only.
+Brussels -> Milan : ES 401 night 17:22-11:40 tue,thu
+Antwerp -> Milan : ES 401 night 18:02-11:40 tue,thu
+Köln -> Milan : ES 401 night 22:43-11:40 tue,thu
+Köln -> Lugano : ES 401 night 22:43-09:41 tue,thu
