@@ -518,7 +518,8 @@ class Journeys:
             while open_:
                 t2 = min(best[p][0] for p in open_) + 1
                 stats["sweep"] += 1
-                router.search(origin, t2, "fastest")
+                # only "same arrival or not?" matters: stop the search at the latest arrival still open
+                router.search(origin, t2, "fastest", until=max(best[p][1] for p in open_))
                 for p in list(open_):
                     j = router.journey(p)
                     legs = [x for x in j if x["kind"] == "leg"] if j else []

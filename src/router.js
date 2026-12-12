@@ -201,7 +201,9 @@ class Router {
   }
 
   /* Dijkstra over states (place, incoming leg), as Router.search. */
-  search(origin, start = 0, objective = "fastest") {
+  search(origin, start = 0, objective = "fastest", until = null) {
+    // until (objective "fastest" only): stop once every arrival up to this time is settled - labels
+    // pop in arrival order, so nothing found later can arrive by then (earlierStart, 12.12.2026)
     // a state (place, incoming leg) is known by the leg alone (the place is where it arrives); -1: home
     const key = OBJECTIVES[objective], legs = this.net.legs;
     const lab = new Map([[-1, { node: origin, inc: -1, l: [0, 0, start] }]]);
@@ -210,6 +212,7 @@ class Router {
     pq.push([key(0, 0, start), origin, -1]);
     while (pq.size) {
       const [k, node, inc] = pq.pop();
+      if (until !== null && objective === "fastest" && k[0] > until) break;
       const [c, h, t] = lab.get(inc).l;
       if (cmp(key(c, h, t), k) < 0) continue;
       const incLeg = inc >= 0 ? legs[inc] : null;
@@ -522,7 +525,8 @@ class Journeys {
     const open = new Set([...best].filter(([p, [, a]]) => !ev.has(p) || a < ev.get(p).arrive).map(([p]) => p));
     while (open.size) {
       const t2 = Math.min(...[...open].map(p => best.get(p)[0])) + 1;
-      router.search(origin, t2, "fastest");
+      // only "same arrival or not?" matters here: stop the search at the latest arrival still open
+      router.search(origin, t2, "fastest", Math.max(...[...open].map(p => best.get(p)[1])));
       for (const p of [...open]) {
         const j = router.journey(p), legs = j ? j.filter(x => x.kind === "leg") : [];
         if (legs.length && legs[legs.length - 1].arr === best.get(p)[1]) {

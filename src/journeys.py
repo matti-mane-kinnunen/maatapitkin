@@ -347,17 +347,21 @@ class Router:
         first = (a - self.night_point) // DAY * DAY + self.night_point + DAY
         return 0 if first > b else (b - first) // DAY + 1
 
-    def search(self, origin: str, start: int = 0, objective: str = "fastest"):
+    def search(self, origin: str, start: int = 0, objective: str = "fastest", until: int | None = None):
         """Dijkstra over states (place, incoming leg).
 
         Each state carries (changes, hotel nights, arrival time); `objective` decides
-        which of them is minimised first (the others break ties)."""
+        which of them is minimised first (the others break ties). `until` ("fastest" only): stop
+        once every arrival up to this time is settled - labels pop in arrival order, so nothing found
+        later can arrive by then (the earlier-start sweep, 12.12.2026; as router.js)."""
         key = self.OBJECTIVES[objective]
         lab = {(origin, -1): (0, 0, start)}
         parent: dict = {(origin, -1): None}
         pq = [(key(0, 0, start), origin, -1)]
         while pq:
             k, node, inc = heapq.heappop(pq)
+            if until is not None and objective == "fastest" and k[0] > until:
+                break
             c, h, t = lab[(node, inc)]
             if key(c, h, t) < k:
                 continue
