@@ -4284,3 +4284,18 @@ legs:
   - {from: Thessaloniki, to: Sofia, dep: "17:30", arr: "22:45", service: "Bus 17:30", mode: bus, checked: 2026-12-12, source: manual}
   - {from: Sofia, to: Thessaloniki, dep: "07:10", arr: "12:25", service: "Bus 07:10", mode: bus, checked: 2026-12-12, source: manual}
   - {from: Sofia, to: Thessaloniki, dep: "17:50", arr: "22:30", service: "Bus 17:50", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Przemyśl, to: Kyiv, dep: "07:40", arr: "17:35", service: "UZ 07:40", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Przemyśl, to: Kyiv, dep: "10:41", arr: "20:57", service: "UZ 10:41", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Przemyśl, to: Kyiv, dep: "16:20", arr: "06:16", service: "UZ 16:20", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Przemyśl, to: Kyiv, dep: "19:16", arr: "08:05", service: "UZ 19:16", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Przemyśl, to: Kyiv, dep: "23:49", arr: "10:00", service: "UZ 23:49", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Kyiv, to: Przemyśl, dep: "08:14", arr: "16:59", service: "UZ 08:14", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Kyiv, to: Przemyśl, dep: "11:28", arr: "19:55", service: "UZ 11:28", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Kyiv, to: Przemyśl, dep: "19:21", arr: "03:30", service: "UZ 19:21", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Kyiv, to: Przemyśl, dep: "21:29", arr: "08:19", service: "UZ 21:29", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Warsaw, to: Kyiv, dep: "17:28", arr: "10:45", service: "UZ 068", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Kyiv, to: Warsaw, dep: "18:40", arr: "10:06", service: "UZ 067", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Prague, to: Przemyśl, dep: "21:55", arr: "06:04", service: "RJ 1023", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Przemyśl, to: Prague, dep: "21:55", arr: "06:52", service: "RJ 1022", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Kyiv, to: Chisinau, dep: "17:04", arr: "10:35", service: "UZ 353", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Chisinau, to: Kyiv, dep: "19:52", arr: "12:38", service: "UZ 353", mode: train, night: true, checked: 2026-12-12, source: manual}

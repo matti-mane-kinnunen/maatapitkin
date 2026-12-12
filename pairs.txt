@@ -586,9 +586,19 @@ Mockava -> Vilnius : *
 
 
 # -- Ukraine --
-#Prague -> Przemyśl : RegioJet night 21:48-06:25     # Seat61, Nov 2026 - unchecked; not needed since Kyiv goes via Budapest (Matti 12.12.2026)
-#Przemyśl -> Kyiv : UZ Intercity 09:49-20:10        # Seat61, Nov 2026 - not running, nor the other way (Matti, bahn.de 12.12.2026): Kyiv goes via Budapest
-#Warsaw -> Kyiv : Kyiv Express night 18:50-09:49    # Seat61, Nov 2026 - wrong per bahn.de (Matti 12.12.2026): Warsaw -> Kyiv goes via Budapest (IC 131 + D 40347)
+Prague -> Przemyśl : RJ 1023 night 21:55-06:04       # Matti 12.12.2026, RegioJet; gateway to Kyiv (UZ trains from Przemyśl)
+Przemyśl -> Prague : RJ 1022 night 21:55-06:52       # Matti 12.12.2026, RegioJet, arrives next morning
+Przemyśl -> Kyiv : UZ 07:40 07:40-17:35         # Matti 12.12.2026; local times (Ukraine an hour ahead); run days not checked, entered as daily
+Przemyśl -> Kyiv : UZ 10:41 10:41-20:57
+Przemyśl -> Kyiv : UZ 16:20 night 16:20-06:16
+Przemyśl -> Kyiv : UZ 19:16 night 19:16-08:05
+Przemyśl -> Kyiv : UZ 23:49 night 23:49-10:00
+Kyiv -> Przemyśl : UZ 08:14 08:14-16:59
+Kyiv -> Przemyśl : UZ 11:28 11:28-19:55
+Kyiv -> Przemyśl : UZ 19:21 night 19:21-03:30
+Kyiv -> Przemyśl : UZ 21:29 night 21:29-08:19
+Warsaw -> Kyiv : UZ 068 night 17:28-10:45        # Matti 12.12.2026, daily; bahn.de does not show UZ trains (Open Night Train Database lists it too)
+Kyiv -> Warsaw : UZ 067 night 18:40-10:06        # Matti 12.12.2026, daily
 Kyiv -> Budapest : D 40749 night 12:05-06:56   # daily sleeper to Budapest-Kelenföld, reservation needed; with EC 130 Budapest-Nyugati 08:12 -> Warsaw 19:37 it is Kyiv -> Warsaw (Matti, bahn.de 11.12.2026); the way back (IDEA-29)
 Budapest -> Kyiv : D 40347 night 21:41-18:10   # daily sleeper from Budapest-Kelenföld, reservation needed; with IC 131 Warsaw 08:54 -> Budapest-Nyugati 19:49 it is Warsaw -> Kyiv in 32 h (Matti, bahn.de 12.12.2026)
 Budapest -> Warsaw : EC 130 08:12-19:37             # Matti, bahn.de 11.12.2026, from Budapest-Nyugati; Transitous had it arriving 19:16 and no night train
@@ -1140,3 +1150,53 @@ Thessaloniki -> Sofia : Bus 08:20 bus 08:20-13:00   # daily (Matti, 12.12.2026)
 Thessaloniki -> Sofia : Bus 17:30 bus 17:30-22:45
 Sofia -> Thessaloniki : Bus 07:10 bus 07:10-12:25   # daily (Matti, 12.12.2026)
 Sofia -> Thessaloniki : Bus 17:50 bus 17:50-22:30
+
+# -- From the Open Night Train Database (Back-on-Track, Dec 2026): night trains our network lacked; looked up as * (12.12.2026) --
+# Pairs we could not make
+Toulouse -> Paris : *
+Glasgow -> London : *
+Rovaniemi -> Helsinki : *
+Iasi -> Bucharest : *
+Kyiv -> Lviv : *
+Lviv -> Kyiv : *
+# Budapest and Bratislava
+Budapest -> Munich : *
+Munich -> Budapest : *
+Budapest -> Zürich : *
+Zürich -> Budapest : *
+Budapest -> Berlin : *
+Berlin -> Budapest : *
+Bratislava -> Berlin : *
+Berlin -> Bratislava : *
+# Croatia and Slovenia
+Munich -> Zagreb : *
+Zagreb -> Munich : *
+Zürich -> Zagreb : *
+Zagreb -> Zürich : *
+Ljubljana -> Munich : *
+# Poland and Czechia
+Prague -> Warsaw : *
+Warsaw -> Prague : *
+Prague -> Krakow : *
+Warsaw -> Bratislava : *
+Bratislava -> Warsaw : *
+Munich -> Warsaw : *
+Warsaw -> Munich : *
+# Nightjets
+Amsterdam -> Zürich : *
+Zürich -> Amsterdam : *
+Amsterdam -> Vienna : *
+Vienna -> Amsterdam : *
+Prague -> Zürich : *
+Zürich -> Prague : *
+Vienna -> Florence : *
+Florence -> Vienna : *
+# Italy
+Rome -> Venice : *
+Trieste -> Rome : *
+# Finland - Sweden by land, night train via Tornio
+Helsinki -> Haparanda : *
+Haparanda -> Helsinki : *
+# Kyiv <-> Chisinau (UZ/CFM 353, not in Transitous): times from the Open Night Train Database, daily; check with UZ
+Kyiv -> Chisinau : UZ 353 night 17:04-10:35
+Chisinau -> Kyiv : UZ 353 night 19:52-12:38
