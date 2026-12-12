@@ -640,7 +640,10 @@ def handle(line: str, args) -> bool:
         print("  " + ", ".join(f"{k}: {n}" for k, n in kinds.most_common(4)))
         name = kinds.most_common(1)[0][0]
         name = ask(f"  Name for these trains [{name}]: ", name, args.yes)
-        entries = [{"from": frm, "to": to, "service": name, "mode": mode_of(legs_seen), "night": all(nights),
+        # 'train' after the '*' (A -> B : * train): trains, whatever Transitous calls them (12.12.2026:
+        # Hellenic Train's IC50/IC51 Athens - Thessaloniki came back as FERRY)
+        mode = "train" if "train" in flags else mode_of(legs_seen)
+        entries = [{"from": frm, "to": to, "service": name, "mode": mode, "night": all(nights),
                     "times": times, "runs": runs, "query": svc, "checked": today, "source": "transitous"}
                    for runs, times in group_by_days(obs, args.days)]
         for e in entries:

@@ -725,7 +725,7 @@ Ankara -> Izmir : TCDD 22006 night 20:00-10:01
 Izmir -> Ankara : TCDD 32005 night 19:05-09:07
 
 # Greece 
-Athens -> Thessaloniki : * 
+Athens -> Thessaloniki : * train   # Hellenic Train IC; Transitous labels them FERRY (12.12.2026)
 
 # -- Rome northwards (11.11.2026): our Italian legs ran mostly south; a test map from Rome reached
 #    Berlin only via Paris (34 h). These are for a Rome map later (and help any journey out of Italy).
@@ -1044,7 +1044,7 @@ Penzance -> London : *
 Kolding -> Copenhagen : *
 
 # -- Ways out of dead ends (12.12.2026): places with lines in but none out; trip.html could not start there --
-Thessaloniki -> Athens : *
+Thessaloniki -> Athens : * train   # Hellenic Train IC; Transitous labels them FERRY (12.12.2026)
 Valencia -> Barcelona : *
 Rostock -> Berlin : *
 Narvik -> Boden : *
