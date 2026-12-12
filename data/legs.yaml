@@ -4487,3 +4487,5 @@ legs:
   - {from: Santiago de Compostela, to: Porto, dep: "06:12", arr: "10:23", service: "R 12411 / IC 420", mode: train, checked: 2026-12-12, source: manual}
   - {from: Santiago de Compostela, to: Porto, dep: "16:46", arr: "19:35", service: "R 12431 / IC 422", mode: train, checked: 2026-12-12, source: manual}
   - {from: Porto, to: Santiago de Compostela, dep: "08:10", arr: "14:07", service: "IC 421 / R 12528", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Porto, to: Vigo, dep: "19:10", arr: "22:40", service: "IC 423", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Vigo, to: Santiago de Compostela, dep: "05:08", arr: "06:32", service: "R 12512", mode: train, checked: 2026-12-12, source: manual}

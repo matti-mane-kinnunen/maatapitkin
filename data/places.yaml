@@ -172,6 +172,7 @@ places:
   Lyon: {lat: 45.761, lon: 4.859, country: "FR", db: 8796002}  # added by add_leg.py
   Zürich: {lat: 47.378, lon: 8.537, country: "CH", db: 8596008}  # added by add_leg.py
   Santiago de Compostela: {lat: 42.878, lon: -8.544, country: "ES", db: 7100028}  # added by add_leg.py
+  Vigo:       {lat: 42.234, lon: -8.714, country: "ES"}  # Vigo-Urzáiz station (Wikipedia); trains from Porto use Vigo-Guixar, 500 m north (Matti 12.12.2026)
   Valencia: {lat: 39.441, lon: -0.411, country: "ES", db: 7100054}  # added by add_leg.py
   Hendaye: {lat: 43.353, lon: -1.782, country: "FR", db: 8700149}  # added by add_leg.py
   Irun: {lat: 43.340, lon: -1.801, country: "ES", db: 7100009}  # added by add_leg.py

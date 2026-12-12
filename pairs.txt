@@ -137,6 +137,8 @@ Santiago de Compostela -> Madrid : AVE 20:05 20:05-23:07
 Santiago de Compostela -> Porto : R 12411 / IC 420 06:12-10:23   # daily, change in Redondela de Galicia; IC reservation required; local times (Porto an hour behind) (Matti, bahn.de, 12.12.2026)
 Santiago de Compostela -> Porto : R 12431 / IC 422 16:46-19:35
 Porto -> Santiago de Compostela : IC 421 / R 12528 08:10-14:07   # daily, change in Redondela de Galicia; IC reservation required; local times (Santiago an hour ahead) (Matti, bahn.de, 12.12.2026); the way back
+Porto -> Vigo : IC 423 19:10-22:40   # daily; arrives Vigo-Guixar; IC reservation required; local times (Matti, bahn.de, 12.12.2026)
+Vigo -> Santiago de Compostela : R 12512 05:08-06:32   # daily, from Vigo-Urzáiz; with the IC 423 an uncomfortable night in Vigo (Matti, bahn.de, 12.12.2026)
 Madrid -> Valencia : *
 Bordeaux -> Hendaye : *
 Paris -> Hendaye : *
