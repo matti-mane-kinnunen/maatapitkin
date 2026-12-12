@@ -45,6 +45,7 @@ Brussels -> Paris : *
 Brussels -> London : *
 Paris -> Barcelona : *
 Paris -> Nice : *
+Nice -> Paris : *   # the way back (Matti 12.12.2026)
 Paris -> Marseille : *
 Paris -> Torino : *
 Paris -> Strasbourg : *
@@ -164,7 +165,9 @@ Bordeaux -> Hendaye : *
 Paris -> Hendaye : *
 Hendaye -> Irun : *
 Irun -> Donostia : *
+Donostia -> Irun : *   # the way back (Matti 12.12.2026)
 Vitoria-Gasteiz -> Donostia : *
+Donostia -> Vitoria-Gasteiz : *   # the way back (Matti 12.12.2026)
 Donostia -> Bilbao : Euskotren E1 every 60 06:47-19:47 2:30   # Amara -> Txurdinaga, local train; hourly 06:47-19:47 (Matti, from DB / bahn.de, 1.12.2026)
 Bilbao -> Donostia : Euskotren E1 every 60 06:53-19:53 2:54   # Txurdinaga -> Amara, local train; Matti 12.12.2026, daily
 Paris -> Montpellier : *
@@ -692,6 +695,7 @@ Prague -> Wroclaw : EC 263 10:49-14:45
 Prague -> Wroclaw : EC 265 14:49-18:45
 Berlin -> Wroclaw : *                                # finds only the night IC (Mon-Thu); EC 59 below by hand
 Berlin -> Wroclaw : EC 59 08:31-12:54                 # Matti, bahn.de, Nov 2026: S5 Berlin Hbf 08:31 -> Lichtenberg 08:50, EC 59 08:57 -> Wrocław Główny 12:54; reservation required; Transitous misses it
+Wroclaw -> Berlin : *   # the way back (Matti 12.12.2026); Berlin -> Wroclaw '*' found only the night IC - check this one too
 Oslo -> Stavanger : * 
 
 # -- Tunisia --
