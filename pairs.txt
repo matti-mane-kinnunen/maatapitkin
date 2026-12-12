@@ -1357,3 +1357,9 @@ Portsmouth -> London : *
 Portsmouth -> Bilbao : Brittany Ferries 22:45 ferry night 22:45-08:00+1 tue   # Tuesdays, arrives Thursday (Matti 12.12.2026)
 Bilbao -> Portsmouth : Brittany Ferries 13:00 ferry night 13:00-21:00+1 tue   # Tuesdays, arrives Wednesday (Matti 12.12.2026)
 Bilbao -> Portsmouth : Brittany Ferries 13:00 Sat ferry night 13:00-17:30+1 sat   # Saturdays, arrives Sunday (Matti 12.12.2026)
+
+# --- Sarajevo <-> Belgrade buses (Matti 12.12.2026, bus booking site): Globtour Međugorje, also from/to Istočno Sarajevo; run days not checked, entered as daily ---
+Sarajevo -> Belgrade : Globtour 18:00 bus 18:00-01:20   # arrives after midnight (Belgrade AS)
+Sarajevo -> Belgrade : Globtour 21:00 bus night 21:00-06:15
+Belgrade -> Sarajevo : Globtour 18:00 bus 18:00-01:10   # arrives after midnight
+Belgrade -> Sarajevo : Globtour 22:00 bus night 22:00-06:35

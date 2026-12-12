@@ -4745,3 +4745,7 @@ legs:
       "15:52-17:44", "16:37-18:14", "16:52-18:44", "17:37-19:14", "17:52-19:44", "18:41-20:14",
       "18:52-20:44", "19:41-21:14", "19:52-21:44", "20:07-21:44", "20:37-22:15", "21:07-22:45",
       "21:37-23:14", "22:07-23:44", "22:41-00:15"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Sarajevo, to: Belgrade, dep: "18:00", arr: "01:20", service: "Globtour 18:00", mode: bus, night: true, checked: 2026-12-12, source: manual}
+  - {from: Sarajevo, to: Belgrade, dep: "21:00", arr: "06:15", service: "Globtour 21:00", mode: bus, night: true, checked: 2026-12-12, source: manual}
+  - {from: Belgrade, to: Sarajevo, dep: "18:00", arr: "01:10", service: "Globtour 18:00", mode: bus, night: true, checked: 2026-12-12, source: manual}
+  - {from: Belgrade, to: Sarajevo, dep: "22:00", arr: "06:35", service: "Globtour 22:00", mode: bus, night: true, checked: 2026-12-12, source: manual}
