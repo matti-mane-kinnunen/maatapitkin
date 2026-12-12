@@ -54,8 +54,8 @@ def vocab(data: Path) -> list:
     return out
 
 
-TITLE = "Trip planner – Maata pitkin"
-OG_TITLE = "Plan a train trip across Europe in one sentence"
+TITLE = "Overland train, ferry and bus trip planner without AI – Maata pitkin"
+OG_TITLE = "Plan a trip in one sentence without AI"
 DESC = ("Write your trip in one sentence - \"From Stockholm to London via Amsterdam, Lyon and Paris and back\" - and get it "
         "day by day by train, ferry and bus, with a rough answer to: is an Interrail pass cheaper than separate tickets?")
 
