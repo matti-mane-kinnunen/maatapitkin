@@ -4489,5 +4489,5 @@ legs:
   - {from: Porto, to: Santiago de Compostela, dep: "08:10", arr: "14:07", service: "IC 421 / R 12528", mode: train, checked: 2026-12-12, source: manual}
   - {from: Porto, to: Vigo, dep: "19:10", arr: "22:40", service: "IC 423", mode: train, checked: 2026-12-12, source: manual}
   - {from: Vigo, to: Santiago de Compostela, dep: "05:08", arr: "06:32", service: "R 12512", mode: train, checked: 2026-12-12, source: manual}
-  - {from: Palermo, to: Cagliari, dep: "10:00", arr: "20:30", service: "Ferry 10:00", mode: ferry, runs: "fri", checked: 2026-12-12, source: manual}
-  - {from: Cagliari, to: Palermo, dep: "19:00", arr: "05:30", service: "Ferry 19:00", mode: ferry, night: true, runs: "thu", checked: 2026-12-12, source: manual}
+  - {from: Palermo, to: Cagliari, dep: "10:00", arr: "20:30", service: "Grimaldi 10:00", mode: ferry, runs: "fri", checked: 2026-12-12, source: manual}
+  - {from: Cagliari, to: Palermo, dep: "19:00", arr: "05:30", service: "Grimaldi 19:00", mode: ferry, night: true, runs: "thu", checked: 2026-12-12, source: manual}
