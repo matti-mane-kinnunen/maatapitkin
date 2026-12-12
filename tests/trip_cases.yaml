@@ -346,3 +346,20 @@
   fares: *cheap
   route_costs: {fastest: 282}
   cheapest_key: null
+
+# Buses: separate.bus_factor of a train's price over the same distance. A bus is not covered by a pass, so
+# it is in the "not included" estimate, not in the options: route_costs (which count it) show it - 111 + 56.
+- name: fares - a bus costs bus_factor of a train
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: Flix 1, mode: bus}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  residence: FI
+  fares:
+    separate: {per_km: 1.0, route_factor: 1.0, low: 1.0, high: 1.0, night_berth: 40, bus_factor: 0.5}
+    passes: []
+    rules: [{service: "^Flix", cover: none}]
+  cheapest: true
+  costs: {"Separate tickets": 111}
+  route_costs: {fastest: 167}
+

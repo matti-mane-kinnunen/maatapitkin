@@ -29,6 +29,11 @@ separate:
   low: 0.7
   high: 1.5
   night_berth: 40                     # placeholder: couchette on a night train, both with a pass and without
+  # A bus costs this much of a train over the same distance (Matti, 12.12.2026: "maybe half"). Source:
+  # zug-ticket-kaufen.de, "Was kostet ein Bahnkilometer? Preisstudie 2026" - 36 German long-distance
+  # routes, March-July 2026, booked 1-3 days ahead: train median 11.3 ct/km, FlixBus 6.7 ct/km (~0.6).
+  # Germany only; read 12.12.2026.
+  bus_factor: 0.6
 
 # Interrail Global Pass, 2nd class: price = adult, youth, senior. Source: Interrail Global Pass price list
 # 2026 (CFR Calatori, cfrcalatori.ro/wp-content/uploads/2026/01/Interrail-Global-Pass-iunie-2026-EN.pdf),
