@@ -177,6 +177,10 @@ const pad = n => String(n).padStart(2, "0");
 const todayIso = () => { const d = new Date(); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; };
 function nextMonday() { const d = new Date(); d.setDate(d.getDate() + ((8 - d.getDay()) % 7 || 7)); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; }
 const placeOf = s => { const n = P.norm(s); if (!n) return null; const e = V.byName.get(n); return e ? e.place : null; };
+// a nearby town (nearby.yaml, D-64) typed in a city box: its hub is used, and the page says so, as the sentence reader does
+const nearOf = s => { const e = V.byName.get(P.norm(s)); return e && e.near ? e : null; };
+const nearMsg = e => `${e.near.town} isn't a stop on our map: it is about ${e.near.time.replace(":", " h ")} by ${e.near.by} from ${e.place}, so ${e.place} is used.`;
+function showNear(raw) { const e = nearOf(raw); if (e) { const f = $("found"); f.textContent = ""; f.append(el("div", {}, nearMsg(e))); } }
 
 // ---- state --------------------------------------------------------------------------------
 const S = { start: null, end: null, stops: [], resTouched: false, endTouched: false };
@@ -185,6 +189,8 @@ let planned = null, planToken = 0;
 // ---- the list ---------------------------------------------------------------------------------
 const dl = $("placelist");
 for (const k of keys) dl.appendChild(el("option", { value: k }));
+for (const [name, place, near] of D.vocab) if (near && name === near.town)        // nearby towns too: "Versailles - near Paris"
+  dl.appendChild(el("option", { value: name, label: `near ${place}, ${near.time.replace(":", " h ")} by ${near.by}` }));
 const countries = [...new Set(Object.values(D.places).map(p => p.c).filter(Boolean))].sort();
 const resSel = $("res");
 resSel.appendChild(el("option", { value: "" }, "–"));             // until a start city sets it
@@ -203,7 +209,7 @@ function placeInput(value, onSet) {
   i.value = value || "";
   i.addEventListener("change", () => {
     const p = placeOf(i.value);
-    if (p) { i.value = p; i.style.borderColor = ""; onSet(p); } else i.style.borderColor = "var(--warn)";
+    if (p) { showNear(i.value); i.value = p; i.style.borderColor = ""; onSet(p); } else i.style.borderColor = "var(--warn)";
   });
   return i;
 }
@@ -234,6 +240,7 @@ function renderList() {
 $("add").addEventListener("change", e => {
   const p = placeOf(e.target.value);
   if (!p) { e.target.style.borderColor = "var(--warn)"; return; }
+  showNear(e.target.value);
   e.target.value = ""; e.target.style.borderColor = "";
   if (!S.start) { S.start = p; if (!S.endTouched) S.end = p; } else S.stops.push({ place: p, nights: 1, leave: null });
   afterEdit();

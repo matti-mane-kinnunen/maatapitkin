@@ -4444,3 +4444,21 @@ legs:
   - {from: Prague, to: Zürich, dep: "18:31", arr: "10:05", service: "EN 40458", mode: train, night: true, checked: 2026-12-12, source: manual}
   - {from: Zürich, to: Prague, dep: "19:59", arr: "09:25", service: "EN 40459", mode: train, night: true, checked: 2026-12-12, source: manual}
   - {from: Florence, to: Vienna, dep: "21:48", arr: "09:06", service: "NJ 40294", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Sevilla, to: Huelva, dep: "08:24", arr: "10:32", service: "IR 13099", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Sevilla, to: Huelva, dep: "12:46", arr: "14:17", service: "IC 2494", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Sevilla, to: Huelva, dep: "12:56", arr: "14:48", service: "IR 13097", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Sevilla, to: Huelva, dep: "17:17", arr: "19:13", service: "IR 13039", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Sevilla, to: Huelva, dep: "20:46", arr: "22:38", service: "IR 13095", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Huelva, to: Sevilla, dep: "06:00", arr: "07:48", service: "IR 13041", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Huelva, to: Sevilla, dep: "10:22", arr: "12:13", service: "IR 13045", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Huelva, to: Sevilla, dep: "14:50", arr: "16:46", service: "IR 13043", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Huelva, to: Sevilla, dep: "17:42", arr: "19:16", service: "IC 2375", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Huelva, to: Sevilla, dep: "18:20", arr: "20:14", service: "IR 13049", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Madrid, to: Leon, dep: "07:04", arr: "09:25", service: "A 4261", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Madrid, to: Leon, dep: "09:15", arr: "11:36", service: "A 4091", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Madrid, to: Leon, dep: "17:30", arr: "19:48", service: "IC 4179", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Madrid, to: Leon, dep: "18:51", arr: "21:11", service: "A 4181", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Leon, to: Madrid, dep: "08:14", arr: "10:31", service: "IC 4088", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Leon, to: Madrid, dep: "10:32", arr: "12:52", service: "A 4080", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Leon, to: Madrid, dep: "17:09", arr: "19:24", service: "A 4140", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Leon, to: Madrid, dep: "18:53", arr: "21:12", service: "A 4170", mode: train, checked: 2026-12-12, source: manual}

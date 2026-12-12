@@ -1210,8 +1210,16 @@ Huelva -> Faro : FlixBus 09:00 bus 09:00-09:45
 Huelva -> Faro : FlixBus 11:15 bus 11:15-11:55
 Huelva -> Faro : FlixBus 14:05 bus 14:05-14:50
 Huelva -> Faro : FlixBus 19:00 bus 19:00-19:45
-Sevilla -> Huelva : *
-Huelva -> Sevilla : *
+Sevilla -> Huelva : IR 13099 08:24-10:32      # Matti, bahn.de 12.12.2026; Transitous found no direct trains; run days not checked, entered as daily
+Sevilla -> Huelva : IC 2494 12:46-14:17
+Sevilla -> Huelva : IR 13097 12:56-14:48
+Sevilla -> Huelva : IR 13039 17:17-19:13
+Sevilla -> Huelva : IR 13095 20:46-22:38
+Huelva -> Sevilla : IR 13041 06:00-07:48      # Matti, bahn.de 12.12.2026
+Huelva -> Sevilla : IR 13045 10:22-12:13
+Huelva -> Sevilla : IR 13043 14:50-16:46
+Huelva -> Sevilla : IC 2375 17:42-19:16
+Huelva -> Sevilla : IR 13049 18:20-20:14
 
 # -- Albania, North Macedonia, Bulgaria: daily buses (Matti, FlixBus site, 12.12.2026); local times, Sofia an hour ahead
 Tirana -> Skopje : Ido Tours 08:00 bus 08:00-12:40    # from Tirana East Gate
@@ -1244,5 +1252,13 @@ Podgorica -> Tirana : Jadran Ekspres 13:00 bus 13:00-16:40   # to Tirana East Ga
 Podgorica -> Tirana : Drita Travel 16:00 bus 16:00-19:15     # to Tirana East Gate (also stops at the airport bus station 18:45)
 Tirana -> Podgorica : Drita Travel 06:30 bus 06:30-09:10     # from the Tirana airport bus station, ~17 km from the centre - allow time to get there
 Tirana -> Podgorica : Jadran Ekspres 10:15 bus 10:15-15:30   # from Tirana East Gate
-Madrid -> Leon : *
-Leon -> Madrid : *
+Madrid -> Leon : A 4261 07:04-09:25      # Matti, bahn.de 12.12.2026, from Madrid-Chamartín; direct trains only (one with a change left out); run days not checked, entered as daily
+Madrid -> Leon : A 4091 09:15-11:36
+Madrid -> Leon : IC 4179 17:30-19:48
+Madrid -> Leon : A 4181 18:51-21:11
+Leon -> Madrid : IC 4088 08:14-10:31     # Matti, bahn.de 12.12.2026, to Madrid-Chamartín; direct trains only
+Leon -> Madrid : A 4080 10:32-12:52
+Leon -> Madrid : A 4140 17:09-19:24
+Leon -> Madrid : A 4170 18:53-21:12
+Barcelona -> Marseille : *
+Barcelona -> Montpellier : *
