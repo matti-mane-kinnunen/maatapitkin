@@ -1326,3 +1326,8 @@ Travemünde -> Malmö : Finnlines 22:00 ferry night 22:00-07:15
 # --- Sardinia (Matti 12.12.2026) ---
 Palermo -> Cagliari : Grimaldi 10:00 ferry 10:00-20:30 fri   # Fridays, Grimaldi Lines (Matti 12.12.2026)
 Cagliari -> Palermo : Grimaldi 19:00 ferry night 19:00-05:30 thu   # Thursdays, arrives Friday morning, Grimaldi Lines (Matti 12.12.2026)
+
+# --- UK - Spain by ferry (Matti 12.12.2026): Brittany Ferries Portsmouth - Bilbao (Zierbena, 21 km from Bilbao; shuttle bus) ---
+London -> Portsmouth : *
+Portsmouth -> London : *
+Portsmouth -> Bilbao : Brittany Ferries 22:45 ferry night 22:45-08:00+1 tue   # Tuesdays, arrives Thursday (Matti 12.12.2026)

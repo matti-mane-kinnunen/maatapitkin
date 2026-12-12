@@ -68,6 +68,7 @@ places:
   Amsterdam:  {lat: 52.379, lon: 4.900, capital: true, country: NL, db: 8400058}
   Brussels:   {lat: 50.836, lon: 4.336, capital: true, country: BE, aliases: [Bruxelles, Brussel, Bryssel, Brüssel], db: 8800004}
   London:     {lat: 51.532, lon: -0.126, capital: true, country: GB, min_transfer: 60, db: 7096001}  # St Pancras -> Euston
+  Portsmouth: {lat: 50.812, lon: -1.091, country: GB, ferry_checkin: 80}  # Portsmouth International Port (Wikipedia); 20-minute walk from Portsmouth & Southsea station + be there 60 min before (Brittany Ferries to Bilbao; Matti 12.12.2026)
   Edinburgh:  {lat: 55.952, lon: -3.189, capital: true, country: GB, note: capital of Scotland, db: 7000756}
   Cardiff:    {lat: 51.476, lon: -3.179, capital: true, country: GB, note: capital of Wales, db: 7000444}  # Cardiff Central, set by hand
   Glasgow:    {lat: 55.860, lon: -4.258, country: GB, db: 7096002}
@@ -178,7 +179,7 @@ places:
   Hendaye: {lat: 43.353, lon: -1.782, country: "FR", db: 8700149}  # added by add_leg.py
   Irun: {lat: 43.340, lon: -1.801, country: "ES", db: 7100009}  # added by add_leg.py
   Donostia: {lat: 43.317, lon: -1.977, country: "ES", aliases: [San Sebastian, San Sebastián], db: 7100008}  # corrected by hand 31.10.2026
-  Bilbao: {lat: 43.261, lon: -2.927, country: ES, aliases: [Bilbo, "Bilbao Txurdinaga", "Txurdinaga"], db: 7100011}  # city centre (Abando), set by hand 1.12.2026; Euskotren E1 from Donostia ends at Txurdinaga/Matiko
+  Bilbao: {lat: 43.261, lon: -2.927, country: ES, aliases: [Bilbo, "Bilbao Txurdinaga", "Txurdinaga"], db: 7100011, ferry_checkin: 90}  # city centre (Abando), set by hand 1.12.2026; Euskotren E1 from Donostia ends at Txurdinaga/Matiko; ferry_checkin 90: the Portsmouth ferry leaves from Zierbena, 21 km out - Brittany Ferries shuttle from near the Guggenheim + check-in (Claude's estimate, 12.12.2026)
   Gdansk: {lat: 54.410, lon: 18.572, country: "PL", db: 5100009, ferry_checkin: 75}  # added by add_leg.py  # ferry_checkin 75: the Polferries terminal (Westerplatte) is several km from the station (Matti 12.12.2026)
   Tanger: {lat: 35.771, lon: -5.786, country: "MA", aliases: [Tangier, Tanger Ville]}  # city and Tanger Ville port (Tarifa ferry)
   Tanger Med: {lat: 35.887, lon: -5.503, country: "MA", aliases: [Tangier Med]}  # port 40 km east of Tangier; Algeciras ferries land here (FIX-05)
