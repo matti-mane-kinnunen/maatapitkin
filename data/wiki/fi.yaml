@@ -504,6 +504,16 @@ Cádiz:
     Real.
   title: Cádiz
   url: https://fi.wikipedia.org/wiki/C%C3%A1diz
+Daugavpils:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 24287968
+  source: wikipedia
+  text: Daugavpils eli Väinänlinna on kaupunki Latviassa. Siellä on 82 046 asukasta (2020), ja se on siten maan
+    toiseksi suurin kaupunki. Se sijaitsee Väinäjoen varrella maan kaakkoisosassa lähellä Valko-Venäjän ja Liettuan
+    rajoja. Maan pääkaupunkiin Riikaan on noin 230 km.
+  title: Daugavpils
+  url: https://fi.wikipedia.org/wiki/Daugavpils
 Donostia:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1130,6 +1140,17 @@ Lyon:
     Kaupungin keskusta sijaitsee Rhônen ja sen sivujoen Saônen yhtymäkohdassa.
   title: Lyon
   url: https://fi.wikipedia.org/wiki/Lyon
+Lübeck:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 24312227
+  source: wikipedia
+  text: Lyypekki (saks. Lübeck) on kaupunki Saksassa Itämeren rannalla. Kaupungin asukasluku oli 216 712 vuoden
+    2016 lopussa. Keskusta sijaitsee Travejoen varrella 15 km Itämerestä. Jokien ja kanavien ympäröimä vanhakaupunki
+    edustaa Saksan keskiaikaista tiiligotiikkaa parhaimmillaan. Huomattavimmat rakennukset ovat gotiikan arkkitehtuuria
+    edustavia.
+  title: Lyypekki
+  url: https://fi.wikipedia.org/wiki/Lyypekki
 Madrid:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1348,6 +1369,16 @@ Nuremberg:
     asukasta. Nürnberg on Münchenin jälkeen Baijerin toiseksi suurin kaupunki.
   title: Nürnberg
   url: https://fi.wikipedia.org/wiki/N%C3%BCrnberg
+Nynäshamn:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 21798426
+  source: wikipedia
+  text: Nynäshamn on entinen Ruotsin kaupunki ja nykyinen Nynäshamnin kunnan keskustaajama. Nynäshamn sijaitsee
+    Tukholman läänin eteläosassa Södermanlandin maakunnassa. Kaupunkitaajama sijaitsee Södertörnin niemimaalla Itämeren
+    länsirannalla. Vuoden 2010 lopussa taajamassa oli 13 510 asukasta.
+  title: Nynäshamn
+  url: https://fi.wikipedia.org/wiki/Nyn%C3%A4shamn
 Odesa:
   checked: '2026-11-16'
   fetched: '2026-11-16'
@@ -1670,6 +1701,15 @@ Sarajevo:
     kulttuurinsa kuin historiansakin osalta.
   title: Sarajevo
   url: https://fi.wikivoyage.org/wiki/Sarajevo
+Sargans:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 22994909
+  source: wikipedia
+  text: Sargans on kunta Koillis-Sveitsissä, Sankt Gallenin kantonissa. Kunnassa on runsaat 6 000 asukasta. Sargans
+    on Sarganserlandin hallintoalueen keskuspaikka.
+  title: Sargans
+  url: https://fi.wikipedia.org/wiki/Sargans
 Seinäjoki:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1958,6 +1998,17 @@ Toulouse:
     hän suurella todennäköisyydellä Finnairin työntekijä joka on tullut kouluttautumaan.
   title: Toulouse
   url: https://fi.wikivoyage.org/wiki/Toulouse
+Travemünde:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 53639
+  section: Ymmärrä
+  source: wikivoyage
+  text: Travemünde on kaupunki pohjoisessa Saksassa. Kuten nimi kertoo, kaupunki sijaitsee siellä missä Trave-joki
+    laskee mereen. Travemünde on merkittävä satamakaupunki ja Hankoa muistuttava kesäkaupunki - Itämeren rannalla
+    sijaitsevassa kaupungissa on hiekkarantoja ja kasino.
+  title: Travemünde
+  url: https://fi.wikivoyage.org/wiki/Travem%C3%BCnde
 Trieste:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2039,6 +2090,16 @@ Vaasa:
     osapuolella oli vankka tuki alueella Suomen sisällissodan aikana.
   title: Vaasa
   url: https://fi.wikivoyage.org/wiki/Vaasa
+Vaduz:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 24054270
+  source: wikipedia
+  text: Vaduz on Liechtensteinin ruhtinaskunnan pääkaupunki ja maan toiseksi suurin kaupunki Schaanin jälkeen. Se
+    sijaitsee maan keskiosassa Reinin itärannalla lähellä Sveitsin rajaa. Vaduz on Liechtensteinin ruhtinaan asuinpaikka
+    ja maan hallituksen ja parlamentin eli maapäivien sijaintipaikka. Vaduzissa on noin 5 800 asukasta.
+  title: Vaduz
+  url: https://fi.wikipedia.org/wiki/Vaduz
 Valencia:
   checked: '2026-12-11'
   fetched: '2026-11-13'

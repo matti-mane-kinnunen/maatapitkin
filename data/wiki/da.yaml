@@ -488,6 +488,16 @@ Cádiz:
     i provinsen af samme navn. Den har et indbyggertal på 109.950 (2025) indbyggere.
   title: Cádiz
   url: https://da.wikipedia.org/wiki/C%C3%A1diz
+Daugavpils:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 12159836
+  source: wikipedia
+  text: Daugavpils er en by i det sydøstlige Letland. Byen ligger ved floden Daugava og er den næststørste by i
+    Letland med 77.486(2026) indbyggere, hvoraf flertallet er russere. Byen nævnes første gang i historiske kilder
+    fra 1275.
+  title: Daugavpils
+  url: https://da.wikipedia.org/wiki/Daugavpils
 Donostia:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1067,6 +1077,17 @@ Lyon:
     lyonnais.
   title: Lyon
   url: https://da.wikipedia.org/wiki/Lyon
+Lübeck:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 12380892
+  source: wikipedia
+  text: Lübeck eller Lybæk er en gammel hansestad i det nordlige Tyskland, beliggende cirka 15 kilometer syd for
+    Østersøen ved floden Trave. Den lægger navn til kommunen af samme navn, som udgør éen af Slesvig-Holstens fire
+    købstadskommuner, som ikke er en del af en amtskommune. Kommunen er med sine 216.530 indbyggere (estimeret 2019)
+    den befolkningsmæssigt næststørste kommune i delstaten Slesvig-Holsten efter Kiel.
+  title: Lübeck
+  url: https://da.wikipedia.org/wiki/L%C3%BCbeck
 Madrid:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1279,6 +1300,16 @@ Nuremberg:
     Mittelfranken, og det er den største by og den uofficielle hovedstad i Franken.
   title: Nürnberg
   url: https://da.wikipedia.org/wiki/N%C3%BCrnberg
+Nynäshamn:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 11799514
+  source: wikipedia
+  text: Nynäshamn er en by i Södermanland samt hovedby i Nynäshamns kommun, Stockholms län i Sverige. Nynäshamn
+    ligger længst mod syd på halvøen Södertörn, 58 kilometer syd for Stockholm. Byen voksede op som udhavn til Stockholm,
+    på et område som tidligere tilhørte Nynäs gods. Nynäshamn fik bystatus i 1946. I 2010 havde stedet 13.510 indbyggere.
+  title: Nynäshamn
+  url: https://da.wikipedia.org/wiki/Nyn%C3%A4shamn
 Odesa:
   checked: '2026-11-16'
   fetched: '2026-11-16'
@@ -1878,6 +1909,17 @@ Toulouse:
     2001 eksploderede kemifabrikken AZF. Eksplosionen blev målt til 3,4 på Richterskalaen.
   title: Toulouse
   url: https://da.wikipedia.org/wiki/Toulouse
+Travemünde:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 12243154
+  source: wikipedia
+  text: Travemünde er en bydel i Lybæk ved mundingen af floden Trave. Byen blev grundlagt i 1187 og kom i 1329 i
+    Lybæks besiddelse. I perioden fra 1963 til julen 1990 var der færgeforbindelse til Gedser i Danmark. I 2014
+    er der færgeforbindelser til den finske hovedstad Helsinki, de svenske byer Malmø og Trelleborg samt de lettiske
+    byer Liepāja og Ventspils.
+  title: Travemünde
+  url: https://da.wikipedia.org/wiki/Travem%C3%BCnde
 Trieste:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1960,6 +2002,16 @@ Vaasa:
     hvorfor svensk da også er udpræget i byen.
   title: Vaasa
   url: https://da.wikipedia.org/wiki/Vaasa
+Vaduz:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 11294036
+  source: wikipedia
+  text: Vaduz er hovedstad i fyrstendømmet Liechtenstein i Centraleuropa og residens for Liechtensteins fyrste.
+    Vaduz er dog ikke Liechtensteins største by, idet nabobyen Schaan har flere indbyggere. Byen, der har 5.668(2019)indbyggere,
+    er beliggende ved Rhinen og er kendt for sine kunstmuseer og som finansielt centrum.
+  title: Vaduz
+  url: https://da.wikipedia.org/wiki/Vaduz
 Valencia:
   checked: '2026-12-11'
   fetched: '2026-11-13'

@@ -518,6 +518,17 @@ Cádiz:
     industry. In 2025 the population was 110,000.
   title: Cádiz
   url: https://en.wikivoyage.org/wiki/C%C3%A1diz
+Daugavpils:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 5406240
+  source: wikivoyage
+  text: Daugavpils is the second largest city in Latvia, after Riga. It is a delightfully charming, spacious and
+    green city. Despite its quaint atmosphere and low prices, the city offers modern conveniences and services.
+    An ice-hall, bowling centre and modern hotels have been built and diverse entertainment options have appeared
+    throughout the city.
+  title: Daugavpils
+  url: https://en.wikivoyage.org/wiki/Daugavpils
 Donostia:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1160,6 +1171,17 @@ Lyon:
     per capita in the country.
   title: Lyon
   url: https://en.wikivoyage.org/wiki/Lyon
+Lübeck:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 5436735
+  source: wikivoyage
+  text: The Hanseatic City of Lübeck (Hansestadt Lübeck) is one of the major German ports on the Baltic Sea and
+    the second-largest city in Schleswig-Holstein (about 223 000 inhabitants as of 2024), situated at the mouth
+    of the river Trave (hence the name of its port suburb Travemünde). The city has been an important port since
+    the 12th century.
+  title: Lübeck
+  url: https://en.wikivoyage.org/wiki/L%C3%BCbeck
 Madrid:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1380,6 +1402,16 @@ Nuremberg:
     of Franconia. Greater Nuremberg including its suburbs has a population of 1.3 million.
   title: Nuremberg
   url: https://en.wikivoyage.org/wiki/Nuremberg
+Nynäshamn:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 1378927196
+  source: wikipedia
+  text: Nynäshamn is a locality and the seat of Nynäshamn Municipality, Stockholm County, Sweden with 16 447 inhabitants
+    in 2023. While interest in the area as a potentially useful port grew from the mid-19th century, it was only
+    with the opening of the railway station to Stockholm in 1901 that Nynäshamn started to develop.
+  title: Nynäshamn
+  url: https://en.wikipedia.org/wiki/Nyn%C3%A4shamn
 Odesa:
   checked: '2026-11-16'
   fetched: '2026-11-16'
@@ -1719,6 +1751,16 @@ Sarajevo:
     Serbs or anyone else.
   title: Sarajevo
   url: https://en.wikivoyage.org/wiki/Sarajevo
+Sargans:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 1385705392
+  source: wikipedia
+  text: Sargans is a municipality in the Wahlkreis (constituency) of Sarganserland in the canton of St. Gallen in
+    Switzerland. Sargans is known for its castle, which dates from before the founding of the Swiss Confederation
+    in 1291. Sargans was also a County of the Holy Roman Empire; see County of Sargans.
+  title: Sargans
+  url: https://en.wikipedia.org/wiki/Sargans
 Seinäjoki:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -2016,6 +2058,17 @@ Toulouse:
     in France (after Paris, Marseille and Lyon), with a metropolitan population of almost 1½ million in 2020.
   title: Toulouse
   url: https://en.wikivoyage.org/wiki/Toulouse
+Travemünde:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 5420475
+  source: wikivoyage
+  text: Travemünde is the closest of the boroughs of Lübeck to the Baltic Sea. As the name suggests, it is at the
+    mouth of the river Trave. For hundreds of years, Travemünde has been a popular seaside resort and harbour on
+    the German Baltic coast of Schleswig-Holstein. Daily passenger and cargo ferries leave for Scandinavia and the
+    Baltic states, but the pristine white beach and the rich history encourages people to stay.
+  title: Travemünde
+  url: https://en.wikivoyage.org/wiki/Travem%C3%BCnde
 Trieste:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -2100,6 +2153,17 @@ Vaasa:
     of Sweden. It started in the 14th century when Korsholm castle was built near the village of Korsholm.
   title: Vaasa
   url: https://en.wikivoyage.org/wiki/Vaasa
+Vaduz:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 5421010
+  source: wikivoyage
+  text: Vaduz is the capital city of Liechtenstein and has a population of 5,700 (2019). It's home to the prince's
+    castle and his museums, and thus the main point of interest for visitors to this small country. However, some
+    people consider it to be a rather disappointing hodge-podge of unattractive modern buildings, cranes and farmland,
+    so while it is a European capital, it may not be of interest to some visitors for more than a quick stop.
+  title: Vaduz
+  url: https://en.wikivoyage.org/wiki/Vaduz
 Valencia:
   checked: '2026-12-11'
   fetched: '2026-12-11'

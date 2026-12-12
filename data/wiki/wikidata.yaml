@@ -296,6 +296,12 @@ Cádiz:
   km: 1.0
   label: Cádiz
   wd: Q15682
+Daugavpils:
+  checked: '2026-12-12'
+  description: state city in south-eastern Latvia
+  km: 1.0
+  label: Daugavpils
+  wd: Q80021
 Donostia:
   checked: '2026-11-13'
   description: municipality in Basque Country, Spain
@@ -650,6 +656,12 @@ Lyon:
   km: 2.0
   label: Lyon
   wd: Q456
+Lübeck:
+  checked: '2026-12-12'
+  description: city in Schleswig-Holstein in northern Germany
+  km: 1.1
+  label: Lübeck
+  wd: Q2843
 Madrid:
   checked: '2026-11-13'
   description: capital of Spain
@@ -776,6 +788,12 @@ Nuremberg:
   km: 0.9
   label: Nuremberg
   wd: Q2090
+Nynäshamn:
+  checked: '2026-12-12'
+  description: urban area in Nynäshamn Municipality, Sweden
+  km: 0.5
+  label: Nynäshamn
+  wd: Q738338
 Odesa:
   checked: '2026-11-16'
   description: city in southwestern Ukraine, administrative center of Odesa Oblast and Odesa Raion
@@ -968,6 +986,12 @@ Sarajevo:
   km: 1.2
   label: Sarajevo
   wd: Q11194
+Sargans:
+  checked: '2026-12-12'
+  description: municipality in the canton of St. Gallen in Switzerland
+  km: 0.6
+  label: Sargans
+  wd: Q64571
 Seinäjoki:
   checked: '2026-11-13'
   description: city in the region of Southern Ostrobothnia in Finland
@@ -1136,6 +1160,12 @@ Toulouse:
   km: 1.1
   label: Toulouse
   wd: Q7880
+Travemünde:
+  checked: '2026-12-12'
+  description: seaport and borough of Lübeck, Schleswig-Holstein, Germany
+  km: 0.7
+  label: Travemünde
+  wd: Q321792
 Trieste:
   checked: '2026-11-13'
   description: city and seaport in northeastern Italy
@@ -1184,6 +1214,12 @@ Vaasa:
   km: 0.0
   label: Vaasa
   wd: Q125080
+Vaduz:
+  checked: '2026-12-12'
+  description: capital of Liechtenstein
+  km: 0.1
+  label: Vaduz
+  wd: Q1844
 Valencia:
   checked: '2026-11-13'
   description: capital city of the Valencian Community, Spain

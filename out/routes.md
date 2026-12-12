@@ -17,13 +17,14 @@ _leave Helsinki Tue 15.12.2026 from 17:00 · generated 12.12.2026. Change 20 min
 | Vienna | Tue 15.12. 17:35 | Thu 17.12. 09:18 | 40 h 43 min | 5 | 2 | 0 | fewest changes: 42 h 57 min, 4 ch., 0 hotel |
 | Paris | Tue 15.12. 17:35 | Thu 17.12. 09:34 | 40 h 59 min | 7 | 2 | 0 | fewest changes: 44 h 00 min, 4 ch., 0 hotel |
 | Prague | Tue 15.12. 17:35 | Thu 17.12. 10:21 | 41 h 46 min | 6 | 1 | 1 (Berlin) | fewest changes: 44 h 50 min, 3 ch., 0 hotel; fewest hotel nights: 42 h 50 min, 5 ch., 0 hotel |
+| Vaduz | Tue 15.12. 17:35 | Thu 17.12. 10:27 | 41 h 52 min | 9 | 2 | 0 | fewest changes: 44 h 52 min, 6 ch., 0 hotel |
 | Bratislava | Tue 15.12. 17:35 | Thu 17.12. 10:44 | 42 h 09 min | 6 | 2 | 0 | fewest changes: 51 h 27 min, 4 ch., 0 hotel |
+| Vilnius | Wed 16.12. 07:30 | Thu 17.12. 12:23 | 28 h 53 min | 3 | 0 | 1 (Riga) | fewest hotel nights: 47 h 50 min, 9 ch., 0 hotel |
 | Budapest | Tue 15.12. 17:35 | Thu 17.12. 12:35 | 44 h 00 min | 6 | 2 | 0 | fewest changes: 46 h 00 min, 4 ch., 0 hotel |
 | Luxembourg | Tue 15.12. 17:35 | Thu 17.12. 12:49 | 44 h 14 min | 8 | 2 | 0 | fewest changes: 47 h 16 min, 5 ch., 0 hotel |
 | London | Tue 15.12. 17:35 | Thu 17.12. 11:57 | 44 h 22 min | 8 | 2 | 0 | fewest changes: 50 h 22 min, 4 ch., 0 hotel |
 | Cardiff | Tue 15.12. 17:35 | Thu 17.12. 15:08 | 47 h 33 min | 9 | 2 | 0 | fewest changes: 53 h 27 min, 5 ch., 0 hotel |
 | Rome | Tue 15.12. 17:35 | Thu 17.12. 16:14 | 47 h 39 min | 9 | 2 | 0 | fewest changes: 50 h 09 min, 5 ch., 0 hotel |
-| Vilnius | Tue 15.12. 17:35 | Thu 17.12. 17:25 | 47 h 50 min | 9 | 2 | 0 | fewest changes: 38 h 02 min, 3 ch., 1 hotel |
 | Ljubljana | Tue 15.12. 17:35 | Thu 17.12. 16:31 | 47 h 56 min | 4 | 2 | 0 |  |
 | Vatican | Tue 15.12. 17:35 | Thu 17.12. 16:54 | 48 h 19 min | 10 | 2 | 0 | fewest changes: 50 h 49 min, 6 ch., 0 hotel |
 | San Marino | Tue 15.12. 17:35 | Thu 17.12. 17:00 | 48 h 25 min | 11 | 2 | 0 | fewest changes: 50 h 25 min, 6 ch., 0 hotel |
@@ -66,6 +67,7 @@ _Night trains and night buses left out; night ferries still used._
 | Berlin | Wed 16.12. 21:21 | 28 h 46 min | 5 | 0 | same |
 | Prague | Thu 17.12. 10:21 | 41 h 46 min | 6 | 1 (Berlin) | same |
 | Brussels | Thu 17.12. 10:35 | 42 h 00 min | 6 | 1 (Köln) | +2 h 00 min |
+| Vilnius | Thu 17.12. 12:23 | 28 h 53 min | 3 | 1 (Riga) | same |
 | Amsterdam | Thu 17.12. 11:29 | 42 h 54 min | 6 | 1 (Köln) | +4 h 01 min |
 | Warsaw | Thu 17.12. 12:02 | 43 h 27 min | 7 | 1 (Poznań) | +5 h 38 min |
 | Paris | Thu 17.12. 12:05 | 43 h 30 min | 6 | 1 (Köln) | +2 h 31 min |
@@ -73,10 +75,10 @@ _Night trains and night buses left out; night ferries still used._
 | Luxembourg | Thu 17.12. 13:49 | 45 h 14 min | 7 | 1 (Köln) | +1 h 00 min |
 | Vienna | Thu 17.12. 14:54 | 46 h 19 min | 6 | 1 (Berlin) | +5 h 36 min |
 | London | Thu 17.12. 13:57 | 46 h 22 min | 7 | 1 (Köln) | +2 h 00 min |
+| Vaduz | Thu 17.12. 15:27 | 46 h 52 min | 9 | 1 (Frankfurt) | +5 h 00 min |
 | Bratislava | Thu 17.12. 16:10 | 47 h 35 min | 7 | 1 (Berlin) | +5 h 26 min |
 | Cardiff | Thu 17.12. 17:09 | 49 h 34 min | 8 | 1 (Köln) | +2 h 01 min |
 | Budapest | Thu 17.12. 18:28 | 49 h 53 min | 7 | 1 (Berlin) | +5 h 53 min |
-| Vilnius | Thu 17.12. 21:32 | 38 h 02 min | 3 | 1 (Riga) | – |
 | Edinburgh | Thu 17.12. 19:33 | 51 h 58 min | 8 | 1 (Köln) | +2 h 01 min |
 | Monaco | Thu 17.12. 21:17 | 52 h 42 min | 8 | 1 (Köln) | +2 h 50 min |
 | Rome | Thu 17.12. 21:25 | 52 h 50 min | 10 | 1 (Frankfurt) | +5 h 11 min |
@@ -123,13 +125,14 @@ _Night trains and night buses left out; night ferries still used._
 | Vienna | Tue 15.12. 05:26 | Thu 17.12. 07:18 | 50 h 52 min | arrives 2 h 00 min earlier |
 | Paris | Tue 15.12. 05:26 | Thu 17.12. 09:05 | 52 h 39 min | arrives 0 h 29 min earlier |
 | Prague | Tue 15.12. 05:26 | Wed 16.12. 23:37 | 43 h 11 min | arrives 10 h 44 min earlier |
+| Vaduz | – | – | – | no gain: take the 17:00 journey |
 | Bratislava | Tue 15.12. 05:26 | Thu 17.12. 06:02 | 49 h 36 min | arrives 4 h 42 min earlier |
+| Vilnius | Tue 15.12. 07:30 | Wed 16.12. 12:23 | 28 h 53 min | arrives 24 h 00 min earlier |
 | Budapest | Tue 15.12. 05:26 | Thu 17.12. 08:29 | 52 h 03 min | arrives 4 h 06 min earlier |
 | Luxembourg | Tue 15.12. 05:26 | Thu 17.12. 10:49 | 54 h 23 min | arrives 2 h 00 min earlier |
 | London | Tue 15.12. 05:26 | Thu 17.12. 08:57 | 53 h 31 min | arrives 3 h 00 min earlier |
 | Cardiff | Tue 15.12. 05:26 | Thu 17.12. 12:10 | 56 h 44 min | arrives 2 h 58 min earlier |
 | Rome | – | – | – | no gain: take the 17:00 journey |
-| Vilnius | Tue 15.12. 07:30 | Wed 16.12. 21:32 | 38 h 02 min | arrives 19 h 53 min earlier |
 | Ljubljana | Tue 15.12. 05:26 | Thu 17.12. 13:54 | 57 h 28 min | arrives 2 h 37 min earlier |
 | Vatican | – | – | – | no gain: take the 17:00 journey |
 | San Marino | – | – | – | no gain: take the 17:00 journey |
@@ -170,6 +173,7 @@ _Night trains and night buses left out; night ferries still used._
 | Oulu | Wed 16.12. 00:16 | 5 h 56 min | 0 | 0 |
 | Umeå | Wed 16.12. 06:00 | 13 h 40 min | 1 | 0 |
 | Rovaniemi | Wed 16.12. 07:20 | 11 h 51 min | 0 | 0 |
+| Nynäshamn | Wed 16.12. 07:58 | 15 h 23 min | 2 | 0 |
 | Sundsvall | Wed 16.12. 09:48 | 17 h 28 min | 2 | 0 |
 | Ivalo | Wed 16.12. 12:00 | 16 h 31 min | 1 | 0 |
 | Narva | Wed 16.12. 12:21 | 4 h 51 min | 1 | 0 |
@@ -183,6 +187,8 @@ _Night trains and night buses left out; night ferries still used._
 | Storlien | Wed 16.12. 18:27 | 26 h 07 min | 3 | 0 |
 | Kolding | Wed 16.12. 18:52 | 26 h 17 min | 5 | 0 |
 | Hamburg | Wed 16.12. 19:03 | 26 h 28 min | 4 | 0 |
+| Lübeck | Wed 16.12. 20:24 | 27 h 49 min | 5 | 0 |
+| Travemünde | Wed 16.12. 20:24 | 27 h 49 min | 5 | 0 |
 | Bremen | Wed 16.12. 20:41 | 28 h 06 min | 5 | 0 |
 | Trondheim | Wed 16.12. 20:47 | 28 h 12 min | 4 | 0 |
 | Osnabrück | Wed 16.12. 21:34 | 28 h 59 min | 5 | 0 |
@@ -211,13 +217,16 @@ _Night trains and night buses left out; night ferries still used._
 | Utrecht | Thu 17.12. 08:11 | 39 h 36 min | 7 | 0 |
 | Łódź | Thu 17.12. 08:32 | 39 h 57 min | 8 | 0 |
 | The Hague | Thu 17.12. 08:39 | 40 h 04 min | 7 | 0 |
+| Daugavpils | Thu 17.12. 09:47 | 26 h 17 min | 3 | 1 |
 | Innsbruck | Thu 17.12. 08:49 | 40 h 14 min | 4 | 0 |
 | Krakow | Thu 17.12. 09:02 | 40 h 27 min | 8 | 0 |
 | Rotterdam | Thu 17.12. 09:04 | 40 h 29 min | 7 | 0 |
+| Sargans | Thu 17.12. 09:27 | 40 h 52 min | 8 | 0 |
 | Antwerp | Thu 17.12. 09:53 | 41 h 18 min | 8 | 0 |
 | Lugano | Thu 17.12. 09:58 | 41 h 23 min | 7 | 0 |
 | Gdansk | Thu 17.12. 10:05 | 41 h 30 min | 8 | 0 |
 | Stuttgart | Thu 17.12. 10:14 | 41 h 39 min | 7 | 0 |
+| Geneve | Thu 17.12. 10:37 | 42 h 02 min | 8 | 0 |
 | Lille | Thu 17.12. 10:44 | 42 h 09 min | 8 | 0 |
 | Wroclaw | Thu 17.12. 11:24 | 42 h 49 min | 8 | 0 |
 | Milan | Thu 17.12. 11:51 | 43 h 16 min | 8 | 0 |
@@ -245,7 +254,6 @@ _Night trains and night buses left out; night ferries still used._
 | Birmingham | Thu 17.12. 14:27 | 46 h 52 min | 9 | 0 |
 | Ancona | Thu 17.12. 15:31 | 46 h 56 min | 9 | 0 |
 | Bristol | Thu 17.12. 14:35 | 47 h 00 min | 9 | 0 |
-| Geneve | Thu 17.12. 15:36 | 47 h 01 min | 8 | 0 |
 | Irun | Thu 17.12. 15:38 | 47 h 03 min | 8 | 0 |
 | Rimini | Thu 17.12. 15:41 | 47 h 06 min | 10 | 0 |
 | Toulouse | Thu 17.12. 15:48 | 47 h 13 min | 8 | 0 |
@@ -288,6 +296,7 @@ _Night trains and night buses left out; night ferries still used._
 | Taormina | Fri 18.12. 08:12 | 63 h 37 min | 12 | 1 |
 | Cairnryan | Fri 18.12. 07:38 | 64 h 03 min | 12 | 1 |
 | Palermo | Fri 18.12. 09:13 | 64 h 38 min | 6 | 0 |
+| Leon | Fri 18.12. 09:25 | 64 h 50 min | 10 | 1 |
 | Sevilla | Fri 18.12. 09:35 | 65 h 00 min | 10 | 1 |
 | Galway | Fri 18.12. 08:36 | 65 h 01 min | 7 | 0 |
 | Malaga | Fri 18.12. 10:35 | 66 h 00 min | 10 | 1 |
@@ -300,6 +309,7 @@ _Night trains and night buses left out; night ferries still used._
 | Badajoz | Fri 18.12. 13:38 | 69 h 03 min | 10 | 1 |
 | Odesa | Fri 18.12. 14:50 | 69 h 15 min | 7 | 0 |
 | Algeciras | Fri 18.12. 13:59 | 69 h 24 min | 10 | 1 |
+| Huelva | Fri 18.12. 14:17 | 69 h 42 min | 11 | 1 |
 | Split | Fri 18.12. 14:18 | 69 h 43 min | 5 | 1 |
 | Salerno | Fri 18.12. 14:30 | 69 h 55 min | 6 | 0 |
 | Murcia | Fri 18.12. 14:39 | 70 h 04 min | 6 | 1 |
@@ -310,9 +320,9 @@ _Night trains and night buses left out; night ferries still used._
 | Tanger Med | Fri 18.12. 16:30 | 72 h 55 min | 11 | 1 |
 | Tanger | Fri 18.12. 17:00 | 73 h 25 min | 12 | 1 |
 | Bastia | Fri 18.12. 18:45 | 74 h 10 min | 7 | 0 |
+| Faro | Fri 18.12. 19:45 | 76 h 10 min | 12 | 1 |
 | Syracuse | Fri 18.12. 21:01 | 76 h 26 min | 6 | 0 |
 | Casablanca | Fri 18.12. 20:17 | 76 h 42 min | 13 | 1 |
-| Faro | Fri 18.12. 20:23 | 76 h 48 min | 13 | 1 |
 | Porto | Fri 18.12. 20:54 | 77 h 19 min | 13 | 1 |
 | Marrakech | Fri 18.12. 23:37 | 80 h 02 min | 14 | 1 |
 | Varna | Sat 19.12. 06:50 | 85 h 15 min | 8 | 0 |
@@ -320,7 +330,6 @@ _Night trains and night buses left out; night ferries still used._
 | Bar | Sat 19.12. 06:54 | 86 h 19 min | 6 | 1 |
 | Thessaloniki | Sat 19.12. 12:25 | 90 h 50 min | 8 | 1 |
 | Patras | Sat 19.12. 13:00 | 91 h 25 min | 6 | 0 |
-| Huelva | Sat 19.12. 14:15 | 93 h 40 min | 14 | 2 |
 | Pozzallo | Sat 19.12. 15:58 | 95 h 23 min | 6 | 1 |
 | Chania | Sun 20.12. 07:00 | 109 h 25 min | 8 | 0 |
 | Izmir | Sun 20.12. 10:01 | 111 h 26 min | 10 | 0 |
@@ -549,6 +558,33 @@ _Fewest hotel nights: 42 h 50 min, arrive Thu 17.12. 11:25, 5 changes, 0 hotel n
 - Wed 16.12. 22:37 → Thu 17.12. 05:05  **Copenhagen → Hamburg**  ECE  (night)
 - Thu 17.12. 05:34 → Thu 17.12. 11:25  **Hamburg → Prague**  ICE
 
+### Vaduz
+_Fastest: 41 h 52 min, arrive Thu 17.12. 10:27, 9 changes, 0 hotel nights_
+
+- Tue 15.12. 17:35 → Tue 15.12. 20:03  **Helsinki → Turku**  IC
+- Tue 15.12. 20:55 → Wed 16.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
+- Wed 16.12. 07:22 → Wed 16.12. 11:53  **Stockholm → Malmö**  X2 523
+- Wed 16.12. 12:20 → Wed 16.12. 12:58  **Malmö → Copenhagen**  6802
+- Wed 16.12. 14:13 → Wed 16.12. 19:03  **Copenhagen → Hamburg**  ECE
+- Wed 16.12. 19:29 → Wed 16.12. 23:14  **Hamburg → Frankfurt**  ICE
+- Wait 3 h 31 min in Frankfurt
+- Thu 17.12. 02:45 → Thu 17.12. 06:21  **Frankfurt → Basel**  ICE  (night)
+- Thu 17.12. 06:43 → Thu 17.12. 07:52  **Basel → Zürich**  IC3
+- Thu 17.12. 08:12 → Thu 17.12. 09:27  **Zürich → Sargans**  SBB
+- Thu 17.12. 10:02 → Thu 17.12. 10:27  **Sargans → Vaduz**  LIEmobil
+
+### Vaduz — fewest changes
+_Fewest changes: 44 h 52 min, arrive Thu 17.12. 13:27, 6 changes, 0 hotel nights_
+
+- Tue 15.12. 17:35 → Tue 15.12. 20:03  **Helsinki → Turku**  IC
+- Tue 15.12. 20:55 → Wed 16.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
+- Wait 4 h 13 min in Stockholm
+- Wed 16.12. 10:43 → Wed 16.12. 21:57  **Stockholm → Hamburg**  IC
+- Wed 16.12. 22:29 → Thu 17.12. 06:07  **Hamburg → Munich**  ICE  (night)
+- Thu 17.12. 06:55 → Thu 17.12. 10:28  **Munich → Zürich**  EC
+- Thu 17.12. 11:12 → Thu 17.12. 12:27  **Zürich → Sargans**  SBB
+- Thu 17.12. 13:02 → Thu 17.12. 13:27  **Sargans → Vaduz**  LIEmobil
+
 ### Bratislava
 _Fastest: 42 h 09 min, arrive Thu 17.12. 10:44, 6 changes, 0 hotel nights_
 
@@ -570,6 +606,31 @@ _Fewest changes: 51 h 27 min, arrive Thu 17.12. 20:02, 4 changes, 0 hotel nights
 - Thu 17.12. 06:34 → Thu 17.12. 08:21  **Hamburg → Berlin**  ICE
 - Wait 3 h 07 min in Berlin
 - Thu 17.12. 11:28 → Thu 17.12. 20:02  **Berlin → Bratislava**  ICE
+
+### Vilnius
+_Fastest: 28 h 53 min, arrive Thu 17.12. 12:23, 3 changes, 1 hotel nights_
+
+- Wed 16.12. 07:30 → Wed 16.12. 09:30  **Helsinki → Tallinn**  Megastar
+- Wed 16.12. 10:32 → Wed 16.12. 14:02  **Tallinn → Valga**  E35 Tallinn
+- Wait 4 h 39 min in Valga
+- Wed 16.12. 18:41 → Wed 16.12. 20:46  **Valga → Riga**  875
+- 🛏 Overnight in Riga (Wed 16.12. 20:46 → Thu 17.12. 07:01)
+- Thu 17.12. 07:01 → Thu 17.12. 12:23  **Riga → Vilnius**  LTG Link 07:01
+
+### Vilnius — fewest hotel nights
+_Fewest hotel nights: 47 h 50 min, arrive Thu 17.12. 17:25, 9 changes, 0 hotel nights_
+
+- Tue 15.12. 17:35 → Tue 15.12. 20:03  **Helsinki → Turku**  IC
+- Tue 15.12. 20:55 → Wed 16.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
+- Wed 16.12. 07:22 → Wed 16.12. 11:53  **Stockholm → Malmö**  X2 523
+- Wed 16.12. 12:20 → Wed 16.12. 12:58  **Malmö → Copenhagen**  6802
+- Wed 16.12. 14:13 → Wed 16.12. 19:03  **Copenhagen → Hamburg**  ECE
+- Wed 16.12. 19:34 → Wed 16.12. 21:21  **Hamburg → Berlin**  ICE
+- Wed 16.12. 22:11 → Thu 17.12. 00:51  **Berlin → Poznań**  IC
+- Thu 17.12. 01:57 → Thu 17.12. 06:24  **Poznań → Warsaw**  EC  (night)
+- Wait 2 h 29 min in Warsaw
+- Thu 17.12. 08:53 → Thu 17.12. 14:43  **Warsaw → Mockava**  IC Hańcza
+- Thu 17.12. 15:07 → Thu 17.12. 17:25  **Mockava → Vilnius**  32
 
 ### Budapest
 _Fastest: 44 h 00 min, arrive Thu 17.12. 12:35, 6 changes, 0 hotel nights_
@@ -697,31 +758,6 @@ _Fewest changes: 50 h 09 min, arrive Thu 17.12. 18:44, 5 changes, 0 hotel nights
 - Wait 3 h 25 min in Munich
 - Thu 17.12. 09:32 → Thu 17.12. 16:08  **Munich → Bologna**  ICE
 - Thu 17.12. 16:37 → Thu 17.12. 18:44  **Bologna → Rome**  FR
-
-### Vilnius
-_Fastest: 47 h 50 min, arrive Thu 17.12. 17:25, 9 changes, 0 hotel nights_
-
-- Tue 15.12. 17:35 → Tue 15.12. 20:03  **Helsinki → Turku**  IC
-- Tue 15.12. 20:55 → Wed 16.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
-- Wed 16.12. 07:22 → Wed 16.12. 11:53  **Stockholm → Malmö**  X2 523
-- Wed 16.12. 12:20 → Wed 16.12. 12:58  **Malmö → Copenhagen**  6802
-- Wed 16.12. 14:13 → Wed 16.12. 19:03  **Copenhagen → Hamburg**  ECE
-- Wed 16.12. 19:34 → Wed 16.12. 21:21  **Hamburg → Berlin**  ICE
-- Wed 16.12. 22:11 → Thu 17.12. 00:51  **Berlin → Poznań**  IC
-- Thu 17.12. 01:57 → Thu 17.12. 06:24  **Poznań → Warsaw**  EC  (night)
-- Wait 2 h 29 min in Warsaw
-- Thu 17.12. 08:53 → Thu 17.12. 14:43  **Warsaw → Mockava**  IC Hańcza
-- Thu 17.12. 15:07 → Thu 17.12. 17:25  **Mockava → Vilnius**  32
-
-### Vilnius — fewest changes
-_Fewest changes: 38 h 02 min, arrive Thu 17.12. 21:32, 3 changes, 1 hotel nights_
-
-- Wed 16.12. 07:30 → Wed 16.12. 09:30  **Helsinki → Tallinn**  Megastar
-- Wed 16.12. 10:32 → Wed 16.12. 14:02  **Tallinn → Valga**  E35 Tallinn
-- Wait 4 h 39 min in Valga
-- Wed 16.12. 18:41 → Wed 16.12. 20:46  **Valga → Riga**  875
-- 🛏 Overnight in Riga (Wed 16.12. 20:46 → Thu 17.12. 16:55)
-- Thu 17.12. 16:55 → Thu 17.12. 21:32  **Riga → Vilnius**  891/892
 
 ### Ljubljana
 _Fastest: 47 h 56 min, arrive Thu 17.12. 16:31, 4 changes, 0 hotel nights_
@@ -1351,7 +1387,6 @@ _Fastest: 101 h 55 min, arrive Sat 19.12. 22:30, 6 changes, 0 hotel nights_
 ## Capitals not reachable with the current legs
 
 - Reykjavik
-- Vaduz
 - Nicosia
 
 ## Data issues

@@ -547,6 +547,17 @@ Cádiz:
     di balli tradizionali molto sentiti quali il flamenco e dal patrimonio artistico del centro storico.
   title: Cadice
   url: https://it.wikivoyage.org/wiki/Cadice
+Daugavpils:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 152050422
+  source: wikipedia
+  text: 'Daugavpils è una città della Lettonia situata nella parte sud-est del paese, nella regione storica della
+    Letgallia. È bagnata dal fiume Daugava e, con i suoi 78.126 residenti, è la seconda città del paese per popolazione.
+    La maggioranza degli abitanti è appartenente alla comunità russa: il russo è la lingua più parlata. Ha dato
+    i natali all''artista Mark Rothko.'
+  title: Daugavpils
+  url: https://it.wikipedia.org/wiki/Daugavpils
 Donostia:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1218,6 +1229,17 @@ Lyon:
     e il Sud Europa.
   title: Lione
   url: https://it.wikivoyage.org/wiki/Lione
+Lübeck:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 152816869
+  source: wikipedia
+  text: Lubecca è una città situata nella Germania settentrionale, è la più grande città del Land Schleswig-Holstein
+    (212 958 abitanti) dopo Kiel. In passato, fu un importante centro della Lega anseatica. La città inoltre è famosa
+    per il suo centro storico che, in parte ricostruito dopo i danni subiti nella Seconda guerra mondiale, è stato
+    dichiarato patrimonio dell'umanità dall'UNESCO e presenta numerosi esempi di gotico baltico.
+  title: Lubecca
+  url: https://it.wikipedia.org/wiki/Lubecca
 Madrid:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1447,6 +1469,15 @@ Nuremberg:
     presente.
   title: Norimberga
   url: https://it.wikivoyage.org/wiki/Norimberga
+Nynäshamn:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 133434309
+  source: wikipedia
+  text: Nynäshamn è una cittadina (tätort) della Svezia centrale, situata nella contea di Stoccolma; è il capoluogo
+    amministrativo della municipalità omonima.
+  title: Nynäshamn
+  url: https://it.wikipedia.org/wiki/Nyn%C3%A4shamn
 Odesa:
   checked: '2026-11-16'
   fetched: '2026-11-16'
@@ -1808,6 +1839,15 @@ Sarajevo:
     la città è debitrice delle sue fortune turistiche.
   title: Sarajevo
   url: https://it.wikivoyage.org/wiki/Sarajevo
+Sargans:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 146630203
+  source: wikipedia
+  text: Sargans (toponimo tedesco) è un comune svizzero di 6 522 abitanti del Canton San Gallo, nel distretto di
+    Sarganserland del quale è capoluogo; ha il titolo di città.
+  title: Sargans
+  url: https://it.wikipedia.org/wiki/Sargans
 Seinäjoki:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2125,6 +2165,17 @@ Toulouse:
     Alta Garonna nella regione Midi-Pirenei.
   title: Tolosa
   url: https://it.wikivoyage.org/wiki/Tolosa
+Travemünde:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 941650
+  section: Da sapere
+  source: wikivoyage
+  text: Travemünde è la frazione di Lubecca più vicina al Mar Baltico. Travemünde è la frazione di Lubecca più vicina
+    al Mar Baltico. Come suggerisce il nome, sorge alla foce del fiume Trave. Da secoli è una rinomata stazione
+    balneare e porto sulla costa baltica tedesca dello Schleswig-Holstein.
+  title: Travemünde
+  url: https://it.wikivoyage.org/wiki/Travem%C3%BCnde
 Trieste:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -2218,6 +2269,19 @@ Vaasa:
     Korsholm vicino al villaggio omonimo.
   title: Vaasa
   url: https://it.wikivoyage.org/wiki/Vaasa
+Vaduz:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 928208
+  section: Da sapere
+  source: wikivoyage
+  text: Vaduz è la capitale del Liechtenstein. Vaduz, la capitale e sede organo collegiale legislativo (Landtag)
+    del piccolo principato alpino, non è la più grande città del Paese, la vicina Schaan ha infatti più abitanti.
+    Sebbene, ospiti il castello e i musei del principe, e quindi, il principale punto d'interesse per i visitatori
+    di questo piccolo Paese, il resto della città è un deludente miscuglio di poco attraenti edifici moderni e terreni
+    agricoli.
+  title: Vaduz
+  url: https://it.wikivoyage.org/wiki/Vaduz
 Valencia:
   checked: '2026-12-11'
   fetched: '2026-11-13'
