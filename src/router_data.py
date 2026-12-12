@@ -11,7 +11,7 @@ from journeys import TZ
 
 ROUTER_KEYS = ("min_transfer", "bus_transfer", "search_days", "ferry_checkin", "eurostar_checkin", "night_point", "morning_departure",
                "min_hotel_stay", "quiet_hours", "max_stay_nights", "alternative_max_extra_hours", "co2")
-PLACE_KEYS = ("lat", "lon", "country", "capital", "min_transfer", "bus_transfer", "ferry_checkin", "morning_departure", "no_flights", "tz")
+PLACE_KEYS = ("lat", "lon", "country", "capital", "min_transfer", "bus_transfer", "ferry_checkin", "morning_departure", "min_hotel_stay", "no_flights", "tz")
 
 
 def export(net) -> dict:

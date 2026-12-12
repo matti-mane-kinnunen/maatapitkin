@@ -516,7 +516,7 @@ function planNow() {
     if (!st.asked) continue;
     const want = Math.max((Math.floor((st.from - router.nightPoint) / R.DAY) + st.asked + st.added) * R.DAY + leaveOf(si), st.from);
     if (dayNo(st.to) <= dayNo(want)) continue;
-    const day = dayNo(want), earliest = Math.max(day * R.DAY + router.morningAt(st.place), st.from + router.minStay);
+    const day = dayNo(want), earliest = Math.max(day * R.DAY + router.morningAt(st.place), st.from + router.minStayAt(st.place));
     let best = null;
     for (const l of router.out.get(st.place) || []) {
       if (!l.timed) continue;

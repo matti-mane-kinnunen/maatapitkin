@@ -277,6 +277,12 @@ class Router:
         here = self.net.places.get(place, {})
         return hm(here["morning_departure"]) if "morning_departure" in here else self.morning
 
+    def min_stay_at(self, place: str) -> int:
+        """At least this long in the hotel at this place: its own `min_hotel_stay` (Vigo 6:00 - the IC
+        from Porto arrives 22:40, the first train to Santiago leaves 05:08) or the general setting."""
+        here = self.net.places.get(place, {})
+        return hm(here["min_hotel_stay"]) if "min_hotel_stay" in here else self.min_stay
+
     def in_quiet(self, t: int) -> bool:
         """Is clock time t inside the quiet hours (default 00:00-05:00)?"""
         return self.quiet[0] <= t % DAY < self.quiet[1]
@@ -311,7 +317,7 @@ class Router:
             if not leg.night and self.in_quiet(t):                # nothing ordinary runs at night
                 t = (t // DAY) * DAY + self.quiet[1]
             if not first_leg and self.is_stay(arrival, t, leg):
-                t = max(t, (t // DAY) * DAY + self.morning_at(leg.frm), arrival + self.min_stay)
+                t = max(t, (t // DAY) * DAY + self.morning_at(leg.frm), arrival + self.min_stay_at(leg.frm))
             return t
         for k in range(0, self.max_nights + 2):
             t = (ready // DAY + k) * DAY + leg.dep
@@ -324,7 +330,7 @@ class Router:
                     return None
                 if t % DAY < self.morning_at(leg.frm):         # no 05:00 starts after a hotel night
                     continue
-                if t - arrival < self.min_stay:                # arrive 01:00 -> not before 09:00 (FIX-07)
+                if t - arrival < self.min_stay_at(leg.frm):    # arrive 01:00 -> not before 09:00 (FIX-07)
                     continue
             return t
         return None

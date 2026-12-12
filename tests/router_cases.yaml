@@ -124,6 +124,23 @@
   places: {B: {morning_departure: "05:00"}}
   departures: ["day 1 18:00", "day 2 05:30"]
 
+- name: a place's own minimum hotel stay (Vigo 6 h) - arrive 22:40, leave 05:08
+  legs:
+    - {from: A, to: B, dep: "19:10", arr: "22:40", service: T1}
+    - {from: B, to: C, dep: "05:08", arr: "06:32", service: T2}
+  places: {B: {morning_departure: "05:00", min_hotel_stay: "6:00"}}
+  start: "15:00"
+  departures: ["day 1 19:10", "day 2 05:08"]
+  stays: [[B, 1]]
+
+- name: without it the 05:08 is a day later
+  legs:
+    - {from: A, to: B, dep: "19:10", arr: "22:40", service: T1}
+    - {from: B, to: C, dep: "05:08", arr: "06:32", service: T2}
+  places: {B: {morning_departure: "05:00"}}
+  start: "15:00"
+  departures: ["day 1 19:10", "day 3 05:08"]
+
 - name: at least 8 h in the hotel - arrive 01:30, not 06:30 but 10:00
   legs:
     - {from: A, to: B, dep: "22:00", arr: "01:30", service: N1, night: true}

@@ -153,6 +153,10 @@ class Router {
     const here = this.net.places[place] || {};
     return "morning_departure" in here ? hm(here.morning_departure) : this.morning;
   }
+  minStayAt(place) {                     // a place's own min_hotel_stay (Vigo: arrive 22:40, leave 05:08), as journeys.py
+    const here = this.net.places[place] || {};
+    return "min_hotel_stay" in here ? hm(here.min_hotel_stay) : this.minStay;
+  }
   inQuiet(t) { const m = mod(t, DAY); return this.quiet[0] <= m && m < this.quiet[1]; }
   overlapsQuiet(a, b) {
     for (let d = fdiv(a, DAY) - 1; d < fdiv(b, DAY) + 1; d++)
@@ -179,7 +183,7 @@ class Router {
       let t = ready;
       if (!leg.night && this.inQuiet(t)) t = fdiv(t, DAY) * DAY + this.quiet[1];
       if (!firstLeg && this.isStay(arrival, t, leg))
-        t = Math.max(t, fdiv(t, DAY) * DAY + this.morningAt(leg.frm), arrival + this.minStay);
+        t = Math.max(t, fdiv(t, DAY) * DAY + this.morningAt(leg.frm), arrival + this.minStayAt(leg.frm));
       return t;
     }
     for (let k = 0; k < this.maxNights + 2; k++) {
@@ -189,7 +193,7 @@ class Router {
       if (!firstLeg && this.isStay(arrival, t, leg)) {
         if (fdiv(t - arrival, DAY) >= this.maxNights) return null;
         if (mod(t, DAY) < this.morningAt(leg.frm)) continue;
-        if (t - arrival < this.minStay) continue;
+        if (t - arrival < this.minStayAt(leg.frm)) continue;
       }
       return t;
     }
