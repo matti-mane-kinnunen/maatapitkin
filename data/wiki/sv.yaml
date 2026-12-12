@@ -784,6 +784,17 @@ Holyhead:
     är mycket mindre, är det fortfarande öns administrativa centrum.
   title: Holyhead
   url: https://sv.wikipedia.org/wiki/Holyhead
+Huelva:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 55841004
+  source: wikipedia
+  text: Huelva är en stad och kommun i den autonoma regionen Andalusien i sydvästra Spanien. Staden ligger cirka
+    85,5 kilometer väster om Sevilla. Huelva är huvudort i provinsen med samma namn. Kommunen har 143 215 invånare
+    (2025), på en yta av 153,19 km². Staden ligger vid den så kallade Tierra llana ("Platta slätten"), i sammanflödet
+    av floderna Tinto och Odiel, som hör till Guadianabäckenet.
+  title: Huelva
+  url: https://sv.wikipedia.org/wiki/Huelva
 Iasi:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -989,6 +1000,17 @@ Leipzig:
     sex Oberzentren.
   title: Leipzig
   url: https://sv.wikipedia.org/wiki/Leipzig
+Leon:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 59790838
+  source: wikipedia
+  text: León är en stad och kommun i den autonoma regionen Kastilien och León i nordvästra Spanien. Staden ligger
+    cirka 288 kilometer nordväst om Madrid. León är huvudort i provinsen med samma namn. Kommunen har 123 446 invånare
+    (2025), på en yta av 39,03 km². Staden grundades vid Kristi födelse av romerska legioner. León var också huvudstad
+    i kungariket León mellan ungefär 800 och 1150.
+  title: León
+  url: https://sv.wikipedia.org/wiki/Le%C3%B3n
 Lille:
   checked: '2026-12-11'
   fetched: '2026-11-13'

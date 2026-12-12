@@ -7,31 +7,31 @@
   "2026-12-20"
  ],
  "draft": false,
- "departures": 14752,
+ "departures": 14788,
  "warnings": 0,
  "capitals": {
   "2026-12-15": {
    "with_night_trains": 47,
-   "without": 46
+   "without": 47
   },
   "2026-12-18": {
    "with_night_trains": 47,
-   "without": 46
+   "without": 47
   },
   "2026-12-19": {
    "with_night_trains": 47,
-   "without": 46
+   "without": 47
   },
   "2026-12-20": {
    "with_night_trains": 47,
-   "without": 46
+   "without": 47
   }
  },
  "places_reached": {
-  "2026-12-15": 210,
-  "2026-12-18": 210,
-  "2026-12-19": 210,
-  "2026-12-20": 210
+  "2026-12-15": 211,
+  "2026-12-18": 211,
+  "2026-12-19": 211,
+  "2026-12-20": 211
  },
  "reached": {
   "capitals": [
@@ -111,6 +111,7 @@
    "Monaco",
    "Oslo",
    "Paris",
+   "Podgorica",
    "Prague",
    "Pristina",
    "Rabat",
@@ -207,6 +208,7 @@
    "Haparanda",
    "Hendaye",
    "Holyhead",
+   "Huelva",
    "Iasi",
    "Innsbruck",
    "Irun",
@@ -354,31 +356,31 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14752,
+   "departures": 14788,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     }
    },
    "places_reached": {
-    "2026-12-15": 210,
-    "2026-12-18": 210,
-    "2026-12-19": 210,
-    "2026-12-20": 210
+    "2026-12-15": 211,
+    "2026-12-18": 211,
+    "2026-12-19": 211,
+    "2026-12-20": 211
    },
    "reached": {
     "capitals": [
@@ -459,6 +461,7 @@
      "Monaco",
      "Oslo",
      "Paris",
+     "Podgorica",
      "Prague",
      "Pristina",
      "Rabat",
@@ -555,6 +558,7 @@
      "Helsinki",
      "Hendaye",
      "Holyhead",
+     "Huelva",
      "Iasi",
      "Innsbruck",
      "Irun",
@@ -701,31 +705,31 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14752,
+   "departures": 14788,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     }
    },
    "places_reached": {
-    "2026-12-15": 210,
-    "2026-12-18": 210,
-    "2026-12-19": 210,
-    "2026-12-20": 210
+    "2026-12-15": 211,
+    "2026-12-18": 211,
+    "2026-12-19": 211,
+    "2026-12-20": 211
    },
    "reached": {
     "capitals": [
@@ -805,6 +809,7 @@
      "Monaco",
      "Oslo",
      "Paris",
+     "Podgorica",
      "Prague",
      "Pristina",
      "Rabat",
@@ -901,6 +906,7 @@
      "Helsinki",
      "Hendaye",
      "Holyhead",
+     "Huelva",
      "Iasi",
      "Innsbruck",
      "Irun",
@@ -1048,31 +1054,31 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14752,
+   "departures": 14788,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     }
    },
    "places_reached": {
-    "2026-12-15": 210,
-    "2026-12-18": 210,
-    "2026-12-19": 210,
-    "2026-12-20": 210
+    "2026-12-15": 211,
+    "2026-12-18": 211,
+    "2026-12-19": 211,
+    "2026-12-20": 211
    },
    "reached": {
     "capitals": [
@@ -1152,6 +1158,7 @@
      "Monaco",
      "Oslo",
      "Paris",
+     "Podgorica",
      "Prague",
      "Pristina",
      "Rabat",
@@ -1249,6 +1256,7 @@
      "Helsinki",
      "Hendaye",
      "Holyhead",
+     "Huelva",
      "Iasi",
      "Innsbruck",
      "Irun",
@@ -1395,31 +1403,31 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14752,
+   "departures": 14788,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     }
    },
    "places_reached": {
-    "2026-12-15": 210,
-    "2026-12-18": 210,
-    "2026-12-19": 210,
-    "2026-12-20": 210
+    "2026-12-15": 211,
+    "2026-12-18": 211,
+    "2026-12-19": 211,
+    "2026-12-20": 211
    },
    "reached": {
     "capitals": [
@@ -1499,6 +1507,7 @@
      "Monaco",
      "Oslo",
      "Paris",
+     "Podgorica",
      "Prague",
      "Pristina",
      "Rabat",
@@ -1595,6 +1604,7 @@
      "Helsinki",
      "Hendaye",
      "Holyhead",
+     "Huelva",
      "Iasi",
      "Innsbruck",
      "Irun",
@@ -1742,31 +1752,31 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14752,
+   "departures": 14788,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     }
    },
    "places_reached": {
-    "2026-12-15": 210,
-    "2026-12-18": 210,
-    "2026-12-19": 210,
-    "2026-12-20": 210
+    "2026-12-15": 211,
+    "2026-12-18": 211,
+    "2026-12-19": 211,
+    "2026-12-20": 211
    },
    "reached": {
     "capitals": [
@@ -1846,6 +1856,7 @@
      "Madrid",
      "Monaco",
      "Oslo",
+     "Podgorica",
      "Prague",
      "Pristina",
      "Rabat",
@@ -1943,6 +1954,7 @@
      "Helsinki",
      "Hendaye",
      "Holyhead",
+     "Huelva",
      "Iasi",
      "Innsbruck",
      "Irun",
@@ -2089,31 +2101,31 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14752,
+   "departures": 14788,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 47
     }
    },
    "places_reached": {
-    "2026-12-15": 210,
-    "2026-12-18": 210,
-    "2026-12-19": 210,
-    "2026-12-20": 210
+    "2026-12-15": 211,
+    "2026-12-18": 211,
+    "2026-12-19": 211,
+    "2026-12-20": 211
    },
    "reached": {
     "capitals": [
@@ -2194,6 +2206,7 @@
      "Monaco",
      "Oslo",
      "Paris",
+     "Podgorica",
      "Prague",
      "Pristina",
      "Rabat",
@@ -2290,6 +2303,7 @@
      "Helsinki",
      "Hendaye",
      "Holyhead",
+     "Huelva",
      "Iasi",
      "Innsbruck",
      "Irun",
@@ -2436,31 +2450,31 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14752,
+   "departures": 14788,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 48,
-     "without": 47
+     "without": 48
     },
     "2026-12-18": {
      "with_night_trains": 48,
-     "without": 47
+     "without": 48
     },
     "2026-12-19": {
      "with_night_trains": 48,
-     "without": 47
+     "without": 48
     },
     "2026-12-20": {
      "with_night_trains": 48,
-     "without": 47
+     "without": 48
     }
    },
    "places_reached": {
-    "2026-12-15": 210,
-    "2026-12-18": 210,
-    "2026-12-19": 210,
-    "2026-12-20": 210
+    "2026-12-15": 211,
+    "2026-12-18": 211,
+    "2026-12-19": 211,
+    "2026-12-20": 211
    },
    "reached": {
     "capitals": [
@@ -2542,6 +2556,7 @@
      "Monaco",
      "Oslo",
      "Paris",
+     "Podgorica",
      "Prague",
      "Pristina",
      "Rabat",
@@ -2638,6 +2653,7 @@
      "Helsinki",
      "Hendaye",
      "Holyhead",
+     "Huelva",
      "Iasi",
      "Innsbruck",
      "Irun",

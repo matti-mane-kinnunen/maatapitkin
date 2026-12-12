@@ -458,6 +458,12 @@ Holyhead:
   km: 1.0
   label: Holyhead
   wd: Q257446
+Huelva:
+  checked: '2026-12-12'
+  description: municipality and capital city of the Province of Huelva, Spain
+  km: 1.2
+  label: Huelva
+  wd: Q12246
 Iasi:
   checked: '2026-11-13'
   description: capital of the county of Iași, Romania
@@ -578,6 +584,12 @@ Leipzig:
   km: 0.7
   label: Leipzig
   wd: Q2079
+Leon:
+  checked: '2026-12-12'
+  description: municipality in Castile and León, Spain
+  km: 1.1
+  label: León
+  wd: Q15699
 Lille:
   checked: '2026-11-13'
   description: city and commune in Nord, Hauts-de-France, Northern France

@@ -783,6 +783,17 @@ Holyhead:
     vedettiin maantie Englannin puolelta Shrewsburystä ja sitten rautatie Chesteristä.
   title: Holyhead
   url: https://fi.wikipedia.org/wiki/Holyhead
+Huelva:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 23288723
+  source: wikipedia
+  text: Huelva on kaupunki Andalusiassa, Espanjassa ja Huelvan maakunnan pääkaupunki. Se sijaitsee Cádizinlahden
+    rannalla, jokien Odiel ja Tinto yhtymäkohdassa. Kaupungin pinta-ala on 149 neliökilometriä ja siellä asuu noin
+    145 500 (2016) ihmistä. Rooman valtakunnan aikoihin kaupunki tunnettiin nimellä Onoba. Kaupunki kärsi huomattavia
+    vahinkoja vuoden 1755 Lissabonin maanjäristyksen yhteydessä.
+  title: Huelva
+  url: https://fi.wikipedia.org/wiki/Huelva
 Iasi:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -990,6 +1001,17 @@ Leipzig:
     perustettiin, mutta varhaisin maininta siitä on eräässä asiakirjassa vuodelta 1015.
   title: Leipzig
   url: https://fi.wikipedia.org/wiki/Leipzig
+Leon:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 22791405
+  source: wikipedia
+  text: León on kaupunki Luoteis-Espanjassa, Kastilia ja Leónin itsehallintoalueessa Leónin maakunnassa. Kaupungissa
+    on 127 817 asukasta (2015), neljännes maakunnan väestöstä ja se on siten maakunnan suurin kaupunki. Leónin maamerkkejä
+    ovat goottilainen katedraali, Real Colegiata de San Isidoro ja Casa de Botines, joka on yksi arkkitehti Antoni
+    Gaudín varhaisimpia töitä.
+  title: León (Espanja)
+  url: https://fi.wikipedia.org/wiki/Le%C3%B3n_%28Espanja%29
 Lille:
   checked: '2026-12-11'
   fetched: '2026-11-13'

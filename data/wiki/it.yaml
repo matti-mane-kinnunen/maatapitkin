@@ -852,6 +852,17 @@ Holyhead:
     Mail, linea ferroviaria che la collega a Londra.
   title: Holyhead
   url: https://it.wikipedia.org/wiki/Holyhead
+Huelva:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 938774
+  section: Da sapere
+  source: wikivoyage
+  text: Huelva è una città della Spagna, capoluogo della provincia omonima, una delle otto che compongono l'Andalusia.
+    Tradizionalmente Huelva è stata un porto di pescatori ma lo sviluppo dell'industria, soprattutto mineraria,
+    ha progressivamente invaso lo spazio del porto.
+  title: Huelva
+  url: https://it.wikivoyage.org/wiki/Huelva
 Iasi:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1067,6 +1078,18 @@ Leipzig:
     della riunificazione della Germania (1989-90) ha conosciuto un notevole progresso.
   title: Lipsia
   url: https://it.wikivoyage.org/wiki/Lipsia
+Leon:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 914167
+  section: Da sapere
+  source: wikivoyage
+  text: León è una città della Spagna situata nella regione di Castiglia e León e capoluogo della provincia omonima.
+    La città sorse intorno al 29 a.C. come accampamento militare romano della Legio VI Victrix, impegnata nelle
+    cosiddette guerre cantabriche (29-19 a.C.). La legione VII fu l'unica a rimanere in terra d'Iberia fino alla
+    caduta dell'Impero romano d'Occidente (476).
+  title: León (Spagna)
+  url: https://it.wikivoyage.org/wiki/Le%C3%B3n_%28Spagna%29
 Lille:
   checked: '2026-12-11'
   fetched: '2026-11-13'

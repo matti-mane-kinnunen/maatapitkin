@@ -809,6 +809,19 @@ Holyhead:
     Grafschaft Anglesey vor der walisischen Küste.
   title: Holyhead
   url: https://de.wikipedia.org/wiki/Holyhead
+Huelva:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 1772494
+  section: Hintergrund
+  source: wikivoyage
+  text: Huelva ist eine Provinzstadt in Autonomen Region Andalusien (Südspanien). Huelva (spanisch auch Huelva Capital)
+    ist seit 1833 die Hauptstadt der Provinz Huelva in der Autonomen Region Andalusien. Sie hat etwa 146.000 Einwohner
+    und liegt zwischen der Staatsgrenze nach Portugal im Westen und dem Nationalpark Coto de Doñana im Osten an
+    der Atlantikküste Costa de la Luz am vier Kilometer breiten Mündungstrichter des Odiel und des Río Tinto, die
+    sich hier in den Atlantischen Ozean ergießen.
+  title: Huelva (Stadt)
+  url: https://de.wikivoyage.org/wiki/Huelva_%28Stadt%29
 Iasi:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1033,6 +1046,18 @@ Leipzig:
     Im Bereich der Musik und Bildenden Kunst genießt die Stadt Weltruf.
   title: Leipzig
   url: https://de.wikivoyage.org/wiki/Leipzig
+Leon:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 1772484
+  section: Hintergrund
+  source: wikivoyage
+  text: León ist eine Provinzstadt in Kastilien-León. León liegt in 823 m Höhe am Rio Bernesga. Hier soll sich im
+    Jahre 70 n. Chr. das römische Heerlager Legio VII Gemina Pia Felix befunden haben. Diese Truppen hatten u.a.
+    die Aufgabe, die Goldtransporte von Las Médulas zu sichern. Der Stadtname León ist vom römischen Legio (Legion)
+    hergeleitet. Der Maure Amansur eroberte 712 die Stadt und verwüstete sie.
+  title: León (Spanien)
+  url: https://de.wikivoyage.org/wiki/Le%C3%B3n_%28Spanien%29
 Lille:
   checked: '2026-12-11'
   fetched: '2026-11-13'

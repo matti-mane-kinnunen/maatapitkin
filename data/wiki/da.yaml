@@ -748,6 +748,16 @@ Holyhead:
     Stanley, en lokal filantrop en større vejdæmning, kendt som "the Cobb".
   title: Holyhead
   url: https://da.wikipedia.org/wiki/Holyhead
+Huelva:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 11923509
+  source: wikipedia
+  text: Huelva er en by og kommune i det sydvestlige Spanien i provinsen Huelva. Den har et indbyggertal på 143.215
+    (2025) indbyggere. Byen er hovedbyen i provinsen af samme navn og ligger ved kysten til Atlanterhavet, og tæt
+    ved grænsen til nabolandet Portugal. Huelva er hjemby for Spaniens ældste fodboldklub, Recreativo de Huelva.
+  title: Huelva
+  url: https://da.wikipedia.org/wiki/Huelva
 Iasi:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -933,6 +943,16 @@ Leipzig:
     løber sammen med sine bifloder Pleiße og Parthe.
   title: Leipzig
   url: https://da.wikipedia.org/wiki/Leipzig
+Leon:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 11932919
+  source: wikipedia
+  text: León er en by i regionen Castilien og Leon i det nordlige Spanien, med 123.446(2025) indbyggere. Byen ligger
+    333 kilometer nordvest for hovedstaden Madrid, og er blandt andet kendt for sin store katedral, der blev bygget
+    i årene mellem 1255 og 1302.
+  title: León (Spanien)
+  url: https://da.wikipedia.org/wiki/Le%C3%B3n_%28Spanien%29
 Lille:
   checked: '2026-12-11'
   fetched: '2026-11-13'

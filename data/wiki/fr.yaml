@@ -817,6 +817,17 @@ Holyhead:
     à l'ouest de l'île d'Anglesey.
   title: Holyhead
   url: https://fr.wikipedia.org/wiki/Holyhead
+Huelva:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 241597127
+  source: wikipedia
+  text: Huelva est une commune de la communauté autonome d'Andalousie, en Espagne. Elle est la capitale d'une province
+    qui porte son nom. À l'est, à 90 kilomètres, se trouve la ville de Séville, à l'ouest, à 50 kilomètres, la frontière
+    du Portugal, au sud, l'océan Atlantique. En tant que capitale de province, Huelva accueille les principales
+    structures de service public de niveau régional et national.
+  title: Huelva
+  url: https://fr.wikipedia.org/wiki/Huelva
 Iasi:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1025,6 +1036,17 @@ Leipzig:
     à 1165.
   title: Leipzig
   url: https://fr.wikipedia.org/wiki/Leipzig
+Leon:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 241597211
+  source: wikipedia
+  text: León est une ville de la comarque de Tierra de León, et la capitale de la province de León, dans la communauté
+    autonome de Castille-et-León, en Espagne. En 2017, la ville compte 125 317 habitants. Elle est au Moyen Âge
+    la capitale du royaume de León. Le Camino francés (« chemin français ») du pèlerinage de Saint-Jacques-de-Compostelle
+    passe par la ville. Le Camino real (« chemin royal ») y aboutit également.
+  title: León (Espagne)
+  url: https://fr.wikipedia.org/wiki/Le%C3%B3n_%28Espagne%29
 Lille:
   checked: '2026-12-11'
   fetched: '2026-11-13'
