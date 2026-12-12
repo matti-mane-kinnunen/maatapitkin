@@ -4496,3 +4496,5 @@ legs:
   - {from: Porto Torres, to: Cagliari, dep: "06:41", arr: "12:29", service: "Regionale 20877 / 4827", mode: train, checked: 2026-12-12, source: manual}
   - {from: Porto Torres, to: Cagliari, dep: "09:34", arr: "16:29", service: "Regionale 20879 / 5275 / 4829", mode: train, checked: 2026-12-12, source: manual}
   - {from: Portsmouth, to: Bilbao, dep: "22:45", arr: "08:00", days: 1, service: "Brittany Ferries 22:45", mode: ferry, night: true, runs: "tue", checked: 2026-12-12, source: manual}
+  - {from: Bilbao, to: Portsmouth, dep: "13:00", arr: "21:00", days: 1, service: "Brittany Ferries 13:00", mode: ferry, night: true, runs: "tue", checked: 2026-12-12, source: manual}
+  - {from: Bilbao, to: Portsmouth, dep: "13:00", arr: "17:30", days: 1, service: "Brittany Ferries 13:00 Sat", mode: ferry, night: true, runs: "sat", checked: 2026-12-12, source: manual}

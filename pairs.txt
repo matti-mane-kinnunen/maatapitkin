@@ -1331,3 +1331,5 @@ Cagliari -> Palermo : Grimaldi 19:00 ferry night 19:00-05:30 thu   # Thursdays, 
 London -> Portsmouth : *
 Portsmouth -> London : *
 Portsmouth -> Bilbao : Brittany Ferries 22:45 ferry night 22:45-08:00+1 tue   # Tuesdays, arrives Thursday (Matti 12.12.2026)
+Bilbao -> Portsmouth : Brittany Ferries 13:00 ferry night 13:00-21:00+1 tue   # Tuesdays, arrives Wednesday (Matti 12.12.2026)
+Bilbao -> Portsmouth : Brittany Ferries 13:00 Sat ferry night 13:00-17:30+1 sat   # Saturdays, arrives Sunday (Matti 12.12.2026)
