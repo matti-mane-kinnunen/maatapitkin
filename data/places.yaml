@@ -94,6 +94,7 @@ places:
   Ancona:     {lat: 43.607, lon: 13.498, country: IT, db: 8300186}
   Bari:       {lat: 41.118, lon: 16.869, country: IT, db: 8300293}
   Palermo:    {lat: 38.110, lon: 13.367, country: IT, db: 8300341}
+  Cagliari:   {lat: 39.213, lon: 9.111, country: IT}  # the port (Wikipedia: Port of Cagliari); ferries to Palermo (Matti 12.12.2026)
   Syracuse:   {lat: 37.069, lon: 15.282, country: IT, db: 8300338}
   Pozzallo:   {lat: 36.727, lon: 14.849, country: IT, db: 8302642}
   Valletta:   {lat: 35.898, lon: 14.514, capital: true, country: MT}

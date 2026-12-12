@@ -1318,3 +1318,7 @@ Malmö -> Travemünde : Finnlines 22:00 ferry night 22:00-07:00
 Travemünde -> Malmö : Finnlines 03:00 ferry night 03:00-11:45   # board in the evening
 Travemünde -> Malmö : Finnlines 10:00 ferry 10:00-19:15 tue-sat
 Travemünde -> Malmö : Finnlines 22:00 ferry night 22:00-07:15
+
+# --- Sardinia (Matti 12.12.2026) ---
+Palermo -> Cagliari : Ferry 10:00 ferry 10:00-20:30 fri   # Fridays (Matti 12.12.2026)
+Cagliari -> Palermo : Ferry 19:00 ferry night 19:00-05:30 thu   # Thursdays, arrives Friday morning (Matti 12.12.2026)
