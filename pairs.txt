@@ -683,6 +683,10 @@ Tunis -> Palermo : Ferry 03:30 ferry night 03:30-16:30 sun   # Sunday; leaves in
 # -- Islands: Sardinia, Corsica, Mallorca, Crete --
 Genoa -> Porto Torres : Moby Lines ferry night 20:30-07:30 daily   # Nov 2026
 Porto Torres -> Genoa : Moby Lines ferry night 20:30-07:30 daily   # Matti 12.12.2026: daily all year, 11 h
+Cagliari -> Porto Torres : Regionale 4750 / 5162 / 20880 05:31-09:15   # Trenitalia, two changes; run days not checked, entered as daily (Matti, 12.12.2026)
+Cagliari -> Porto Torres : Regionale 4752 / 5164 / 20882 13:31-18:15
+Porto Torres -> Cagliari : Regionale 20877 / 4827 06:41-12:29   # Trenitalia, one or two changes; run days not checked, entered as daily (Matti, 12.12.2026)
+Porto Torres -> Cagliari : Regionale 20879 / 5275 / 4829 09:34-16:29
 #Genoa -> Bastia : Moby Lines ferry 08:45-14:15 daily               # Corsica, Nov 2026 - seasonal, not in winter (Matti 12.12.2026); Corsica by the daily Livorno ferry below
 Barcelona -> Palma : Trasmed ferry night 22:30-05:30 daily          # Mallorca, Nov 2026
 Palma -> Barcelona : Baleària ferry 13:00-19:00 daily                # Abel Matutes; Matti 12.12.2026, daily
