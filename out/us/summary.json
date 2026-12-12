@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "dates": [
   "2026-12-15",
   "2026-12-18",
@@ -7,7 +7,7 @@
   "2026-12-20"
  ],
  "draft": false,
- "departures": 24620,
+ "departures": 24617,
  "warnings": 0,
  "capitals": {
   "2026-12-15": {
@@ -213,7 +213,7 @@
  },
  "origins": {
   "New York": {
-   "generated": "2026-12-11",
+   "generated": "2026-12-12",
    "dates": [
     "2026-12-15",
     "2026-12-18",
@@ -221,7 +221,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 24620,
+   "departures": 24617,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -437,7 +437,7 @@
    }
   },
   "Seattle": {
-   "generated": "2026-12-11",
+   "generated": "2026-12-12",
    "dates": [
     "2026-12-15",
     "2026-12-18",
@@ -445,7 +445,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 24620,
+   "departures": 24617,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -639,7 +639,7 @@
    }
   },
   "New Orleans": {
-   "generated": "2026-12-11",
+   "generated": "2026-12-12",
    "dates": [
     "2026-12-15",
     "2026-12-18",
@@ -647,7 +647,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 24620,
+   "departures": 24617,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -848,7 +848,7 @@
    }
   },
   "Miami": {
-   "generated": "2026-12-11",
+   "generated": "2026-12-12",
    "dates": [
     "2026-12-15",
     "2026-12-18",
@@ -856,7 +856,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 24620,
+   "departures": 24617,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {

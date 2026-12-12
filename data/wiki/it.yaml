@@ -171,9 +171,9 @@ Badajoz:
   title: Badajoz
   url: https://it.wikivoyage.org/wiki/Badajoz
 Bar:
-  checked: '2026-11-14'
-  fetched: '2026-11-14'
-  revid: 152703946
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 153763947
   source: wikipedia
   text: Antìvari, Antibari o Bar è un comune del Montenegro, situato nella Dalmazia meridionale sulla costa adriatica.
     Il capoluogo omonimo conta 17727 abitanti ed è il principale porto del Montenegro.
@@ -1524,9 +1524,9 @@ Penzance:
   title: Penzance
   url: https://it.wikipedia.org/wiki/Penzance
 Podgorica:
-  checked: '2026-11-14'
-  fetched: '2026-11-14'
-  revid: 941611
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 952918
   source: wikivoyage
   text: Podgorica è la capitale del Montenegro. Pur non essendo un tipico piacere dal punto di vista europeo, la
     città merita sicuramente una visita, grazie al suo interessante mix di vecchio e nuovo, la sua cultura dei caffè
@@ -1589,7 +1589,7 @@ Prague:
   title: Praga
   url: https://it.wikivoyage.org/wiki/Praga
 Pristina:
-  checked: '2026-11-14'
+  checked: '2026-12-12'
   fetched: '2026-11-14'
   revid: 924025
   source: wikivoyage
@@ -1810,7 +1810,7 @@ Sheffield:
   title: Sheffield
   url: https://it.wikivoyage.org/wiki/Sheffield
 Skopje:
-  checked: '2026-11-14'
+  checked: '2026-12-12'
   fetched: '2026-11-14'
   revid: 923000
   section: Da sapere

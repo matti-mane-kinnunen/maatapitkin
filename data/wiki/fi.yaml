@@ -157,7 +157,7 @@ Badajoz:
   title: Badajoz
   url: https://fi.wikipedia.org/wiki/Badajoz
 Bar:
-  checked: '2026-11-14'
+  checked: '2026-12-12'
   fetched: '2026-11-14'
   revid: 24122065
   source: wikipedia
@@ -1414,7 +1414,7 @@ Patras:
   title: Patras
   url: https://fi.wikipedia.org/wiki/Patras
 Podgorica:
-  checked: '2026-11-14'
+  checked: '2026-12-12'
   fetched: '2026-11-14'
   revid: 54158
   section: Ymmärrä
@@ -1469,7 +1469,7 @@ Prague:
   title: Praha
   url: https://fi.wikivoyage.org/wiki/Praha
 Pristina:
-  checked: '2026-11-14'
+  checked: '2026-12-12'
   fetched: '2026-11-14'
   revid: 23174668
   source: wikipedia
@@ -1672,9 +1672,9 @@ Sheffield:
   title: Sheffield
   url: https://fi.wikipedia.org/wiki/Sheffield
 Skopje:
-  checked: '2026-11-14'
-  fetched: '2026-11-14'
-  revid: 24209951
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 24403149
   source: wikipedia
   text: Skopje on Pohjois-Makedonian pääkaupunki. Skopjen asukasluku vuonna 2021 oli 526 502 ja se sijaitsee Vardar-joen
     yläjuoksulla. Se on Pohjois-Makedonian poliittinen ja taloudellinen keskus, jossa asuu yli neljännes maan väestöstä.

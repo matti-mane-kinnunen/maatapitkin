@@ -163,7 +163,7 @@ Badajoz:
   title: Badajoz
   url: https://fr.wikipedia.org/wiki/Badajoz
 Bar:
-  checked: '2026-11-14'
+  checked: '2026-12-12'
   fetched: '2026-11-14'
   revid: 234441706
   source: wikipedia
@@ -1466,7 +1466,7 @@ Penzance:
   title: Penzance
   url: https://fr.wikipedia.org/wiki/Penzance
 Podgorica:
-  checked: '2026-11-14'
+  checked: '2026-12-12'
   fetched: '2026-11-14'
   revid: 241223605
   source: wikipedia
@@ -1528,7 +1528,7 @@ Prague:
   title: Prague
   url: https://fr.wikivoyage.org/wiki/Prague
 Pristina:
-  checked: '2026-11-14'
+  checked: '2026-12-12'
   fetched: '2026-11-14'
   revid: 240155746
   source: wikipedia
@@ -1733,7 +1733,7 @@ Sheffield:
   title: Sheffield
   url: https://fr.wikipedia.org/wiki/Sheffield
 Skopje:
-  checked: '2026-11-14'
+  checked: '2026-12-12'
   fetched: '2026-11-14'
   revid: 651281
   source: wikivoyage
