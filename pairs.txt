@@ -393,7 +393,8 @@ Ankara -> Istanbul : YHT 81033 17:25-21:22   # daily? (Matti, TCDD e-bilet, Tue 
 Ankara -> Istanbul : YHT 81021 18:30-22:25   # daily? (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
 Ankara -> Istanbul : YHT 81023 19:50-23:31   # daily? (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
 Ankara -> Istanbul : Ankara Ekspresi 22001 night 22:00-05:39   # daily?; night train (Matti, TCDD e-bilet, Tue 15.12.2026; to Istanbul Pendik)
-Split -> Zagreb : *
+Split -> Zagreb : ICE520 10:23-18:05   # daily (Matti, 12.12.2026); Transitous had only a 07:54 Mon-Sat
+Split -> Zagreb : ICE522 13:53-21:21
 Bucharest -> Chisinau : 402 night 19:20-08:10   # 2023 times - Transitous has no trains here; check by hand
 Chisinau -> Bucharest : INT 401 Prietenia night 16:50-06:38   # daily?; night train to Bucuresti Nord (Matti, 11.12.2026, seen for Sat 12.12.); the way back (IDEA-29)
 Sofia -> Varna : *
@@ -1020,7 +1021,8 @@ Amsterdam -> Berlin : *
 Amsterdam -> Köln : *
 Madrid -> Barcelona : *
 Rome -> Genoa : *
-Zagreb -> Split : *
+Zagreb -> Split : ICE521 06:51-14:18   # daily (Matti, 12.12.2026); Transitous found no direct trains
+Zagreb -> Split : ICE523 15:32-23:01
 Zagreb -> Vienna : *
 Zagreb -> Budapest : IC 201 15:57-22:24   # Matti, bahn.de 11.12.2026: Zagreb Glavni kolodvor -> Budapest-Déli; '*' found nothing in Transitous
 Budapest -> Vienna : *
@@ -1067,7 +1069,8 @@ Nantes -> Paris : *
 Lviv -> Przemyśl : *
 Granada -> Sevilla : *
 Varna -> Sofia : *
-Trondheim -> Storlien : *
+Trondheim -> Storlien : RER1301 06:49-09:13   # daily (Matti, 12.12.2026); Transitous found no direct trains
+Trondheim -> Storlien : RER1305 16:27-18:31
 Gdansk -> Warsaw : *
 
 # -- Corsica all year via Livorno (Matti, Corsica Ferries timetable, 12.12.2026): daily --
@@ -1122,3 +1125,18 @@ Brussels -> Milan : ES 401 night 17:22-11:40 tue,thu
 Antwerp -> Milan : ES 401 night 18:02-11:40 tue,thu
 Köln -> Milan : ES 401 night 22:43-11:40 tue,thu
 Köln -> Lugano : ES 401 night 22:43-09:41 tue,thu
+
+# --- Matti 12.12.2026: missing ways (Bordeaux; Skopje / Sofia - Thessaloniki buses) ---
+Bordeaux -> Paris : *
+Bordeaux -> Marseille : *
+Marseille -> Bordeaux : *
+Bordeaux -> Toulouse : *
+Toulouse -> Bordeaux : *
+Skopje -> Thessaloniki : Bus 15:30 bus 15:30-20:30 mon,wed,fri   # local times (Thessaloniki an hour ahead) (Matti, 12.12.2026)
+Skopje -> Thessaloniki : Bus 08:30 bus 08:30-13:05 tue,thu
+Thessaloniki -> Skopje : Bus 08:30 bus 08:30-11:30 mon,wed,fri
+Thessaloniki -> Skopje : Bus 15:30 bus 15:30-18:30 tue,thu
+Thessaloniki -> Sofia : Bus 08:20 bus 08:20-13:00   # daily (Matti, 12.12.2026)
+Thessaloniki -> Sofia : Bus 17:30 bus 17:30-22:45
+Sofia -> Thessaloniki : Bus 07:10 bus 07:10-12:25   # daily (Matti, 12.12.2026)
+Sofia -> Thessaloniki : Bus 17:50 bus 17:50-22:30

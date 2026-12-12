@@ -983,7 +983,6 @@ legs:
   - {from: Budapest, to: Bucharest, service: "InterCity", mode: train, runs: "mon-fri,sat", times: ["05:10-22:37", "19:10-10:37", "21:55-13:38"], query: "*", checked: 2026-12-01, source: transitous}
   - {from: Budapest, to: Bucharest, service: "InterCity", mode: train, runs: "sat,sun", times: ["15:10-07:32"], query: "*", checked: 2026-12-01, source: transitous}
   - {from: Budapest, to: Bucharest, service: "InterCity", mode: train, runs: "sun", times: ["05:10-21:12", "19:10-10:30", "21:55-12:51"], query: "*", checked: 2026-12-01, source: transitous}
-  - {from: Split, to: Zagreb, service: "520", mode: train, runs: "mon-fri,sat", times: ["07:54-16:04"], query: "*", checked: 2026-12-01, source: transitous}
   - {from: Sofia, to: Varna, service: "БВ", mode: train, runs: "mon-fri", times: ["13:20-20:56"], query: "*", checked: 2026-12-01, source: transitous}
   - {from: Sofia, to: Varna, service: "БВ", mode: train, runs: "mon-fri,sat", times: ["20:50-05:50", "23:00-06:50"], query: "*", checked: 2026-12-01, source: transitous}
   - {from: Sofia, to: Varna, service: "БВ", mode: train, runs: "sun", times: ["06:45-13:30", "10:15-18:40", "13:20-20:55", "15:10-21:48", "21:00-05:35", "23:00-06:40",
@@ -4271,3 +4270,17 @@ legs:
   - {from: Livorno, to: Rome, service: "IC", mode: train, times: ["02:40-05:42", "11:26-14:33", "15:07-18:03", "17:22-20:03", "19:26-22:18", "20:28-23:23"], query: "*", checked: 2026-12-12, source: transitous}
   - {from: Livorno, to: Rome, service: "IC", mode: train, runs: "mon-fri", times: ["07:03-10:15"], query: "*", checked: 2026-12-12, source: transitous}
   - {from: Livorno, to: Rome, service: "IC", mode: train, runs: "sat,sun", times: ["07:03-10:17"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Split, to: Zagreb, dep: "10:23", arr: "18:05", service: "ICE520", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Split, to: Zagreb, dep: "13:53", arr: "21:21", service: "ICE522", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Zagreb, to: Split, dep: "06:51", arr: "14:18", service: "ICE521", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Zagreb, to: Split, dep: "15:32", arr: "23:01", service: "ICE523", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Trondheim, to: Storlien, dep: "06:49", arr: "09:13", service: "RER1301", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Trondheim, to: Storlien, dep: "16:27", arr: "18:31", service: "RER1305", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Skopje, to: Thessaloniki, dep: "15:30", arr: "20:30", service: "Bus 15:30", mode: bus, runs: "mon,wed,fri", checked: 2026-12-12, source: manual}
+  - {from: Skopje, to: Thessaloniki, dep: "08:30", arr: "13:05", service: "Bus 08:30", mode: bus, runs: "tue,thu", checked: 2026-12-12, source: manual}
+  - {from: Thessaloniki, to: Skopje, dep: "08:30", arr: "11:30", service: "Bus 08:30", mode: bus, runs: "mon,wed,fri", checked: 2026-12-12, source: manual}
+  - {from: Thessaloniki, to: Skopje, dep: "15:30", arr: "18:30", service: "Bus 15:30", mode: bus, runs: "tue,thu", checked: 2026-12-12, source: manual}
+  - {from: Thessaloniki, to: Sofia, dep: "08:20", arr: "13:00", service: "Bus 08:20", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Thessaloniki, to: Sofia, dep: "17:30", arr: "22:45", service: "Bus 17:30", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Sofia, to: Thessaloniki, dep: "07:10", arr: "12:25", service: "Bus 07:10", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Sofia, to: Thessaloniki, dep: "17:50", arr: "22:30", service: "Bus 17:50", mode: bus, checked: 2026-12-12, source: manual}
