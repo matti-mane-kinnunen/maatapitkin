@@ -590,6 +590,12 @@ Liverpool:
   km: 1.0
   label: Liverpool
   wd: Q24826
+Livorno:
+  checked: '2026-12-12'
+  description: city in Tuscany, Central Italy
+  km: 1.4
+  label: Livorno
+  wd: Q6761
 Liège:
   checked: '2026-11-13'
   description: city of the province of Liège within the region of Wallonia, in Belgium, Europe

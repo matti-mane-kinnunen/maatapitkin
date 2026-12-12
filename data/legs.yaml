@@ -4245,3 +4245,29 @@ legs:
   - {from: Antwerp, to: Milan, dep: "18:02", arr: "11:40", service: "ES 401", mode: train, night: true, runs: "tue,thu", checked: 2026-12-12, source: manual}
   - {from: Köln, to: Milan, dep: "22:43", arr: "11:40", service: "ES 401", mode: train, night: true, runs: "tue,thu", checked: 2026-12-12, source: manual}
   - {from: Köln, to: Lugano, dep: "22:43", arr: "09:41", service: "ES 401", mode: train, night: true, runs: "tue,thu", checked: 2026-12-12, source: manual}
+  - {from: Cairnryan, to: Stranraer, service: "358", mode: bus, runs: "fri", times: ["13:20-13:30"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Cairnryan, to: Stranraer, service: "358", mode: bus, runs: "mon-fri", times: ["08:30-08:42", "14:25-14:40", "17:20-17:30", "19:20-19:30"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Cairnryan, to: Stranraer, service: "358", mode: bus, runs: "mon-thu", times: ["11:20-11:30", "23:22-23:32"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Cairnryan, to: Stranraer, service: "358", mode: bus, runs: "mon-thu,sat", times: ["15:20-15:30"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Cairnryan, to: Stranraer, service: "358", mode: bus, runs: "sat", times: ["09:20-09:30", "10:25-10:40", "23:21-23:31"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Cairnryan, to: Stranraer, service: "358", mode: bus, runs: "sun", times: ["11:44-11:54", "14:46-14:56"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Genoa, to: Livorno, service: "IC", mode: train, times: ["07:47-10:38", "08:53-11:24", "12:24-15:05", "14:50-17:20", "15:47-18:42", "17:05-19:24",
+      "17:11-20:26", "17:47-20:35", "19:47-22:35", "20:47-23:35", "23:53-02:37"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Genoa, to: Livorno, service: "IC", mode: train, runs: "mon-fri", times: ["09:47-12:35"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Genoa, to: Livorno, service: "IC", mode: train, runs: "sat,sun", times: ["09:47-12:40"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Livorno, to: Genoa, service: "IC", mode: train, times: ["03:09-06:01", "05:25-08:16", "06:25-09:15", "09:35-11:53", "11:24-14:16", "13:21-16:14",
+      "16:40-19:01", "18:46-21:34", "21:07-23:25"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Livorno, to: Genoa, service: "IC", mode: train, runs: "fri", times: ["13:29-16:48"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Livorno, to: Genoa, service: "IC", mode: train, runs: "mon-fri", times: ["17:24-20:16"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Livorno, to: Genoa, service: "IC", mode: train, runs: "mon-thu", times: ["13:29-16:38"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Livorno, to: Genoa, service: "IC", mode: train, runs: "sat,sun", times: ["12:45-15:35", "17:17-20:16"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Florence, to: Livorno, service: "REG", mode: train, runs: "mon-thu", times: ["08:28-09:48"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Livorno, to: Florence, service: "RV", mode: train, runs: "mon-thu", times: ["08:12-09:33"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Rome, to: Livorno, service: "IC", mode: train, times: ["06:06-09:05", "06:57-09:33", "13:57-16:38", "15:57-18:44", "18:27-21:05"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Rome, to: Livorno, service: "IC", mode: train, runs: "fri", times: ["19:43-22:29"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Rome, to: Livorno, service: "IC", mode: train, runs: "mon-fri", times: ["09:57-13:27"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Rome, to: Livorno, service: "IC", mode: train, runs: "mon-thu", times: ["06:42-09:26"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Rome, to: Livorno, service: "IC", mode: train, runs: "sat,sun", times: ["09:57-12:43", "19:43-22:34"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Livorno, to: Rome, service: "IC", mode: train, times: ["02:40-05:42", "11:26-14:33", "15:07-18:03", "17:22-20:03", "19:26-22:18", "20:28-23:23"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Livorno, to: Rome, service: "IC", mode: train, runs: "mon-fri", times: ["07:03-10:15"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Livorno, to: Rome, service: "IC", mode: train, runs: "sat,sun", times: ["07:03-10:17"], query: "*", checked: 2026-12-12, source: transitous}

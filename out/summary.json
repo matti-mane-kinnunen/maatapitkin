@@ -7,24 +7,24 @@
   "2026-12-20"
  ],
  "draft": false,
- "departures": 14370,
+ "departures": 14480,
  "warnings": 0,
  "capitals": {
   "2026-12-15": {
    "with_night_trains": 47,
-   "without": 46
+   "without": 45
   },
   "2026-12-18": {
    "with_night_trains": 47,
-   "without": 46
+   "without": 45
   },
   "2026-12-19": {
    "with_night_trains": 47,
-   "without": 46
+   "without": 45
   },
   "2026-12-20": {
    "with_night_trains": 47,
-   "without": 46
+   "without": 45
   }
  },
  "places_reached": {
@@ -102,7 +102,6 @@
    "Copenhagen",
    "Dublin",
    "Edinburgh",
-   "Kyiv",
    "Lisbon",
    "Ljubljana",
    "London",
@@ -229,6 +228,7 @@
    "Lille",
    "Lisbon",
    "Liverpool",
+   "Livorno",
    "Li\u00e8ge",
    "Ljubljana",
    "London",
@@ -253,7 +253,6 @@
    "Naples",
    "Narva",
    "Narvik",
-   "Newcastle",
    "Nice",
    "Novi Sad",
    "Nuremberg",
@@ -354,28 +353,28 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14370,
+   "departures": 14480,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     }
    },
    "places_reached": {
-    "2026-12-15": 209,
+    "2026-12-15": 210,
     "2026-12-18": 210,
     "2026-12-19": 210,
     "2026-12-20": 210
@@ -450,7 +449,6 @@
      "Dublin",
      "Edinburgh",
      "Helsinki",
-     "Kyiv",
      "Lisbon",
      "Ljubljana",
      "London",
@@ -577,6 +575,7 @@
      "Lille",
      "Lisbon",
      "Liverpool",
+     "Livorno",
      "Li\u00e8ge",
      "Ljubljana",
      "London",
@@ -601,7 +600,6 @@
      "Naples",
      "Narva",
      "Narvik",
-     "Newcastle",
      "Nice",
      "Novi Sad",
      "Nuremberg",
@@ -658,6 +656,7 @@
      "Taormina",
      "Tarifa",
      "The Hague",
+     "Thessaloniki",
      "Tirana",
      "Torino",
      "Toulouse",
@@ -700,24 +699,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14370,
+   "departures": 14480,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     }
    },
    "places_reached": {
@@ -795,7 +794,6 @@
      "Dublin",
      "Edinburgh",
      "Helsinki",
-     "Kyiv",
      "Lisbon",
      "Ljubljana",
      "London",
@@ -922,6 +920,7 @@
      "Lille",
      "Lisbon",
      "Liverpool",
+     "Livorno",
      "Li\u00e8ge",
      "Ljubljana",
      "London",
@@ -946,7 +945,6 @@
      "Naples",
      "Narva",
      "Narvik",
-     "Newcastle",
      "Nice",
      "Novi Sad",
      "Nuremberg",
@@ -1047,24 +1045,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14370,
+   "departures": 14480,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     }
    },
    "places_reached": {
@@ -1143,7 +1141,6 @@
      "Dublin",
      "Edinburgh",
      "Helsinki",
-     "Kyiv",
      "Lisbon",
      "Ljubljana",
      "Luxembourg",
@@ -1270,6 +1267,7 @@
      "Lille",
      "Lisbon",
      "Liverpool",
+     "Livorno",
      "Li\u00e8ge",
      "Ljubljana",
      "Lugano",
@@ -1293,7 +1291,6 @@
      "Naples",
      "Narva",
      "Narvik",
-     "Newcastle",
      "Nice",
      "Novi Sad",
      "Nuremberg",
@@ -1394,24 +1391,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14370,
+   "departures": 14480,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     }
    },
    "places_reached": {
@@ -1489,7 +1486,6 @@
      "Dublin",
      "Edinburgh",
      "Helsinki",
-     "Kyiv",
      "Lisbon",
      "Ljubljana",
      "London",
@@ -1616,6 +1612,7 @@
      "Lille",
      "Lisbon",
      "Liverpool",
+     "Livorno",
      "Li\u00e8ge",
      "Ljubljana",
      "London",
@@ -1640,7 +1637,6 @@
      "Naples",
      "Narva",
      "Narvik",
-     "Newcastle",
      "Nice",
      "Novi Sad",
      "Nuremberg",
@@ -1741,24 +1737,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14370,
+   "departures": 14480,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     }
    },
    "places_reached": {
@@ -1837,7 +1833,6 @@
      "Dublin",
      "Edinburgh",
      "Helsinki",
-     "Kyiv",
      "Lisbon",
      "Ljubljana",
      "London",
@@ -1964,6 +1959,7 @@
      "Lille",
      "Lisbon",
      "Liverpool",
+     "Livorno",
      "Li\u00e8ge",
      "Ljubljana",
      "London",
@@ -1988,7 +1984,6 @@
      "Naples",
      "Narva",
      "Narvik",
-     "Newcastle",
      "Nice",
      "Novi Sad",
      "Nuremberg",
@@ -2088,24 +2083,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14370,
+   "departures": 14480,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 46
+     "without": 45
     }
    },
    "places_reached": {
@@ -2184,7 +2179,6 @@
      "Dublin",
      "Edinburgh",
      "Helsinki",
-     "Kyiv",
      "Lisbon",
      "Ljubljana",
      "London",
@@ -2311,6 +2305,7 @@
      "Lille",
      "Lisbon",
      "Liverpool",
+     "Livorno",
      "Li\u00e8ge",
      "Ljubljana",
      "London",
@@ -2335,7 +2330,6 @@
      "Naples",
      "Narva",
      "Narvik",
-     "Newcastle",
      "Nice",
      "Novi Sad",
      "Nuremberg",
@@ -2435,24 +2429,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14370,
+   "departures": 14480,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 48,
-     "without": 47
+     "without": 46
     },
     "2026-12-18": {
      "with_night_trains": 48,
-     "without": 47
+     "without": 46
     },
     "2026-12-19": {
      "with_night_trains": 48,
-     "without": 47
+     "without": 46
     },
     "2026-12-20": {
      "with_night_trains": 48,
-     "without": 47
+     "without": 46
     }
    },
    "places_reached": {
@@ -2532,7 +2526,6 @@
      "Dublin",
      "Edinburgh",
      "Helsinki",
-     "Kyiv",
      "Lisbon",
      "Ljubljana",
      "London",
@@ -2659,6 +2652,7 @@
      "Lille",
      "Lisbon",
      "Liverpool",
+     "Livorno",
      "Li\u00e8ge",
      "Ljubljana",
      "London",
@@ -2683,7 +2677,6 @@
      "Naples",
      "Narva",
      "Narvik",
-     "Newcastle",
      "Nice",
      "Novi Sad",
      "Nuremberg",

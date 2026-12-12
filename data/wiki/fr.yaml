@@ -1058,6 +1058,15 @@ Liverpool:
     1880.
   title: Liverpool
   url: https://fr.wikipedia.org/wiki/Liverpool
+Livorno:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 240930535
+  source: wikipedia
+  text: Livourne (Livorno en italien) est une ville italienne d'environ 160 000 habitants située en région Toscane,
+    et constituant un important port de ferrys vers la Corse et la Sardaigne.
+  title: Livourne
+  url: https://fr.wikipedia.org/wiki/Livourne
 Liège:
   checked: '2026-12-11'
   fetched: '2026-11-13'
