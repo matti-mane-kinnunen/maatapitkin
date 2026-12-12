@@ -87,6 +87,14 @@ Madrid -> Vitoria-Gasteiz : Intercity 17:37 17:37-20:55
 Vitoria-Gasteiz -> Madrid : Intercity 07:51 07:51-11:04   # Matti 12.12.2026; run days not checked, entered as daily
 Vitoria-Gasteiz -> Madrid : Intercity 10:32 10:32-13:51
 Vitoria-Gasteiz -> Madrid : Intercity 18:43 18:43-22:13
+Vitoria-Gasteiz -> Bilbao : Renfe 08:25 08:25-12:07   # Regional + Intercity, one change; run days not checked, entered as daily (Matti, Renfe, 12.12.2026)
+Vitoria-Gasteiz -> Bilbao : Renfe 13:07 13:07-15:53
+Vitoria-Gasteiz -> Bilbao : Renfe 14:30 14:30-18:22
+Vitoria-Gasteiz -> Bilbao : Renfe 18:54 18:54-22:28
+Bilbao -> Vitoria-Gasteiz : Renfe 06:53 06:53-09:52   # Intercity + Regional / Intercity, one change; run days not checked, entered as daily (Matti, Renfe, 12.12.2026)
+Bilbao -> Vitoria-Gasteiz : Renfe 11:58 11:58-14:37
+Bilbao -> Vitoria-Gasteiz : Renfe 15:02 15:02-17:44
+Bilbao -> Vitoria-Gasteiz : Renfe 17:28 17:28-20:55
 Lisbon -> Faro : *
 Vienna -> Ljubljana : *
 Berlin -> Vienna : *

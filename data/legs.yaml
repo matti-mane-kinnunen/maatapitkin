@@ -4498,3 +4498,11 @@ legs:
   - {from: Portsmouth, to: Bilbao, dep: "22:45", arr: "08:00", days: 1, service: "Brittany Ferries 22:45", mode: ferry, night: true, runs: "tue", checked: 2026-12-12, source: manual}
   - {from: Bilbao, to: Portsmouth, dep: "13:00", arr: "21:00", days: 1, service: "Brittany Ferries 13:00", mode: ferry, night: true, runs: "tue", checked: 2026-12-12, source: manual}
   - {from: Bilbao, to: Portsmouth, dep: "13:00", arr: "17:30", days: 1, service: "Brittany Ferries 13:00 Sat", mode: ferry, night: true, runs: "sat", checked: 2026-12-12, source: manual}
+  - {from: Vitoria-Gasteiz, to: Bilbao, dep: "08:25", arr: "12:07", service: "Renfe 08:25", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Vitoria-Gasteiz, to: Bilbao, dep: "13:07", arr: "15:53", service: "Renfe 13:07", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Vitoria-Gasteiz, to: Bilbao, dep: "14:30", arr: "18:22", service: "Renfe 14:30", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Vitoria-Gasteiz, to: Bilbao, dep: "18:54", arr: "22:28", service: "Renfe 18:54", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Bilbao, to: Vitoria-Gasteiz, dep: "06:53", arr: "09:52", service: "Renfe 06:53", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Bilbao, to: Vitoria-Gasteiz, dep: "11:58", arr: "14:37", service: "Renfe 11:58", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Bilbao, to: Vitoria-Gasteiz, dep: "15:02", arr: "17:44", service: "Renfe 15:02", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Bilbao, to: Vitoria-Gasteiz, dep: "17:28", arr: "20:55", service: "Renfe 17:28", mode: train, checked: 2026-12-12, source: manual}
