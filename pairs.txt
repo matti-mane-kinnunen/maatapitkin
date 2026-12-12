@@ -95,6 +95,18 @@ Bilbao -> Vitoria-Gasteiz : Renfe 06:53 06:53-09:52   # Intercity + Regional / I
 Bilbao -> Vitoria-Gasteiz : Renfe 11:58 11:58-14:37
 Bilbao -> Vitoria-Gasteiz : Renfe 15:02 15:02-17:44
 Bilbao -> Vitoria-Gasteiz : Renfe 17:28 17:28-20:55
+Vitoria-Gasteiz -> Bilbao : Bus 08:38 bus alt 08:38-09:28   # a selection; faster than the train: alternative (D-68); run days not checked (Matti, 12.12.2026)
+Vitoria-Gasteiz -> Bilbao : Bus 10:48 bus alt 10:48-11:38
+Vitoria-Gasteiz -> Bilbao : Bus 13:23 bus alt 13:23-14:13
+Vitoria-Gasteiz -> Bilbao : Bus 15:08 bus alt 15:08-16:08
+Vitoria-Gasteiz -> Bilbao : Bus 17:00 bus alt 17:00-18:18
+Bilbao -> Vitoria-Gasteiz : Bus 07:00 bus alt 07:00-07:55   # a selection; alternative (D-68); run days not checked (Matti, 12.12.2026)
+Bilbao -> Vitoria-Gasteiz : Bus 08:50 bus alt 08:50-09:35
+Bilbao -> Vitoria-Gasteiz : Bus 11:00 bus alt 11:00-12:05
+Bilbao -> Vitoria-Gasteiz : Bus 14:00 bus alt 14:00-14:55
+Bilbao -> Vitoria-Gasteiz : Bus 15:30 bus alt 15:30-16:35
+Bilbao -> Vitoria-Gasteiz : Bus 18:10 bus alt 18:10-19:05
+Bilbao -> Vitoria-Gasteiz : Bus 21:00 bus alt 21:00-21:55
 Lisbon -> Faro : *
 Vienna -> Ljubljana : *
 Berlin -> Vienna : *

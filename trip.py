@@ -29,7 +29,7 @@ from router_data import export  # noqa: E402
 JS = r"""
 const R = require(process.argv[1] + "/src/router.js");
 const a = JSON.parse(require("fs").readFileSync(0, "utf8"));
-const net = R.loadNetwork(a.data), r = new R.Router(net, a.date, { nightTrains: a.night });
+const net = R.loadNetwork(a.data), r = new R.Router(net, a.date, { nightTrains: a.night, alternatives: a.fastbus });
 const res = r.trip(a.start, a.stops.map(s => ({ place: s[0], nights: s[1], leave: s[2] == null ? undefined : R.hm(s[2]) })),
                    a.end, R.hm(a.time), { leave: R.hm(a.leave) });
 const wd = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
@@ -63,10 +63,10 @@ console.log(f.close ? `\nToo close to call between ${f.options[0].name} and ${f.
 for (const n of f.notes) console.log("Note: " + n);
 if (a.cheapest) {                      // the same trip worked out a few ways (F.VARIANTS), priced with hotel nights
   const today = Math.round(Date.parse(a.today + "T00:00:00Z") / 864e5);
-  const make = v => { const r2 = new R.Router(net, a.date, { nightTrains: a.night, skip: v.noFees ? l => F.hasFee(l, net.places, a.fares) : undefined });
+  const make = v => { const r2 = new R.Router(net, a.date, { nightTrains: a.night, alternatives: a.fastbus, skip: v.noFees ? l => F.hasFee(l, net.places, a.fares) : undefined });
     return { ...r2.trip(a.start, a.stops.map(s => ({ place: s[0], nights: s[1], leave: s[2] == null ? undefined : R.hm(s[2]) })),
                         a.end, R.hm(a.time), { leave: R.hm(a.leave), objective: v.objective,
-                          fallback: v.noFees ? new R.Router(net, a.date, { nightTrains: a.night }) : undefined }), startDay: r2.startDay }; };
+                          fallback: v.noFees ? new R.Router(net, a.date, { nightTrains: a.night, alternatives: a.fastbus }) : undefined }), startDay: r2.startDay }; };
   const rr = F.routes(make, net.places, a.fares, a.residence, today, a.traveller);
   console.log(`\nRoutes compared (tickets + ${eur(a.fares.hotel_night ?? 60)} per hotel night the route adds; at most a day slower counts):`);
   for (const x of rr.all) console.log(`  ${x.label.padEnd(55)} ${eur(x.total).padStart(6)}  (tickets ${eur(x.ticket)}, ${x.hotels} nights)  home ${day(x.end)} ${clk(x.end)}` +
@@ -84,6 +84,7 @@ def main() -> None:
     ap.add_argument("--leave", default="09:00", help="leave each stop at (default 09:00)")
     ap.add_argument("--no-night", action="store_true", help="no night trains")
     ap.add_argument("--residence", default=None, help="country of residence, e.g. SE (default: the start's country)")
+    ap.add_argument("--fastbus", action="store_true", help="also faster buses where a train goes too (D-68)")
     ap.add_argument("--cheapest", action="store_true", help="also work the trip out the cheap ways and compare (IDEA-28)")
     ap.add_argument("--traveller", default="adult", choices=["adult", "youth", "senior"], help="pass price and separate-ticket factor (data/fares.yaml)")
     a = ap.parse_args()
@@ -109,7 +110,7 @@ def main() -> None:
     payload = {"data": export(net), "date": date, "time": a.start, "leave": a.leave, "night": not a.no_night,
                "start": name(a.places[0]), "end": name(a.places[-1]), "stops": stops,
                "fares": make_trip.fares(ROOT / "data"), "today": dt.date.today().isoformat(),
-               "residence": a.residence or net.places[name(a.places[0])]["country"], "traveller": a.traveller, "cheapest": a.cheapest}
+               "residence": a.residence or net.places[name(a.places[0])]["country"], "traveller": a.traveller, "cheapest": a.cheapest, "fastbus": a.fastbus}
     node = shutil.which("node") or sys.exit("trip.py runs src/router.js in Node, which was not found. On a Mac: brew install node")
     p = subprocess.run([node, "-e", JS, str(ROOT)], input=json.dumps(payload), text=True)
     sys.exit(p.returncode)

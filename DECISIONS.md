@@ -1572,6 +1572,10 @@ origins × 2 starts) identical; Seattle → Madison 6 min faster by a new Milwau
 capital, so an ordinary leg). The browser's timetable file grows ~121 → ~170 KB gzipped; the map page does not.
 Next: mark European hand-entered buses (e.g. Tallinn – Riga – Vilnius – Warsaw) with `alternative: true`.
 
+**Update 12.12.2026 (trip planner).** trip.html has the same **Faster buses** option (off by default; link `.../fastbus`;
+trip.py `--fastbus`). First hand-entered European alternatives beside the Lux Express ones: Vitoria-Gasteiz <-> Bilbao
+buses (~1 h; the train takes ~3 h with a change) - Madrid -> Bilbao arrives 14:13 instead of 15:53 when ticked.
+
 ## D-69 A stopover on one journey, worked out in the browser
 **Date:** 25.11.2026 · **Status:** Accepted
 

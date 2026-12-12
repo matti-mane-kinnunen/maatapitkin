@@ -4506,3 +4506,15 @@ legs:
   - {from: Bilbao, to: Vitoria-Gasteiz, dep: "11:58", arr: "14:37", service: "Renfe 11:58", mode: train, checked: 2026-12-12, source: manual}
   - {from: Bilbao, to: Vitoria-Gasteiz, dep: "15:02", arr: "17:44", service: "Renfe 15:02", mode: train, checked: 2026-12-12, source: manual}
   - {from: Bilbao, to: Vitoria-Gasteiz, dep: "17:28", arr: "20:55", service: "Renfe 17:28", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Vitoria-Gasteiz, to: Bilbao, dep: "08:38", arr: "09:28", service: "Bus 08:38", mode: bus, alternative: true, checked: 2026-12-12, source: manual}
+  - {from: Vitoria-Gasteiz, to: Bilbao, dep: "10:48", arr: "11:38", service: "Bus 10:48", mode: bus, alternative: true, checked: 2026-12-12, source: manual}
+  - {from: Vitoria-Gasteiz, to: Bilbao, dep: "13:23", arr: "14:13", service: "Bus 13:23", mode: bus, alternative: true, checked: 2026-12-12, source: manual}
+  - {from: Vitoria-Gasteiz, to: Bilbao, dep: "15:08", arr: "16:08", service: "Bus 15:08", mode: bus, alternative: true, checked: 2026-12-12, source: manual}
+  - {from: Vitoria-Gasteiz, to: Bilbao, dep: "17:00", arr: "18:18", service: "Bus 17:00", mode: bus, alternative: true, checked: 2026-12-12, source: manual}
+  - {from: Bilbao, to: Vitoria-Gasteiz, dep: "07:00", arr: "07:55", service: "Bus 07:00", mode: bus, alternative: true, checked: 2026-12-12, source: manual}
+  - {from: Bilbao, to: Vitoria-Gasteiz, dep: "08:50", arr: "09:35", service: "Bus 08:50", mode: bus, alternative: true, checked: 2026-12-12, source: manual}
+  - {from: Bilbao, to: Vitoria-Gasteiz, dep: "11:00", arr: "12:05", service: "Bus 11:00", mode: bus, alternative: true, checked: 2026-12-12, source: manual}
+  - {from: Bilbao, to: Vitoria-Gasteiz, dep: "14:00", arr: "14:55", service: "Bus 14:00", mode: bus, alternative: true, checked: 2026-12-12, source: manual}
+  - {from: Bilbao, to: Vitoria-Gasteiz, dep: "15:30", arr: "16:35", service: "Bus 15:30", mode: bus, alternative: true, checked: 2026-12-12, source: manual}
+  - {from: Bilbao, to: Vitoria-Gasteiz, dep: "18:10", arr: "19:05", service: "Bus 18:10", mode: bus, alternative: true, checked: 2026-12-12, source: manual}
+  - {from: Bilbao, to: Vitoria-Gasteiz, dep: "21:00", arr: "21:55", service: "Bus 21:00", mode: bus, alternative: true, checked: 2026-12-12, source: manual}

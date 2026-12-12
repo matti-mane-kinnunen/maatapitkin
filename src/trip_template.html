@@ -137,6 +137,7 @@ footer { color: var(--muted); font-size: 13px; padding-bottom: 30px; }
         <label for="date">Leave</label><span><input type="date" id="date"> <input type="time" id="time" value="06:00"></span>
         <label for="leave">Go on at</label><span><input type="time" id="leave" value="09:00"> <span class="muted">after each stay</span></span>
         <label for="night">Night trains</label><span><input type="checkbox" id="night" checked> <span class="muted">allowed</span></span>
+        <label for="fastbus">Faster buses</label><span><input type="checkbox" id="fastbus"> <span class="muted">where a bus beats the train</span></span>
         <label for="res">I live in</label><select id="res"></select>
         <label for="who">Traveller</label><span><select id="who"></select> <span class="muted">2nd class</span></span>
       </div>
@@ -208,7 +209,7 @@ const traveller = () => $("who").value || "adult";
 const residence = () => resSel.value && resSel.value !== "-" ? resSel.value : null;
 resSel.addEventListener("change", () => { S.resTouched = true; stale(); });
 $("date").value = nextMonday(); $("date").min = todayIso();
-["date", "time", "leave", "night", "who"].forEach(id => $(id).addEventListener("change", stale));
+["date", "time", "leave", "night", "fastbus", "who"].forEach(id => $(id).addEventListener("change", stale));
 
 function placeInput(value, onSet) {
   const i = el("input", { type: "text", list: "placelist", class: "nm" });
@@ -435,7 +436,7 @@ function planNow() {
   const today = Math.round(Date.parse(todayIso() + "T00:00:00Z") / 864e5);
   // the trip worked out a few ways (F.VARIANTS); shown: the fastest, or the cheapest when asked
   const makeTrip = v => {
-    const o = { nightTrains: $("night").checked }, r = new R.Router(n, date, { ...o, skip: v.noFees ? l => F.hasFee(l, n.places, D.fares) : undefined });
+    const o = { nightTrains: $("night").checked, alternatives: $("fastbus").checked }, r = new R.Router(n, date, { ...o, skip: v.noFees ? l => F.hasFee(l, n.places, D.fares) : undefined });
     const out = r.trip(S.start, S.stops.map(s => ({ place: s.place, nights: s.nights, leave: s.leave ? R.hm(s.leave) : undefined })),
       S.end, R.hm($("time").value || "06:00"), { leave: R.hm($("leave").value || "09:00"), objective: v.objective,
       fallback: v.noFees ? new R.Router(n, date, o) : undefined });
@@ -526,7 +527,7 @@ function planNow() {
     }
     if (!best) continue;
     const stops2 = S.stops.map((x, j) => ({ place: x.place, nights: x.nights, leave: j === si ? best.t % R.DAY : (x.leave ? R.hm(x.leave) : undefined) }));
-    const r2 = new R.Router(n, date, { nightTrains: $("night").checked })
+    const r2 = new R.Router(n, date, { nightTrains: $("night").checked, alternatives: $("fastbus").checked })
       .trip(S.start, stops2, S.end, R.hm($("time").value || "06:00"), { leave: R.hm($("leave").value || "09:00") });
     if (r2.fail !== undefined || endOf(r2) >= end) continue;
     const what = best.leg.mode === "ferry" ? "ferry" : best.leg.mode === "bus" ? "bus" : "train";
@@ -567,6 +568,7 @@ function planNow() {
        el("a", { href: "https://www.zug-ticket-kaufen.de/studien/preis-pro-km-2026", target: "_blank", rel: "noopener" }, "zug-ticket-kaufen.de, 2026"),
        `). Trains within a week of today: ×${R.soon_factor} (bought late)${f.legs.some(l => l.soon) ? " – used above" : ""}. Shown from ×${R.low} to ×${R.high}, as their fares spread.${traveller() !== "adult" ? ` ${D.fares.travellers[traveller()].label}: ×${D.fares.travellers[traveller()].separate} of the adult price – our rough guess; discounts on ordinary tickets differ by country and often need a railcard.` : ""} Real prices vary more – check before you buy. Thank you, Greenpeace!`);
      return p; })(),
+   `Faster buses (off unless ticked): buses where a train goes too but the bus is much quicker, such as Vitoria-Gasteiz – Bilbao or Tallinn – Riga – Vilnius – Warsaw. With them ticked the trip uses them when they get you there sooner.`,
    `Cheapest route: the trip is also worked out without trains that need a paid reservation (TGV, Frecciarossa, Eurostar, AVE …) and with the fewest hotel nights; a route at most a day slower than the fastest is suggested when it saves at least ${eur(D.fares.cheapest_min_saving ?? 20)}; ferries and buses no pass covers are counted at their estimate. Each hotel night the route itself adds (on the way, or a stay made longer) counts as ${eur(D.fares.hotel_night ?? 60)} – a cheap bed; your own nights in the cities are the same on every route and not counted.`,
    `A Flexi pass may cover only the dearest days: on cheap days a separate ticket can cost less than using a pass day. The ${residence() ? "country you live in (" + residence() + ")" : "home country"}: a Global Pass covers one journey out of it and one back.`]
     .forEach(s => how.append(typeof s === "string" ? el("p", { class: "muted" }, s) : s));
@@ -641,13 +643,14 @@ function writeLink(date) {
   const st = S.stops.map(s => `${slug(s.place)}.${s.nights}${s.leave ? "@" + s.leave.replace(":", "") : ""}`);
   const h = [slug(S.start), ...st, slug(S.end), date, ($("time").value || "06:00").replace(":", ""), ($("leave").value || "09:00").replace(":", ""),
     $("night").checked ? "night" : "no-night", residence() ? residence().toLowerCase() : "x",
-    ...(traveller() !== "adult" ? [traveller()] : []), ...(S.cheapest ? ["cheapest"] : [])].join("/");
+    ...(traveller() !== "adult" ? [traveller()] : []), ...($("fastbus").checked ? ["fastbus"] : []), ...(S.cheapest ? ["cheapest"] : [])].join("/");
   history.replaceState(null, "", "#" + h);
 }
 function readLink() {
   const parts = location.hash.replace(/^#/, "").split("/").filter(Boolean);
   // start, at least one stop, end + date, time, leave, night trains, residence (+ traveller when not adult)
   const cheapest = parts[parts.length - 1] === "cheapest" ? !!parts.pop() : false;
+  const fastbus = parts[parts.length - 1] === "fastbus" ? !!parts.pop() : false;    // as the maps' links (D-68)
   const who = (D.fares.travellers || {})[parts[parts.length - 1]] ? parts.pop() : "adult";
   if (parts.length < 7) return false;                 // start, end (stops between them may be none)
   const [res, night, leave, time, date] = [parts.pop(), parts.pop(), parts.pop(), parts.pop(), parts.pop()];
@@ -657,7 +660,7 @@ function readLink() {
   Object.assign(S, { start, end, stops, endTouched: end !== start, resTouched: true, cheapest });
   $("date").value = date; $("time").value = time.slice(0, 2) + ":" + time.slice(2); $("leave").value = leave.slice(0, 2) + ":" + leave.slice(2);
   $("night").checked = night !== "no-night"; resSel.value = res === "x" ? "-" : res.toUpperCase();
-  $("who").value = who;
+  $("who").value = who; $("fastbus").checked = fastbus;
   return true;
 }
 
