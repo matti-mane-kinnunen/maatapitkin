@@ -19,6 +19,7 @@ travellers:
 # A hotel night the route itself adds (on the way, or a stay made longer), for the cheapest route
 # (IDEA-28): Matti 11.12.2026 - people after the cheapest route don't spend much on a bed.
 hotel_night: 60
+# The same is added to an overnight ferry (night flag) for the night on board (Matti, 12.12.2026)
 # ... and is suggested only when it saves at least this much (Claude's choice, 11.12.2026: €9 for 18 h
 # longer on the way to Edinburgh is not worth it)
 cheapest_min_saving: 20

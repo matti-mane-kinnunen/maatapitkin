@@ -519,7 +519,7 @@ function planNow() {
      if (!R) { p.append(`Separate tickets: about €${(D.fares.separate.per_km * 100).toFixed(0)} per 100 km, shown from ×${D.fares.separate.low} to ×${D.fares.separate.high}. Real prices vary much more – check before you buy.`); return p; }
      p.append("Separate tickets: average prices per km from ", el("a", { href: R.url, target: "_blank", rel: "noopener" }, R.credit),
        ` (the cheapest train fares found on ${R.routes_used} of their routes, booked a month or more ahead) – inside a country its own average, across a border the two countries' average; distance: straight line × ${D.fares.separate.route_factor}. ` +
-       `Buses: ×${D.fares.separate.bus_factor ?? 1} of the train price (long-distance buses in Germany cost about 60% of the train per km: `,
+       `Ferries: as a train over the same distance, plus ${eur(D.fares.hotel_night ?? 60)} for a night on board. Buses: ×${D.fares.separate.bus_factor ?? 1} of the train price (long-distance buses in Germany cost about 60% of the train per km: `,
        el("a", { href: "https://www.zug-ticket-kaufen.de/studien/preis-pro-km-2026", target: "_blank", rel: "noopener" }, "zug-ticket-kaufen.de, 2026"),
        `). Trains within a week of today: ×${R.soon_factor} (bought late)${f.legs.some(l => l.soon) ? " – used above" : ""}. Shown from ×${R.low} to ×${R.high}, as their fares spread.${traveller() !== "adult" ? ` ${D.fares.travellers[traveller()].label}: ×${D.fares.travellers[traveller()].separate} of the adult price – our rough guess; discounts on ordinary tickets differ by country and often need a railcard.` : ""} Real prices vary more – check before you buy. Thank you, Greenpeace!`);
      return p; })(),

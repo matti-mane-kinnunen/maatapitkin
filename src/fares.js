@@ -60,12 +60,15 @@ function rate(ca, cb, cfg) {
 
 /* The separate-ticket price of a leg: [low, typical, high]. soon: the train leaves within
    rates.soon_days of today (bought late: rates.soon_factor dearer). factor: the traveller's
-   (cfg.travellers[...].separate), on the ticket, not on a berth. A bus: x cfg.separate.bus_factor. */
+   (cfg.travellers[...].separate), on the ticket, not on a berth. A bus: x cfg.separate.bus_factor.
+   A night ferry: + cfg.hotel_night for the night on board. */
 function separatePrice(leg, places, cfg, berth = false, soon = false, factor = 1) {
   // a berth only on the trains the night-train rule names (a seat train running at night has none)
   const s = cfg.separate, r = cfg.rates, a = places[leg.frm], b = places[leg.to];
   const f = (soon && r ? r.soon_factor : 1) * (leg.mode === "bus" ? s.bus_factor ?? 1 : 1);   // a bus: cheaper than a train
-  const typ = (a && b ? km(a, b) * s.route_factor * rate(a.country, b.country, cfg) * f * factor : 0) + (berth ? s.night_berth : 0);
+  // a night on a ferry (night flag): a cabin or a hotel night's worth, cfg.hotel_night (Matti, 12.12.2026)
+  const cabin = leg.mode === "ferry" && leg.night ? cfg.hotel_night ?? 60 : 0;
+  const typ = (a && b ? km(a, b) * s.route_factor * rate(a.country, b.country, cfg) * f * factor : 0) + (berth ? s.night_berth : 0) + cabin;
   return [typ * (r ? r.low : s.low), typ, typ * (r ? r.high : s.high)];
 }
 

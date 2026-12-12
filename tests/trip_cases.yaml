@@ -363,3 +363,18 @@
   costs: {"Separate tickets": 111}
   route_costs: {fastest: 167}
 
+# A night ferry: the distance price plus hotel_night for the night on board (in "not included" and route_costs).
+- name: fares - a night ferry adds a night on board
+  legs:
+    - {from: A, to: B, dep: "20:00", arr: "07:00", service: Ferry 1, mode: ferry, night: true}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: Ferry 2, mode: ferry}
+  stops: [[B, 1]]
+  residence: FI
+  fares:
+    separate: {per_km: 1.0, route_factor: 1.0, low: 1.0, high: 1.0, night_berth: 40}
+    hotel_night: 60
+    passes: []
+    rules: []
+  cheapest: true
+  route_costs: {fastest: 282}
+
