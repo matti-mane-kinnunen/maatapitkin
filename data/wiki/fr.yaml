@@ -526,6 +526,17 @@ Cádiz:
     fondée sous le nom de Gadès en 1104 av.
   title: Cadix
   url: https://fr.wikivoyage.org/wiki/Cadix
+Daugavpils:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 241396311
+  source: wikipedia
+  text: Daugavpils est la deuxième ville en population (avec 95 000 habitants) de la Lettonie. C'est l'une des sept
+    grandes villes de Lettonie ayant un statut particulier de valstspilsētas. C'est également le chef-lieu de la
+    province orientale de Latgale. La ville se trouve dans le Sud-Est de la Lettonie, sur les deux berges du fleuve
+    Daugava. Elle est très proche des frontières lituanienne, biélorusse et russe.
+  title: Daugavpils
+  url: https://fr.wikipedia.org/wiki/Daugavpils
 Donostia:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1168,6 +1179,16 @@ Lyon:
     le centre économique de la région Auvergne-Rhône-Alpes, et le chef-lieu du département du Rhône.
   title: Lyon
   url: https://fr.wikivoyage.org/wiki/Lyon
+Lübeck:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 651914
+  source: wikivoyage
+  text: Lübeck (Hansestadt Lübeck) est une cité médiévale du Schleswig-Holstein, le land le plus au nord de l'Allemagne.
+    Hambourg se situe à 58 km au sud-ouest. Elle se trouve sur le cours de la Trave (d'où le nom de sa banlieue
+    portuaire « Travemünde »).
+  title: Lübeck
+  url: https://fr.wikivoyage.org/wiki/L%C3%BCbeck
 Madrid:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1390,6 +1411,14 @@ Nuremberg:
     touristes allemand, autrichiens et suisses, donc uniquement germanophones.
   title: Nuremberg
   url: https://fr.wikivoyage.org/wiki/Nuremberg
+Nynäshamn:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 241430952
+  source: wikipedia
+  text: Nynäshamn est une ville et un port de Suède, chef-lieu de la commune de Nynäshamn dans le comté de Stockholm.
+  title: Nynäshamn
+  url: https://fr.wikipedia.org/wiki/Nyn%C3%A4shamn
 Odesa:
   checked: '2026-11-16'
   fetched: '2026-11-16'
@@ -1732,6 +1761,14 @@ Sarajevo:
     les médias, la mode et les arts.
   title: Sarajevo
   url: https://fr.wikipedia.org/wiki/Sarajevo
+Sargans:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 230336793
+  source: wikipedia
+  text: Sargans est une commune suisse du canton de Saint-Gall, située dans la circonscription électorale de Sarganserland.
+  title: Sargans
+  url: https://fr.wikipedia.org/wiki/Sargans
 Seinäjoki:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2034,6 +2071,17 @@ Toulouse:
     dont on tire bonbons et liqueurs.
   title: Toulouse
   url: https://fr.wikivoyage.org/wiki/Toulouse
+Travemünde:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 652664
+  source: wikivoyage
+  text: Travemünde est une station balnéaire populaire et un quartier portuaire excentré de la ville de Lübeck,
+    sur la côte allemande de la Baltique dans le Schleswig-Holstein. Des ferries quotidiens de passagers et de fret
+    partent pour la Scandinavie et les pays baltes, mais sa plage d'un blanc immaculé et sa riche histoire encourage
+    les gens à y rester un moment.
+  title: Travemünde
+  url: https://fr.wikivoyage.org/wiki/Travem%C3%BCnde
 Trieste:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2119,6 +2167,16 @@ Vaasa:
     la capitale de la région d'Ostrobotnie. Vaasa compte près de 67 000 habitants.
   title: Vaasa
   url: https://fr.wikipedia.org/wiki/Vaasa
+Vaduz:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 239933209
+  source: wikipedia
+  text: Vaduz est la capitale du Liechtenstein. Siège du gouvernement de la principauté, Vaduz est également le
+    lieu de résidence de la famille princière et constitue une place financière internationale. La ville comptait
+    6 109 habitants en janvier 2026.
+  title: Vaduz
+  url: https://fr.wikipedia.org/wiki/Vaduz
 Valencia:
   checked: '2026-12-11'
   fetched: '2026-11-13'

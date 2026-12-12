@@ -171,7 +171,7 @@ Not reachable without night trains: Washington, Toronto, Ottawa, Québec City, W
 | Portland | Thu 17.12. 11:17 | 46 h 12 min | 0 | 0 |
 | Seattle | Thu 17.12. 11:29 | 46 h 24 min | 0 | 0 |
 | San Diego | Thu 17.12. 13:07 | 49 h 37 min | 1 | 0 |
-| San Luis Obispo | Thu 17.12. 14:37 | 51 h 07 min | 1 | 0 |
+| San Luis Obispo | Thu 17.12. 14:52 | 51 h 22 min | 1 | 0 |
 | Miami | Thu 17.12. 18:09 | 46 h 29 min | 0 | 0 |
 | Eugene | Thu 17.12. 17:08 | 52 h 03 min | 1 | 0 |
 | Emeryville | Thu 17.12. 17:14 | 53 h 14 min | 0 | 0 |

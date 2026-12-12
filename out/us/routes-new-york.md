@@ -194,7 +194,7 @@ Not reachable without night trains: Winnipeg, Edmonton, Halifax, Regina, Little 
 | Portland | Fri 18.12. 11:17 | 70 h 37 min | 1 | 0 |
 | Seattle | Fri 18.12. 11:29 | 70 h 49 min | 1 | 0 |
 | San Diego | Fri 18.12. 13:07 | 72 h 27 min | 2 | 0 |
-| San Luis Obispo | Fri 18.12. 14:37 | 73 h 57 min | 2 | 0 |
+| San Luis Obispo | Fri 18.12. 14:52 | 74 h 12 min | 2 | 0 |
 | Eugene | Fri 18.12. 17:08 | 76 h 28 min | 2 | 0 |
 | Emeryville | Fri 18.12. 17:14 | 76 h 34 min | 1 | 0 |
 | San Jose | Fri 18.12. 19:46 | 79 h 06 min | 2 | 0 |

@@ -7,31 +7,31 @@
   "2026-12-20"
  ],
  "draft": false,
- "departures": 14810,
+ "departures": 15535,
  "warnings": 0,
  "capitals": {
   "2026-12-15": {
-   "with_night_trains": 47,
-   "without": 47
+   "with_night_trains": 48,
+   "without": 48
   },
   "2026-12-18": {
-   "with_night_trains": 47,
-   "without": 47
+   "with_night_trains": 48,
+   "without": 48
   },
   "2026-12-19": {
-   "with_night_trains": 47,
-   "without": 47
+   "with_night_trains": 48,
+   "without": 48
   },
   "2026-12-20": {
-   "with_night_trains": 47,
-   "without": 47
+   "with_night_trains": 48,
+   "without": 48
   }
  },
  "places_reached": {
-  "2026-12-15": 212,
-  "2026-12-18": 212,
-  "2026-12-19": 212,
-  "2026-12-20": 212
+  "2026-12-15": 218,
+  "2026-12-18": 218,
+  "2026-12-19": 218,
+  "2026-12-20": 218
  },
  "reached": {
   "capitals": [
@@ -76,6 +76,7 @@
    "Tallinn",
    "Tirana",
    "Tunis",
+   "Vaduz",
    "Valletta",
    "Vatican",
    "Vienna",
@@ -125,6 +126,7 @@
    "Tallinn",
    "Tirana",
    "Tunis",
+   "Vaduz",
    "Valletta",
    "Vatican",
    "Vienna",
@@ -182,6 +184,7 @@
    "Chisinau",
    "Copenhagen",
    "C\u00e1diz",
+   "Daugavpils",
    "Donostia",
    "Dortmund",
    "Dresden",
@@ -240,6 +243,7 @@
    "Luxembourg",
    "Lviv",
    "Lyon",
+   "L\u00fcbeck",
    "Madrid",
    "Malaga",
    "Malm\u00f6",
@@ -260,6 +264,7 @@
    "Nice",
    "Novi Sad",
    "Nuremberg",
+   "Nyn\u00e4shamn",
    "Odesa",
    "Offenburg",
    "Oslo",
@@ -291,6 +296,7 @@
    "Santa Cruz de Tenerife",
    "Santiago de Compostela",
    "Sarajevo",
+   "Sargans",
    "Sein\u00e4joki",
    "Sevilla",
    "Sheffield",
@@ -318,6 +324,7 @@
    "Tirana",
    "Torino",
    "Toulouse",
+   "Travem\u00fcnde",
    "Trieste",
    "Trondheim",
    "Tunis",
@@ -326,6 +333,7 @@
    "Ume\u00e5",
    "Utrecht",
    "Vaasa",
+   "Vaduz",
    "Valencia",
    "Valga",
    "Valletta",
@@ -357,31 +365,31 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14810,
+   "departures": 15535,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-18": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-19": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-20": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     }
    },
    "places_reached": {
-    "2026-12-15": 212,
-    "2026-12-18": 212,
-    "2026-12-19": 212,
-    "2026-12-20": 212
+    "2026-12-15": 218,
+    "2026-12-18": 218,
+    "2026-12-19": 218,
+    "2026-12-20": 218
    },
    "reached": {
     "capitals": [
@@ -426,6 +434,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Vaduz",
      "Valletta",
      "Vatican",
      "Vienna",
@@ -475,6 +484,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Vaduz",
      "Valletta",
      "Vatican",
      "Vienna",
@@ -532,6 +542,7 @@
      "Chisinau",
      "Copenhagen",
      "C\u00e1diz",
+     "Daugavpils",
      "Donostia",
      "Dortmund",
      "Dresden",
@@ -591,6 +602,7 @@
      "Luxembourg",
      "Lviv",
      "Lyon",
+     "L\u00fcbeck",
      "Madrid",
      "Malaga",
      "Malm\u00f6",
@@ -611,6 +623,7 @@
      "Nice",
      "Novi Sad",
      "Nuremberg",
+     "Nyn\u00e4shamn",
      "Odesa",
      "Offenburg",
      "Oslo",
@@ -642,6 +655,7 @@
      "Santa Cruz de Tenerife",
      "Santiago de Compostela",
      "Sarajevo",
+     "Sargans",
      "Sein\u00e4joki",
      "Sevilla",
      "Sheffield",
@@ -668,6 +682,7 @@
      "Tirana",
      "Torino",
      "Toulouse",
+     "Travem\u00fcnde",
      "Trieste",
      "Trondheim",
      "Tunis",
@@ -676,6 +691,7 @@
      "Ume\u00e5",
      "Utrecht",
      "Vaasa",
+     "Vaduz",
      "Valencia",
      "Valga",
      "Valletta",
@@ -707,31 +723,31 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14810,
+   "departures": 15535,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-18": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-19": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-20": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     }
    },
    "places_reached": {
-    "2026-12-15": 212,
-    "2026-12-18": 212,
-    "2026-12-19": 212,
-    "2026-12-20": 212
+    "2026-12-15": 218,
+    "2026-12-18": 218,
+    "2026-12-19": 218,
+    "2026-12-20": 218
    },
    "reached": {
     "capitals": [
@@ -776,6 +792,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Vaduz",
      "Valletta",
      "Vatican",
      "Vienna",
@@ -825,6 +842,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Vaduz",
      "Valletta",
      "Vatican",
      "Vienna",
@@ -881,6 +899,7 @@
      "Chania",
      "Chisinau",
      "C\u00e1diz",
+     "Daugavpils",
      "Donostia",
      "Dortmund",
      "Dresden",
@@ -940,6 +959,7 @@
      "Luxembourg",
      "Lviv",
      "Lyon",
+     "L\u00fcbeck",
      "Madrid",
      "Malaga",
      "Malm\u00f6",
@@ -960,6 +980,7 @@
      "Nice",
      "Novi Sad",
      "Nuremberg",
+     "Nyn\u00e4shamn",
      "Odesa",
      "Offenburg",
      "Oslo",
@@ -991,6 +1012,7 @@
      "Santa Cruz de Tenerife",
      "Santiago de Compostela",
      "Sarajevo",
+     "Sargans",
      "Sein\u00e4joki",
      "Sevilla",
      "Sheffield",
@@ -1018,6 +1040,7 @@
      "Tirana",
      "Torino",
      "Toulouse",
+     "Travem\u00fcnde",
      "Trieste",
      "Trondheim",
      "Tunis",
@@ -1026,6 +1049,7 @@
      "Ume\u00e5",
      "Utrecht",
      "Vaasa",
+     "Vaduz",
      "Valencia",
      "Valga",
      "Valletta",
@@ -1057,31 +1081,31 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14810,
+   "departures": 15535,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-18": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-19": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-20": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     }
    },
    "places_reached": {
-    "2026-12-15": 212,
-    "2026-12-18": 212,
-    "2026-12-19": 212,
-    "2026-12-20": 212
+    "2026-12-15": 218,
+    "2026-12-18": 218,
+    "2026-12-19": 218,
+    "2026-12-20": 218
    },
    "reached": {
     "capitals": [
@@ -1126,6 +1150,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Vaduz",
      "Valletta",
      "Vatican",
      "Vienna",
@@ -1175,6 +1200,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Vaduz",
      "Valletta",
      "Vatican",
      "Vienna",
@@ -1232,6 +1258,7 @@
      "Chisinau",
      "Copenhagen",
      "C\u00e1diz",
+     "Daugavpils",
      "Donostia",
      "Dortmund",
      "Dresden",
@@ -1290,6 +1317,7 @@
      "Luxembourg",
      "Lviv",
      "Lyon",
+     "L\u00fcbeck",
      "Madrid",
      "Malaga",
      "Malm\u00f6",
@@ -1310,6 +1338,7 @@
      "Nice",
      "Novi Sad",
      "Nuremberg",
+     "Nyn\u00e4shamn",
      "Odesa",
      "Offenburg",
      "Oslo",
@@ -1341,6 +1370,7 @@
      "Santa Cruz de Tenerife",
      "Santiago de Compostela",
      "Sarajevo",
+     "Sargans",
      "Sein\u00e4joki",
      "Sevilla",
      "Sheffield",
@@ -1368,6 +1398,7 @@
      "Tirana",
      "Torino",
      "Toulouse",
+     "Travem\u00fcnde",
      "Trieste",
      "Trondheim",
      "Tunis",
@@ -1376,6 +1407,7 @@
      "Ume\u00e5",
      "Utrecht",
      "Vaasa",
+     "Vaduz",
      "Valencia",
      "Valga",
      "Valletta",
@@ -1407,31 +1439,31 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14810,
+   "departures": 15535,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-18": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-19": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-20": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     }
    },
    "places_reached": {
-    "2026-12-15": 212,
-    "2026-12-18": 212,
-    "2026-12-19": 212,
-    "2026-12-20": 212
+    "2026-12-15": 218,
+    "2026-12-18": 218,
+    "2026-12-19": 218,
+    "2026-12-20": 218
    },
    "reached": {
     "capitals": [
@@ -1476,6 +1508,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Vaduz",
      "Valletta",
      "Vatican",
      "Vienna",
@@ -1525,6 +1558,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Vaduz",
      "Valletta",
      "Vatican",
      "Vienna",
@@ -1581,6 +1615,7 @@
      "Chisinau",
      "Copenhagen",
      "C\u00e1diz",
+     "Daugavpils",
      "Donostia",
      "Dortmund",
      "Dresden",
@@ -1640,6 +1675,7 @@
      "Luxembourg",
      "Lviv",
      "Lyon",
+     "L\u00fcbeck",
      "Madrid",
      "Malaga",
      "Malm\u00f6",
@@ -1660,6 +1696,7 @@
      "Nice",
      "Novi Sad",
      "Nuremberg",
+     "Nyn\u00e4shamn",
      "Odesa",
      "Offenburg",
      "Oslo",
@@ -1691,6 +1728,7 @@
      "Santa Cruz de Tenerife",
      "Santiago de Compostela",
      "Sarajevo",
+     "Sargans",
      "Sein\u00e4joki",
      "Sevilla",
      "Sheffield",
@@ -1718,6 +1756,7 @@
      "Tirana",
      "Torino",
      "Toulouse",
+     "Travem\u00fcnde",
      "Trieste",
      "Trondheim",
      "Tunis",
@@ -1726,6 +1765,7 @@
      "Ume\u00e5",
      "Utrecht",
      "Vaasa",
+     "Vaduz",
      "Valencia",
      "Valga",
      "Valletta",
@@ -1757,31 +1797,31 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14810,
+   "departures": 15535,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-18": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-19": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-20": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     }
    },
    "places_reached": {
-    "2026-12-15": 212,
-    "2026-12-18": 212,
-    "2026-12-19": 212,
-    "2026-12-20": 212
+    "2026-12-15": 218,
+    "2026-12-18": 218,
+    "2026-12-19": 218,
+    "2026-12-20": 218
    },
    "reached": {
     "capitals": [
@@ -1826,6 +1866,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Vaduz",
      "Valletta",
      "Vatican",
      "Vienna",
@@ -1875,6 +1916,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Vaduz",
      "Valletta",
      "Vatican",
      "Vienna",
@@ -1932,6 +1974,7 @@
      "Chisinau",
      "Copenhagen",
      "C\u00e1diz",
+     "Daugavpils",
      "Donostia",
      "Dortmund",
      "Dresden",
@@ -1991,6 +2034,7 @@
      "Luxembourg",
      "Lviv",
      "Lyon",
+     "L\u00fcbeck",
      "Madrid",
      "Malaga",
      "Malm\u00f6",
@@ -2011,6 +2055,7 @@
      "Nice",
      "Novi Sad",
      "Nuremberg",
+     "Nyn\u00e4shamn",
      "Odesa",
      "Offenburg",
      "Oslo",
@@ -2041,6 +2086,7 @@
      "Santa Cruz de Tenerife",
      "Santiago de Compostela",
      "Sarajevo",
+     "Sargans",
      "Sein\u00e4joki",
      "Sevilla",
      "Sheffield",
@@ -2068,6 +2114,7 @@
      "Tirana",
      "Torino",
      "Toulouse",
+     "Travem\u00fcnde",
      "Trieste",
      "Trondheim",
      "Tunis",
@@ -2076,6 +2123,7 @@
      "Ume\u00e5",
      "Utrecht",
      "Vaasa",
+     "Vaduz",
      "Valencia",
      "Valga",
      "Valletta",
@@ -2107,31 +2155,31 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14810,
+   "departures": 15535,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-18": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-19": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     },
     "2026-12-20": {
-     "with_night_trains": 47,
-     "without": 47
+     "with_night_trains": 48,
+     "without": 48
     }
    },
    "places_reached": {
-    "2026-12-15": 212,
-    "2026-12-18": 212,
-    "2026-12-19": 212,
-    "2026-12-20": 212
+    "2026-12-15": 218,
+    "2026-12-18": 218,
+    "2026-12-19": 218,
+    "2026-12-20": 218
    },
    "reached": {
     "capitals": [
@@ -2176,6 +2224,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Vaduz",
      "Valletta",
      "Vatican",
      "Vienna",
@@ -2225,6 +2274,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Vaduz",
      "Valletta",
      "Vatican",
      "Vienna",
@@ -2282,6 +2332,7 @@
      "Chisinau",
      "Copenhagen",
      "C\u00e1diz",
+     "Daugavpils",
      "Donostia",
      "Dortmund",
      "Dresden",
@@ -2341,6 +2392,7 @@
      "Luxembourg",
      "Lviv",
      "Lyon",
+     "L\u00fcbeck",
      "Madrid",
      "Malaga",
      "Malm\u00f6",
@@ -2361,6 +2413,7 @@
      "Nice",
      "Novi Sad",
      "Nuremberg",
+     "Nyn\u00e4shamn",
      "Odesa",
      "Offenburg",
      "Oslo",
@@ -2391,6 +2444,7 @@
      "Santa Cruz de Tenerife",
      "Santiago de Compostela",
      "Sarajevo",
+     "Sargans",
      "Sein\u00e4joki",
      "Sevilla",
      "Sheffield",
@@ -2418,6 +2472,7 @@
      "Tirana",
      "Torino",
      "Toulouse",
+     "Travem\u00fcnde",
      "Trieste",
      "Trondheim",
      "Tunis",
@@ -2426,6 +2481,7 @@
      "Ume\u00e5",
      "Utrecht",
      "Vaasa",
+     "Vaduz",
      "Valencia",
      "Valga",
      "Valletta",
@@ -2457,31 +2513,31 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14810,
+   "departures": 15535,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
-     "with_night_trains": 48,
-     "without": 48
+     "with_night_trains": 49,
+     "without": 49
     },
     "2026-12-18": {
-     "with_night_trains": 48,
-     "without": 48
+     "with_night_trains": 49,
+     "without": 49
     },
     "2026-12-19": {
-     "with_night_trains": 48,
-     "without": 48
+     "with_night_trains": 49,
+     "without": 49
     },
     "2026-12-20": {
-     "with_night_trains": 48,
-     "without": 48
+     "with_night_trains": 49,
+     "without": 49
     }
    },
    "places_reached": {
-    "2026-12-15": 212,
-    "2026-12-18": 212,
-    "2026-12-19": 212,
-    "2026-12-20": 212
+    "2026-12-15": 218,
+    "2026-12-18": 218,
+    "2026-12-19": 218,
+    "2026-12-20": 218
    },
    "reached": {
     "capitals": [
@@ -2527,6 +2583,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Vaduz",
      "Valletta",
      "Vatican",
      "Vienna",
@@ -2577,6 +2634,7 @@
      "Tallinn",
      "Tirana",
      "Tunis",
+     "Vaduz",
      "Valletta",
      "Vatican",
      "Vienna",
@@ -2634,6 +2692,7 @@
      "Chisinau",
      "Copenhagen",
      "C\u00e1diz",
+     "Daugavpils",
      "Donostia",
      "Dortmund",
      "Dresden",
@@ -2692,6 +2751,7 @@
      "Luxembourg",
      "Lviv",
      "Lyon",
+     "L\u00fcbeck",
      "Madrid",
      "Malaga",
      "Malm\u00f6",
@@ -2712,6 +2772,7 @@
      "Nice",
      "Novi Sad",
      "Nuremberg",
+     "Nyn\u00e4shamn",
      "Odesa",
      "Offenburg",
      "Oslo",
@@ -2743,6 +2804,7 @@
      "Santa Cruz de Tenerife",
      "Santiago de Compostela",
      "Sarajevo",
+     "Sargans",
      "Sein\u00e4joki",
      "Sevilla",
      "Sheffield",
@@ -2770,6 +2832,7 @@
      "Tirana",
      "Torino",
      "Toulouse",
+     "Travem\u00fcnde",
      "Trieste",
      "Trondheim",
      "Tunis",
@@ -2778,6 +2841,7 @@
      "Ume\u00e5",
      "Utrecht",
      "Vaasa",
+     "Vaduz",
      "Valencia",
      "Valga",
      "Valletta",

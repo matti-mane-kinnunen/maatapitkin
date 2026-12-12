@@ -518,6 +518,18 @@ Cádiz:
     Archäologisch bewiesen ist eine Siedlung ab dem 8. Jahrhundert vor Christus.
   title: Cádiz
   url: https://de.wikivoyage.org/wiki/C%C3%A1diz
+Daugavpils:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 1695582
+  section: Hintergrund
+  source: wikivoyage
+  text: Daugavpils ist die zweitgrößte Stadt in Lettland. Das an der Daugava (Düna) gelegene, rund 92.000 Einwohner
+    zählende Dünaburg, das "sich zu einer wenig ansprechenden Industriestadt entwickelt" hat, geht auf eine Burg
+    des Deutschen Ordens aus dem 13. Jahrhundert zurück. 1582 erhielt es Stadtrechte. In seiner wechselvollen Geschichte
+    wechselte die Zugehörigkeit mehrfach zwischen Polen-Litauen und dem Russischen Reich.
+  title: Daugavpils
+  url: https://de.wikivoyage.org/wiki/Daugavpils
 Donostia:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1178,6 +1190,17 @@ Lyon:
     Frankreichs nach Île-de-France.
   title: Lyon
   url: https://de.wikivoyage.org/wiki/Lyon
+Lübeck:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 1806024
+  source: wikivoyage
+  text: Lübeck ist eine an der Lübecker Bucht der Ostsee liegende Hafen- und Hansestadt im Südosten von Schleswig-Holstein
+    an der Grenze zu Mecklenburg-Vorpommern. Sie liegt ca. 65 km nordöstlich von Hamburg. Die mittelalterliche Altstadt
+    ist Bestandteil des Weltkulturerbes der UNESCO. Lübeck liegt am Fluss Trave, der im Stadtteil Travemünde in
+    die Ostsee mündet.
+  title: Lübeck
+  url: https://de.wikivoyage.org/wiki/L%C3%BCbeck
 Madrid:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1409,6 +1432,16 @@ Nuremberg:
     schwer beschädigten.
   title: Nürnberg
   url: https://de.wikivoyage.org/wiki/N%C3%BCrnberg
+Nynäshamn:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 271997460
+  source: wikipedia
+  text: Nynäshamn ist eine Stadt in der schwedischen Provinz Stockholms län und der historischen Provinz Södermanland.
+    Sie ist Hauptort der gleichnamigen Gemeinde. Nynäshamn liegt etwa sechzig Kilometer südlich von Stockholm und
+    entwickelte sich um den guten Seehafen. Der Ort wurde 1911 Minderstadt (köping) und erhielt 1946 die Stadtrechte.
+  title: Nynäshamn
+  url: https://de.wikipedia.org/wiki/Nyn%C3%A4shamn
 Odesa:
   checked: '2026-11-16'
   fetched: '2026-11-16'
@@ -1763,6 +1796,18 @@ Sarajevo:
     touristisch entwickelt.
   title: Sarajevo
   url: https://de.wikivoyage.org/wiki/Sarajevo
+Sargans:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 1800948
+  section: Hintergrund
+  source: wikivoyage
+  text: Sargans ist eine schweizerische Stadt im Kanton St. Gallen. Die Stadt liegt strategisch günstig, am Fuss
+    des Gonzen, wo das Seeztal, das von Walensee her führt, in das Rheintal mündet, und wird auch als „Doppeltor
+    zu den Alpen“ bezeichnet. Schon die Römer bauten am Gonzen Eisenerz ab, und es wurde auch die Ruinen eines römischer
+    Guthofes aus dem 1.-3. Jahrhundert gefunden.
+  title: Sargans
+  url: https://de.wikivoyage.org/wiki/Sargans
 Seinäjoki:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2068,6 +2113,18 @@ Toulouse:
     auch die Rote Stadt (frz. ville rose) genannt.
   title: Toulouse
   url: https://de.wikivoyage.org/wiki/Toulouse
+Travemünde:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 1760508
+  section: Hintergrund
+  source: wikivoyage
+  text: Travemünde ist ein bekanntes Heilbad an der Ostsee und der größte Fährschiffhafen Europas. Es ist ein Stadtteil
+    der Hansestadt Lübeck. Travemünde ist ein Stadtteil von Lübeck und liegt an der Mündung der Trave in die Lübecker
+    Bucht der Ostsee. Der Ort ist mit seinen ausgedehnten Stränden im Ort selbst und auf dem Priwall am gegenüberliegenden
+    Trave-Ufer vor allem als Urlaubs- und Badeort bekannt.
+  title: Travemünde
+  url: https://de.wikivoyage.org/wiki/Travem%C3%BCnde
 Trieste:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2157,6 +2214,17 @@ Vaasa:
     Zentren Finnlands.
   title: Vaasa
   url: https://de.wikipedia.org/wiki/Vaasa
+Vaduz:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 270211149
+  source: wikipedia
+  text: Vaduz (ausgesprochen, im Ortsdialekt) ist der Hauptort des Fürstentums Liechtenstein. Die Gemeinde im Oberland
+    ist die Residenz des Fürsten sowie der Sitz der Staatsregierung, des Landtags und aller Gerichte. Überdies ist
+    es der Sitz des römisch-katholischen Erzbistums gleichen Namens. Besonders bekannt ist Vaduz in seiner Eigenschaft
+    als internationaler Finanzplatz.
+  title: Vaduz
+  url: https://de.wikipedia.org/wiki/Vaduz
 Valencia:
   checked: '2026-12-11'
   fetched: '2026-11-13'
