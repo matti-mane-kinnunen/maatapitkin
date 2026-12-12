@@ -6,9 +6,9 @@
 <!--__HEAD__-->
 <style>
 :root { --bg:#fff; --fg:#1d232a; --muted:#5f6b76; --line:#d9dee3; --soft:#f3f5f7; --land:#eef0ea; --sea:#dfe9f1;
-  --edge:#c3c9cf; --dot:#7d8a96; --cap:#2b5d8a; --route:#e0661b; --stop:#e0661b; --warn:#9a5b00; --ok:#1f7a45; }
+  --edge:#c3c9cf; --dot:#7d8a96; --cap:#2b5d8a; --route:#e0661b; --stop:#e0661b; --warn:#9a5b00; --ok:#1f7a45; --night:#0b8f9b; }
 @media (prefers-color-scheme: dark) { :root { --bg:#14181c; --fg:#e7ebef; --muted:#9aa6b1; --line:#2c343c; --soft:#1c2228;
-  --land:#232a30; --sea:#171d22; --edge:#3a444d; --dot:#7d8a96; --cap:#7fb2e0; --route:#ff8a3d; --stop:#ff8a3d; --warn:#e0a54a; --ok:#5cc489; } }
+  --land:#232a30; --sea:#171d22; --edge:#3a444d; --dot:#7d8a96; --cap:#7fb2e0; --route:#ff8a3d; --stop:#ff8a3d; --warn:#e0a54a; --ok:#5cc489; --night:#35c3cf; } }
 * { box-sizing: border-box; }
 body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--fg); background: var(--bg); }
 header, main, footer { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
@@ -57,6 +57,15 @@ button.x { padding: 3px 7px; }
 #map .land path { fill: var(--land); stroke: var(--line); stroke-width: .5; vector-effect: non-scaling-stroke; }
 #map .edges line { stroke: var(--edge); stroke-width: .8; vector-effect: non-scaling-stroke; }
 #map .route line { stroke: var(--route); stroke-width: 3; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#map .route line.night { stroke: var(--night); }
+#map .route line.ferry { stroke-dasharray: 6 5; stroke-linecap: butt; }
+#map .lab.capn { font-weight: 500; fill: var(--muted); }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); margin: 6px 2px 0; }
+.legend svg { width: 26px; height: 10px; vertical-align: middle; margin-right: 4px; }
+li.leg.night .svc { color: var(--night); }
+li.bahn { list-style: none; }
+li.bahn a { font-size: 13px; color: var(--muted); text-underline-offset: 2px; }
+li.bahn a:hover { color: var(--fg); }
 #map .dot { fill: var(--dot); }
 #map .dot.cap { fill: var(--cap); }
 #map .stop circle { fill: var(--stop); stroke: var(--bg); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
@@ -134,11 +143,13 @@ footer { color: var(--muted); font-size: 13px; padding-bottom: 30px; }
       </svg>
       <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zfit" aria-label="Show all">⤢</button></div>
     </div>
+    <div class="legend"><span><svg viewBox="0 0 26 10"><line x1="2" y1="5" x2="24" y2="5" stroke="var(--route)" stroke-width="3"/></svg>train</span><span><svg viewBox="0 0 26 10"><line x1="2" y1="5" x2="24" y2="5" stroke="var(--night)" stroke-width="3"/></svg>night train</span><span><svg viewBox="0 0 26 10"><line x1="2" y1="5" x2="24" y2="5" stroke="var(--route)" stroke-width="3" stroke-dasharray="6 5"/></svg>ferry or bus</span></div>
   </div>
   <section id="result"></section>
 </main>
 <footer>
   <p>Trains and times come from the network behind the <a href="index.html">Maata pitkin maps</a> (a typical week's timetable). Prices are rough: Interrail Global Pass list prices (adult, youth or senior, 2nd class), Interrail's reservation fees, and for separate tickets average prices per km from <a href="https://www.greenpeace.org/eu-unit/issues/climate-energy/47717/low-cost-flights-up-to-26-times-cheaper-than-trains/" target="_blank" rel="noopener">Greenpeace's 2025 Europe-wide study of plane and train fares</a> – thank you, Greenpeace. Nothing you type leaves your browser. Visits and the use of "Plan the trip" are counted anonymously with GoatCounter – no cookies, nothing you type or choose; not counted when your browser asks not to be tracked.</p>
+  <p>Developed with Claude by <a href="mailto:mane@iki.fi">mane@iki.fi</a> – see <a href="https://mattikinnunen.blogspot.com/" target="_blank" rel="noopener">blog</a></p>
 </footer>
 <datalist id="placelist"></datalist>
 <script src="router-data.js"></script>
@@ -309,11 +320,31 @@ function drawLabels() {
   const k = vb[2] / W, fs = 11 * k;
   const names = new Set(tripPlaces());
   if (planned && planned.legs) planned.legs.forEach(l => { names.add(l.leg.frm); names.add(l.leg.to); });
-  for (const p of names) { const a = xy(p); if (!a) continue; g.appendChild(sv("text", { x: a[0] + 10 * k, y: a[1] + 4 * k, "font-size": tripPlaces().includes(p) ? fs * 1.15 : fs * .9, class: "lab" }, p)); }
+  // the trip's places first, then every capital where its name fits without covering another (as the maps)
+  const boxes = [], fits = b => !boxes.some(o => b[0] < o[2] && o[0] < b[2] && b[1] < o[3] && o[1] < b[3]);
+  const place = (p, size, cls, always) => {
+    const a = xy(p); if (!a) return;
+    const w = p.length * size * .58, h = size;
+    for (const [dx, anchor] of [[9 * k, "start"], [-9 * k, "end"]]) {
+      const x0 = anchor === "start" ? a[0] + dx : a[0] + dx - w, b = [x0, a[1] - h * .55, x0 + w, a[1] + h * .55];
+      if (!always && !fits(b)) continue;
+      boxes.push(b);
+      g.appendChild(sv("text", { x: a[0] + dx, y: a[1] + 4 * k, "font-size": size, "text-anchor": anchor, class: cls }, p));
+      return;
+    }
+  };
+  const stops = new Set(tripPlaces());
+  for (const p of stops) place(p, fs * 1.15, "lab", true);                       // the trip's own cities: always
+  for (const p of names) if (!stops.has(p)) place(p, fs * .9, "lab", false);     // change stations: where they fit
+  for (const p of keys) if (D.places[p].cap && !names.has(p)) place(p, fs * .85, "lab capn", false);
 }
 function drawRoute(legs) {
   const g = map.querySelector(".route"); g.textContent = "";
-  for (const s of legs || []) { const a = xy(s.leg.frm), b = xy(s.leg.to); if (a && b) g.appendChild(sv("line", { x1: a[0], y1: a[1], x2: b[0], y2: b[1] })); }
+  for (const s of legs || []) {
+    const a = xy(s.leg.frm), b = xy(s.leg.to); if (!a || !b) continue;
+    const m = s.leg.mode || "train", cls = m === "ferry" || m === "bus" ? "ferry" : s.leg.night ? "night" : "train";   // night trains blue, as the maps
+    g.appendChild(sv("line", { x1: a[0], y1: a[1], x2: b[0], y2: b[1], class: cls }));
+  }
 }
 function zoom(f, cx, cy) {
   cx = cx ?? vb[0] + vb[2] / 2; cy = cy ?? vb[1] + vb[3] / 2;
@@ -498,6 +529,7 @@ function planNow() {
   box.append(el("h2", {}, "Day by day"));
   const passDays = new Map(f.days.map((d, i) => [d.day - router.startDay, i + 1]));
   let cur = null, ul = null;
+  const stretches = railStretches(res.steps);
   const head = t0 => {
     const d = dayNo(t0); if (d === cur) return; cur = d;
     const sec = el("div", { class: "day" }), h = el("h3", {}, `Day ${d - dayNo(start) + 1} · ${dateOf(router, t0)}`);
@@ -507,11 +539,15 @@ function planNow() {
   for (const s of res.steps) {
     if (s.kind === "leg") {
       head(s.dep);
-      const li = el("li", { class: "leg" });
+      const li = el("li", { class: "leg" + (s.leg.night && (s.leg.mode || "train") === "train" ? " night" : "") });
       li.append(el("span", { class: "t1" }, clk(s.dep)), document.createTextNode(` ${s.leg.frm} → ${s.leg.to} `),
         el("span", { class: "t1" }, clk(s.arr) + (dayNo(s.arr) > dayNo(s.dep) ? " +" + (dayNo(s.arr) - dayNo(s.dep)) : "")),
-        el("span", { class: "muted" }, ` · ${s.leg.service}${s.leg.mode !== "train" ? " (" + s.leg.mode + ")" : ""}${s.leg.night ? " · overnight" : ""}`));
+        el("span", { class: "muted svc" }, ` · ${s.leg.service}${s.leg.mode !== "train" ? " (" + s.leg.mode + ")" : ""}${s.leg.night ? " · overnight" : ""}`));
       ul.append(li);
+      const st = stretches.get(s), url = st && bahnUrl(st.from, st.to, st.dep, router);
+      if (url) { const b = el("li", { class: "bahn" }), a = el("a", { href: url, target: "_blank", rel: "noopener",
+        title: "Opens Deutsche Bahn's journey planner at this departure. It may suggest other trains; night trains and Eurostar may show no price." }, `Check ${st.from} → ${st.to} on bahn.de ↗`);
+        b.append(a); ul.append(b); }
     } else if (s.kind === "stay") { head(s.from); ul.append(el("li", { class: "stay" }, `Hotel night in ${s.place} on the way`)); }
     else if (s.kind === "change" && s.to - s.from >= 120) { head(s.from); ul.append(el("li", { class: "stay" }, `Wait in ${s.place} until ${clk(s.to)}`)); }
     else if (s.kind === "stopover") {
@@ -522,6 +558,34 @@ function planNow() {
     }
   }
   box.append(el("p", { class: "muted" }, "Times are local. Times come from a typical week; check the exact trains and buy tickets with the operators (e.g. bahn.de for most trains)."));
+}
+
+// "Check on bahn.de" (as the maps, IDEA-14, D-54): one link per rail stretch - the trains between two
+// stops, a hotel night, a ferry or a bus - opening Deutsche Bahn's planner at that departure. Needs DB
+// station numbers (places.yaml db:) at both ends.
+function railStretches(steps) {          // the stretch's last leg step -> {from, to, dep}
+  const out = new Map(); let cur = null;
+  const close = () => { if (cur && cur.trains) out.set(cur.last, cur); cur = null; };
+  for (const s of steps) {
+    if (s.kind === "stay" || s.kind === "stopover") { close(); continue; }
+    if (s.kind !== "leg") continue;
+    const m = s.leg.mode || "train";
+    if (m === "ferry" || m === "bus") { close(); continue; }
+    if (!cur) cur = { from: s.leg.frm, dep: s.dep, trains: 0 };
+    cur.to = s.leg.to; cur.last = s;
+    if (m === "train") cur.trains++;
+  }
+  close();
+  return out;
+}
+function bahnUrl(from, to, t, router) {
+  const a = (D.places[from] || {}).db, b = (D.places[to] || {}).db;
+  if (!a || !b || a === b) return null;
+  const d = new Date((router.startDay + Math.floor(t / R.DAY)) * 864e5), m = ((t % R.DAY) + R.DAY) % R.DAY, p2 = n => String(n).padStart(2, "0");
+  const hd = `${d.getUTCFullYear()}-${p2(d.getUTCMonth() + 1)}-${p2(d.getUTCDate())}T${p2(Math.floor(m / 60))}:${p2(m % 60)}:00`;
+  const id = n => encodeURIComponent(`A=1@L=${n}@`);
+  return `https://www.bahn.de/buchung/fahrplan/suche#sts=true&so=${encodeURIComponent(from)}&zo=${encodeURIComponent(to)}` +
+    `&soid=${id(a)}&zoid=${id(b)}&hd=${hd}&hza=D`;
 }
 
 // ---- link ---------------------------------------------------------------------------------------

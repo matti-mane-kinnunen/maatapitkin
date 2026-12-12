@@ -96,6 +96,8 @@ def build(root: Path, site: Path, data: Path | None = None) -> Path:
     for k, v in pts.items():
         x, y = make_map.project(v["lon"], v["lat"])
         places[k] = {"x": x, "y": y, "c": v.get("country")}
+        if v.get("db"):
+            places[k]["db"] = v["db"]                 # DB station number, for the bahn.de links (as the maps, D-54)
         if v.get("capital"):
             places[k]["cap"] = 1
     w, h = make_map.size()
