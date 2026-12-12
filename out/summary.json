@@ -7,24 +7,24 @@
   "2026-12-20"
  ],
  "draft": false,
- "departures": 14480,
+ "departures": 14752,
  "warnings": 0,
  "capitals": {
   "2026-12-15": {
    "with_night_trains": 47,
-   "without": 45
+   "without": 46
   },
   "2026-12-18": {
    "with_night_trains": 47,
-   "without": 45
+   "without": 46
   },
   "2026-12-19": {
    "with_night_trains": 47,
-   "without": 45
+   "without": 46
   },
   "2026-12-20": {
    "with_night_trains": 47,
-   "without": 45
+   "without": 46
   }
  },
  "places_reached": {
@@ -102,6 +102,7 @@
    "Copenhagen",
    "Dublin",
    "Edinburgh",
+   "Kyiv",
    "Lisbon",
    "Ljubljana",
    "London",
@@ -353,24 +354,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14480,
+   "departures": 14752,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     }
    },
    "places_reached": {
@@ -449,6 +450,7 @@
      "Dublin",
      "Edinburgh",
      "Helsinki",
+     "Kyiv",
      "Lisbon",
      "Ljubljana",
      "London",
@@ -699,24 +701,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14480,
+   "departures": 14752,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     }
    },
    "places_reached": {
@@ -794,6 +796,7 @@
      "Dublin",
      "Edinburgh",
      "Helsinki",
+     "Kyiv",
      "Lisbon",
      "Ljubljana",
      "London",
@@ -1045,24 +1048,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14480,
+   "departures": 14752,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     }
    },
    "places_reached": {
@@ -1141,6 +1144,7 @@
      "Dublin",
      "Edinburgh",
      "Helsinki",
+     "Kyiv",
      "Lisbon",
      "Ljubljana",
      "Luxembourg",
@@ -1391,24 +1395,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14480,
+   "departures": 14752,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     }
    },
    "places_reached": {
@@ -1486,6 +1490,7 @@
      "Dublin",
      "Edinburgh",
      "Helsinki",
+     "Kyiv",
      "Lisbon",
      "Ljubljana",
      "London",
@@ -1737,24 +1742,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14480,
+   "departures": 14752,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     }
    },
    "places_reached": {
@@ -1833,6 +1838,7 @@
      "Dublin",
      "Edinburgh",
      "Helsinki",
+     "Kyiv",
      "Lisbon",
      "Ljubljana",
      "London",
@@ -2083,24 +2089,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14480,
+   "departures": 14752,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-18": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-19": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     },
     "2026-12-20": {
      "with_night_trains": 47,
-     "without": 45
+     "without": 46
     }
    },
    "places_reached": {
@@ -2179,6 +2185,7 @@
      "Dublin",
      "Edinburgh",
      "Helsinki",
+     "Kyiv",
      "Lisbon",
      "Ljubljana",
      "London",
@@ -2429,24 +2436,24 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 14480,
+   "departures": 14752,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
      "with_night_trains": 48,
-     "without": 46
+     "without": 47
     },
     "2026-12-18": {
      "with_night_trains": 48,
-     "without": 46
+     "without": 47
     },
     "2026-12-19": {
      "with_night_trains": 48,
-     "without": 46
+     "without": 47
     },
     "2026-12-20": {
      "with_night_trains": 48,
-     "without": 46
+     "without": 47
     }
    },
    "places_reached": {
@@ -2526,6 +2533,7 @@
      "Dublin",
      "Edinburgh",
      "Helsinki",
+     "Kyiv",
      "Lisbon",
      "Ljubljana",
      "London",

@@ -4299,3 +4299,112 @@ legs:
   - {from: Przemyśl, to: Prague, dep: "21:55", arr: "06:52", service: "RJ 1022", mode: train, night: true, checked: 2026-12-12, source: manual}
   - {from: Kyiv, to: Chisinau, dep: "17:04", arr: "10:35", service: "UZ 353", mode: train, night: true, checked: 2026-12-12, source: manual}
   - {from: Chisinau, to: Kyiv, dep: "19:52", arr: "12:38", service: "UZ 353", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Bordeaux, to: Paris, service: "TGV INOUI", mode: train, times: ["09:46-11:49", "10:46-12:50", "12:12-14:16", "13:46-15:49", "15:46-17:49", "16:54-19:00",
+      "17:08-19:21", "18:46-20:54", "19:49-21:53"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Paris, service: "TGV INOUI", mode: train, runs: "fri", times: ["17:46-20:03", "20:59-00:13"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Paris, service: "TGV INOUI", mode: train, runs: "fri,sat,sun", times: ["20:50-22:58"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-fri", times: ["05:37-08:04", "05:43-08:34", "07:12-09:16", "08:46-10:56", "14:47-16:51"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-fri,sat", times: ["06:46-08:49", "07:45-09:54"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-fri,sun", times: ["12:48-14:52"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-thu", times: ["20:49-22:57"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-thu,sun", times: ["17:46-19:49"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Paris, service: "TGV INOUI", mode: train, runs: "sat", times: ["05:18-08:34", "08:46-10:52"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Paris, service: "TGV INOUI", mode: train, runs: "sat,sun", times: ["14:47-17:09"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Paris, service: "TGV INOUI", mode: train, runs: "sun", times: ["07:49-09:52", "08:41-11:33", "17:57-20:38", "21:11-00:14", "22:16-00:21"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Marseille, service: "IC", mode: train, times: ["06:10-12:39", "08:07-14:36", "10:08-16:36", "12:08-18:40", "14:10-20:38", "16:11-22:37"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Marseille, to: Bordeaux, service: "IC", mode: train, times: ["07:25-13:49", "09:24-15:47", "11:25-17:52", "13:25-19:57", "15:26-21:52"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Marseille, to: Bordeaux, service: "IC", mode: train, runs: "fri,sat,sun", times: ["17:22-23:54"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Toulouse, service: "IC", mode: train, times: ["06:10-08:38", "08:07-10:38", "10:08-12:35", "10:40-13:13", "12:08-14:39", "14:10-16:37",
+      "14:52-17:28", "16:11-18:37"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Toulouse, service: "IC", mode: train, runs: "fri", times: ["22:22-00:47"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Toulouse, service: "IC", mode: train, runs: "fri,sat", times: ["21:20-23:51"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Toulouse, service: "IC", mode: train, runs: "fri,sat,sun", times: ["12:53-15:20"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Toulouse, service: "IC", mode: train, runs: "mon-fri", times: ["08:22-10:46"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Toulouse, service: "IC", mode: train, runs: "mon-fri,sat", times: ["17:20-19:40"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Toulouse, service: "IC", mode: train, runs: "mon-fri,sun", times: ["18:09-20:37", "19:21-21:48"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Toulouse, service: "IC", mode: train, runs: "mon-thu", times: ["13:20-15:47"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Toulouse, service: "IC", mode: train, runs: "mon-thu,sun", times: ["20:24-22:52"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Toulouse, service: "IC", mode: train, runs: "sat", times: ["08:58-11:26"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bordeaux, to: Toulouse, service: "IC", mode: train, runs: "sun", times: ["16:24-18:49"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Toulouse, to: Bordeaux, service: "IC", mode: train, times: ["08:11-10:40", "11:20-13:49", "12:15-14:41", "13:17-15:47", "14:17-16:48", "15:23-17:52",
+      "17:27-19:57", "18:10-20:40", "19:22-21:52"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Toulouse, to: Bordeaux, service: "IC", mode: train, runs: "fri,sat,sun", times: ["16:07-18:40", "21:25-23:54"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Toulouse, to: Bordeaux, service: "IC", mode: train, runs: "mon-fri,sat", times: ["06:08-08:40", "09:23-11:52"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Toulouse, to: Bordeaux, service: "IC", mode: train, runs: "mon-fri,sun", times: ["10:19-12:42", "17:09-19:43"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Toulouse, to: Bordeaux, service: "IC", mode: train, runs: "sun", times: ["19:35-22:06"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Toulouse, to: Paris, service: "TGV INOUI", mode: train, times: ["08:11-12:50", "14:17-19:00", "18:10-23:13"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Toulouse, to: Paris, service: "TGV INOUI", mode: train, runs: "fri,sat,sun", times: ["16:07-20:54", "22:23-07:16"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Toulouse, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-fri", times: ["06:08-10:56", "12:15-16:51"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Toulouse, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-fri,sun", times: ["10:19-14:52", "17:09-21:53"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Toulouse, to: Paris, service: "TGV INOUI", mode: train, runs: "sat", times: ["06:08-10:52"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Toulouse, to: Paris, service: "TGV INOUI", mode: train, runs: "sat,sun", times: ["12:15-17:09"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Toulouse, to: Paris, service: "TGV INOUI", mode: train, runs: "sun", times: ["19:35-00:21"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Glasgow, to: London, service: "Avanti", mode: train, runs: "fri", times: ["12:40-17:14", "14:34-19:14"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Glasgow, to: London, service: "Avanti", mode: train, runs: "mon-fri", times: ["04:28-09:14", "07:36-12:12", "09:36-14:12", "10:38-15:12", "13:33-18:14", "15:38-20:14",
+      "16:40-21:20", "17:30-22:27", "18:40-23:40", "23:10-07:15"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Glasgow, to: London, service: "Avanti", mode: train, runs: "mon-fri,sat", times: ["05:33-10:14", "06:29-11:12", "08:38-13:12", "11:36-16:14"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Glasgow, to: London, service: "Avanti", mode: train, runs: "mon-thu,sat", times: ["12:40-17:12", "14:34-19:12"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Glasgow, to: London, service: "Avanti", mode: train, runs: "sat", times: ["04:26-09:14", "07:35-12:12", "09:37-14:12", "10:40-15:12", "13:35-18:12", "15:38-20:29",
+      "16:40-21:40", "17:30-22:54"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Glasgow, to: London, service: "Avanti", mode: train, runs: "sun", times: ["09:34-14:18", "10:34-15:19", "11:35-16:19", "12:35-17:19", "13:35-18:18", "14:34-19:19",
+      "15:35-20:19", "16:38-21:31", "17:34-22:52", "18:34-01:04", "23:00-07:15"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Rovaniemi, to: Helsinki, service: "IC", mode: train, times: ["09:20-17:39", "13:02-21:39", "15:35-23:39"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Rovaniemi, to: Helsinki, service: "IC", mode: train, runs: "mon-fri,sat", times: ["05:15-13:39"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Rovaniemi, to: Helsinki, service: "IC", mode: train, runs: "mon-thu", times: ["17:52-06:27"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Rovaniemi, to: Helsinki, service: "IC", mode: train, runs: "sun", times: ["11:00-19:39"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Iasi, to: Bucharest, service: "IC", mode: train, times: ["06:00-11:38", "06:05-12:34", "11:32-17:26", "14:15-20:49", "15:23-21:12", "22:45-05:27"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Kyiv, to: Lviv, service: "MP Oberih", mode: train, times: ["08:14-14:30", "08:37-15:35", "11:05-17:12", "12:05-17:51", "19:21-02:20", "20:16-02:49",
+      "21:29-06:00"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Lviv, to: Kyiv, service: "IC Ua02", mode: train, times: ["02:32-09:15", "02:45-10:00", "10:03-15:58", "10:30-17:35", "11:37-18:10", "13:20-19:21",
+      "14:37-20:57", "23:20-08:05"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Budapest, to: Munich, service: "xpress", mode: train, times: ["07:30-14:32", "07:55-14:32", "09:30-16:32", "09:55-16:32", "11:30-18:31", "11:55-18:31",
+      "13:30-20:32", "13:55-20:32", "15:30-22:35", "15:55-22:35"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Budapest, to: Munich, service: "xpress", mode: train, runs: "fri,sat", times: ["20:30-05:50", "20:55-05:50"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Munich, to: Budapest, service: "xpress", mode: train, times: ["07:22-14:35", "09:28-16:35", "11:27-18:29", "13:28-20:35", "17:29-00:29"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Budapest, to: Zürich, service: "EN", mode: train, times: ["06:30-17:20", "20:30-08:20", "20:55-08:20"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Budapest, to: Zürich, service: "EN", mode: train, runs: "mon-fri", times: ["06:50-17:20"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Zürich, to: Budapest, service: "RJX", mode: train, times: ["10:40-21:29", "21:40-09:29"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Budapest, to: Berlin, service: "RJ", mode: train, times: ["07:30-18:28", "19:30-07:41"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Berlin, to: Budapest, service: "ICE", mode: train, times: ["11:28-22:28"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Berlin, to: Budapest, service: "ICE", mode: train, runs: "mon-thu", times: ["20:13-08:29"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bratislava, to: Berlin, service: "RJ", mode: train, times: ["09:58-18:28", "22:06-07:41"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Berlin, to: Bratislava, service: "ICE", mode: train, times: ["11:28-20:02", "20:13-06:02"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Munich, to: Zagreb, service: "EC", mode: train, times: ["10:16-19:25"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Zagreb, to: Munich, service: "EC", mode: train, times: ["08:16-17:40"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Zagreb, to: Munich, service: "EC", mode: train, runs: "fri,sat", times: ["19:39-05:50"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Zürich, to: Zagreb, service: "NJ", mode: train, night: true, times: ["20:40-10:30"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Zagreb, to: Zürich, service: "EN", mode: train, night: true, times: ["19:39-09:20"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Ljubljana, to: Munich, service: "114", mode: train, times: ["11:10-17:40"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Ljubljana, to: Munich, service: "114", mode: train, runs: "fri,sat", times: ["22:17-05:50"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Prague, to: Warsaw, service: "IC Silesia", mode: train, times: ["06:08-14:58", "12:23-21:06", "14:08-23:06"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Warsaw, to: Prague, service: "IC Silesia", mode: train, times: ["05:03-13:47", "13:02-21:47"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Prague, to: Krakow, service: "LEO", mode: train, times: ["06:08-12:27", "10:08-16:17", "12:23-18:37", "14:08-20:05"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Prague, to: Krakow, service: "LEO", mode: train, runs: "sat,sun", times: ["17:23-00:42"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Warsaw, to: Bratislava, service: "IC Batory", mode: train, times: ["08:54-17:15", "09:02-17:15"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Bratislava, to: Warsaw, service: "EC", mode: train, times: ["10:46-19:16"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Munich, to: Warsaw, service: "IC Chopin", mode: train, night: true, times: ["18:35-08:38"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Warsaw, to: Munich, service: "IC Chopin", mode: train, night: true, times: ["18:54-10:25", "19:41-10:25"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Amsterdam, to: Zürich, service: "IC", mode: train, night: true, runs: "fri", times: ["21:01-08:45"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Amsterdam, to: Zürich, service: "IC", mode: train, night: true, runs: "mon-thu,sat,sun", times: ["21:01-08:05"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Zürich, to: Amsterdam, service: "IC", mode: train, night: true, runs: "fri", times: ["21:57-08:59"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Zürich, to: Amsterdam, service: "IC", mode: train, night: true, runs: "mon-thu,sat", times: ["21:59-08:59"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Zürich, to: Amsterdam, service: "IC", mode: train, night: true, runs: "sun", times: ["19:36-08:59"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Amsterdam, to: Vienna, service: "NJ", mode: train, night: true, runs: "mon-fri", times: ["19:00-10:09"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Amsterdam, to: Vienna, service: "NJ", mode: train, night: true, runs: "sat,sun", times: ["19:01-10:09"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Vienna, to: Amsterdam, service: "NJ", mode: train, night: true, times: ["18:10-09:59"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Vienna, to: Florence, service: "EN", mode: train, night: true, times: ["20:05-06:48"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Rome, to: Venice, service: "FR", mode: train, times: ["06:30-10:34", "07:30-11:34", "08:30-12:34", "09:30-13:34", "10:30-14:34", "11:32-15:34",
+      "12:25-16:34", "13:35-17:34", "14:30-18:34", "15:30-19:34", "16:30-20:34", "16:40-20:34",
+      "19:30-23:34", "22:35-06:20"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Rome, to: Venice, service: "FR", mode: train, runs: "fri,sat,sun", times: ["10:40-14:34"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Rome, to: Venice, service: "FR", mode: train, runs: "mon-fri", times: ["16:25-19:56"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Rome, to: Venice, service: "FR", mode: train, runs: "mon-thu", times: ["18:35-22:55"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Trieste, to: Rome, service: "IC", mode: train, times: ["07:21-16:20", "13:27-22:20", "18:47-06:35"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Trieste, to: Rome, service: "IC", mode: train, runs: "fri,sat,sun", times: ["06:38-12:07"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Trieste, to: Rome, service: "IC", mode: train, runs: "mon-thu", times: ["06:38-12:04"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Helsinki, to: Haparanda, service: "IC", mode: train, runs: "fri,sun", times: ["08:20-14:30"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Helsinki, to: Haparanda, service: "IC", mode: train, runs: "mon-thu", times: ["05:03-12:23"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Helsinki, to: Haparanda, service: "IC", mode: train, runs: "sat", times: ["23:04-08:27"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Helsinki, to: Haparanda, service: "IC", mode: train, runs: "sun", times: ["08:26-14:30"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Haparanda, to: Helsinki, service: "IC", mode: train, runs: "fri", times: ["16:00-23:39"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Haparanda, to: Helsinki, service: "IC", mode: train, runs: "sun", times: ["13:24-21:39"], query: "*", checked: 2026-12-12, source: transitous}
