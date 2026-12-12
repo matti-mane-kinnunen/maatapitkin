@@ -156,6 +156,8 @@ places:
   Tirana: {lat: 41.328, lon: 19.818, capital: true, country: "AL", aliases: [Tirane, Tiranë]}  # corrected by hand 31.10.2026
   Vitoria-Gasteiz: {lat: 42.842, lon: -2.673, country: "ES", db: 7100127}  # added by add_leg.py
   Faro: {lat: 37.020, lon: -7.941, country: "PT", db: 9400033}  # added by add_leg.py
+  Huelva: {lat: 37.260, lon: -6.945, country: ES, db: 7100036}  # station and bus station, set by hand 12.12.2026
+  Leon: {lat: 42.594, lon: -5.578, country: ES, aliases: [León], db: 7100015}  # station, set by hand 12.12.2026 (namesakes in Mexico and Nicaragua)
   Brest: {lat: 48.388, lon: -4.480, country: "FR", db: 8700434}  # added by add_leg.py
   Penzance: {lat: 50.122, lon: -5.532, country: "GB", db: 7001829}  # added by add_leg.py
   Nantes: {lat: 47.217, lon: -1.542, country: "FR", db: 8700020}  # added by add_leg.py

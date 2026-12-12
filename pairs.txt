@@ -1187,10 +1187,10 @@ Amsterdam -> Zürich : *
 Zürich -> Amsterdam : *
 Amsterdam -> Vienna : *
 Vienna -> Amsterdam : *
-Prague -> Zürich : *
-Zürich -> Prague : *
+Prague -> Zürich : EN 40458 night 18:31-10:05     # Matti, bahn.de 12.12.2026 (after the timetable change); Transitous found no direct trains
+Zürich -> Prague : EN 40459 night 19:59-09:25     # Matti, bahn.de 12.12.2026
 Vienna -> Florence : *
-Florence -> Vienna : *
+Florence -> Vienna : NJ 40294 night 21:48-09:06   # Matti, bahn.de 12.12.2026, from Firenze Campo di Marte
 # Italy
 Rome -> Venice : *
 Trieste -> Rome : *
@@ -1200,3 +1200,49 @@ Haparanda -> Helsinki : *
 # Kyiv <-> Chisinau (UZ/CFM 353, not in Transitous): times from the Open Night Train Database, daily; check with UZ
 Kyiv -> Chisinau : UZ 353 night 17:04-10:35
 Chisinau -> Kyiv : UZ 353 night 19:52-12:38
+
+# -- Southern Portugal <-> Spain: FlixBus Faro (Alfândega) <-> Huelva (Matti, 12.12.2026); local times, Spain an hour ahead.
+#    A 02:00 Faro departure left out (night-time boarding). Run days not checked, entered as daily.
+Faro -> Huelva : FlixBus 11:15 bus 11:15-14:15
+Faro -> Huelva : FlixBus 16:50 bus 16:50-19:15
+Faro -> Huelva : FlixBus 19:40 bus 19:40-22:40
+Huelva -> Faro : FlixBus 09:00 bus 09:00-09:45
+Huelva -> Faro : FlixBus 11:15 bus 11:15-11:55
+Huelva -> Faro : FlixBus 14:05 bus 14:05-14:50
+Huelva -> Faro : FlixBus 19:00 bus 19:00-19:45
+Sevilla -> Huelva : *
+Huelva -> Sevilla : *
+
+# -- Albania, North Macedonia, Bulgaria: daily buses (Matti, FlixBus site, 12.12.2026); local times, Sofia an hour ahead
+Tirana -> Skopje : Ido Tours 08:00 bus 08:00-12:40    # from Tirana East Gate
+Tirana -> Skopje : HAK Bus 09:00 bus 09:00-13:50
+Tirana -> Skopje : Ido Tours 19:00 bus 19:00-23:40
+Skopje -> Tirana : Ido Tours 08:10 bus 08:10-13:20    # to Tirana East Gate
+Skopje -> Tirana : HAK Bus 09:00 bus 09:00-14:20
+Skopje -> Tirana : Drita Travel 16:00 bus 16:00-22:30 # to Kamëz DT station, on Tirana's northern edge
+Skopje -> Sofia : Makedonija 07:00 bus 07:00-12:40
+Skopje -> Sofia : Kaleia 17:30 bus 17:30-23:30
+Sofia -> Skopje : Kaleia 07:00 bus 07:00-11:00
+Sofia -> Skopje : Makedonija 17:30 bus 17:30-21:30
+
+# -- Split <-> Sarajevo and Belgrade <-> Sofia: daily FlixBus (Matti, 12.12.2026); local times, Sofia an hour ahead
+Split -> Sarajevo : FlixBus 07:30 bus 07:30-14:25      # Globtour Međugorje
+Split -> Sarajevo : FlixBus 13:30 bus 13:30-19:50
+Sarajevo -> Split : FlixBus 06:00 bus 06:00-13:30
+Sarajevo -> Split : FlixBus 15:00 bus 15:00-21:15
+Belgrade -> Sofia : FlixBus 14:30 bus 14:30-22:00      # Karat-S, from Belgrade AS
+Sofia -> Belgrade : FlixBus 09:00 bus 09:00-14:00      # Trans-Jug
+Zagreb -> Belgrade : FlixBus 09:00 bus 09:00-14:30     # daily (Matti, 12.12.2026); Belgrade AS
+Zagreb -> Belgrade : FlixBus 14:00 bus 14:00-19:30
+Zagreb -> Belgrade : FlixBus 16:45 bus 16:45-22:15
+Belgrade -> Zagreb : FlixBus 07:30 bus 07:30-13:00
+Belgrade -> Zagreb : FlixBus 11:30 bus 11:30-17:00
+Belgrade -> Zagreb : FlixBus 16:15 bus 16:15-21:45
+
+# -- Podgorica <-> Tirana buses (Matti, FlixBus site, 12.12.2026); run days not checked, entered as daily
+Podgorica -> Tirana : Jadran Ekspres 13:00 bus 13:00-16:40   # to Tirana East Gate
+Podgorica -> Tirana : Drita Travel 16:00 bus 16:00-19:15     # to Tirana East Gate (also stops at the airport bus station 18:45)
+Tirana -> Podgorica : Drita Travel 06:30 bus 06:30-09:10     # from the Tirana airport bus station, ~17 km from the centre - allow time to get there
+Tirana -> Podgorica : Jadran Ekspres 10:15 bus 10:15-15:30   # from Tirana East Gate
+Madrid -> Leon : *
+Leon -> Madrid : *

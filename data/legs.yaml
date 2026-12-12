@@ -4408,3 +4408,39 @@ legs:
   - {from: Helsinki, to: Haparanda, service: "IC", mode: train, runs: "sun", times: ["08:26-14:30"], query: "*", checked: 2026-12-12, source: transitous}
   - {from: Haparanda, to: Helsinki, service: "IC", mode: train, runs: "fri", times: ["16:00-23:39"], query: "*", checked: 2026-12-12, source: transitous}
   - {from: Haparanda, to: Helsinki, service: "IC", mode: train, runs: "sun", times: ["13:24-21:39"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Huelva, to: Faro, dep: "09:00", arr: "09:45", service: "FlixBus 09:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Huelva, to: Faro, dep: "11:15", arr: "11:55", service: "FlixBus 11:15", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Huelva, to: Faro, dep: "14:05", arr: "14:50", service: "FlixBus 14:05", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Huelva, to: Faro, dep: "19:00", arr: "19:45", service: "FlixBus 19:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Faro, to: Huelva, dep: "11:15", arr: "14:15", service: "FlixBus 11:15", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Faro, to: Huelva, dep: "16:50", arr: "19:15", service: "FlixBus 16:50", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Faro, to: Huelva, dep: "19:40", arr: "22:40", service: "FlixBus 19:40", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Tirana, to: Skopje, dep: "08:00", arr: "12:40", service: "Ido Tours 08:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Tirana, to: Skopje, dep: "09:00", arr: "13:50", service: "HAK Bus 09:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Tirana, to: Skopje, dep: "19:00", arr: "23:40", service: "Ido Tours 19:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Skopje, to: Tirana, dep: "08:10", arr: "13:20", service: "Ido Tours 08:10", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Skopje, to: Tirana, dep: "09:00", arr: "14:20", service: "HAK Bus 09:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Skopje, to: Tirana, dep: "16:00", arr: "22:30", service: "Drita Travel 16:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Skopje, to: Sofia, dep: "07:00", arr: "12:40", service: "Makedonija 07:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Skopje, to: Sofia, dep: "17:30", arr: "23:30", service: "Kaleia 17:30", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Sofia, to: Skopje, dep: "07:00", arr: "11:00", service: "Kaleia 07:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Sofia, to: Skopje, dep: "17:30", arr: "21:30", service: "Makedonija 17:30", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Split, to: Sarajevo, dep: "07:30", arr: "14:25", service: "FlixBus 07:30", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Split, to: Sarajevo, dep: "13:30", arr: "19:50", service: "FlixBus 13:30", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Sarajevo, to: Split, dep: "06:00", arr: "13:30", service: "FlixBus 06:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Sarajevo, to: Split, dep: "15:00", arr: "21:15", service: "FlixBus 15:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Belgrade, to: Sofia, dep: "14:30", arr: "22:00", service: "FlixBus 14:30", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Sofia, to: Belgrade, dep: "09:00", arr: "14:00", service: "FlixBus 09:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Zagreb, to: Belgrade, dep: "09:00", arr: "14:30", service: "FlixBus 09:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Zagreb, to: Belgrade, dep: "14:00", arr: "19:30", service: "FlixBus 14:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Zagreb, to: Belgrade, dep: "16:45", arr: "22:15", service: "FlixBus 16:45", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Belgrade, to: Zagreb, dep: "07:30", arr: "13:00", service: "FlixBus 07:30", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Belgrade, to: Zagreb, dep: "11:30", arr: "17:00", service: "FlixBus 11:30", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Belgrade, to: Zagreb, dep: "16:15", arr: "21:45", service: "FlixBus 16:15", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Podgorica, to: Tirana, dep: "13:00", arr: "16:40", service: "Jadran Ekspres 13:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Podgorica, to: Tirana, dep: "16:00", arr: "19:15", service: "Drita Travel 16:00", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Tirana, to: Podgorica, dep: "06:30", arr: "09:10", service: "Drita Travel 06:30", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Tirana, to: Podgorica, dep: "10:15", arr: "15:30", service: "Jadran Ekspres 10:15", mode: bus, checked: 2026-12-12, source: manual}
+  - {from: Prague, to: Zürich, dep: "18:31", arr: "10:05", service: "EN 40458", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Zürich, to: Prague, dep: "19:59", arr: "09:25", service: "EN 40459", mode: train, night: true, checked: 2026-12-12, source: manual}
+  - {from: Florence, to: Vienna, dep: "21:48", arr: "09:06", service: "NJ 40294", mode: train, night: true, checked: 2026-12-12, source: manual}
