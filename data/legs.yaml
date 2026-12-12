@@ -4462,3 +4462,5 @@ legs:
   - {from: Leon, to: Madrid, dep: "10:32", arr: "12:52", service: "A 4080", mode: train, checked: 2026-12-12, source: manual}
   - {from: Leon, to: Madrid, dep: "17:09", arr: "19:24", service: "A 4140", mode: train, checked: 2026-12-12, source: manual}
   - {from: Leon, to: Madrid, dep: "18:53", arr: "21:12", service: "A 4170", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Barcelona, to: Marseille, service: "AVE", mode: train, times: ["16:31-21:30"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Barcelona, to: Montpellier, service: "AVE", mode: train, times: ["08:14-11:20", "09:20-12:39", "16:31-19:45"], query: "*", checked: 2026-12-12, source: transitous}
