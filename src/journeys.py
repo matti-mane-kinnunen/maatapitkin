@@ -10,6 +10,7 @@ Times inside the router are minutes since 00:00 on the start date (day 1).
 from __future__ import annotations
 
 import datetime as dt
+import functools
 import heapq
 import re
 from dataclasses import dataclass, field
@@ -51,6 +52,7 @@ def fmt_dur(mins: int) -> str:
     return f"{mins // 60} h {mins % 60:02d} min"
 
 
+@functools.lru_cache(maxsize=None)
 def norm_service(s: str) -> str:
     return re.sub(r"\s+", "", str(s or "")).upper()
 
@@ -226,6 +228,7 @@ class Router:
         q0, q1 = str(s.get("quiet_hours", "00:00-05:00")).replace("–", "-").split("-")
         self.quiet = (hm(q0), hm(q1))
         self.out: dict[str, list[Leg]] = {}
+        self._runs: dict[tuple[int, int], bool] = {}
         # only departures that can run in the next `search_days` days (14): a GTFS import holds months of
         # timetable in date-bound entries, and the search skipping them one by one was 9x slower (US, D-67)
         last = start_date + dt.timedelta(days=int(s.get("search_days", 14)))
@@ -237,6 +240,15 @@ class Router:
             if (leg.valid_to and leg.valid_to < start_date) or (leg.valid_from and leg.valid_from > last):
                 continue
             self.out.setdefault(leg.frm, []).append(leg)
+
+    def runs(self, leg: Leg, day: int) -> bool:
+        """leg.runs_on() for day `day` of the search (0 = start date), remembered: the same
+        departure is asked about millions of times per search."""
+        key = (leg.idx, day)
+        r = self._runs.get(key)
+        if r is None:
+            r = self._runs[key] = leg.runs_on(self.start_date + dt.timedelta(days=day))
+        return r
 
     def date_of(self, t: int) -> dt.date:
         return self.start_date + dt.timedelta(days=t // DAY)
@@ -303,7 +315,7 @@ class Router:
             return t
         for k in range(0, self.max_nights + 2):
             t = (ready // DAY + k) * DAY + leg.dep
-            if t < ready or not leg.runs_on(self.date_of(t)):
+            if t < ready or not self.runs(leg, t // DAY):
                 continue
             if not leg.night and self.in_quiet(t):               # no ordinary trains in the quiet hours
                 continue
@@ -345,10 +357,11 @@ class Router:
                 continue
             inc_leg = self.net.legs[inc] if inc >= 0 else None
             for leg in self.out.get(node, []):
-                dep = self.board(t, t + self.change_time(node, inc_leg, leg), leg, first_leg=inc_leg is None)
+                ct = self.change_time(node, inc_leg, leg)
+                dep = self.board(t, t + ct, leg, first_leg=inc_leg is None)
                 if dep is None:
                     continue
-                same_train = inc_leg is not None and self.change_time(node, inc_leg, leg) == 0 and dep == t
+                same_train = inc_leg is not None and ct == 0 and dep == t
                 nc = c + (0 if inc_leg is None or same_train else 1)
                 nh = h + (self.stay_nights(t, dep, leg) if inc_leg is not None else 0)
                 nt = dep + leg.duration
