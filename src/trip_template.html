@@ -68,6 +68,11 @@ li.bahn a { font-size: 13px; color: var(--muted); text-underline-offset: 2px; }
 li.bahn a:hover { color: var(--fg); }
 #map .dot { fill: var(--dot); }
 #map .dot.cap { fill: var(--cap); }
+#map .hov { fill: none; stroke: var(--stop); stroke-width: 2; vector-effect: non-scaling-stroke; pointer-events: none; }
+#map.near { cursor: pointer; }
+#tip { position: absolute; pointer-events: none; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 6px;
+  padding: 2px 7px; font-size: 13px; font-weight: 600; white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.12); transform: translate(10px, -130%); }
+#tip span { font-weight: 400; color: var(--muted); }
 #map .stop circle { fill: var(--stop); stroke: var(--bg); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
 #map .stop text { fill: #fff; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
 #map .lab { fill: var(--fg); paint-order: stroke; stroke: var(--bg); stroke-width: 3px; stroke-linejoin: round; font-weight: 600; }
@@ -139,8 +144,9 @@ footer { color: var(--muted); font-size: 13px; padding-bottom: 30px; }
     </div>
     <div id="mapbox">
       <svg id="map" viewBox="0 0 __W__ __H__" xmlns="http://www.w3.org/2000/svg">
-        <g class="land">__BASEMAP__</g><g class="edges"></g><g class="dots"></g><g class="route"></g><g class="stops"></g><g class="labs"></g>
+        <g class="land">__BASEMAP__</g><g class="edges"></g><g class="dots"></g><g class="route"></g><g class="stops"></g><g class="labs"></g><circle class="hov" r="0"></circle>
       </svg>
+      <div id="tip" hidden></div>
       <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zfit" aria-label="Show all">⤢</button></div>
     </div>
     <div class="legend"><span><svg viewBox="0 0 26 10"><line x1="2" y1="5" x2="24" y2="5" stroke="var(--route)" stroke-width="3"/></svg>train</span><span><svg viewBox="0 0 26 10"><line x1="2" y1="5" x2="24" y2="5" stroke="var(--night)" stroke-width="3"/></svg>night train</span><span><svg viewBox="0 0 26 10"><line x1="2" y1="5" x2="24" y2="5" stroke="var(--route)" stroke-width="3" stroke-dasharray="6 5"/></svg>ferry or bus</span></div>
@@ -362,12 +368,43 @@ $("zin").onclick = () => zoom(1 / 1.6); $("zout").onclick = () => zoom(1.6); $("
 const toMap = e => { const r = map.getBoundingClientRect(); return [vb[0] + (e.clientX - r.left) / r.width * vb[2], vb[1] + (e.clientY - r.top) / r.height * vb[3]]; };
 map.addEventListener("wheel", e => { e.preventDefault(); const [x, y] = toMap(e); zoom(e.deltaY > 0 ? 1.25 : 0.8, x, y); }, { passive: false });
 let drag = null;
-map.addEventListener("pointerdown", e => { drag = [e.clientX, e.clientY, vb[0], vb[1]]; map.setPointerCapture(e.pointerId); });
+// Hover a dot: its name; click it (without dragging): it goes into "+ add a city", as if typed there
+// (Matti, 12.12.2026: click the route on the map). The nearest dot within a few pixels counts.
+const tip = $("tip"), hov = map.querySelector(".hov");
+function nearest(e) {
+  // the SVG's own screen transform: the drawing can be letterboxed inside the element (max-height)
+  const m = map.getScreenCTM(); if (!m) return null;
+  const q = new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse()), mx = q.x, my = q.y;
+  const lim = (e.pointerType === "touch" ? 16 : 9) / m.a;
+  let best = null, bd = lim * lim;
+  for (const k of keys) { const p = D.places[k], d = (p.x - mx) ** 2 + (p.y - my) ** 2; if (d < bd) { bd = d; best = k; } }
+  return best;
+}
+function hover(k, e) {
+  map.classList.toggle("near", !!k);
+  if (!k) { tip.hidden = true; hov.setAttribute("r", 0); return; }
+  const p = D.places[k], box = $("mapbox").getBoundingClientRect();
+  hov.setAttribute("cx", p.x); hov.setAttribute("cy", p.y); hov.setAttribute("r", 6 * vb[2] / W);
+  tip.replaceChildren(k, el("span", {}, S.start ? " · click to add" : " · click to start here"));
+  tip.style.left = (e.clientX - box.left) + "px"; tip.style.top = (e.clientY - box.top) + "px"; tip.hidden = false;
+}
+map.addEventListener("pointerdown", e => { drag = [e.clientX, e.clientY, vb[0], vb[1], false]; map.setPointerCapture(e.pointerId); });
 map.addEventListener("pointermove", e => {
-  if (!drag) return; const r = map.getBoundingClientRect();
+  if (!drag) { hover(nearest(e), e); return; }
+  if (Math.abs(e.clientX - drag[0]) + Math.abs(e.clientY - drag[1]) > 5) drag[4] = true;   // a drag, not a click
+  if (!drag[4]) return;
+  hover(null);
+  const r = map.getBoundingClientRect();
   vb[0] = drag[2] - (e.clientX - drag[0]) / r.width * vb[2]; vb[1] = drag[3] - (e.clientY - drag[1]) / r.height * vb[3]; setVB();
 });
-map.addEventListener("pointerup", () => { drag = null; });
+map.addEventListener("pointerup", e => {
+  const moved = drag && drag[4]; drag = null;
+  if (moved) return;
+  const k = nearest(e); if (!k) return;
+  const add = $("add"); add.value = k; add.dispatchEvent(new Event("change"));
+  hover(e.pointerType === "touch" ? null : k, e);
+});
+map.addEventListener("pointerleave", () => { if (!drag) hover(null); });
 function fitTo(places) {
   const pts = places.map(xy).filter(Boolean); if (!pts.length) return;
   const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
