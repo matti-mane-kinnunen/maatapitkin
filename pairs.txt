@@ -1363,3 +1363,13 @@ Sarajevo -> Belgrade : Globtour 18:00 bus 18:00-01:20   # arrives after midnight
 Sarajevo -> Belgrade : Globtour 21:00 bus night 21:00-06:15
 Belgrade -> Sarajevo : Globtour 18:00 bus 18:00-01:10   # arrives after midnight
 Belgrade -> Sarajevo : Globtour 22:00 bus night 22:00-06:35
+
+# -- Missing legs (Matti, 12.12.2026) --
+Sevilla -> Madrid : *
+Cádiz -> Madrid : *
+Cádiz -> Sevilla : *
+Marseille -> Strasbourg : *
+Lyon -> Strasbourg : *
+Lyon -> Brussels : *
+Wroclaw -> Warsaw : *
+Kolding -> Hamburg : *
