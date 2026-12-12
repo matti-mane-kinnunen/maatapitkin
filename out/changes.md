@@ -52,7 +52,7 @@ _Door-to-door times to capitals for Tue 24.11.2026, compared with Tue 17.11.2026
 
 ### Helsinki
 
-- from 17:00, **faster:** Ankara −24 h 00 (114 h 41 → 90 h 41); Belfast −7 h 00 (72 h 23 → 65 h 23); Dublin −6 h 00 (67 h 25 → 61 h 25); Warsaw −3 h 56 (41 h 45 → 37 h 49); Brussels −1 h 00 (41 h 00 → 40 h 00); Monaco −1 h 00 (50 h 52 → 49 h 52); Rabat −1 h 00 (76 h 47 → 75 h 47); Zagreb −33 min (51 h 23 → 50 h 50); Paris −31 min (41 h 30 → 40 h 59); Vienna −30 min (41 h 13 → 40 h 43)
+- from 17:00, **faster:** Ankara −24 h 00 (114 h 41 → 90 h 41); Sarajevo −14 h 20 (76 h 20 → 62 h 00); Belfast −7 h 00 (72 h 23 → 65 h 23); Dublin −6 h 00 (67 h 25 → 61 h 25); Warsaw −3 h 56 (41 h 45 → 37 h 49); Brussels −1 h 00 (41 h 00 → 40 h 00); Monaco −1 h 00 (50 h 52 → 49 h 52); Rabat −1 h 00 (76 h 47 → 75 h 47); Zagreb −33 min (51 h 23 → 50 h 50); Paris −31 min (41 h 30 → 40 h 59); Vienna −30 min (41 h 13 → 40 h 43)
 - from 17:00, **slower:** Valletta +22 h 00 (78 h 40 → 100 h 40); Vilnius +14 h 55 (13 h 58 → 28 h 53); Kyiv +12 h 11 (50 h 19 → 62 h 30); Riga +4 h 02 (9 h 14 → 13 h 16); San Marino +1 h 00 (47 h 25 → 48 h 25)
 - from 17:00, **now reachable:** Vaduz (41 h 52)
 - without night trains, **faster:** Ankara −25 h 44 (138 h 41 → 112 h 57); Sofia −22 h 41 (99 h 06 → 76 h 25); Belfast −7 h 00 (72 h 23 → 65 h 23); Chisinau −6 h 00 (101 h 25 → 95 h 25); Dublin −6 h 00 (67 h 25 → 61 h 25); Lisbon −2 h 30 (97 h 25 → 94 h 55); Bucharest −1 h 13 (78 h 15 → 77 h 02); Rabat −1 h 00 (100 h 47 → 99 h 47); Warsaw −58 min (44 h 25 → 43 h 27)

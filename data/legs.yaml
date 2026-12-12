@@ -4749,3 +4749,67 @@ legs:
   - {from: Sarajevo, to: Belgrade, dep: "21:00", arr: "06:15", service: "Globtour 21:00", mode: bus, night: true, checked: 2026-12-12, source: manual}
   - {from: Belgrade, to: Sarajevo, dep: "18:00", arr: "01:10", service: "Globtour 18:00", mode: bus, night: true, checked: 2026-12-12, source: manual}
   - {from: Belgrade, to: Sarajevo, dep: "22:00", arr: "06:35", service: "Globtour 22:00", mode: bus, night: true, checked: 2026-12-12, source: manual}
+  - {from: Nice, to: Paris, service: "TGV INOUI", mode: train, times: ["05:58-11:48", "09:55-15:50", "11:55-17:50", "14:58-20:40", "16:55-22:40"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Nice, to: Paris, service: "TGV INOUI", mode: train, runs: "fri,sat,sun", times: ["19:00-09:15"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Nice, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-fri,sun", times: ["15:55-21:51"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Nice, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-thu", times: ["19:00-06:55"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Nice, to: Paris, service: "TGV INOUI", mode: train, runs: "sat,sun", times: ["07:55-13:50"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Donostia, to: Irun, service: "C1", mode: train, times: ["06:33-06:58", "06:48-07:22", "12:37-13:12", "13:33-14:07", "13:53-14:18", "18:03-18:37",
+      "21:04-21:25", "23:18-23:43", "23:25-00:00"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Donostia, to: Irun, service: "C1", mode: train, runs: "mon-fri", times: ["06:03-06:37", "07:09-07:34", "07:18-07:43", "07:43-08:08", "08:02-08:27", "08:20-08:45",
+      "08:38-09:03", "08:57-09:23", "09:06-09:31", "09:24-09:50", "09:40-10:05", "10:01-10:27",
+      "10:54-11:22", "12:03-12:37", "12:17-12:37", "12:24-12:49", "14:15-14:40", "14:23-14:48",
+      "15:01-15:26", "15:30-15:55", "15:48-16:13", "16:51-17:16", "17:12-17:38", "17:33-17:58",
+      "17:48-18:13", "18:23-18:48", "18:33-19:07", "18:53-19:18", "19:03-19:37", "19:17-19:37",
+      "20:19-20:44", "20:50-21:15", "21:15-21:41", "21:53-22:18", "22:15-22:40", "22:48-23:13"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Donostia, to: Irun, service: "C1", mode: train, runs: "mon-fri,sat", times: ["10:33-10:58", "10:48-11:22", "11:13-11:38", "11:33-12:07", "11:53-12:18", "12:48-13:22",
+      "13:17-13:42", "15:23-15:48", "16:23-16:48", "16:33-17:07", "19:18-19:52", "19:45-20:10",
+      "20:43-21:09"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Donostia, to: Irun, service: "C1", mode: train, runs: "mon-fri,sun", times: ["14:33-15:07"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Donostia, to: Irun, service: "C1", mode: train, runs: "sat", times: ["07:54-08:22", "08:21-08:46", "08:43-09:07", "09:32-09:57", "12:15-12:40", "14:03-14:37",
+      "14:32-14:57", "15:02-15:27", "15:43-16:07", "16:43-17:07", "17:05-17:30", "17:19-17:44",
+      "19:06-19:31", "20:08-20:33", "20:22-20:57"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Donostia, to: Irun, service: "C1", mode: train, runs: "sat,sun", times: ["07:03-07:37", "07:25-07:50", "07:48-08:22", "08:03-08:37", "08:33-09:07", "08:53-09:18",
+      "09:03-09:37", "09:55-10:20", "15:33-16:07", "15:53-16:18", "16:03-16:37", "17:33-18:07",
+      "17:53-18:18", "18:33-18:58", "18:48-19:22", "21:13-21:38", "21:50-22:16", "22:18-22:43",
+      "22:33-23:07", "22:48-23:22"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Donostia, to: Irun, service: "C1", mode: train, runs: "sun", times: ["00:18-00:52", "00:48-01:22", "01:18-01:52", "01:48-02:22", "02:18-02:52", "02:48-03:22",
+      "03:18-03:52", "03:48-04:22", "04:18-04:52", "04:48-05:22", "05:18-05:52", "05:48-06:22",
+      "08:18-08:52", "09:18-09:52", "09:33-10:07", "10:18-10:52", "10:26-10:52", "10:33-11:07",
+      "10:43-11:07", "10:58-11:23", "11:18-11:52", "11:24-11:52", "11:36-12:01", "11:48-12:22",
+      "12:13-12:38", "13:03-13:28", "13:18-13:52", "13:43-14:07", "14:18-14:52", "14:53-15:18",
+      "15:03-15:37", "15:05-15:37", "15:18-15:52", "16:33-16:58", "16:48-17:22", "17:13-17:38",
+      "19:16-19:41", "19:46-20:11", "20:03-20:37", "20:17-20:37", "20:28-20:53"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Donostia, to: Vitoria-Gasteiz, service: "Intercity", mode: train, times: ["08:36-10:30", "11:30-13:35", "13:55-15:59", "16:48-18:41", "20:33-22:32"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Donostia, to: Vitoria-Gasteiz, service: "Intercity", mode: train, runs: "mon-fri", times: ["05:56-07:49"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Donostia, to: Vitoria-Gasteiz, service: "Intercity", mode: train, runs: "mon-fri,sat", times: ["06:20-08:20", "11:01-13:05"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Donostia, to: Vitoria-Gasteiz, service: "Intercity", mode: train, runs: "sun", times: ["11:00-13:04", "14:16-16:09"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Wroclaw, to: Berlin, service: "IC Ursa", mode: train, times: ["00:32-06:07", "07:27-11:07", "11:25-15:07", "15:25-19:07"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Sevilla, to: Madrid, service: "AVE", mode: train, times: ["06:05-08:53", "07:18-10:06", "08:00-11:07", "09:34-12:12", "10:52-13:33", "11:32-14:11",
+      "13:15-16:07", "14:30-17:08", "14:53-18:03", "15:55-18:34", "17:53-20:32", "18:54-21:46",
+      "20:52-23:43"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Sevilla, to: Madrid, service: "AVE", mode: train, runs: "fri,sun", times: ["12:30-15:08"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Sevilla, to: Madrid, service: "AVE", mode: train, runs: "mon-fri,sat", times: ["08:32-11:12"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Sevilla, to: Madrid, service: "AVE", mode: train, runs: "mon-fri,sun", times: ["15:33-18:09", "16:31-19:10", "19:32-22:10"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Sevilla, to: Madrid, service: "AVE", mode: train, runs: "mon-thu", times: ["06:35-09:14"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Sevilla, to: Madrid, service: "AVE", mode: train, runs: "sat", times: ["19:25-22:19"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Sevilla, to: Madrid, service: "AVE", mode: train, runs: "sun", times: ["17:17-19:56"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Cádiz, to: Madrid, service: "Intercity", mode: train, times: ["06:15-11:07", "13:10-18:03", "18:00-22:36"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Cádiz, to: Madrid, service: "Intercity", mode: train, runs: "fri,sun", times: ["16:05-20:54"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Cádiz, to: Madrid, service: "Intercity", mode: train, runs: "mon-fri", times: ["18:30-22:36"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Cádiz, to: Sevilla, service: "Regional", mode: train, times: ["06:15-07:54", "06:43-08:32", "08:40-10:20", "10:56-12:44", "13:10-14:47", "13:40-15:17",
+      "15:40-17:25", "17:24-19:06", "18:40-20:17", "19:40-21:32", "20:40-22:20"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Cádiz, to: Sevilla, service: "Regional", mode: train, runs: "fri,sun", times: ["16:05-17:42"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Cádiz, to: Sevilla, service: "Regional", mode: train, runs: "mon-fri", times: ["05:40-07:31", "09:37-11:20", "12:40-14:20", "14:36-16:20"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Marseille, to: Strasbourg, service: "ICE", mode: train, times: ["08:13-13:43", "09:48-15:54", "15:55-22:07"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Lyon, to: Strasbourg, service: "TGV INOUI", mode: train, times: ["08:32-12:24", "10:01-13:43", "11:40-15:54", "16:01-20:13", "18:00-22:07"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Lyon, to: Brussels, service: "TGV INOUI", mode: train, times: ["08:28-12:11", "11:00-15:26", "14:00-17:43", "17:00-20:43", "19:00-22:43"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Lyon, to: Brussels, service: "TGV INOUI", mode: train, runs: "mon-fri,sat", times: ["05:49-09:43"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Wroclaw, to: Warsaw, service: "IC 61108/9", mode: train, times: ["04:03-07:53", "05:13-09:02", "06:37-10:28", "07:42-11:10", "08:37-12:32", "09:42-13:10",
+      "10:37-14:28", "11:43-15:19", "13:37-17:10", "14:20-18:28", "15:23-19:33", "16:21-20:02",
+      "17:36-21:10", "18:46-22:49", "19:25-23:34", "23:17-04:04"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Kolding, to: Hamburg, service: "ECE", mode: train, times: ["08:14-11:28", "10:14-13:04", "12:14-15:28", "14:14-17:04", "16:14-19:03", "18:14-21:01"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Kolding, to: Hamburg, service: "ECE", mode: train, runs: "fri", times: ["18:25-21:32", "20:14-23:04"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Kolding, to: Hamburg, service: "ECE", mode: train, runs: "mon-thu,sun", times: ["18:40-21:55"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Kolding, to: Hamburg, service: "ECE", mode: train, runs: "sat", times: ["20:14-23:02"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Kolding, to: Hamburg, service: "ECE", mode: train, runs: "sun", times: ["20:14-22:59"], query: "*", checked: 2026-12-12, source: transitous}

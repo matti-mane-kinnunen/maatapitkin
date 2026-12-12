@@ -34,6 +34,7 @@ _leave Helsinki Tue 15.12.2026 from 17:00 · generated 12.12.2026. Change 20 min
 | Belgrade | Tue 15.12. 17:35 | Thu 17.12. 21:15 | 52 h 40 min | 9 | 2 | 0 | fewest changes: 64 h 40 min, 7 ch., 1 hotel |
 | Madrid | Tue 15.12. 17:35 | Thu 17.12. 22:42 | 54 h 07 min | 9 | 2 | 0 | fewest changes: 65 h 17 min, 6 ch., 1 hotel |
 | Dublin | Tue 15.12. 17:35 | Fri 18.12. 05:00 | 61 h 25 min | 6 | 3 | 0 |  |
+| Sarajevo | Tue 15.12. 17:35 | Fri 18.12. 06:35 | 62 h 00 min | 10 | 3 | 0 |  |
 | Kyiv | Tue 15.12. 17:35 | Fri 18.12. 08:05 | 62 h 30 min | 6 | 3 | 0 | fewest changes: 65 h 10 min, 5 ch., 0 hotel |
 | Bucharest | Tue 15.12. 17:35 | Fri 18.12. 08:23 | 62 h 48 min | 5 | 3 | 0 |  |
 | Belfast | Tue 15.12. 17:35 | Fri 18.12. 08:58 | 65 h 23 min | 7 | 3 | 0 |  |
@@ -43,7 +44,6 @@ _leave Helsinki Tue 15.12.2026 from 17:00 · generated 12.12.2026. Change 20 min
 | Lisbon | Tue 15.12. 17:35 | Fri 18.12. 17:00 | 73 h 25 min | 12 | 2 | 1 (Madrid) |  |
 | Sofia | Tue 15.12. 17:35 | Fri 18.12. 20:41 | 75 h 06 min | 7 | 3 | 0 |  |
 | Rabat | Tue 15.12. 17:35 | Fri 18.12. 19:22 | 75 h 47 min | 13 | 2 | 1 (Madrid) |  |
-| Sarajevo | Tue 15.12. 17:35 | Fri 18.12. 20:55 | 76 h 20 min | 5 | 2 | 1 (Zagreb) | fewest hotel nights: 76 h 20 min, 6 ch., 0 hotel |
 | Skopje | Tue 15.12. 17:35 | Fri 18.12. 21:45 | 77 h 10 min | 6 | 2 | 1 (Zagreb) | fewest hotel nights: 79 h 05 min, 11 ch., 0 hotel |
 | Chisinau | Tue 15.12. 17:35 | Fri 18.12. 23:00 | 77 h 25 min | 7 | 3 | 0 | fewest changes: 86 h 35 min, 6 ch., 0 hotel |
 | Podgorica | Tue 15.12. 17:35 | Sat 19.12. 05:44 | 85 h 09 min | 6 | 3 | 1 (Zagreb) | fewest hotel nights: 85 h 09 min, 7 ch., 0 hotel |
@@ -92,7 +92,7 @@ _Night trains and night buses left out; night ferries still used._
 | Andorra la Vella | Fri 18.12. 10:15 | 65 h 40 min | 8 | 2 (Köln, Barcelona) | same |
 | Belgrade | Fri 18.12. 13:15 | 68 h 40 min | 7 | 2 (Hamburg, Szeged) | +16 h 00 min |
 | Kyiv | Fri 18.12. 15:58 | 70 h 23 min | 8 | 2 (Berlin, Lviv) | +7 h 53 min |
-| Sarajevo | Fri 18.12. 20:55 | 76 h 20 min | 8 | 2 (Berlin, Zagreb) | same |
+| Sarajevo | Fri 18.12. 20:55 | 76 h 20 min | 8 | 2 (Berlin, Zagreb) | +14 h 20 min |
 | Sofia | Fri 18.12. 22:00 | 76 h 25 min | 8 | 2 (Hamburg, Szeged) | +1 h 19 min |
 | Bucharest | Fri 18.12. 22:37 | 77 h 02 min | 5 | 2 (Hamburg, Budapest) | +14 h 14 min |
 | Skopje | Fri 18.12. 21:45 | 77 h 10 min | 8 | 2 (Hamburg, Szeged) | same |
@@ -142,6 +142,7 @@ _Night trains and night buses left out; night ferries still used._
 | Belgrade | Tue 15.12. 05:26 | Thu 17.12. 18:35 | 62 h 09 min | arrives 2 h 40 min earlier |
 | Madrid | – | – | – | no gain: take the 17:00 journey |
 | Dublin | – | – | – | no gain: take the 17:00 journey |
+| Sarajevo | – | – | – | no gain: take the 17:00 journey |
 | Kyiv | – | – | – | no gain: take the 17:00 journey |
 | Bucharest | – | – | – | no gain: take the 17:00 journey |
 | Belfast | – | – | – | no gain: take the 17:00 journey |
@@ -151,7 +152,6 @@ _Night trains and night buses left out; night ferries still used._
 | Lisbon | – | – | – | no gain: take the 17:00 journey |
 | Sofia | – | – | – | no gain: take the 17:00 journey |
 | Rabat | – | – | – | no gain: take the 17:00 journey |
-| Sarajevo | – | – | – | no gain: take the 17:00 journey |
 | Skopje | – | – | – | no gain: take the 17:00 journey |
 | Chisinau | – | – | – | no gain: take the 17:00 journey |
 | Podgorica | Tue 15.12. 05:26 | Fri 18.12. 05:44 | 73 h 18 min | arrives 24 h 00 min earlier |
@@ -287,6 +287,7 @@ _Night trains and night buses left out; night ferries still used._
 | Zaragoza | Thu 17.12. 21:46 | 53 h 11 min | 9 | 0 |
 | Villa San Giovanni | Thu 17.12. 21:46 | 53 h 11 min | 10 | 0 |
 | Lviv | Thu 17.12. 22:56 | 53 h 21 min | 6 | 0 |
+| Vitoria-Gasteiz | Thu 17.12. 22:32 | 53 h 57 min | 10 | 0 |
 | Messina | Thu 17.12. 23:00 | 54 h 25 min | 11 | 0 |
 | Valencia | Thu 17.12. 23:34 | 54 h 59 min | 9 | 0 |
 | Stranraer | Thu 17.12. 23:00 | 55 h 25 min | 11 | 0 |
@@ -300,7 +301,6 @@ _Night trains and night buses left out; night ferries still used._
 | Leon | Fri 18.12. 09:25 | 64 h 50 min | 10 | 1 |
 | Sevilla | Fri 18.12. 09:35 | 65 h 00 min | 10 | 1 |
 | Galway | Fri 18.12. 08:36 | 65 h 01 min | 7 | 0 |
-| Vitoria-Gasteiz | Fri 18.12. 09:52 | 65 h 17 min | 11 | 1 |
 | Malaga | Fri 18.12. 10:35 | 66 h 00 min | 10 | 1 |
 | Santiago de Compostela | Fri 18.12. 11:32 | 66 h 57 min | 10 | 1 |
 | Cádiz | Fri 18.12. 11:45 | 67 h 10 min | 11 | 1 |
@@ -975,6 +975,22 @@ _Fastest: 61 h 25 min, arrive Fri 18.12. 05:00, 6 changes, 0 hotel nights_
 - Wait 2 h 28 min in Holyhead
 - Fri 18.12. 01:30 → Fri 18.12. 05:00  **Holyhead → Dublin**  Irish Ferries 01:30  (night)
 
+### Sarajevo
+_Fastest: 62 h 00 min, arrive Fri 18.12. 06:35, 10 changes, 0 hotel nights_
+
+- Tue 15.12. 17:35 → Tue 15.12. 20:03  **Helsinki → Turku**  IC
+- Tue 15.12. 20:55 → Wed 16.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
+- Wed 16.12. 07:22 → Wed 16.12. 11:53  **Stockholm → Malmö**  X2 523
+- Wed 16.12. 12:20 → Wed 16.12. 12:58  **Malmö → Copenhagen**  6802
+- Wed 16.12. 14:13 → Wed 16.12. 19:03  **Copenhagen → Hamburg**  ECE
+- Wed 16.12. 20:28 → Thu 17.12. 09:18  **Hamburg → Vienna**  ICE  (night)
+- Thu 17.12. 09:40 → Thu 17.12. 12:35  **Vienna → Budapest**  xpress
+- Thu 17.12. 13:56 → Thu 17.12. 16:23  **Budapest → Szeged**  InterCity
+- Wait 1 h 41 min in Szeged
+- Thu 17.12. 18:04 → Thu 17.12. 19:24  **Szeged → Subotica**  SZ
+- Thu 17.12. 20:00 → Thu 17.12. 21:15  **Subotica → Belgrade**  IC
+- Thu 17.12. 22:00 → Fri 18.12. 06:35  **Belgrade → Sarajevo**  Globtour 22:00  (night)
+
 ### Kyiv
 _Fastest: 62 h 30 min, arrive Fri 18.12. 08:05, 6 changes, 0 hotel nights_
 
@@ -1178,33 +1194,6 @@ _Fastest: 75 h 47 min, arrive Fri 18.12. 19:22, 13 changes, 1 hotel nights_
 - Fri 18.12. 15:30 → Fri 18.12. 16:00  **Algeciras → Tarifa**  FRS shuttle 15:30
 - Fri 18.12. 17:00 → Fri 18.12. 17:00  **Tarifa → Tanger**  FRS 17:00
 - Fri 18.12. 18:00 → Fri 18.12. 19:22  **Tanger → Rabat**  Al Boraq
-
-### Sarajevo
-_Fastest: 76 h 20 min, arrive Fri 18.12. 20:55, 5 changes, 1 hotel nights_
-
-- Tue 15.12. 17:35 → Tue 15.12. 20:03  **Helsinki → Turku**  IC
-- Tue 15.12. 20:55 → Wed 16.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
-- Wait 4 h 13 min in Stockholm
-- Wed 16.12. 10:43 → Wed 16.12. 21:57  **Stockholm → Hamburg**  IC
-- Wed 16.12. 22:29 → Thu 17.12. 06:07  **Hamburg → Munich**  ICE  (night)
-- Wait 4 h 09 min in Munich
-- Thu 17.12. 10:16 → Thu 17.12. 19:25  **Munich → Zagreb**  EC
-- 🛏 Overnight in Zagreb (Thu 17.12. 19:25 → Fri 18.12. 12:30)
-- Fri 18.12. 12:30 → Fri 18.12. 20:55  **Zagreb → Sarajevo**  Coach 12:30
-
-### Sarajevo — fewest hotel nights
-_Fewest hotel nights: 76 h 20 min, arrive Fri 18.12. 20:55, 6 changes, 0 hotel nights_
-
-- Tue 15.12. 17:35 → Tue 15.12. 20:03  **Helsinki → Turku**  IC
-- Tue 15.12. 20:55 → Wed 16.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
-- Wait 4 h 13 min in Stockholm
-- Wed 16.12. 10:43 → Wed 16.12. 21:57  **Stockholm → Hamburg**  IC
-- Wed 16.12. 22:29 → Thu 17.12. 06:07  **Hamburg → Munich**  ICE  (night)
-- Thu 17.12. 06:55 → Thu 17.12. 10:28  **Munich → Zürich**  EC
-- Wait 10 h 12 min in Zürich
-- Thu 17.12. 20:40 → Fri 18.12. 10:30  **Zürich → Zagreb**  NJ  (night)
-- Wait 2 h 00 min in Zagreb
-- Fri 18.12. 12:30 → Fri 18.12. 20:55  **Zagreb → Sarajevo**  Coach 12:30
 
 ### Skopje
 _Fastest: 77 h 10 min, arrive Fri 18.12. 21:45, 6 changes, 1 hotel nights_
