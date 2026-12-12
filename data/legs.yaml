@@ -4486,3 +4486,4 @@ legs:
   - {from: Travemünde, to: Malmö, dep: "22:00", arr: "07:15", service: "Finnlines 22:00", mode: ferry, night: true, checked: 2026-12-12, source: manual}
   - {from: Santiago de Compostela, to: Porto, dep: "06:12", arr: "10:23", service: "R 12411 / IC 420", mode: train, checked: 2026-12-12, source: manual}
   - {from: Santiago de Compostela, to: Porto, dep: "16:46", arr: "19:35", service: "R 12431 / IC 422", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Porto, to: Santiago de Compostela, dep: "08:10", arr: "14:07", service: "IC 421 / R 12528", mode: train, checked: 2026-12-12, source: manual}
