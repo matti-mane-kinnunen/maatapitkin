@@ -766,7 +766,7 @@ function hover(name) {
       `${(NET.nearby || {})[name] ? "<br>" + T("nearby_head") + " " + NET.nearby[name].map(e => LN(e.name)).join(", ") : ""}` +
       `<br><span class="hint">${T("tip_click")}</span>`
     : name === NET.origin ? `<b>${LN(name)}</b><span class="hint">${T("tip_origin")}</span>`
-    : P[name].missing ? `<b>${LN(name)}</b><span class="hint">${T("tip_missing")}</span>`
+    : P[name].missing ? `<b>${LN(name)}</b><span class="hint">${T(P[name].no_route ? "tip_no_route" : "tip_missing")}</span>`
     : reachableWithNight(name) ? `<b>${LN(name)}</b><span class="hint">${T("tip_night_only")}</span>`
     : `<b>${LN(name)}</b><span class="hint">${T("tip_no_journey", { origin: LN(NET.origin), origin_from: ORIGIN_FROM })}</span>`;
   if (!isMain(name)) layoutCities(name);
@@ -945,7 +945,7 @@ function applyFilters() {
   const noRoute = q ? Object.keys(P).filter(n => n !== NET.origin && !routeOf(n) && namesOf(n).some(x => x.includes(q))) : [];
   for (const n of noRoute) {
     const li = document.createElement("li"); li.className = "noroute";
-    li.innerHTML = `<b>${LN(n)}</b>` + (P[n].missing ? T("search_missing")
+    li.innerHTML = `<b>${LN(n)}</b>` + (P[n].missing ? T(P[n].no_route ? "search_no_route" : "search_missing")
       : T("search_no_journey", { origin: LN(NET.origin), origin_from: ORIGIN_FROM }) + (NET.legs.some(l => l.from === n) ? T("search_departs_only") : ""));
     list.appendChild(li);
   }

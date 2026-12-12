@@ -252,3 +252,6 @@ stop_echo: {"one": "Zwischenhalt: {n} Nacht in {place}, nur auf der Reise nach {
 days_label: "An anderen Reisetagen"
 days_none: "keine Verbindung"
 days_title: "{day}: {dur}, an {when} – klicken, um an diesem Tag zu reisen"
+# a capital that cannot be reached year-round (no_route in places.yaml)
+tip_no_route: "Keine ganzjährige Fähre und kein Landweg"
+search_no_route: "Hauptstadt ohne ganzjährige Fähre und ohne Landweg"

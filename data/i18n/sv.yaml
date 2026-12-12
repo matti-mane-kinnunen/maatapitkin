@@ -252,3 +252,6 @@ stop_echo: {"one": "Uppehåll: {n} natt i {place}, bara på resan till {dest}.",
 days_label: "Samma resa andra dagar"
 days_none: "ingen förbindelse"
 days_title: "{day}: {dur}, framme {when} – klicka för att resa den dagen"
+# a capital that cannot be reached year-round (no_route in places.yaml)
+tip_no_route: "Ingen färja året runt och ingen väg över land"
+search_no_route: "Huvudstad utan färja året runt och utan väg över land"

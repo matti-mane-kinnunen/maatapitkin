@@ -251,3 +251,6 @@ stop_echo: {"one": "Stopover: {n} night in {place}, on the journey to {dest} onl
 days_label: "Same trip on other days"
 days_none: "no journey"
 days_title: "{day}: {dur}, arrives {when} – click to travel that day"
+# a capital that cannot be reached year-round (no_route in places.yaml)
+tip_no_route: "No year-round ferry or overland route"
+search_no_route: "Capital with no year-round ferry or overland route"

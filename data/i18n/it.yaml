@@ -248,3 +248,6 @@ stop_echo: {"one": "Tappa: {n} notte a {place}, solo per il viaggio verso {dest}
 days_label: "Lo stesso viaggio in altri giorni"
 days_none: "nessun collegamento"
 days_title: "{day}: {dur}, arrivo {when} – clicca per viaggiare quel giorno"
+# a capital that cannot be reached year-round (no_route in places.yaml)
+tip_no_route: "Nessun traghetto tutto l’anno né via di terra"
+search_no_route: "Capitale senza traghetto tutto l’anno né via di terra"

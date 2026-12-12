@@ -944,8 +944,6 @@ Barcelona -> Zaragoza : *
 # -- short branches --
 Warsaw -> Łódź : *
 Łódź -> Warsaw : *
-Berlin -> Szczecin : *
-Szczecin -> Berlin : *
 Madrid -> Murcia : *
 Murcia -> Madrid : *
 Madrid -> Alicante : *
@@ -1262,3 +1260,56 @@ Leon -> Madrid : A 4140 17:09-19:24
 Leon -> Madrid : A 4170 18:53-21:12
 Barcelona -> Marseille : *
 Barcelona -> Montpellier : *
+
+# -- Missing links (Matti, 12.12.2026) --
+Bari -> Rome : *
+Bari -> Milan : *
+Montpellier -> Paris : *
+L'Hospitalet -> Toulouse : *
+Irun -> Hendaye : *
+Hendaye -> Bordeaux : *
+Hendaye -> Paris : *
+Luxembourg -> Paris : *
+Lille -> Paris : *
+Paris -> Lille : *
+Bern -> Geneve : *
+Geneve -> Bern : *
+# Liechtenstein: train Zürich <-> Sargans, LIEmobil bus Sargans <-> Vaduz (Matti, 12.12.2026); hourly, entered as daily
+Zürich -> Sargans : SBB every 60 08:12-20:12 1:15
+Sargans -> Zürich : SBB every 60 08:27-20:27 0:55
+Sargans -> Vaduz : LIEmobil bus every 60 08:02-20:02 0:25
+Vaduz -> Sargans : LIEmobil bus every 60 08:11-20:11 0:31
+
+# -- New direct Riga <-> Vilnius train (LTG Link) via Daugavpils, daily (Matti, 12.12.2026); same time zone. The way from Finland towards Poland.
+Riga -> Vilnius : LTG Link 07:01 07:01-12:23
+Riga -> Daugavpils : LTG Link 07:01 07:01-09:47
+Daugavpils -> Vilnius : LTG Link 07:01 09:47-12:23
+Vilnius -> Riga : LTG Link 17:40 17:40-22:50
+Vilnius -> Daugavpils : LTG Link 17:40 17:40-20:04
+Daugavpils -> Riga : LTG Link 17:40 20:04-22:50
+
+# -- Poland <-> Sweden by sea: Polferries Gdańsk <-> Nynäshamn, Mon-Sat (Matti, 12.12.2026); trains to both ports
+Berlin -> Gdansk : *
+Gdansk -> Berlin : *
+Stockholm -> Nynäshamn : *
+Nynäshamn -> Stockholm : *
+Gdansk -> Nynäshamn : Polferries ferry night 18:00-12:00 mon-sat
+Nynäshamn -> Gdansk : Polferries ferry night 18:00-12:00 mon-sat
+
+# -- Finland <-> Germany by sea: Finnlines Helsinki (Vuosaari) <-> Travemünde, daily (Matti, 12.12.2026); local times, Germany an hour behind
+Helsinki -> Travemünde : Finnlines ferry night 15:00-21:00+1      # arrives the next day at 21:00, 31 h
+Travemünde -> Helsinki : Finnlines ferry night 02:00-10:00+1      # board in the evening; arrives the next day at 10:00, 31 h
+Hamburg -> Lübeck : *
+Lübeck -> Hamburg : *
+Lübeck -> Travemünde : *
+Travemünde -> Lübeck : *
+Hamburg -> Travemünde : *
+Travemünde -> Hamburg : *
+
+# -- Sweden <-> Germany by sea: Finnlines Malmö <-> Travemünde (Matti, 12.12.2026)
+Malmö -> Travemünde : Finnlines 10:00 ferry 10:00-19:00 tue-sat
+Malmö -> Travemünde : Finnlines 16:00 ferry night 16:00-00:45
+Malmö -> Travemünde : Finnlines 22:00 ferry night 22:00-07:00
+Travemünde -> Malmö : Finnlines 03:00 ferry night 03:00-11:45   # board in the evening
+Travemünde -> Malmö : Finnlines 10:00 ferry 10:00-19:15 tue-sat
+Travemünde -> Malmö : Finnlines 22:00 ferry night 22:00-07:15

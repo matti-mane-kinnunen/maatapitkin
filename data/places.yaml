@@ -129,6 +129,10 @@ places:
   Valga:      {lat: 57.775, lon: 26.053, country: "EE", min_transfer: 10, db: 2600011}  # small border/junction station, planned connections (D-36)
   Riga:       {lat: 56.945, lon: 24.114, capital: true, country: "LV", min_transfer: 10, db: 2500009}  # planned connection to Vilnius, 11 min (D-36)
   Vilnius: {lat: 54.670, lon: 25.285, capital: true, country: "LT", db: 2400008}  # added by add_leg.py
+  Daugavpils: {lat: 55.871, lon: 26.532, country: LV}  # station, set by hand 12.12.2026; stop of the Riga - Vilnius train
+  Nynäshamn: {lat: 58.903, lon: 17.948, country: SE, aliases: [Nynashamn]}  # station by the ferry port, set by hand 12.12.2026; Polferries to Gdańsk
+  Lübeck: {lat: 53.868, lon: 10.670, country: DE, aliases: [Luebeck, Lubeck], db: 8000237}  # Hauptbahnhof, set by hand 12.12.2026; change for Travemünde
+  Travemünde: {lat: 53.955, lon: 10.866, country: DE, aliases: [Travemuende, Travemunde, Lübeck-Travemünde, Travemünde Strand, Travemünde Skandinavienkai], db: 8003777}  # between Strand station and the Skandinavienkai ferry terminal, set by hand 12.12.2026; Finnlines to Helsinki
   Torino: {lat: 45.070, lon: 7.688, country: "IT", aliases: [Turin], db: 8396006}  # added by add_leg.py
   Monaco: {lat: 43.739, lon: 7.420, capital: true, country: "MC", db: 8700174}  # corrected by hand 31.10.2026
   Genoa: {lat: 44.417, lon: 8.921, country: "IT", aliases: [Genova, Gênes], db: 8396002}  # corrected by hand 31.10.2026
@@ -158,6 +162,8 @@ places:
   Faro: {lat: 37.020, lon: -7.941, country: "PT", db: 9400033}  # added by add_leg.py
   Huelva: {lat: 37.260, lon: -6.945, country: ES, db: 7100036}  # station and bus station, set by hand 12.12.2026
   Leon: {lat: 42.594, lon: -5.578, country: ES, aliases: [León], db: 7100015}  # station, set by hand 12.12.2026 (namesakes in Mexico and Nicaragua)
+  Vaduz: {lat: 47.141, lon: 9.521, capital: true, country: LI}  # from not_yet_covered; bus from Sargans (Matti 12.12.2026)
+  Sargans: {lat: 47.045, lon: 9.446, country: CH, db: 8509411}  # station, set by hand 12.12.2026; buses to Vaduz
   Brest: {lat: 48.388, lon: -4.480, country: "FR", db: 8700434}  # added by add_leg.py
   Penzance: {lat: 50.122, lon: -5.532, country: "GB", db: 7001829}  # added by add_leg.py
   Nantes: {lat: 47.217, lon: -1.542, country: "FR", db: 8700020}  # added by add_leg.py
@@ -171,7 +177,7 @@ places:
   Irun: {lat: 43.340, lon: -1.801, country: "ES", db: 7100009}  # added by add_leg.py
   Donostia: {lat: 43.317, lon: -1.977, country: "ES", aliases: [San Sebastian, San Sebastián], db: 7100008}  # corrected by hand 31.10.2026
   Bilbao: {lat: 43.261, lon: -2.927, country: ES, aliases: [Bilbo, "Bilbao Txurdinaga", "Txurdinaga"], db: 7100011}  # city centre (Abando), set by hand 1.12.2026; Euskotren E1 from Donostia ends at Txurdinaga/Matiko
-  Gdansk: {lat: 54.410, lon: 18.572, country: "PL", db: 5100009}  # added by add_leg.py
+  Gdansk: {lat: 54.410, lon: 18.572, country: "PL", db: 5100009, ferry_checkin: 75}  # added by add_leg.py  # ferry_checkin 75: the Polferries terminal (Westerplatte) is several km from the station (Matti 12.12.2026)
   Tanger: {lat: 35.771, lon: -5.786, country: "MA", aliases: [Tangier, Tanger Ville]}  # city and Tanger Ville port (Tarifa ferry)
   Tanger Med: {lat: 35.887, lon: -5.503, country: "MA", aliases: [Tangier Med]}  # port 40 km east of Tangier; Algeciras ferries land here (FIX-05)
   Cairnryan: {lat: 54.963, lon: -5.016, country: "GB"}  # added by add_leg.py
@@ -198,7 +204,6 @@ places:
   Brno: {lat: 49.191, lon: 16.613, country: CZ, aliases: ["Brünn"], db: 5400001}  # main station, set by hand 17.11.2026 (100 largest cities)
   Zaragoza: {lat: 41.658, lon: -0.911, country: ES, aliases: ["Zaragoza-Delicias", Saragossa], db: 7175506}  # main station, set by hand 17.11.2026 (100 largest cities)
   Łódź: {lat: 51.770, lon: 19.469, country: PL, aliases: [Lodz, "Łódź Fabryczna"], db: 5100317}  # main station, set by hand 17.11.2026 (100 largest cities)
-  Szczecin: {lat: 53.418, lon: 14.551, country: PL, aliases: [Stettin], db: 5100057}  # main station, set by hand 17.11.2026 (100 largest cities)
   Murcia: {lat: 37.975, lon: -1.130, country: ES, db: 7100052}  # main station, set by hand 17.11.2026 (100 largest cities)
   Alicante: {lat: 38.344, lon: -0.495, country: ES, aliases: [Alacant], db: 7100051}  # main station, set by hand 17.11.2026 (100 largest cities)
   "Novi Sad": {lat: 45.265, lon: 19.830, country: RS, aliases: ["Нови Сад"], db: 7200008}  # main station, set by hand 17.11.2026 (100 largest cities)
@@ -263,6 +268,5 @@ places:
 
 # European capitals with no legs yet — reported by the build as coverage gaps.
 not_yet_covered:
-  Reykjavik: {lat: 64.146, lon: -21.942, country: IS}
-  Vaduz:   {lat: 47.141, lon: 9.521, country: LI}
-  Nicosia: {lat: 35.173, lon: 33.364, country: CY}
+  Reykjavik: {lat: 64.146, lon: -21.942, country: IS, no_route: true}  # Smyril Line Norröna sails only mid-March to late November (Matti 12.12.2026)
+  Nicosia: {lat: 35.173, lon: 33.364, country: CY, no_route: true}  # no year-round ferry to Cyprus (Matti 12.12.2026): the map says so instead of "add legs"

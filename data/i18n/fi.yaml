@@ -254,3 +254,6 @@ stop_echo: {"one": "Välipysähdys: {n} yö, {place}, vain matkalla kohteeseen {
 days_label: "Sama matka muina päivinä"
 days_none: "ei yhteyttä"
 days_title: "{day}: {dur}, perillä {when} – valitse, niin matkustat sinä päivänä"
+# a capital that cannot be reached year-round (no_route in places.yaml)
+tip_no_route: "Ei ympärivuotista lauttaa eikä maayhteyttä"
+search_no_route: "Pääkaupunki, jonne ei ole ympärivuotista lauttaa eikä maayhteyttä"

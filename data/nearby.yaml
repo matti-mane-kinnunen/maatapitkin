@@ -48,8 +48,6 @@ Frankfurt:
   - {name: Heidelberg, by: train, time: "0:55", every: 60}
 Berlin:
   - {name: Potsdam, by: train, time: "0:25", every: 10}
-Hamburg:
-  - {name: Lübeck, by: train, time: "0:45", every: 30, aliases: [Luebeck]}
 Dresden:
   - {name: Bad Schandau, by: train, time: "0:30", every: 30, aliases: [Saxon Switzerland, Sächsische Schweiz]}
 Prague:

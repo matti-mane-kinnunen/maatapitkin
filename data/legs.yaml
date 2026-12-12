@@ -4464,3 +4464,23 @@ legs:
   - {from: Leon, to: Madrid, dep: "18:53", arr: "21:12", service: "A 4170", mode: train, checked: 2026-12-12, source: manual}
   - {from: Barcelona, to: Marseille, service: "AVE", mode: train, times: ["16:31-21:30"], query: "*", checked: 2026-12-12, source: transitous}
   - {from: Barcelona, to: Montpellier, service: "AVE", mode: train, times: ["08:14-11:20", "09:20-12:39", "16:31-19:45"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Sargans, to: Vaduz, service: "LIEmobil", mode: bus, every: 60, first: "08:02", last: "20:02", duration: "0:25", checked: 2026-12-12, source: manual}
+  - {from: Vaduz, to: Sargans, service: "LIEmobil", mode: bus, every: 60, first: "08:11", last: "20:11", duration: "0:31", checked: 2026-12-12, source: manual}
+  - {from: Zürich, to: Sargans, service: "SBB", mode: train, every: 60, first: "08:12", last: "20:12", duration: "1:15", checked: 2026-12-12, source: manual}
+  - {from: Sargans, to: Zürich, service: "SBB", mode: train, every: 60, first: "08:27", last: "20:27", duration: "0:55", checked: 2026-12-12, source: manual}
+  - {from: Riga, to: Vilnius, dep: "07:01", arr: "12:23", service: "LTG Link 07:01", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Riga, to: Daugavpils, dep: "07:01", arr: "09:47", service: "LTG Link 07:01", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Daugavpils, to: Vilnius, dep: "09:47", arr: "12:23", service: "LTG Link 07:01", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Vilnius, to: Riga, dep: "17:40", arr: "22:50", service: "LTG Link 17:40", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Vilnius, to: Daugavpils, dep: "17:40", arr: "20:04", service: "LTG Link 17:40", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Daugavpils, to: Riga, dep: "20:04", arr: "22:50", service: "LTG Link 17:40", mode: train, checked: 2026-12-12, source: manual}
+  - {from: Gdansk, to: Nynäshamn, dep: "18:00", arr: "12:00", service: "Polferries", mode: ferry, night: true, runs: "mon-sat", checked: 2026-12-12, source: manual}
+  - {from: Nynäshamn, to: Gdansk, dep: "18:00", arr: "12:00", service: "Polferries", mode: ferry, night: true, runs: "mon-sat", checked: 2026-12-12, source: manual}
+  - {from: Helsinki, to: Travemünde, dep: "15:00", arr: "21:00", days: 1, service: "Finnlines", mode: ferry, night: true, checked: 2026-12-12, source: manual}
+  - {from: Travemünde, to: Helsinki, dep: "02:00", arr: "10:00", days: 1, service: "Finnlines", mode: ferry, night: true, checked: 2026-12-12, source: manual}
+  - {from: Malmö, to: Travemünde, dep: "10:00", arr: "19:00", service: "Finnlines 10:00", mode: ferry, runs: "tue-sat", checked: 2026-12-12, source: manual}
+  - {from: Malmö, to: Travemünde, dep: "16:00", arr: "00:45", service: "Finnlines 16:00", mode: ferry, night: true, checked: 2026-12-12, source: manual}
+  - {from: Malmö, to: Travemünde, dep: "22:00", arr: "07:00", service: "Finnlines 22:00", mode: ferry, night: true, checked: 2026-12-12, source: manual}
+  - {from: Travemünde, to: Malmö, dep: "03:00", arr: "11:45", service: "Finnlines 03:00", mode: ferry, night: true, checked: 2026-12-12, source: manual}
+  - {from: Travemünde, to: Malmö, dep: "10:00", arr: "19:15", service: "Finnlines 10:00", mode: ferry, runs: "tue-sat", checked: 2026-12-12, source: manual}
+  - {from: Travemünde, to: Malmö, dep: "22:00", arr: "07:15", service: "Finnlines 22:00", mode: ferry, night: true, checked: 2026-12-12, source: manual}
