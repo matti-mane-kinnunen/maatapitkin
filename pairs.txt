@@ -941,7 +941,7 @@ Madrid -> Barcelona : *
 Rome -> Genoa : *
 Zagreb -> Split : *
 Zagreb -> Vienna : *
-Zagreb -> Budapest : *
+Zagreb -> Budapest : IC 201 15:57-22:24   # Matti, bahn.de 11.12.2026: Zagreb Glavni kolodvor -> Budapest-Déli; '*' found nothing in Transitous
 Budapest -> Vienna : *
 Tallinn -> Helsinki : Eckerö 06:00 ferry 06:00-08:15 mon-sat   # Matti, Nov/Dec 2026 timetable (Eckerö, Viking, Tallink); same time zone
 Tallinn -> Helsinki : Viking 07:00 ferry 07:00-09:30 mon-thu,sat,sun
@@ -956,3 +956,35 @@ Tallinn -> Helsinki : Tallink 19:30 ferry 19:30-21:30
 Tallinn -> Helsinki : Tallink 22:25 ferry night 22:25-06:00 mon-fri,sun   # MyStar stays in port overnight: sleep on board, ashore 06:00
 Tallinn -> Helsinki : Tallink 22:30 ferry 22:30-00:30 mon-fri,sun
 Helsinki -> Stockholm : Silja Line ferry night 16:45-10:00   # Matti, tallink.com, Dec 2026: daily (Serenade / Symphony), Olympia terminal -> Värtahamnen; local times, Sweden is an hour behind
+
+# -- Return directions that were missing (Matti, 11.12.2026) --
+Turku -> Tampere : *
+Penzance -> London : *
+Kolding -> Copenhagen : *
+
+# -- Ways out of dead ends (12.12.2026): places with lines in but none out; trip.html could not start there --
+Thessaloniki -> Athens : *
+Valencia -> Barcelona : *
+Rostock -> Berlin : *
+Narvik -> Boden : *
+Aarhus -> Copenhagen : *
+Galway -> Dublin : *
+Rostock -> Hamburg : *
+Kuopio -> Helsinki : *
+Aarhus -> Kolding : *
+Faro -> Lisbon : *
+Porto -> Lisbon : *
+Manchester -> London : *
+Malaga -> Madrid : *
+Valencia -> Madrid : *
+Taormina -> Messina : *
+Bergen -> Oslo : *
+Stavanger -> Oslo : *
+Trondheim -> Oslo : *
+Brest -> Paris : *
+Nantes -> Paris : *
+Lviv -> Przemyśl : *
+Granada -> Sevilla : *
+Varna -> Sofia : *
+Trondheim -> Storlien : *
+Gdansk -> Warsaw : *
