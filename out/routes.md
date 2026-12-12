@@ -97,11 +97,11 @@ _Night trains and night buses left out; night ferries still used._
 | Bucharest | Fri 18.12. 22:37 | 77 h 02 min | 5 | 2 (Hamburg, Budapest) | +14 h 14 min |
 | Skopje | Fri 18.12. 21:45 | 77 h 10 min | 8 | 2 (Hamburg, Szeged) | same |
 | Tirana | Sat 19.12. 12:40 | 92 h 05 min | 7 | 2 (Hamburg, Bologna) | +24 h 00 min |
+| Lisbon | Sat 19.12. 14:30 | 94 h 55 min | 10 | 3 (Hamburg, Montpellier, Santiago de Compostela) | +21 h 30 min |
 | Chisinau | Sat 19.12. 17:00 | 95 h 25 min | 7 | 3 (Hamburg, Budapest, Bucharest) | +18 h 00 min |
 | Athens | Sat 19.12. 17:30 | 95 h 55 min | 7 | 2 (Hamburg, Bologna) | same |
 | Algiers | Sat 19.12. 17:00 | 96 h 25 min | 6 | 2 (Hamburg, Marseille) | same |
 | Pristina | Sat 19.12. 17:30 | 96 h 55 min | 8 | 3 (Hamburg, Szeged, Belgrade) | +24 h 00 min |
-| Lisbon | Sat 19.12. 17:00 | 97 h 25 min | 9 | 3 (Hamburg, Paris, Badajoz) | +24 h 00 min |
 | Rabat | Sat 19.12. 19:22 | 99 h 47 min | 10 | 3 (Hamburg, Paris, Madrid) | +24 h 00 min |
 | Valletta | Sat 19.12. 21:15 | 100 h 40 min | 12 | 3 (Frankfurt, Rome, Syracuse) | same |
 | Tunis | Sat 19.12. 22:30 | 101 h 55 min | 7 | 3 (Hamburg, Rome, Palermo) | same |
@@ -256,6 +256,7 @@ _Night trains and night buses left out; night ferries still used._
 | Bristol | Thu 17.12. 14:35 | 47 h 00 min | 9 | 0 |
 | Irun | Thu 17.12. 15:38 | 47 h 03 min | 8 | 0 |
 | Rimini | Thu 17.12. 15:41 | 47 h 06 min | 10 | 0 |
+| Portsmouth | Thu 17.12. 14:43 | 47 h 08 min | 9 | 0 |
 | Toulouse | Thu 17.12. 15:48 | 47 h 13 min | 8 | 0 |
 | Sheffield | Thu 17.12. 15:04 | 47 h 29 min | 9 | 0 |
 | Kaisiadorys | Thu 17.12. 17:10 | 47 h 35 min | 10 | 0 |
@@ -299,8 +300,8 @@ _Night trains and night buses left out; night ferries still used._
 | Leon | Fri 18.12. 09:25 | 64 h 50 min | 10 | 1 |
 | Sevilla | Fri 18.12. 09:35 | 65 h 00 min | 10 | 1 |
 | Galway | Fri 18.12. 08:36 | 65 h 01 min | 7 | 0 |
+| Vitoria-Gasteiz | Fri 18.12. 09:52 | 65 h 17 min | 11 | 1 |
 | Malaga | Fri 18.12. 10:35 | 66 h 00 min | 10 | 1 |
-| Vitoria-Gasteiz | Fri 18.12. 10:46 | 66 h 11 min | 10 | 1 |
 | Santiago de Compostela | Fri 18.12. 11:32 | 66 h 57 min | 10 | 1 |
 | Cádiz | Fri 18.12. 11:45 | 67 h 10 min | 11 | 1 |
 | Granada | Fri 18.12. 12:35 | 68 h 00 min | 11 | 1 |
@@ -315,15 +316,16 @@ _Night trains and night buses left out; night ferries still used._
 | Murcia | Fri 18.12. 14:39 | 70 h 04 min | 6 | 1 |
 | Tarifa | Fri 18.12. 16:00 | 71 h 25 min | 11 | 1 |
 | Abrantes | Fri 18.12. 15:22 | 71 h 47 min | 11 | 1 |
+| Cagliari | Fri 18.12. 16:29 | 71 h 54 min | 8 | 0 |
 | Entroncamento | Fri 18.12. 15:55 | 72 h 20 min | 11 | 1 |
 | Iasi | Fri 18.12. 18:08 | 72 h 33 min | 6 | 0 |
 | Tanger Med | Fri 18.12. 16:30 | 72 h 55 min | 11 | 1 |
 | Tanger | Fri 18.12. 17:00 | 73 h 25 min | 12 | 1 |
 | Bastia | Fri 18.12. 18:45 | 74 h 10 min | 7 | 0 |
+| Porto | Fri 18.12. 19:35 | 76 h 00 min | 11 | 1 |
 | Faro | Fri 18.12. 19:45 | 76 h 10 min | 12 | 1 |
 | Syracuse | Fri 18.12. 21:01 | 76 h 26 min | 6 | 0 |
 | Casablanca | Fri 18.12. 20:17 | 76 h 42 min | 13 | 1 |
-| Porto | Fri 18.12. 20:54 | 77 h 19 min | 13 | 1 |
 | Marrakech | Fri 18.12. 23:37 | 80 h 02 min | 14 | 1 |
 | Varna | Sat 19.12. 06:50 | 85 h 15 min | 8 | 0 |
 | Istanbul | Sat 19.12. 08:00 | 85 h 25 min | 8 | 0 |
@@ -331,6 +333,7 @@ _Night trains and night buses left out; night ferries still used._
 | Thessaloniki | Sat 19.12. 12:25 | 90 h 50 min | 8 | 1 |
 | Patras | Sat 19.12. 13:00 | 91 h 25 min | 6 | 0 |
 | Pozzallo | Sat 19.12. 15:58 | 95 h 23 min | 6 | 1 |
+| Vigo | Sat 19.12. 22:40 | 102 h 05 min | 9 | 2 |
 | Chania | Sun 20.12. 07:00 | 109 h 25 min | 8 | 0 |
 | Izmir | Sun 20.12. 10:01 | 111 h 26 min | 10 | 0 |
 | Santa Cruz de Tenerife | Sun 20.12. 20:00 | 124 h 25 min | 8 | 2 |

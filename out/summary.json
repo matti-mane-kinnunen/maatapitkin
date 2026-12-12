@@ -7,7 +7,7 @@
   "2026-12-20"
  ],
  "draft": false,
- "departures": 15535,
+ "departures": 15801,
  "warnings": 0,
  "capitals": {
   "2026-12-15": {
@@ -28,10 +28,10 @@
   }
  },
  "places_reached": {
-  "2026-12-15": 218,
-  "2026-12-18": 218,
-  "2026-12-19": 218,
-  "2026-12-20": 218
+  "2026-12-15": 221,
+  "2026-12-18": 221,
+  "2026-12-19": 221,
+  "2026-12-20": 221
  },
  "reached": {
   "capitals": [
@@ -177,6 +177,7 @@
    "Brussels",
    "Bucharest",
    "Budapest",
+   "Cagliari",
    "Cairnryan",
    "Cardiff",
    "Casablanca",
@@ -278,6 +279,7 @@
    "Podgorica",
    "Porto",
    "Porto Torres",
+   "Portsmouth",
    "Pozna\u0144",
    "Pozzallo",
    "Prague",
@@ -343,6 +345,7 @@
    "Ventimiglia",
    "Verona",
    "Vienna",
+   "Vigo",
    "Villa San Giovanni",
    "Vilnius",
    "Vitoria-Gasteiz",
@@ -365,7 +368,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 15535,
+   "departures": 15801,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -386,10 +389,10 @@
     }
    },
    "places_reached": {
-    "2026-12-15": 218,
-    "2026-12-18": 218,
-    "2026-12-19": 218,
-    "2026-12-20": 218
+    "2026-12-15": 221,
+    "2026-12-18": 221,
+    "2026-12-19": 221,
+    "2026-12-20": 221
    },
    "reached": {
     "capitals": [
@@ -535,6 +538,7 @@
      "Brussels",
      "Bucharest",
      "Budapest",
+     "Cagliari",
      "Cairnryan",
      "Cardiff",
      "Casablanca",
@@ -637,6 +641,7 @@
      "Podgorica",
      "Porto",
      "Porto Torres",
+     "Portsmouth",
      "Pozna\u0144",
      "Pozzallo",
      "Prague",
@@ -701,6 +706,7 @@
      "Ventimiglia",
      "Verona",
      "Vienna",
+     "Vigo",
      "Villa San Giovanni",
      "Vilnius",
      "Vitoria-Gasteiz",
@@ -723,7 +729,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 15535,
+   "departures": 15801,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -744,10 +750,10 @@
     }
    },
    "places_reached": {
-    "2026-12-15": 218,
-    "2026-12-18": 218,
-    "2026-12-19": 218,
-    "2026-12-20": 218
+    "2026-12-15": 221,
+    "2026-12-18": 221,
+    "2026-12-19": 221,
+    "2026-12-20": 221
    },
    "reached": {
     "capitals": [
@@ -893,6 +899,7 @@
      "Brussels",
      "Bucharest",
      "Budapest",
+     "Cagliari",
      "Cairnryan",
      "Cardiff",
      "Casablanca",
@@ -994,6 +1001,7 @@
      "Podgorica",
      "Porto",
      "Porto Torres",
+     "Portsmouth",
      "Pozna\u0144",
      "Pozzallo",
      "Prague",
@@ -1059,6 +1067,7 @@
      "Ventimiglia",
      "Verona",
      "Vienna",
+     "Vigo",
      "Villa San Giovanni",
      "Vilnius",
      "Vitoria-Gasteiz",
@@ -1081,7 +1090,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 15535,
+   "departures": 15801,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -1102,10 +1111,10 @@
     }
    },
    "places_reached": {
-    "2026-12-15": 218,
-    "2026-12-18": 218,
-    "2026-12-19": 218,
-    "2026-12-20": 218
+    "2026-12-15": 221,
+    "2026-12-18": 221,
+    "2026-12-19": 221,
+    "2026-12-20": 221
    },
    "reached": {
     "capitals": [
@@ -1251,6 +1260,7 @@
      "Brussels",
      "Bucharest",
      "Budapest",
+     "Cagliari",
      "Cairnryan",
      "Cardiff",
      "Casablanca",
@@ -1352,6 +1362,7 @@
      "Podgorica",
      "Porto",
      "Porto Torres",
+     "Portsmouth",
      "Pozna\u0144",
      "Pozzallo",
      "Prague",
@@ -1417,6 +1428,7 @@
      "Ventimiglia",
      "Verona",
      "Vienna",
+     "Vigo",
      "Villa San Giovanni",
      "Vilnius",
      "Vitoria-Gasteiz",
@@ -1439,7 +1451,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 15535,
+   "departures": 15801,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -1460,10 +1472,10 @@
     }
    },
    "places_reached": {
-    "2026-12-15": 218,
-    "2026-12-18": 218,
-    "2026-12-19": 218,
-    "2026-12-20": 218
+    "2026-12-15": 221,
+    "2026-12-18": 221,
+    "2026-12-19": 221,
+    "2026-12-20": 221
    },
    "reached": {
     "capitals": [
@@ -1608,6 +1620,7 @@
      "Brussels",
      "Bucharest",
      "Budapest",
+     "Cagliari",
      "Cairnryan",
      "Cardiff",
      "Casablanca",
@@ -1710,6 +1723,7 @@
      "Podgorica",
      "Porto",
      "Porto Torres",
+     "Portsmouth",
      "Pozna\u0144",
      "Pozzallo",
      "Prague",
@@ -1775,6 +1789,7 @@
      "Ventimiglia",
      "Verona",
      "Vienna",
+     "Vigo",
      "Villa San Giovanni",
      "Vilnius",
      "Vitoria-Gasteiz",
@@ -1797,7 +1812,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 15535,
+   "departures": 15801,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -1818,10 +1833,10 @@
     }
    },
    "places_reached": {
-    "2026-12-15": 218,
-    "2026-12-18": 218,
-    "2026-12-19": 218,
-    "2026-12-20": 218
+    "2026-12-15": 221,
+    "2026-12-18": 221,
+    "2026-12-19": 221,
+    "2026-12-20": 221
    },
    "reached": {
     "capitals": [
@@ -1967,6 +1982,7 @@
      "Brussels",
      "Bucharest",
      "Budapest",
+     "Cagliari",
      "Cairnryan",
      "Cardiff",
      "Casablanca",
@@ -2068,6 +2084,7 @@
      "Podgorica",
      "Porto",
      "Porto Torres",
+     "Portsmouth",
      "Pozna\u0144",
      "Pozzallo",
      "Prague",
@@ -2133,6 +2150,7 @@
      "Ventimiglia",
      "Verona",
      "Vienna",
+     "Vigo",
      "Villa San Giovanni",
      "Vilnius",
      "Vitoria-Gasteiz",
@@ -2155,7 +2173,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 15535,
+   "departures": 15801,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -2176,10 +2194,10 @@
     }
    },
    "places_reached": {
-    "2026-12-15": 218,
-    "2026-12-18": 218,
-    "2026-12-19": 218,
-    "2026-12-20": 218
+    "2026-12-15": 221,
+    "2026-12-18": 221,
+    "2026-12-19": 221,
+    "2026-12-20": 221
    },
    "reached": {
     "capitals": [
@@ -2325,6 +2343,7 @@
      "Brussels",
      "Bucharest",
      "Budapest",
+     "Cagliari",
      "Cairnryan",
      "Cardiff",
      "Casablanca",
@@ -2427,6 +2446,7 @@
      "Podgorica",
      "Porto",
      "Porto Torres",
+     "Portsmouth",
      "Pozna\u0144",
      "Pozzallo",
      "Prague",
@@ -2491,6 +2511,7 @@
      "Ventimiglia",
      "Verona",
      "Vienna",
+     "Vigo",
      "Villa San Giovanni",
      "Vilnius",
      "Vitoria-Gasteiz",
@@ -2513,7 +2534,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 15535,
+   "departures": 15801,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -2534,10 +2555,10 @@
     }
    },
    "places_reached": {
-    "2026-12-15": 218,
-    "2026-12-18": 218,
-    "2026-12-19": 218,
-    "2026-12-20": 218
+    "2026-12-15": 221,
+    "2026-12-18": 221,
+    "2026-12-19": 221,
+    "2026-12-20": 221
    },
    "reached": {
     "capitals": [
@@ -2685,6 +2706,7 @@
      "Brussels",
      "Bucharest",
      "Budapest",
+     "Cagliari",
      "Cairnryan",
      "Cardiff",
      "Casablanca",
@@ -2786,6 +2808,7 @@
      "Podgorica",
      "Porto",
      "Porto Torres",
+     "Portsmouth",
      "Pozna\u0144",
      "Pozzallo",
      "Prague",
@@ -2851,6 +2874,7 @@
      "Ventimiglia",
      "Verona",
      "Vienna",
+     "Vigo",
      "Villa San Giovanni",
      "Vilnius",
      "Vitoria-Gasteiz",

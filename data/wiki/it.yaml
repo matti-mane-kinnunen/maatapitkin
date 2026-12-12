@@ -480,6 +480,18 @@ Budapest:
     e Which?.
   title: Budapest
   url: https://it.wikivoyage.org/wiki/Budapest
+Cagliari:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 953844
+  section: Da sapere
+  source: wikivoyage
+  text: Cagliari (Casteddu in sardo) è il capoluogo della Sardegna. Cagliari è stata nominata Capitale italiana
+    della cultura per il 2015, assieme a Ravenna, Lecce, Perugia e Siena. Cagliari è stata costruita (come Roma)
+    su sette colli, di cui Castello si situa in centro storico. Si affaccia sul Golfo degli Angeli ed è circondata
+    da due stagni (a est lo stagno di Molentargius, a ovest quello di Cagliari).
+  title: Cagliari
+  url: https://it.wikivoyage.org/wiki/Cagliari
 Cardiff:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1622,6 +1634,18 @@ Porto Torres:
     considerando che è l'unico porto sardo collegato con la Spagna.
   title: Porto Torres
   url: https://it.wikivoyage.org/wiki/Porto_Torres
+Portsmouth:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 864737
+  section: Da sapere
+  source: wikivoyage
+  text: Portsmouth è una città costiera del sud dell'Inghilterra situata nella regione del Sud Est, nella contea
+    dell'Hampshire. La maggior parte della città di Portsmouth si trova sull'isola di Portsea, sebbene sia separata
+    dalla terraferma solo da uno specchio d'acqua di mare largo circa 30 metri, quindi è forse più precisamente
+    considerata una penisola.
+  title: Portsmouth
+  url: https://it.wikivoyage.org/wiki/Portsmouth
 Poznań:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -2383,6 +2407,16 @@ Vienna:
     o Sissi non sia sbiadito e riesca ancora oggi a richiamare folle di turisti così consistenti.
   title: Vienna
   url: https://it.wikivoyage.org/wiki/Vienna
+Vigo:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 153505749
+  source: wikipedia
+  text: Vigo è un comune di 296.000 abitanti della Spagna nord-occidentale, situato nella comunità autonoma della
+    Galizia. Fa parte della provincia di Pontevedra, della quale è il comune più popoloso. È il comune della Spagna
+    con la percentuale più alta di popolazione rurale, Vigo è la città più popolata della Galizia (Spagna).
+  title: Vigo (Spagna)
+  url: https://it.wikipedia.org/wiki/Vigo_%28Spagna%29
 Villa San Giovanni:
   checked: '2026-12-11'
   fetched: '2026-11-13'

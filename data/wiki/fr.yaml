@@ -462,6 +462,17 @@ Budapest:
     ».
   title: Budapest
   url: https://fr.wikivoyage.org/wiki/Budapest
+Cagliari:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 241274270
+  source: wikipedia
+  text: Cagliari est la capitale de l'île de Sardaigne, région autonome d'Italie. Le nom sarde de Cagliari, Casteddu,
+    signifie « château ». La commune compte environ 154 400 habitants en 2016, et on en compte plus de 430 000 dans
+    l'ensemble de sa ville métropolitaine, qui comprend Elmas, Assemini, Capoterra, Selargius, Sestu, Monserrato,
+    Quartucciu, Quartu Sant'Elena et huit autres communes.
+  title: Cagliari
+  url: https://fr.wikipedia.org/wiki/Cagliari
 Cardiff:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1557,6 +1568,17 @@ Porto Torres:
     a été fondée en 1842, détachée de la commune de Sassari qui l'entoure encore complètement.
   title: Porto Torres
   url: https://fr.wikipedia.org/wiki/Porto_Torres
+Portsmouth:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 241528977
+  source: wikipedia
+  text: Portsmouth est une ville portuaire de la côte sud de l'Angleterre. Elle appartient au comté cérémoniel de
+    Hampshire, mais forme une autorité unitaire. Surnommée « Pompey », Portsmouth est un important port militaire
+    de la Royal Navy. Située sur l'île de Portsea, c'est la seule ville-île du Royaume-Uni. La ville compte une
+    population de 205 400 habitants et est la deuxième ville du Hampshire, après Southampton.
+  title: Portsmouth
+  url: https://fr.wikipedia.org/wiki/Portsmouth
 Poznań:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -2272,6 +2294,18 @@ Vienna:
     considéré comme en péril depuis 2017, et le château de Schönbrunn.'
   title: Vienne (Autriche)
   url: https://fr.wikivoyage.org/wiki/Vienne_%28Autriche%29
+Vigo:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 652349
+  section: Comprendre
+  source: wikivoyage
+  text: Vigo est une ville de la province de Pontevedra en Galice, dans le Nord-Ouest de l'Espagne. La commune de
+    Vigo peuplée par près de 290 000 habitants, c'est la municipalité la plus peuplée de la région, devant La Corogne.
+    Cité portuaire et industrielle, elle conserve néanmoins un petit centre historique (quartiers d'O Berbes et
+    d'A Pedra) avec quelques demeures anciennes.
+  title: Vigo
+  url: https://fr.wikivoyage.org/wiki/Vigo
 Villa San Giovanni:
   checked: '2026-12-11'
   fetched: '2026-11-13'

@@ -440,6 +440,16 @@ Budapest:
     av en romersk stad från 100-talet, vid namn Aquincum. 1361 blev Buda Ungerns huvudstad.
   title: Budapest
   url: https://sv.wikipedia.org/wiki/Budapest
+Cagliari:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 59061842
+  source: wikipedia
+  text: Cagliari (CA) är en stad och huvudort på Sardinien, Italien, samt storstadsregion Cagliari, före 2016 provinsen
+    Cagliari. Staden har 154 500 invånare (2015). Staden, som har en viktig hamn, ligger vid på Sardiniens södra
+    kust, vid Cagliaribukten. Cagliari är en mångsidig industristad.
+  title: Cagliari
+  url: https://sv.wikipedia.org/wiki/Cagliari
 Cardiff:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1502,6 +1512,17 @@ Porto Torres:
     Porto Torres gränsar till kommunen Sassari. Ön Asinara ligger i kommunen.
   title: Porto Torres
   url: https://sv.wikipedia.org/wiki/Porto_Torres
+Portsmouth:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 55120620
+  source: wikipedia
+  text: Portsmouth är en stad i grevskapet Hampshire i södra England. Staden är en hamnstad som främst ligger på
+    Portsea Island, norr om Isle of Wight. Den ligger i enhetskommunen City of Portsmouth. Tätorten (built-up area)
+    hade 223 312 invånare vid folkräkningen år 2021. Portsmouth anlades på 1100-talet, år 1194 erhöll Portsmouth
+    stadsrättigheter och 1496 anlades skeppsvarv här.
+  title: Portsmouth
+  url: https://sv.wikipedia.org/wiki/Portsmouth
 Poznań:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -2219,6 +2240,17 @@ Vienna:
     för hela kejsardömet Österrike-Ungern.
   title: Wien
   url: https://sv.wikipedia.org/wiki/Wien
+Vigo:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 57871908
+  source: wikipedia
+  text: Vigo är en stad och kommun i provinsen Pontevedra i den autonoma regionen Galicien i nordvästra Spanien.
+    Den ligger vid flodmynningen Ría de Vigo, cirka 73 kilometer söder om Santiago de Compostela. Kommunen har 294
+    489 invånare (2025), på en yta av 109,06 km². Invånarantalet gör Vigo till Galiciens folkrikaste kommun. Det
+    är en betydande hamnstad med omfattande handels- och fiskeverksamhet.
+  title: Vigo
+  url: https://sv.wikipedia.org/wiki/Vigo
 Villa San Giovanni:
   checked: '2026-12-11'
   fetched: '2026-11-13'

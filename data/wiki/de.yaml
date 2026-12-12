@@ -450,6 +450,16 @@ Budapest:
     Städte Buda, Pest und Óbuda.
   title: Budapest
   url: https://de.wikivoyage.org/wiki/Budapest
+Cagliari:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 1796944
+  source: wikivoyage
+  text: Cagliari ist die größte Stadt auf Sardinien. Im Jahre 2016 wurde die Inselhauptstadt Cagliari mit einigen
+    Vororten aus der seit der Gründung des modernen Sardinien bestehenden den gesamten Süden der Insel umfassenden
+    Provinz Cagliari herausgelöst.
+  title: Cagliari
+  url: https://de.wikivoyage.org/wiki/Cagliari
 Cardiff:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1588,6 +1598,17 @@ Porto Torres:
     mündet der Fiume Santo. Zum Gemeindegebiet gehört das Stadtgebiet und - in Form einer Exklave - die Insel Asinara.
   title: Porto Torres
   url: https://de.wikivoyage.org/wiki/Porto_Torres
+Portsmouth:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 271546757
+  source: wikipedia
+  text: Portsmouth ist eine Hafenstadt im Vereinigten Königreich mit etwa 215.000 Einwohnern. Geografisch liegt
+    sie an der englischen Südküste im Mündungsbereich des Solent in den Ärmelkanal (Grafschaft Hampshire). An der
+    Westküste befindet sich der Hafen von, im Osten liegt Langstone Harbour. Südlich wird die Stadt durch den Solent
+    von der Isle of Wight getrennt.
+  title: Portsmouth
+  url: https://de.wikipedia.org/wiki/Portsmouth
 Poznań:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -2324,6 +2345,16 @@ Vienna:
     zugleich ein Bundesland, das komplett von Niederösterreich umschlossen ist.
   title: Wien
   url: https://de.wikivoyage.org/wiki/Wien
+Vigo:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 1768991
+  section: Hintergrund
+  source: wikivoyage
+  text: Vigo ist eine Stadt in der spanischen Region Galicien, sie liegt in der Provinz Pontevedra Vigo liegt an
+    der tief eingeschnittenen Meeresbucht Ría de Pontevedra und verfügt über einen bedeutenden Fischereihafen.
+  title: Vigo
+  url: https://de.wikivoyage.org/wiki/Vigo
 Villa San Giovanni:
   checked: '2026-12-11'
   fetched: '2026-11-13'

@@ -254,6 +254,12 @@ Budapest:
   km: 3.2
   label: Budapest
   wd: Q1781
+Cagliari:
+  checked: '2026-12-12'
+  description: Italian municipality, capital of Sardinia
+  km: 0.6
+  label: Cagliari
+  wd: Q1897
 Cairnryan:
   checked: '2026-11-13'
   description: ''
@@ -872,6 +878,12 @@ Porto Torres:
   km: 0.3
   label: Porto Torres
   wd: Q391316
+Portsmouth:
+  checked: '2026-12-12'
+  description: city in Hampshire, England, United Kingdom
+  km: 0.7
+  label: Portsmouth
+  wd: Q72259
 Poznań:
   checked: '2026-11-17'
   description: capital of the Greater Poland Voivodeship in west-central Poland
@@ -1274,6 +1286,12 @@ Vienna:
   km: 2.6
   label: Vienna
   wd: Q1741
+Vigo:
+  checked: '2026-12-12'
+  description: municipality in north-west Spain in Pontevedra province
+  km: 1.1
+  label: Vigo
+  wd: Q8745
 Villa San Giovanni:
   checked: '2026-11-13'
   description: Italian comune

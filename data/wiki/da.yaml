@@ -428,6 +428,17 @@ Budapest:
     ligger Gellert-bjerget med citadellet, borghøjen med det gigantiske slotskompleks og bydelen bag Matthias-kirken.
   title: Budapest
   url: https://da.wikipedia.org/wiki/Budapest
+Cagliari:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 10764135
+  source: wikipedia
+  text: 'Cagliari er hovedbyen på Sardinien. Selve Cagliari har 146.692(2025)indbyggere og næsten 500.000 i hele
+    byområdet, som inkluderer forstæderne: Elmas, Assemini, Capoterra, Selargius, Sestu, Monserrato, Quartucciu,
+    Quartu Sant''Elena. Cagliari er hjemsted for regionalregeringen (il giunta) for Sardinien. Fra Cagliari er der
+    færgeforbindelse til Civitavecchia, Palermo og Tunesien, og flyforbindelse til bl.a.'
+  title: Cagliari
+  url: https://da.wikipedia.org/wiki/Cagliari
 Cardiff:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1442,6 +1453,17 @@ Porto Torres:
     Sassari.
   title: Porto Torres
   url: https://da.wikipedia.org/wiki/Porto_Torres
+Portsmouth:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 11922904
+  source: wikipedia
+  text: Denne artikel omhandler byen Portsmouth. Der er også andre byer med dette navn, se Portsmouth. Portsmouth
+    (øgenavn Pompey) er den næststørste by i Hampshire på Englands sydkyst stik nord for Isle of Wight. Portsmouth
+    er kendt for at være den eneste britiske by på en ø, idet den primært ligger på Portsea Island. Portsmouth ligger
+    ca. 103 km sydvest fra London og 31 km sydøst for Southampton.
+  title: Portsmouth
+  url: https://da.wikipedia.org/wiki/Portsmouth
 Poznań:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -2099,6 +2121,15 @@ Vienna:
     har ifølge arkæologiske fund været beboet allerede fra den yngre stenalder.
   title: Wien
   url: https://da.wikipedia.org/wiki/Wien
+Vigo:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 12160649
+  source: wikipedia
+  text: Vigo er en by beliggende i provinsen Pontevedra i Galicien i det nordvestlige Spanien. Den er mest kendt
+    for fodboldholdet Celta Vigo.
+  title: Vigo
+  url: https://da.wikipedia.org/wiki/Vigo
 Vilnius:
   checked: '2026-12-11'
   fetched: '2026-11-13'

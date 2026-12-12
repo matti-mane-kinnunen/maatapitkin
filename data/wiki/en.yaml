@@ -454,6 +454,18 @@ Budapest:
     exceedingly scenic setting, and its architecture it is nicknamed "Paris of the East".
   title: Budapest
   url: https://en.wikivoyage.org/wiki/Budapest
+Cagliari:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 5451105
+  section: Understand
+  source: wikivoyage
+  text: Cagliari is the capital city of the Italian island of Sardinia. Cagliari is an Italian metropolitan city
+    and the capital of an autonomous region of the island of Sardinia. The city has about 155,000 inhabitants (2015),
+    while its metropolitan area (including 16 other nearby municipalities) has more than 431,000 inhabitants (2017).
+    1 Infopoint, Via Roma n.
+  title: Cagliari
+  url: https://en.wikivoyage.org/wiki/Cagliari
 Cardiff:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1550,6 +1562,17 @@ Porto Torres:
     and the Basilica of Saint Gavinus.
   title: Porto Torres
   url: https://en.wikivoyage.org/wiki/Porto_Torres
+Portsmouth:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 5431642
+  source: wikivoyage
+  text: Portsmouth is a large city in the county of Hampshire, on the south coast of England. Portsmouth played
+    a major role in British history, especially naval history. Its rich heritage offers a variety of attractions,
+    including the Historical Dockyard, which houses some of the most historical warships in the world – HMS Victory,
+    Lord Nelson's flagship used at the Battle of Trafalgar in 1805, and the Mary Rose, a Tudor-era warship.
+  title: Portsmouth
+  url: https://en.wikivoyage.org/wiki/Portsmouth
 Poznań:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -2263,6 +2286,18 @@ Vienna:
     centre. It is known for its high living standards, relaxed yet elegant lifestyle and rich musical life.
   title: Vienna
   url: https://en.wikivoyage.org/wiki/Vienna
+Vigo:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 5434750
+  section: Understand
+  source: wikivoyage
+  text: Vigo is a port in Galicia in northwest Spain. It's industrial but has an old town and lots of maritime heritage.
+    In 2024 the population was 295,000. Vigo is an industrial port with a large fishing fleet. It boomed under the
+    Franco government, which made it a free-trade and development zone. The port and the Citroën car factory are
+    its main industries.
+  title: Vigo
+  url: https://en.wikivoyage.org/wiki/Vigo
 Villa San Giovanni:
   checked: '2026-12-11'
   fetched: '2026-12-11'

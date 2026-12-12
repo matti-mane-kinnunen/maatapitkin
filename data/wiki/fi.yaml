@@ -439,6 +439,15 @@ Budapest:
     Pest itärannalla.
   title: Budapest
   url: https://fi.wikivoyage.org/wiki/Budapest
+Cagliari:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 23687101
+  source: wikipedia
+  text: Cagliari (sardiksi Casteddu, kirjaimellisesti ’linna’) on Sardinian hallinnollisen alueen ja Cagliarin metropolikaupungin
+    pääkaupunki Sardinian saarella Italiassa. Kaupungissa on runsaat 150 000 asukasta.
+  title: Cagliari
+  url: https://fi.wikipedia.org/wiki/Cagliari
 Cardiff:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1507,6 +1516,17 @@ Porto Torres:
     ja sen pinta-ala on 104,41 neliökilometriä. Se sijaitsee 5 metrin korkeudella merenpinnan yläpuolella.
   title: Porto Torres
   url: https://fi.wikipedia.org/wiki/Porto_Torres
+Portsmouth:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 51677
+  section: Ymmärrä
+  source: wikivoyage
+  text: Portsmouth on kaupunki Englannin etelärannikolla, Hampshiren kreivikunnassa. Portsmouth on Iso-Britannian
+    11. väkirikkain kaupunki, joka sijaitsee Portsean saarella Isle of Wightin kupeessa. Portsmouth on Iso-Britannian
+    ainoa saarikaupunki.
+  title: Portsmouth
+  url: https://fi.wikivoyage.org/wiki/Portsmouth
 Poznań:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -2185,6 +2205,17 @@ Vienna:
     on Itävallan suurin kaupunki. Se on myös Itävallan kulttuurin, talouden ja politiikan keskus.
   title: Wien
   url: https://fi.wikipedia.org/wiki/Wien
+Vigo:
+  checked: '2026-12-12'
+  fetched: '2026-12-12'
+  revid: 21798029
+  source: wikipedia
+  text: Vigo on Atlantin rannalla Espanjan luoteisosassa Galician itsehallintoalueella sijaitseva kaupunki, joka
+    kuuluu Pontevedran maakuntaan. Se on Galician suurin ja Espanjan 14. suurin kaupunki. Vigossa on 292 817 asukasta
+    (2016). Vigon suurkaupunkialueen väkiluku on noin 370 000 (2011). Vigo on tärkeä teollisuuskaupunki, jossa on
+    paljon etenkin autoteollisuutta.
+  title: Vigo
+  url: https://fi.wikipedia.org/wiki/Vigo
 Villa San Giovanni:
   checked: '2026-12-11'
   fetched: '2026-11-13'
