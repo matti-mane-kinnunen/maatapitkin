@@ -1637,3 +1637,41 @@ Pembroke -> Rosslare : Irish Ferries 02:45 ferry night 02:45-06:46   # leaves in
 Pembroke -> Rosslare : Irish Ferries 14:45 ferry 14:45-18:46   # (Matti, irishferries 14.12.2026; every day assumed)
 Rosslare -> Pembroke : Irish Ferries 08:45 ferry 08:45-12:46   # (Matti, irishferries 14.12.2026; every day assumed)
 Rosslare -> Pembroke : Irish Ferries 20:45 ferry 20:45-00:46   # arrives after midnight (Matti, irishferries 14.12.2026; every day assumed)
+
+# -- Nordic cities (Matti 13.12.2026); Hirtshals, Frederikshavn, Visby, Klaipeda: ferries to come (Matti)
+Helsinki -> Kolari : *
+Kolari -> Helsinki : *
+Rovaniemi -> Kemijärvi : *
+Kemijärvi -> Rovaniemi : *
+Helsinki -> Jyväskylä : *
+Jyväskylä -> Helsinki : *
+Tampere -> Jyväskylä : *
+Jyväskylä -> Tampere : *
+Helsinki -> Joensuu : *
+Joensuu -> Helsinki : *
+Boden -> Luleå : *
+Luleå -> Boden : *
+Stockholm -> Luleå : *
+Luleå -> Stockholm : *
+Stockholm -> Karlstad : *
+Karlstad -> Stockholm : *
+Karlstad -> Oslo : *
+Oslo -> Karlstad : *
+Trondheim -> Bodø : *
+Bodø -> Trondheim : *
+Oslo -> Kristiansand : *
+Kristiansand -> Oslo : *
+Kristiansand -> Stavanger : *
+Stavanger -> Kristiansand : *
+Copenhagen -> Odense : *
+Odense -> Copenhagen : *
+Odense -> Kolding : *
+Kolding -> Odense : *
+Aarhus -> Aalborg : *
+Aalborg -> Aarhus : *
+Aalborg -> Hirtshals : *
+Hirtshals -> Aalborg : *
+Aalborg -> Frederikshavn : *
+Frederikshavn -> Aalborg : *
+Vilnius -> Klaipėda : *
+Klaipėda -> Vilnius : *

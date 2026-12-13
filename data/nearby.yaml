@@ -85,10 +85,12 @@ Athens:
   - {name: Aegina, by: ferry, time: "0:45", every: 60, aliases: [Egina]}
 Copenhagen:
   - {name: Helsingør, by: train, time: "0:45", every: 20, aliases: [Helsingor, Elsinore, Kronborg]}
+  - {name: Roskilde, by: train, time: "0:25", every: 15}
 Stockholm:
   - {name: Uppsala, by: train, time: "0:40", every: 15}
 Helsinki:
   - {name: Porvoo, by: bus, time: "1:00", every: 30, aliases: [Borgå]}
+  - {name: Lahti, by: train, time: "0:50", every: 30}
 Riga:
   - {name: Jūrmala, by: train, time: "0:30", every: 30, aliases: [Jurmala]}
 Nice:
@@ -128,3 +130,20 @@ Galway:
   - {name: Cliffs of Moher, by: bus, time: "1:30", daily: 4}
 Dublin:
   - {name: Kilkenny, by: train, time: "1:30", every: 120}
+# added 13.12.2026 (Matti: Nordic countries); times approximate (Claude, general knowledge) - to check
+Kolari:
+  - {name: Levi, by: bus, time: "0:20", daily: 4, aliases: [Sirkka]}
+Ivalo:
+  - {name: Saariselkä, by: bus, time: "0:30", daily: 4, aliases: [Saariselka]}
+Turku:
+  - {name: Naantali, by: bus, time: "0:25", every: 30, aliases: [Moomin World, Muumimaailma, Nådendal]}
+Kiruna:
+  - {name: Abisko, by: train, time: "1:20", daily: 3}
+Malmö:
+  - {name: Lund, by: train, time: "0:12", every: 10}
+Bergen:
+  - {name: Flåm, by: train, time: "2:45", daily: 4, aliases: [Flam, Myrdal]}
+Bodø:
+  - {name: Lofoten, by: ferry, time: "3:30", daily: 2, aliases: [Moskenes, Svolvær]}
+Kolding:
+  - {name: Legoland, by: bus, time: "1:00", every: 60, aliases: [Billund]}
