@@ -6272,3 +6272,5 @@ legs:
   - {from: Klaipėda, to: Kiel, dep: "22:30", arr: "18:00", service: "DFDS 22:30", mode: ferry, night: true, checked: 2026-12-13, source: manual}
   - {from: Hirtshals, to: Bergen, dep: "19:15", arr: "13:00", service: "Fjord Line 19:15", mode: ferry, night: true, checked: 2026-12-13, source: manual}
   - {from: Bergen, to: Hirtshals, dep: "14:00", arr: "08:00", service: "Fjord Line 14:00", mode: ferry, night: true, checked: 2026-12-13, source: manual}
+  - {from: Hirtshals, to: Stavanger, dep: "19:15", arr: "07:00", service: "Fjord Line 19:15", mode: ferry, night: true, checked: 2026-12-13, source: manual}
+  - {from: Stavanger, to: Hirtshals, dep: "20:30", arr: "08:00", service: "Fjord Line 20:30", mode: ferry, night: true, checked: 2026-12-13, source: manual}
