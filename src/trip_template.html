@@ -137,6 +137,7 @@ footer { color: var(--muted); font-size: 13px; padding-bottom: 30px; }
         <label for="date">Leave</label><span><input type="date" id="date"> <input type="time" id="time" value="06:00"></span>
         <label for="leave">Go on at</label><span><input type="time" id="leave" value="09:00"> <span class="muted">after each stay</span></span>
         <label for="night">Night trains</label><span><input type="checkbox" id="night" checked> <span class="muted">allowed</span></span>
+        <label for="noferry">No ferries</label><span><input type="checkbox" id="noferry"> <span class="muted">e.g. to the Balkans over land, not via Ancona or Bari</span></span>
         <label for="fastbus">Faster buses</label><span><input type="checkbox" id="fastbus"> <span class="muted">where a bus beats the train</span></span>
         <label for="res">I live in</label><select id="res"></select>
         <label for="who">Traveller</label><span><select id="who"></select> <span class="muted">2nd class</span></span>
@@ -209,7 +210,7 @@ const traveller = () => $("who").value || "adult";
 const residence = () => resSel.value && resSel.value !== "-" ? resSel.value : null;
 resSel.addEventListener("change", () => { S.resTouched = true; stale(); });
 $("date").value = nextMonday(); $("date").min = todayIso();
-["date", "time", "leave", "night", "fastbus", "who"].forEach(id => $(id).addEventListener("change", stale));
+["date", "time", "leave", "night", "noferry", "fastbus", "who"].forEach(id => $(id).addEventListener("change", stale));
 
 function placeInput(value, onSet) {
   const i = el("input", { type: "text", list: "placelist", class: "nm" });
@@ -430,13 +431,15 @@ function plan() {
     try { planNow(); } catch (e) { box.textContent = ""; box.append(el("p", { class: "err" }, "Something went wrong: " + e.message)); }
   }, 20);
 }
+// the visitor's choices for every route the page works out (as the maps' own settings: avoid, D-68 faster buses)
+const routerOpt = () => ({ nightTrains: $("night").checked, alternatives: $("fastbus").checked, avoid: $("noferry").checked ? ["ferry"] : [] });
 function planNow() {
   const box = $("result"); box.textContent = "";
   const n = network(), date = $("date").value || nextMonday();
   const today = Math.round(Date.parse(todayIso() + "T00:00:00Z") / 864e5);
   // the trip worked out a few ways (F.VARIANTS); shown: the fastest, or the cheapest when asked
   const makeTrip = v => {
-    const o = { nightTrains: $("night").checked, alternatives: $("fastbus").checked }, r = new R.Router(n, date, { ...o, skip: v.noFees ? l => F.hasFee(l, n.places, D.fares) : undefined });
+    const o = routerOpt(), r = new R.Router(n, date, { ...o, skip: v.noFees ? l => F.hasFee(l, n.places, D.fares) : undefined });
     const out = r.trip(S.start, S.stops.map(s => ({ place: s.place, nights: s.nights, leave: s.leave ? R.hm(s.leave) : undefined })),
       S.end, R.hm($("time").value || "06:00"), { leave: R.hm($("leave").value || "09:00"), objective: v.objective,
       fallback: v.noFees ? new R.Router(n, date, o) : undefined });
@@ -463,7 +466,7 @@ function planNow() {
     box.append(el("p", { class: "err" }, `No connection from ${from} to ${to} in our data yet.`));
     box.append(el("p", { class: "muted" }, res.fail === S.stops.length
       ? "Many connections are in our data one way only – we are adding the way back. Try ending the trip somewhere else for now."
-      : (!$("night").checked ? "Try allowing night trains, or " : "Try ") + "another city on the way."));
+      : ($("noferry").checked ? "Try allowing ferries, or " : !$("night").checked ? "Try allowing night trains, or " : "Try ") + "another city on the way."));
     return;
   }
   const legs = res.steps.filter(s => s.kind === "leg");
@@ -527,7 +530,7 @@ function planNow() {
     }
     if (!best) continue;
     const stops2 = S.stops.map((x, j) => ({ place: x.place, nights: x.nights, leave: j === si ? best.t % R.DAY : (x.leave ? R.hm(x.leave) : undefined) }));
-    const r2 = new R.Router(n, date, { nightTrains: $("night").checked, alternatives: $("fastbus").checked })
+    const r2 = new R.Router(n, date, routerOpt())
       .trip(S.start, stops2, S.end, R.hm($("time").value || "06:00"), { leave: R.hm($("leave").value || "09:00") });
     if (r2.fail !== undefined || endOf(r2) >= end) continue;
     const what = best.leg.mode === "ferry" ? "ferry" : best.leg.mode === "bus" ? "bus" : "train";
@@ -643,7 +646,7 @@ function writeLink(date) {
   const st = S.stops.map(s => `${slug(s.place)}.${s.nights}${s.leave ? "@" + s.leave.replace(":", "") : ""}`);
   const h = [slug(S.start), ...st, slug(S.end), date, ($("time").value || "06:00").replace(":", ""), ($("leave").value || "09:00").replace(":", ""),
     $("night").checked ? "night" : "no-night", residence() ? residence().toLowerCase() : "x",
-    ...(traveller() !== "adult" ? [traveller()] : []), ...($("fastbus").checked ? ["fastbus"] : []), ...(S.cheapest ? ["cheapest"] : [])].join("/");
+    ...(traveller() !== "adult" ? [traveller()] : []), ...($("noferry").checked ? ["noferry"] : []), ...($("fastbus").checked ? ["fastbus"] : []), ...(S.cheapest ? ["cheapest"] : [])].join("/");
   history.replaceState(null, "", "#" + h);
 }
 function readLink() {
@@ -651,6 +654,7 @@ function readLink() {
   // start, at least one stop, end + date, time, leave, night trains, residence (+ traveller when not adult)
   const cheapest = parts[parts.length - 1] === "cheapest" ? !!parts.pop() : false;
   const fastbus = parts[parts.length - 1] === "fastbus" ? !!parts.pop() : false;    // as the maps' links (D-68)
+  const noferry = parts[parts.length - 1] === "noferry" ? !!parts.pop() : false;    // as the maps' links
   const who = (D.fares.travellers || {})[parts[parts.length - 1]] ? parts.pop() : "adult";
   if (parts.length < 7) return false;                 // start, end (stops between them may be none)
   const [res, night, leave, time, date] = [parts.pop(), parts.pop(), parts.pop(), parts.pop(), parts.pop()];
@@ -660,7 +664,7 @@ function readLink() {
   Object.assign(S, { start, end, stops, endTouched: end !== start, resTouched: true, cheapest });
   $("date").value = date; $("time").value = time.slice(0, 2) + ":" + time.slice(2); $("leave").value = leave.slice(0, 2) + ":" + leave.slice(2);
   $("night").checked = night !== "no-night"; resSel.value = res === "x" ? "-" : res.toUpperCase();
-  $("who").value = who; $("fastbus").checked = fastbus;
+  $("who").value = who; $("fastbus").checked = fastbus; $("noferry").checked = noferry;
   return true;
 }
 
