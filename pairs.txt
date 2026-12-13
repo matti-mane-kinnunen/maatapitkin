@@ -1681,3 +1681,9 @@ Nynäshamn -> Visby : Destination Gotland 11:25 ferry 11:25-15:00   # freight sa
 Nynäshamn -> Visby : Destination Gotland 20:45 ferry 20:45-00:00   # (Matti, Destination Gotland 13.12.2026; every day assumed)
 Visby -> Nynäshamn : Destination Gotland 07:15 ferry 07:15-10:30   # (Matti, Destination Gotland 13.12.2026; every day assumed)
 Visby -> Nynäshamn : Destination Gotland 16:30 ferry 16:30-19:45   # (Matti, Destination Gotland 13.12.2026; every day assumed)
+
+# -- Germany - Lithuania: Hamburg - Kiel trains, DFDS Kiel - Klaipeda (Matti 13.12.2026)
+Hamburg -> Kiel : *
+Kiel -> Hamburg : *
+Kiel -> Klaipėda : DFDS 21:30 ferry night 21:30-19:00   # arrives the next evening (Matti 13.12.2026; DFDS, every day assumed)
+Klaipėda -> Kiel : DFDS 22:30 ferry night 22:30-18:00   # arrives the next evening (Matti 13.12.2026; DFDS, every day assumed)

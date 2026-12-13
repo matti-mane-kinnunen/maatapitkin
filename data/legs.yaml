@@ -6268,3 +6268,5 @@ legs:
   - {from: Nynäshamn, to: Visby, dep: "20:45", arr: "00:00", service: "Destination Gotland 20:45", mode: ferry, checked: 2026-12-13, source: manual}
   - {from: Visby, to: Nynäshamn, dep: "07:15", arr: "10:30", service: "Destination Gotland 07:15", mode: ferry, checked: 2026-12-13, source: manual}
   - {from: Visby, to: Nynäshamn, dep: "16:30", arr: "19:45", service: "Destination Gotland 16:30", mode: ferry, checked: 2026-12-13, source: manual}
+  - {from: Kiel, to: Klaipėda, dep: "21:30", arr: "19:00", service: "DFDS 21:30", mode: ferry, night: true, checked: 2026-12-13, source: manual}
+  - {from: Klaipėda, to: Kiel, dep: "22:30", arr: "18:00", service: "DFDS 22:30", mode: ferry, night: true, checked: 2026-12-13, source: manual}
