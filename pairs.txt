@@ -54,7 +54,8 @@ Nice -> Monaco : *
 München -> Bologna : * 
 Bologna -> Firenze : * 
 Bologna -> Milano : *
-Milano -> Genova : *
+Milan -> Genoa : *
+Genoa -> Milan : *          # was missing: Genoa - Verona went via Rome (Matti 13.12.2026)
 Bologna -> Rome : *
 Rome -> Napoli : *
 
@@ -1488,3 +1489,57 @@ Ruse -> Gorna Oryahovitsa : *
 Gorna Oryahovitsa -> Ruse : *
 Varna -> Gorna Oryahovitsa : *
 Gorna Oryahovitsa -> Varna : *
+
+# -- France, Spain, UK cities (Matti 13.12.2026); London - Inverness / Aberdeen: the Caledonian Sleeper, if Transitious has it
+Paris -> Rennes : *
+Rennes -> Paris : *
+Rennes -> Brest : *
+Brest -> Rennes : *
+Paris -> Dijon : *
+Dijon -> Paris : *
+Dijon -> Lyon : *
+Lyon -> Dijon : *
+Paris -> Tours : *
+Tours -> Paris : *
+Tours -> Nantes : *
+Nantes -> Tours : *
+Paris -> Caen : *
+Caen -> Paris : *
+Caen -> Cherbourg : *
+Cherbourg -> Caen : *
+Madrid -> Córdoba : *
+Córdoba -> Madrid : *
+Sevilla -> Córdoba : *
+Córdoba -> Sevilla : *
+Malaga -> Córdoba : *
+Córdoba -> Malaga : *
+Madrid -> Burgos : *
+Burgos -> Madrid : *
+Burgos -> Vitoria-Gasteiz : *
+Vitoria-Gasteiz -> Burgos : *
+Leon -> Oviedo : *
+Oviedo -> Leon : *
+Madrid -> Oviedo : *
+Oviedo -> Madrid : *
+London -> York : *
+York -> London : *
+Leeds -> York : *
+York -> Leeds : *
+Newcastle -> York : *
+York -> Newcastle : *
+Newcastle -> Edinburgh : *
+Edinburgh -> Newcastle : *
+Edinburgh -> Inverness : *
+Inverness -> Edinburgh : *
+Glasgow -> Inverness : *
+Inverness -> Glasgow : *
+London -> Inverness : *
+Inverness -> London : *
+Edinburgh -> Aberdeen : *
+Aberdeen -> Edinburgh : *
+London -> Aberdeen : *
+Aberdeen -> London : *
+London -> Exeter : *
+Exeter -> London : *
+Exeter -> Penzance : *
+Penzance -> Exeter : *

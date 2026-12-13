@@ -37,10 +37,10 @@ Paris:
 London:
   - {name: Oxford, by: train, time: "1:00", every: 30}
   - {name: Cambridge, by: train, time: "0:50", every: 30}
+  - {name: Canterbury, by: train, time: "1:00", every: 30}
+  - {name: Brighton, by: train, time: "1:00", every: 30}
 Bristol:
   - {name: Bath, by: train, time: "0:15", every: 15}
-Leeds:
-  - {name: York, by: train, time: "0:25", every: 30}
 Munich:
   - {name: Füssen, by: train, time: "2:00", every: 120, aliases: [Neuschwanstein, Fuessen]}
 Berlin:
@@ -72,8 +72,7 @@ Sarajevo:
 Madrid:
   - {name: Toledo, by: train, time: "0:35", every: 60}
   - {name: Segovia, by: train, time: "0:30", every: 60}
-Sevilla:
-  - {name: Córdoba, by: train, time: "0:45", every: 60, aliases: [Cordoba]}
+  - {name: Salamanca, by: train, time: "1:40", daily: 8}
 Barcelona:
   - {name: Montserrat, by: train, time: "1:30", every: 60}
   - {name: Girona, by: train, time: "0:40", every: 60}
@@ -100,5 +99,12 @@ Trieste:
   - {name: Pula, by: bus, time: "2:45", daily: 3, aliases: [Pola]}
 Skopje:
   - {name: Ohrid, by: bus, time: "3:00", every: 120, aliases: [Охрид]}
-Edinburgh:
-  - {name: Inverness, by: train, time: "3:30", every: 120}
+# added 13.12.2026 (Matti: France, Spain, UK); times approximate (Claude, general knowledge) - to check
+Toulouse:
+  - {name: Carcassonne, by: train, time: "1:00", every: 60}
+Rennes:
+  - {name: Mont-Saint-Michel, by: bus, time: "1:15", daily: 4, aliases: [Mont Saint-Michel, Le Mont-Saint-Michel]}
+Geneve:
+  - {name: Annecy, by: train, time: "1:20", every: 60}
+Bilbao:
+  - {name: Santander, by: bus, time: "1:15", every: 60}

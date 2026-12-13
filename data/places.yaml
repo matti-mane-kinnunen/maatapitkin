@@ -216,6 +216,18 @@ places:
   Plovdiv: {lat: 42.136, lon: 24.742, country: BG}  # main station, set by hand 13.12.2026 (Central and Eastern Europe, Matti)
   Burgas: {lat: 42.491, lon: 27.473, country: BG, aliases: ["Bourgas"]}  # main station, set by hand 13.12.2026 (Central and Eastern Europe, Matti)
   "Gorna Oryahovitsa": {lat: 43.130, lon: 25.698, country: BG, aliases: ["Veliko Tarnovo", "Veliko Turnovo", "Gorna Orjahovica"]}  # main station, set by hand 13.12.2026 (Central and Eastern Europe, Matti); the station for Veliko Tarnovo (13 km), where the long-distance trains stop
+  Rennes: {lat: 48.103, lon: -1.672, country: FR}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
+  Dijon: {lat: 47.323, lon: 5.027, country: FR, aliases: ["Dijon-Ville"]}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
+  Tours: {lat: 47.390, lon: 0.694, country: FR}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
+  Caen: {lat: 49.177, lon: -0.348, country: FR}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
+  Córdoba: {lat: 37.889, lon: -4.789, country: ES, aliases: ["Cordoba"]}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
+  Burgos: {lat: 42.370, lon: -3.669, country: ES, aliases: ["Burgos Rosa Manzano"]}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti); Rosa Manzano station, outside the centre
+  Oviedo: {lat: 43.367, lon: -5.856, country: ES, aliases: ["Uviéu"]}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
+  York: {lat: 53.958, lon: -1.093, country: GB}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
+  Newcastle: {lat: 54.968, lon: -1.617, country: GB, aliases: ["Newcastle upon Tyne"]}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
+  Inverness: {lat: 57.480, lon: -4.223, country: GB}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
+  Aberdeen: {lat: 57.144, lon: -2.099, country: GB}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
+  Exeter: {lat: 50.729, lon: -3.544, country: GB, aliases: ["Exeter St Davids"]}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti); Exeter St Davids
   Rotterdam: {lat: 51.925, lon: 4.469, country: NL, db: 8400530}  # main station, set by hand 17.11.2026 (100 largest cities)
   "The Hague": {lat: 52.081, lon: 4.324, country: NL, aliases: ["Den Haag", "'s-Gravenhage", "Den Haag Centraal"], db: 8496001}  # main station, set by hand 17.11.2026 (100 largest cities)
   Utrecht: {lat: 52.089, lon: 5.110, country: NL, aliases: ["Utrecht Centraal"], db: 8400621}  # main station, set by hand 17.11.2026 (100 largest cities)
