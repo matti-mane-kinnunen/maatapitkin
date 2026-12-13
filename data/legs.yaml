@@ -4813,3 +4813,13 @@ legs:
   - {from: Kolding, to: Hamburg, service: "ECE", mode: train, runs: "mon-thu,sun", times: ["18:40-21:55"], query: "*", checked: 2026-12-12, source: transitous}
   - {from: Kolding, to: Hamburg, service: "ECE", mode: train, runs: "sat", times: ["20:14-23:02"], query: "*", checked: 2026-12-12, source: transitous}
   - {from: Kolding, to: Hamburg, service: "ECE", mode: train, runs: "sun", times: ["20:14-22:59"], query: "*", checked: 2026-12-12, source: transitous}
+  - {from: Rovaniemi, to: Oulu, service: "IC", mode: train, times: ["09:20-11:40", "13:02-15:23", "17:52-20:24", "21:00-23:40"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rovaniemi, to: Oulu, service: "IC", mode: train, runs: "mon-fri,sat", times: ["05:15-07:36"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rovaniemi, to: Oulu, service: "IC", mode: train, runs: "mon-fri,sun", times: ["15:35-18:03"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rovaniemi, to: Oulu, service: "IC", mode: train, runs: "sat", times: ["15:35-18:02", "16:46-20:05"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rovaniemi, to: Oulu, service: "IC", mode: train, runs: "sun", times: ["11:00-13:20"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Seinäjoki, to: Vaasa, service: "S", mode: train, times: ["12:31-13:27", "14:14-15:10", "16:32-17:28", "18:12-19:02", "21:37-22:27", "23:10-23:59"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Seinäjoki, to: Vaasa, service: "S", mode: train, runs: "mon-fri", times: ["08:37-09:27"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Seinäjoki, to: Vaasa, service: "S", mode: train, runs: "mon-fri,sat", times: ["10:11-11:07"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Seinäjoki, to: Vaasa, service: "S", mode: train, runs: "mon-fri,sun", times: ["19:36-20:25"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Seinäjoki, to: Vaasa, service: "S", mode: train, runs: "sun", times: ["09:29-10:18"], query: "*", checked: 2026-12-13, source: transitous}
