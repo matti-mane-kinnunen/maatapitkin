@@ -162,6 +162,16 @@ Badajoz:
     d'Estrémadure.
   title: Badajoz
   url: https://fr.wikipedia.org/wiki/Badajoz
+Bamberg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 242066397
+  source: wikipedia
+  text: Bamberg est une ville allemande, située dans le sud du pays, dans le nord du Land de Bavière et la région
+    de Haute-Franconie. Elle est le chef-lieu de l'arrondissement de Bamberg et le centre urbain de l'ouest de la
+    Haute-Franconie. Elle dépend de la région métropolitaine de Nuremberg.
+  title: Bamberg
+  url: https://fr.wikipedia.org/wiki/Bamberg
 Bar:
   checked: '2026-12-12'
   fetched: '2026-11-14'
@@ -372,6 +382,16 @@ Bratislava:
     par le Danube et est le siège de la présidence, du parlement et du gouvernement slovaques.
   title: Bratislava
   url: https://fr.wikivoyage.org/wiki/Bratislava
+Brașov:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 240240450
+  source: wikipedia
+  text: Brașov est une ville du centre de la Roumanie, à la courbure des Carpates, ayant le statut de municipe (capitale
+    administrative locale). Elle est le chef-lieu du județ de Brașov. Elle se situe dans le pays de la Bârsa, région
+    historique de la Transylvanie, et s’étend autour de la colline Tâmpa.
+  title: Brașov
+  url: https://fr.wikipedia.org/wiki/Bra%C8%99ov
 Bremen:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -462,6 +482,17 @@ Budapest:
     ».
   title: Budapest
   url: https://fr.wikivoyage.org/wiki/Budapest
+Burgas:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 238597002
+  source: wikipedia
+  text: Bourgas ou Burgas est une ville de Bulgarie, sur la côte de la mer Noire, chef-lieu de l'oblast du même
+    nom. Avec 200 271 habitants au 31 décembre 2010, elle est la quatrième ville la plus peuplée du pays. Elle abrite
+    le plus important port de Bulgarie ainsi qu'un important complexe pétrolier, qui font d'elle l'un des principaux
+    centres économiques du littoral bulgare.
+  title: Bourgas
+  url: https://fr.wikipedia.org/wiki/Bourgas
 Cagliari:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -504,6 +535,18 @@ Chania:
     C'est la deuxième ville de l'île, avec près de 55 000 habitants selon le recensement de 2021.
   title: La Canée
   url: https://fr.wikipedia.org/wiki/La_Can%C3%A9e
+Cherbourg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 664252
+  section: Comprendre
+  source: wikivoyage
+  text: Cherbourg-en-Cotentin, aussi connue sous la simple appellation de Cherbourg est une ville portuaire du Cotentin
+    dans le département de la Manche en France. Au sommet de la presqu'île du Cotentin, Cherbourg est une ville
+    située dans le département de la Manche en région Normandie. La ville et ses 39 772 habitants sont tournés vers
+    la mer.
+  title: Cherbourg-en-Cotentin
+  url: https://fr.wikivoyage.org/wiki/Cherbourg-en-Cotentin
 Chisinau:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -514,6 +557,16 @@ Chisinau:
     une superficie de 635 km2.
   title: Chișinău
   url: https://fr.wikivoyage.org/wiki/Chi%C8%99in%C4%83u
+Cluj-Napoca:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 665056
+  source: wikivoyage
+  text: Cluj-Napoca est la capitale de la Transylvanie en Roumanie. Il s’agit d’une très belle ville où vivent environ
+    320 000 habitants, la deuxième ville en termes de population en Roumanie, à égalité avec Iasi. Elle est au cœur
+    de la région au patrimoine le plus riche de Roumanie dans le nord-ouest du pays.
+  title: Cluj-Napoca
+  url: https://fr.wikivoyage.org/wiki/Cluj-Napoca
 Copenhagen:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -635,6 +688,16 @@ Edinburgh:
     ont visité la ville.
   title: Édimbourg
   url: https://fr.wikivoyage.org/wiki/%C3%89dimbourg
+Eger:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 237152180
+  source: wikipedia
+  text: Eger est une localité de Hongrie, ville de droit comital et chef-lieu du district d'Eger et du comitat de
+    Heves. Elle est située dans le nord du pays, à l'est des monts Mátra et au sud du Bükk. Sa population s'élevait
+    à 58 274 habitants en 2006.
+  title: Eger (Hongrie)
+  url: https://fr.wikipedia.org/wiki/Eger_%28Hongrie%29
 Entroncamento:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -697,6 +760,17 @@ Frankfurt:
     par sa population et la plus grande du Land de Hesse.
   title: Francfort-sur-le-Main
   url: https://fr.wikipedia.org/wiki/Francfort-sur-le-Main
+Freiburg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 671120
+  source: wikivoyage
+  text: Pour les autres lieux du même nom, voir Fribourg. Fribourg-en-Brisgau est une ville importante de la région
+    du Bade-Wurtemberg au Sud-ouest de l'Allemagne, située à la bordure de la Forêt-Noire («Schwarzwald»). Pittoresque,
+    elle se trouve sur la rivière Dreisam, entre des montagnes verdoyantes, elle bénéficie d'un des climats les
+    plus ensoleillés et chauds des villes allemandes.
+  title: Fribourg-en-Brisgau
+  url: https://fr.wikivoyage.org/wiki/Fribourg-en-Brisgau
 Galway:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -755,6 +829,14 @@ Glasgow:
     passé industriel très riche et important pour son pays.
   title: Glasgow
   url: https://fr.wikivoyage.org/wiki/Glasgow
+Gorna Oryahovitsa:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 230231099
+  source: wikipedia
+  text: Gorna Oryahovitsa est une ville bulgare de l'oblast de Veliko Tarnovo.
+  title: Gorna Oryahovitsa
+  url: https://fr.wikipedia.org/wiki/Gorna_Oryahovitsa
 Granada:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -766,6 +848,16 @@ Granada:
     important à plusieurs époques de l''Histoire.'
   title: Grenade (Espagne)
   url: https://fr.wikipedia.org/wiki/Grenade_%28Espagne%29
+Graz:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 672259
+  section: Comprendre
+  source: wikivoyage
+  text: Graz est la capitale de la Styrie (Steiermark) et la 2e plus grande ville d'Autriche. La ville est située
+    dans la zone de transition entre les Alpes et les reliefs transdanubiens, au cœur d'une vallée, orientée nord-sud.
+  title: Graz
+  url: https://fr.wikivoyage.org/wiki/Graz
 Göteborg:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -808,6 +900,17 @@ Haparanda:
     jouxte donc, à l'est, ladite frontière.
   title: Haparanda
   url: https://fr.wikipedia.org/wiki/Haparanda
+Heidelberg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 652765
+  section: Comprendre
+  source: wikivoyage
+  text: Heidelberg est une ville du Bade-Wurtemberg. C’est la ville romantique du Bade-Würtemberg. Victor Hugo,
+    Goethe ou encore Hölderin en sont tombés amoureux. Son ancien château est un monument incontournable et est
+    d’ailleurs le symbole de la ville.
+  title: Heidelberg
+  url: https://fr.wikivoyage.org/wiki/Heidelberg
 Helsinki:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -872,6 +975,15 @@ Innsbruck:
     « pont de l'Inn ».
   title: Innsbruck
   url: https://fr.wikipedia.org/wiki/Innsbruck
+Interlaken:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 237177049
+  source: wikipedia
+  text: Interlaken (anciennement Aarmühle) est une ville et une commune suisse du canton de Berne, située dans l'arrondissement
+    administratif d'Interlaken-Oberhasli. En 2025, elle compte 6 123 habitants.
+  title: Interlaken
+  url: https://fr.wikipedia.org/wiki/Interlaken
 Irun:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -931,6 +1043,17 @@ Kaunas:
     à 1940. Sa population s'élevait à 298 753 habitants en 2021.
   title: Kaunas
   url: https://fr.wikipedia.org/wiki/Kaunas
+Kiruna:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 651717
+  section: Comprendre
+  source: wikivoyage
+  text: Kiruna est une ville minière à l'histoire fascinante située en pleine Laponie Suédoise, dans la région du
+    Norbotten. Elle compte environ 20 000 habitants et est la plus grande commune de Suède, grande comme la moitié
+    de la Suisse.
+  title: Kiruna
+  url: https://fr.wikivoyage.org/wiki/Kiruna
 Koblenz:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -950,6 +1073,17 @@ Kolding:
     ville compte 62 444 habitants au 1er janvier 2024.
   title: Kolding
   url: https://fr.wikipedia.org/wiki/Kolding
+Košice:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 666618
+  source: wikivoyage
+  text: Košice, ou Kassa en hongrois et parfois Cassovie en français, a eu une histoire mouvementée, dominée par
+    les souverains hongrois médiévaux et modernes qui se sont succédé. La ville est située à la frontière entre
+    les pays montagneux slovaques et la plaine hongroise, entre l'ouest de l'Europe catholique et le monde ukrainien
+    et russe et orthodoxe de l'Est.
+  title: Košice
+  url: https://fr.wikivoyage.org/wiki/Ko%C5%A1ice
 Krakow:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1079,6 +1213,17 @@ Lille:
     étendue des communes de la MEL.
   title: Lille
   url: https://fr.wikivoyage.org/wiki/Lille
+Linz:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 239880396
+  source: wikipedia
+  text: Linz, aussi connue en français sous le nom de Lintz, est une ville du Nord-Ouest de l'Autriche, capitale
+    du Land de Haute-Autriche (Oberösterreich), sur le Danube. Avec 213 557 habitants au 1er janvier 2025 (approximativement
+    801 000 dans la région métropolitaine), elle est la troisième ville du pays. En 2009, Linz a été choisie comme
+    capitale européenne de la culture.
+  title: Linz
+  url: https://fr.wikipedia.org/wiki/Linz
 Lisbon:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1144,6 +1289,27 @@ London:
     de spectacles et en matière d’art, domaines dans lesquels elle exerce une influence au plan mondial.
   title: Londres
   url: https://fr.wikivoyage.org/wiki/Londres
+Lublin:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241132656
+  source: wikipedia
+  text: Lublin est une ville de Pologne, chef-lieu de la voïvodie de Lublin. Elle forme elle-même un powiat et est
+    aussi le chef-lieu du powiat de Lublin dont elle ne fait pas partie. Elle comptait 347 678 habitants en 2011,
+    ce qui faisait d'elle la neuvième ville de Pologne et la plus importante de Pologne orientale.
+  title: Lublin
+  url: https://fr.wikipedia.org/wiki/Lublin
+Lucerne:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 650584
+  section: Comprendre
+  source: wikivoyage
+  text: Lucerne est une ville située en Suisse. Lucerne est une ville très agréable située en Suisse Centrale. Elle
+    est située sur le lac des Quatre Cantons et est vraiment à la porte des Alpes avec deux montagnes qui en gardent
+    l'entrée à savoir le Pilatus et le Rigi. C'est une ville très agréable qui vaut le détour.
+  title: Lucerne
+  url: https://fr.wikivoyage.org/wiki/Lucerne
 Lugano:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1246,6 +1412,16 @@ Manchester:
     population ne lui permettent pas de surpasser Birmingham.
   title: Manchester
   url: https://fr.wikipedia.org/wiki/Manchester
+Maribor:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241787166
+  source: wikipedia
+  text: Maribor, chef-lieu de la Basse-Styrie (Štajerska), est la deuxième ville de Slovénie après la capitale Ljubljana.
+    La ville, centre d'une région viticole, sylvicole et montagneuse, est reconnue pour son tourisme et pour ses
+    nombreuses compétitions de sports d'hiver. Elle est surnommée « la Cité alpine » depuis 2000.
+  title: Maribor
+  url: https://fr.wikipedia.org/wiki/Maribor
 Marrakech:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1452,6 +1628,17 @@ Offenburg:
     Elle fait partie de la limite sud-est de la grande couronne de Strasbourg.
   title: Offenbourg
   url: https://fr.wikipedia.org/wiki/Offenbourg
+Olomouc:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 655291
+  section: Comprendre
+  source: wikivoyage
+  text: Olomouc (Holomóc ou Olomóc en dialecte local) est une ville de Moravie septentrionale et Silésie en République
+    tchèque. La ville universitaire d'Olomouc est la deuxième plus grande ville du pays et, également, la deuxième
+    plus ancienne, dépassée dans les deux cas uniquement par la capitale Prague.
+  title: Olomouc
+  url: https://fr.wikivoyage.org/wiki/Olomouc
 Oslo:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1536,6 +1723,28 @@ Penzance:
     dans le sud-ouest de l'Angleterre, en Cornouailles.
   title: Penzance
   url: https://fr.wikipedia.org/wiki/Penzance
+Plovdiv:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 650990
+  source: wikivoyage
+  text: Plovdiv est la seconde ville bulgare, après la capitale Sofia. Elle est la plus grande ville en Bulgarie
+    du Sud et se situe dans la vallée de Thrace. Plovdiv est au cœur des anciennes terres de la Thrace. Y sont effectuées
+    les découvertes les plus notoires, relatives à cette civilisation antique.
+  title: Plovdiv
+  url: https://fr.wikivoyage.org/wiki/Plovdiv
+Plzeň:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 650992
+  section: Comprendre
+  source: wikivoyage
+  text: Pilsen ou Plzeň (Plzeň en tchèque, Pilsen en allemand) est la quatrième plus grande ville de République
+    tchèque. Elle est surtout connue pour être le lieu de fabrication de la bière Pilsner Urquell. Le centre historique
+    de la ville, fondée en 1295 par le roi Venceslas II a été proclamé réserve urbaine classée car il a conservé
+    de nombreux monuments historiques.
+  title: Pilsen
+  url: https://fr.wikivoyage.org/wiki/Pilsen
 Podgorica:
   checked: '2026-12-12'
   fetched: '2026-11-14'
@@ -1629,6 +1838,18 @@ Przemyśl:
     peuplée de la voïvodie des Basses-Carpates.
   title: Przemyśl
   url: https://fr.wikipedia.org/wiki/Przemy%C5%9Bl
+Pécs:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 659239
+  section: Comprendre
+  source: wikivoyage
+  text: Pecs est une ville de Hongrie. Suite à l'annexion de l'Ouest de la Hongrie par l'Empire romain, les Romains
+    fondèrent la ville de Sopianae. Elle devint une ville chrétienne importante lors de la première moitié du IVe
+    siècle. La ville fut perdue avec la chute de l'Empire romain. Charlemagne reconquit la ville et l'annexa à son
+    empire.
+  title: Pécs
+  url: https://fr.wikivoyage.org/wiki/P%C3%A9cs
 Rabat:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1638,6 +1859,17 @@ Rabat:
     située sur le littoral atlantique, sur la rive gauche de l'embouchure du Bouregreg, en face de la ville de Salé.
   title: Rabat
   url: https://fr.wikivoyage.org/wiki/Rabat
+Regensburg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241711364
+  source: wikipedia
+  text: Ratisbonne est une ville allemande, située dans le Land de Bavière et baignée par le Danube. Elle est située
+    à 88 kilomètres de Nuremberg et à 103 kilomètres de Munich, proche de la Tchéquie. La ville est le chef-lieu
+    du district du Haut-Palatinat et de l'arrondissement de Ratisbonne. Au 31 décembre 2021, la ville comptait 153
+    542 habitants.
+  title: Ratisbonne
+  url: https://fr.wikipedia.org/wiki/Ratisbonne
 Reggio di Calabria:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1739,6 +1971,16 @@ Salerno:
     d’entrée vers la côte amalfitaine, classée au patrimoine mondial de l’UNESCO.
   title: Salerne
   url: https://fr.wikipedia.org/wiki/Salerne
+Salzburg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241192976
+  source: wikipedia
+  text: Salzbourg est une ville autrichienne, capitale du Land de Salzbourg. Elle compte 159 108 habitants en 2022,
+    constituant la quatrième ville d'Autriche après Vienne, Graz et Linz. La vieille ville est inscrite sur la liste
+    du patrimoine mondial de l'UNESCO depuis 1996.
+  title: Salzbourg
+  url: https://fr.wikipedia.org/wiki/Salzbourg
 San Marino:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1822,6 +2064,18 @@ Sheffield:
     le statut de cité. Sa prospérité est due à son passé industriel, et plus particulièrement à la sidérurgie.
   title: Sheffield
   url: https://fr.wikipedia.org/wiki/Sheffield
+Sibiu:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241038087
+  source: wikipedia
+  text: Sibiu est le chef-lieu du județ de Sibiu en Roumanie. Avec une population de 147 245 habitants en 2011,
+    c'est une des plus grandes villes de Transylvanie. Fondée par des colons allemands au XIIe siècle, elle fut
+    le centre culturel traditionnel des Saxons (ainsi qu'il est d'usage d'appeler les Allemands de Transylvanie)
+    et demeura presque exclusivement allemande jusqu'au milieu du XIXe siècle; ensuite, l'exode rural la peupla
+    peu à peu de Roumains, jusqu'à devenir à majorité roumaine dans les années 1930.
+  title: Sibiu
+  url: https://fr.wikipedia.org/wiki/Sibiu
 Skopje:
   checked: '2026-12-12'
   fetched: '2026-11-14'
@@ -2059,6 +2313,19 @@ Thessaloniki:
     et celle du diocèse décentralisé de Macédoine-Thrace.
   title: Thessalonique
   url: https://fr.wikipedia.org/wiki/Thessalonique
+Timișoara:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241800284
+  source: wikipedia
+  text: Timișoara est une ville de l'Ouest de la Roumanie, dans la région du Banat, județ de Timiș dont elle est
+    le chef-lieu. Elle compte 250 849 habitants en 2021. Réputée dès la deuxième moitié du XVIIIe siècle pour l’esprit
+    mercantiliste de ses habitants puis pour le développement de son industrie, Timișoara est une ville multiculturelle
+    avec des minorités influentes, essentiellement des Allemands (Souabes ou « Schwaben »), des Hongrois, des Serbes,
+    des Roms, des Italiens, des Bulgares, des Croates, des Tchèques et des Slovaques, des Français (plus de 500
+    résidents en 2023), dont des Lorrains.
+  title: Timișoara
+  url: https://fr.wikipedia.org/wiki/Timi%C8%99oara
 Tirana:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -2082,6 +2349,18 @@ Torino:
     Doire baltée et est bordée par les Alpes italiennes.
   title: Turin
   url: https://fr.wikivoyage.org/wiki/Turin
+Toruń:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 651386
+  section: Comprendre
+  source: wikivoyage
+  text: Toruń est une jolie ville dans la Voïvodie de Couïavie-Poméranie. Toruń est une ville au Nord de la Pologne
+    située sur la Vistule — le plus grand fleuve de Pologne. Elle fut fondée en 1233 par les chevaliers teutoniques.
+    Il s'agissait d'une des principales villes de l'État teutonique en Prusse. Le centre historique de la ville
+    comporte encore de nombreux bâtiments médiévaux.
+  title: Toruń
+  url: https://fr.wikivoyage.org/wiki/Toru%C5%84
 Toulouse:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2357,6 +2636,18 @@ Wroclaw:
     fondées (vers le IXe – Xe siècle).
   title: Wrocław
   url: https://fr.wikipedia.org/wiki/Wroc%C5%82aw
+Würzburg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 671122
+  section: Comprendre
+  source: wikivoyage
+  text: Wurtzbourg est une ville de Basse-Franconie, dans le nord de la Bavière en Allemagne. Fondée au Xe siècle,
+    Wurtzbourg a servi de demeure aux puissants princes-évêques pendant des siècles. Elle est renommée pour la Résidence,
+    considérée comme un des plus beaux palais en Europe et l'un haut représentant de l'art baroque (et un site du
+    patrimoine mondial de l'UNESCO).
+  title: Wurtzbourg
+  url: https://fr.wikivoyage.org/wiki/Wurtzbourg
 Zagreb:
   checked: '2026-12-11'
   fetched: '2026-11-13'

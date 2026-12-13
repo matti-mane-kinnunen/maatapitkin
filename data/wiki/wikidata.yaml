@@ -91,6 +91,12 @@ Badajoz:
   km: 1.1
   label: Badajoz
   wd: Q15679
+Bamberg:
+  checked: '2026-12-13'
+  description: town in Bavaria, Germany
+  km: 1.1
+  label: Bamberg
+  wd: Q3936
 Bar:
   checked: '2026-11-14'
   description: coastal town in Montenegro
@@ -206,6 +212,12 @@ Bratislava:
   km: 0.8
   label: Bratislava
   wd: Q1780
+Brașov:
+  checked: '2026-12-13'
+  description: capital of the county of Brașov, Romania
+  km: 1.0
+  label: Brașov
+  wd: Q82174
 Bremen:
   checked: '2026-11-17'
   description: city in the Bremen federated state, Germany
@@ -254,6 +266,12 @@ Budapest:
   km: 3.2
   label: Budapest
   wd: Q1781
+Burgas:
+  checked: '2026-12-13'
+  description: city in Burgas municipality, Burgas oblast, Bulgaria
+  km: 1.4
+  label: Burgas
+  wd: Q6509
 Cagliari:
   checked: '2026-12-12'
   description: Italian municipality, capital of Sardinia
@@ -284,12 +302,24 @@ Chania:
   km: 0.3
   label: Chania
   wd: Q182299
+Cherbourg:
+  checked: '2026-12-13'
+  description: commune in Manche, France
+  km: 0.6
+  label: Cherbourg-en-Cotentin
+  wd: Q21008210
 Chisinau:
   checked: '2026-11-13'
   description: capital of Moldova
   km: 2.9
   label: Chișinău
   wd: Q21197
+Cluj-Napoca:
+  checked: '2026-12-13'
+  description: capital of the county of Cluj, Romania
+  km: 1.7
+  label: Cluj-Napoca
+  wd: Q100188
 Copenhagen:
   checked: '2026-11-13'
   description: capital and largest city of Denmark
@@ -356,6 +386,12 @@ Edinburgh:
   km: 0.1
   label: Edinburgh
   wd: Q23436
+Eger:
+  checked: '2026-12-13'
+  description: city in Hungary
+  km: 0.8
+  label: Eger
+  wd: Q167109
 Entroncamento:
   checked: '2026-11-13'
   description: municipality in Portugal
@@ -392,6 +428,12 @@ Frankfurt:
   km: 1.4
   label: Frankfurt
   wd: Q1794
+Freiburg:
+  checked: '2026-12-13'
+  description: large city in Baden-Württemberg, Germany
+  km: 0.7
+  label: Freiburg im Breisgau
+  wd: Q2833
 Galway:
   checked: '2026-11-13'
   description: city in Ireland
@@ -422,12 +464,24 @@ Glasgow:
   km: 0.5
   label: Glasgow
   wd: Q4093
+Gorna Oryahovitsa:
+  checked: '2026-12-13'
+  description: city in Gorna Oryahovitsa municipality, Veliko Tarnovo oblast, Bulgaria
+  km: 0.5
+  label: Gorna Oryahovitsa
+  wd: Q115998
 Granada:
   checked: '2026-11-13'
   description: municipality and capital of the province of Granada, Spain
   km: 1.3
   label: Granada
   wd: Q8810
+Graz:
+  checked: '2026-12-13'
+  description: capital of Styria, Austria
+  km: 1.6
+  label: Graz
+  wd: Q13298
 Göteborg:
   checked: '2026-11-13'
   description: second-largest city in Sweden and capital of the Västra Götaland County
@@ -452,6 +506,12 @@ Haparanda:
   km: 0.6
   label: Haparanda
   wd: Q588976
+Heidelberg:
+  checked: '2026-12-13'
+  description: large city in Karlsruhe Government Region, Baden-Württemberg, Germany
+  km: 1.5
+  label: Heidelberg
+  wd: Q2966
 Helsinki:
   checked: '2026-11-13'
   description: capital and most populous city of Finland
@@ -488,6 +548,12 @@ Innsbruck:
   km: 0.8
   label: Innsbruck
   wd: Q1735
+Interlaken:
+  checked: '2026-12-13'
+  description: resort town in the Swiss canton of Bern
+  km: 0.4
+  label: Interlaken
+  wd: Q68103
 Irun:
   checked: '2026-11-13'
   description: municipality of Basque Country, Spain
@@ -524,6 +590,12 @@ Kaunas:
   km: 1.2
   label: Kaunas
   wd: Q4115712
+Kiruna:
+  checked: '2026-12-13'
+  description: urban area in Kiruna Municipality, Sweden
+  km: 4.5
+  label: Kiruna
+  wd: Q83232
 Koblenz:
   checked: '2026-11-13'
   description: German city on the banks of the Rhine and of the Moselle
@@ -536,6 +608,12 @@ Kolding:
   km: 0.6
   label: Kolding
   wd: Q27119
+Košice:
+  checked: '2026-12-13'
+  description: city in Slovakia
+  km: 1.4
+  label: Košice
+  wd: Q25409
 Krakow:
   checked: '2026-11-13'
   description: capital city of Lesser Poland Voivodeship in southern Poland
@@ -608,6 +686,12 @@ Lille:
   km: 1.5
   label: Lille
   wd: Q648
+Linz:
+  checked: '2026-12-13'
+  description: capital city of Upper Austria, Austria
+  km: 1.8
+  label: Linz
+  wd: Q41329
 Liverpool:
   checked: '2026-11-17'
   description: city in Merseyside, England, United Kingdom
@@ -638,6 +722,18 @@ London:
   km: 2.8
   label: London
   wd: Q84
+Lublin:
+  checked: '2026-12-13'
+  description: capital of Lublin Voivodeship in eastern Poland
+  km: 2.1
+  label: Lublin
+  wd: Q37333
+Lucerne:
+  checked: '2026-12-13'
+  description: city at Lake Lucerne, in central Switzerland
+  km: 0.4
+  label: Lucerne
+  wd: Q4191
 Lugano:
   checked: '2026-11-13'
   description: city in the canton of Ticino, Switzerland
@@ -692,6 +788,12 @@ Manchester:
   km: 0.1
   label: Manchester
   wd: Q18125
+Maribor:
+  checked: '2026-12-13'
+  description: city in Slovenia
+  km: 2.2
+  label: Maribor
+  wd: Q1010
 Marrakech:
   checked: '2026-11-13'
   description: city in Marrakesh-Safi, Morocco
@@ -812,6 +914,12 @@ Offenburg:
   km: 0.7
   label: Offenburg
   wd: Q4044
+Olomouc:
+  checked: '2026-12-13'
+  description: city in Czechia
+  km: 2.0
+  label: Olomouc
+  wd: Q81137
 Oslo:
   checked: '2026-11-13'
   description: capital city of Norway
@@ -860,6 +968,18 @@ Penzance:
   km: 0.4
   label: Penzance
   wd: Q208209
+Plovdiv:
+  checked: '2026-12-13'
+  description: city in Plovdiv municipality, Plovdiv oblast, Bulgaria
+  km: 0.7
+  label: Plovdiv
+  wd: Q459
+Plzeň:
+  checked: '2026-12-13'
+  description: statutory city in Plzeň Region, Czech Republic
+  km: 0.4
+  label: Plzeň
+  wd: Q43453
 Podgorica:
   checked: '2026-11-14'
   description: capital city of Montenegro
@@ -914,12 +1034,24 @@ Przemyśl:
   km: 1.4
   label: Przemyśl
   wd: Q208473
+Pécs:
+  checked: '2026-12-13'
+  description: city in Hungary
+  km: 0.4
+  label: Pécs
+  wd: Q45779
 Rabat:
   checked: '2026-11-13'
   description: capital city of Morocco
   km: 0.8
   label: Rabat
   wd: Q3551
+Regensburg:
+  checked: '2026-12-13'
+  description: city in Bavaria, Germany
+  km: 1.3
+  label: Regensburg
+  wd: Q2978
 Reggio di Calabria:
   checked: '2026-11-13'
   description: commune of Italy
@@ -974,6 +1106,12 @@ Salerno:
   km: 1.4
   label: Salerno
   wd: Q1083
+Salzburg:
+  checked: '2026-12-13'
+  description: city in Austria, eponymous capital city of the federal state of Salzburg
+  km: 1.4
+  label: Salzburg
+  wd: Q34713
 San Marino:
   checked: '2026-11-13'
   description: sovereign state in southern Europe, enclaved within Italy
@@ -1022,6 +1160,12 @@ Sheffield:
   km: 0.6
   label: Sheffield
   wd: Q42448
+Sibiu:
+  checked: '2026-12-13'
+  description: capital of the county of Sibiu, Romania
+  km: 0.4
+  label: Sibiu
+  wd: Q83324
 Skopje:
   checked: '2026-11-14'
   description: capital city of North Macedonia
@@ -1154,6 +1298,12 @@ Thessaloniki:
   km: 0.6
   label: Thessaloniki
   wd: Q17151
+Timișoara:
+  checked: '2026-12-13'
+  description: city and county seat in Timiș County, Romania
+  km: 2.0
+  label: Timișoara
+  wd: Q83404
 Tirana:
   checked: '2026-11-13'
   description: capital and the largest city of Albania
@@ -1166,6 +1316,12 @@ Torino:
   km: 1.4
   label: Turin
   wd: Q495
+Toruń:
+  checked: '2026-12-13'
+  description: city in north-central Poland
+  km: 2.0
+  label: Toruń
+  wd: Q47554
 Toulouse:
   checked: '2026-11-13'
   description: French commune and city in Haute-Garonne, Occitania
@@ -1322,6 +1478,12 @@ Wroclaw:
   km: 1.4
   label: Wrocław
   wd: Q1799
+Würzburg:
+  checked: '2026-12-13'
+  description: city in the region of Franconia, Northern Bavaria, Germany
+  km: 1.0
+  label: Würzburg
+  wd: Q2999
 Zagreb:
   checked: '2026-11-13'
   description: capital city of Croatia

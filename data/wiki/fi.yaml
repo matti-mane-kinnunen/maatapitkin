@@ -156,6 +156,17 @@ Badajoz:
     Kaupungin ympäristössä on maurilinnoituksen raunioita.
   title: Badajoz
   url: https://fi.wikipedia.org/wiki/Badajoz
+Bamberg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 22310914
+  source: wikipedia
+  text: Bamberg on kaupunki Saksan Baijerin osavaltiossa Oberfrankenin maakunnassa. Vuoden 2017 lopussa siellä oli
+    väestönlaskennan mukaan 77 179 asukasta. Bamberg on merkittävä yliopisto-, hiippakunta-, olut- ja hallintokaupunki.
+    Bambergin keskiaikainen vanhakaupunki on ollut suojeltavana kohteena Unescon maailmanperintöluettelossa vuodesta
+    1993 lähtien.
+  title: Bamberg
+  url: https://fi.wikipedia.org/wiki/Bamberg
 Bar:
   checked: '2026-12-12'
   fetched: '2026-11-14'
@@ -351,6 +362,17 @@ Bratislava:
     Tonavan varrella. Sillä on yhteinen raja kahden naapurivaltion, Itävallan ja Unkarin, kanssa.
   title: Bratislava
   url: https://fi.wikipedia.org/wiki/Bratislava
+Brașov:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 51475
+  section: Ymmärrä
+  source: wikivoyage
+  text: Braşov (saksaksi Kronstadt, unkariksi Brassó) on kaupunki Keski-Romaniassa Transilvanian alueella. Braşov
+    sijaitsee keskellä Karpaattien vuoristoa, noin 160 kilometrin päässä pääkaupunki Bukarestista. Keskeisen sijaintinsa
+    vuoksi Braşov on suosittu matkailukohde niin romanialaisten kuin ulkomaalaistenkin turistien keskuudessa.
+  title: Braşov
+  url: https://fi.wikivoyage.org/wiki/Bra%C5%9Fov
 Bremen:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -439,6 +461,17 @@ Budapest:
     Pest itärannalla.
   title: Budapest
   url: https://fi.wikivoyage.org/wiki/Budapest
+Burgas:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23181467
+  source: wikipedia
+  text: Burgas on satamakaupunki Bulgariassa ja samannimisen alueen pääkaupunki Mustanmeren rannalla, Varnan eteläpuolella.
+    Kaupungin asukasluku on vajaat 190 000 vuonna 2021, mikä tekee siitä Bulgarian neljänneksi suurimman kaupungin.
+    Burgas perustettiin 1600-luvulla kalastajakyläksi keskiaikaisen Pyrgosin paikalle, ja se kasvoi Bulgarian itsenäistyttyä
+    1878.
+  title: Burgas
+  url: https://fi.wikipedia.org/wiki/Burgas
 Cagliari:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -479,6 +512,16 @@ Chania:
     kaupunki Iraklionin jälkeen.
   title: Chaniá
   url: https://fi.wikipedia.org/wiki/Chani%C3%A1
+Cherbourg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23164379
+  source: wikipedia
+  text: Cherbourg-en-Cotentin on kunta Ranskassa Manchen departementissa Normandian alueella. Se sijaitsee Cotentinin
+    niemimaalla Englannin kanaalin rannikolla. Kuntaa kutsutaan myös lyhyemmin Cherbourgiksi sen suurimman ja vanhimman
+    asutuskeskuksen, rannikolla sijaitsevan Cherbourgin kaupungin, mukaan.
+  title: Cherbourg-en-Cotentin
+  url: https://fi.wikipedia.org/wiki/Cherbourg-en-Cotentin
 Chisinau:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -490,6 +533,17 @@ Chisinau:
     harmaat kerrostalot.
   title: Chişinău
   url: https://fi.wikivoyage.org/wiki/Chi%C5%9Fin%C4%83u
+Cluj-Napoca:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23479515
+  source: wikipedia
+  text: Cluj-Napoca (unk. Kolozsvár, saks. Klausenburg) on kaupunki Transilvaniassa Luoteis-Romaniassa, noin 330
+    kilometriä Bukarestista luoteeseen. Vuonna 2002 siellä oli 318 000 asukasta, joista 79,4 prosenttia etnisiä
+    romanialaisia, 19 prosenttia unkarilaisia ja prosentti romaneja. Se on Romanian toiseksi suurin kaupunki. Ensimmäinen
+    maininta kaupungista on vuodelta 1213.
+  title: Cluj-Napoca
+  url: https://fi.wikipedia.org/wiki/Cluj-Napoca
 Copenhagen:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -610,6 +664,17 @@ Edinburgh:
     ja uudempi osa kaupunkia.
   title: Edinburgh
   url: https://fi.wikivoyage.org/wiki/Edinburgh
+Eger:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23914099
+  source: wikipedia
+  text: Eger (saks. Erlau) on kaupunki Unkarissa Hevesin läänissä Budapestista koilliseen. Asukkaita kaupungissa
+    on 56 429 (vuonna 2009) ja sen pinta-ala on 92,24 neliökilometriä. Egerin vanhassa keskustassa on kapeita kujia,
+    kävelykatuja, toreja, katukahviloita ja -ravintoloita sekä ja vanhoja historiallisia rakennuksia. Keskustassa
+    on 1400-luvulta peräisin oleva linnoitus, ja se on viininviljelyalueen keskus.
+  title: Eger
+  url: https://fi.wikipedia.org/wiki/Eger
 Essen:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -662,6 +727,17 @@ Frankfurt:
     ja siellä onkin Euroopan keskuspankin että useiden muiden suurten saksalaisten finanssialan toimijoiden päämajat.
   title: Frankfurt
   url: https://fi.wikivoyage.org/wiki/Frankfurt
+Freiburg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23768700
+  source: wikipedia
+  text: Freiburg im Breisgau on kaupunki Lounais-Saksassa, Baden-Württembergin osavaltiossa Breisgaun alueella ja
+    eteläisen Schwarzwaldin läntisellä reunalla. Kesäkuun 2022 lopussa kaupungin väkiluku oli 234 442. Kaupunki
+    sijoittuu kahden puolen Dreisamjokea, ja sitä ympäröivät Schwarzwaldin vuoret Rosskopf, Bromberg ja Schauinsland
+    idässä ja etelässä sekä lännessä Schönberg, Tuniberg ja Kaiserstuhl.
+  title: Freiburg im Breisgau
+  url: https://fi.wikipedia.org/wiki/Freiburg_im_Breisgau
 Galway:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -716,6 +792,14 @@ Glasgow:
     1,8 miljoonaa ihmistä.
   title: Glasgow
   url: https://fi.wikipedia.org/wiki/Glasgow
+Gorna Oryahovitsa:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 21288652
+  source: wikipedia
+  text: Gorna Orjahovitsa on noin 32 000 asukkaan kaupunki keskisessä Pohjois-Bulgariassa Jantrajoen varrella.
+  title: Gorna Orjahovitsa
+  url: https://fi.wikipedia.org/wiki/Gorna_Orjahovitsa
 Granada:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -727,6 +811,15 @@ Granada:
     Genilin yhtymäkohdassa.
   title: Granada
   url: https://fi.wikipedia.org/wiki/Granada
+Graz:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23935567
+  source: wikipedia
+  text: Graz (sloveeniksi Gradec) on Itävallan toiseksi suurin kaupunki ja Steiermarkin pääkaupunki. Sen asukasluku
+    on 269 997 asukasta (2014). Grazin vanhakaupunki on listattu UNESCOn maailmanperintöluetteloon.
+  title: Graz
+  url: https://fi.wikipedia.org/wiki/Graz
 Göteborg:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -770,6 +863,17 @@ Haparanda:
     726 asukasta. Haaparanta ja Marielund laskettiin aikaisemmin samaksi taajamaksi.
   title: Haaparanta
   url: https://fi.wikipedia.org/wiki/Haaparanta
+Heidelberg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23333539
+  source: wikipedia
+  text: 'Heidelberg ( (ohje)) on kaupunki Saksan lounaisosassa Baden-Württembergin osavaltiossa Neckarjoen varrella.
+    Kesäkuun 2022 lopussa kaupungissa oli noin 161 000 asukasta. Entinen ruhtinaallinen residenssikaupunki on merkittävä
+    yliopistokaupunki: Heidelbergin yliopisto eli Ruprecht-Karls-Universität on Saksan vanhin yliopisto ja leimaa
+    vahvasti kaupungin elämää. ”Romantiikan kaupunkina” tunnettu Heidelberg on myös suosittu matkailukohde.'
+  title: Heidelberg
+  url: https://fi.wikipedia.org/wiki/Heidelberg
 Helsinki:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -835,6 +939,15 @@ Innsbruck:
     000.
   title: Innsbruck
   url: https://fi.wikipedia.org/wiki/Innsbruck
+Interlaken:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23361190
+  source: wikipedia
+  text: Interlaken (aikaisemmin Aarmühle) on vajaan 6 000 asukkaan kaupunki Sveitsissä, Bernin kantonissa. Alppilaaksossa
+    maan keskiosassa sijaitseva kaupunki on tunnettu matkailukohde. Aarejoki virtaa kaupungin läpi.
+  title: Interlaken
+  url: https://fi.wikipedia.org/wiki/Interlaken
 Irun:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -894,6 +1007,16 @@ Kaunas:
     Tätä kaupunkia on joskus vaikea ymmärtää.
   title: Kaunas
   url: https://fi.wikivoyage.org/wiki/Kaunas
+Kiruna:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24393258
+  source: wikipedia
+  text: Kiiruna (ruots. Kiruna,meänkieleksi Kieruna, pohjoissaameksi Giron) on samannimisen Kiirunan kunnan keskustaajama.
+    Se sijaitsee Norrbottenin läänissä ja Norrbottenin historiallisessa maakunnassa Pohjois-Ruotsissa. Vuoden 2010
+    lopussa taajamassa oli 18 148 asukasta.
+  title: Kiiruna (taajama)
+  url: https://fi.wikipedia.org/wiki/Kiiruna_%28taajama%29
 Koblenz:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -915,6 +1038,16 @@ Kolding:
     vuonna 1970 Tanskassa luovuttiin kaupunkikäsitteestä.
   title: Kolding
   url: https://fi.wikipedia.org/wiki/Kolding
+Košice:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24426372
+  source: wikipedia
+  text: Košice (saks. Kaschau, unk. Kassa, lat. Cassovia, puol. Koszyce) on Slovakian toiseksi suurin kaupunki.
+    Vuonna 2025 siellä asui 223 678 asukasta. Se sijaitsee maan itäisessä osassa Hornádjoen laaksossa Tatran kaakkoispuolella.
+    Košice on Košicen alueen (kraj) pääkaupunki sekä itäisen Slovakian kulttuurinen ja teollinen keskus.
+  title: Košice
+  url: https://fi.wikipedia.org/wiki/Ko%C5%A1ice
 Krakow:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1042,6 +1175,17 @@ Lille:
     sen arvioitu väkimäärä oli 1 727 525 vuonna 2000, mikä teki siitä yhden Euroopan merkittävistä suurkaupunkialueista.
   title: Lille
   url: https://fi.wikipedia.org/wiki/Lille
+Linz:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23163273
+  source: wikipedia
+  text: Linz on Itävallan kolmanneksi suurin kaupunki Wienin ja Grazin jälkeen. Se on Ylä-Itävallan osavaltion pääkaupunki.
+    Siellä asui vuonna 2014 193 814 asukasta. Linz toimi Euroopan kulttuuripääkaupunkina 2009. Linz sijaitsee Tonavan
+    varrella 160 km Wienistä länteen, lähellä Saksan ja Tšekin rajaa. Linz on laajentunut kaistaleelle Tonavan ja
+    sen sivujoen Traunin välissä, kunnes rakennusmaasta alkoi tulla pulaa.
+  title: Linz
+  url: https://fi.wikipedia.org/wiki/Linz
 Lisbon:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1106,6 +1250,27 @@ London:
     poliittisen että taloudellisin syin.
   title: Lontoo
   url: https://fi.wikivoyage.org/wiki/Lontoo
+Lublin:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24163174
+  source: wikipedia
+  text: Lublin on kaupunki Lublinin voivodikunnassa Itä-Puolassa. Se on voivodikuntansa pääkaupunki ja suurin kaupunki.
+    Vuoden 2019 arvion mukaan Lublinissa asui 339 784 asukasta. Lublin perustettiin vuonna 1317. Siellä solmittiin
+    Puolan ja Liettuan välinen unioni 1569. Ensimmäisen maailmansodan aikana Lublin oli Itävalta-Unkarin hallitseman
+    miehitysalueen keskus Puolassa.
+  title: Lublin
+  url: https://fi.wikipedia.org/wiki/Lublin
+Lucerne:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 21630088
+  source: wikipedia
+  text: Luzern (luzerninsaks. Lozärn, ransk. Lucerne, ital. Lucerna) on samannimisen kantonin pääkaupunki Sveitsissä.
+    Vuoden 2017 lopulla kaupungissa oli 81 401 asukasta. Luzern on tunnettu matkailukaupunki, liikenneristeys ja
+    suosittu kongressikaupunki. Kaupungissa on ollut merkittävää metalliteollisuutta.
+  title: Luzern
+  url: https://fi.wikipedia.org/wiki/Luzern
 Lugano:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1206,6 +1371,17 @@ Manchester:
     ihmistä.
   title: Manchester
   url: https://fi.wikipedia.org/wiki/Manchester
+Maribor:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23395006
+  source: wikipedia
+  text: Maribor (saks. Marburg an der Drau) on kaupunki Štajerskan perinteisellä alueella Sloveniassa. Se on Mariborin
+    kunnan keskustaajama. Kaupungissa on noin 95 600 asukasta, joten se on Slovenian toiseksi suurin kaupunki pääkaupunki
+    Ljubljanan jälkeen. Mariborin pinta-ala on 41 neliökilometriä. Maribor sijaitsee vain 18 kilometrin päässä Itävallan
+    rajalta Drava-joen varrella.
+  title: Maribor
+  url: https://fi.wikipedia.org/wiki/Maribor
 Marrakech:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1410,6 +1586,15 @@ Offenburg:
     Offenburgista sijoittuu vuoden 1148 tienoille.
   title: Offenburg
   url: https://fi.wikipedia.org/wiki/Offenburg
+Olomouc:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23215139
+  source: wikipedia
+  text: Olomouc on kaupunki Määrissä Tšekissä Moravan varrella kohdassa, jossa joki yhtyy Bystřiceen. Sen asukasluku
+    on 100 373 (2009).
+  title: Olomouc
+  url: https://fi.wikipedia.org/wiki/Olomouc
 Oslo:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1484,6 +1669,28 @@ Patras:
     suurin kaupunki ja läntisen Kreikan merkittävin satamakaupunki.
   title: Patras
   url: https://fi.wikipedia.org/wiki/Patras
+Plovdiv:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23521449
+  source: wikipedia
+  text: Plovdiv on kaupunki Bulgariassa ja samannimisen alueen pääkaupunki. Kaupungin asukasluku oli 319 612 vuonna
+    2021, mikä tekee siitä Bulgarian toiseksi suurimman kaupungin pääkaupunki Sofian jälkeen. Kaupungissa on merkkejä
+    yhtäjaksoisesta asutuksesta neoliittiselta kaudelta 6. vuosituhannelta eaa. lähtien, mikä tekisi siitä Euroopan
+    vanhimman ja yhden maailman vanhimmista yhtäjaksoisesti asutuista kaupungeista.
+  title: Plovdiv
+  url: https://fi.wikipedia.org/wiki/Plovdiv
+Plzeň:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24196845
+  source: wikipedia
+  text: Plzeň (ohje) (saks. Pilsen) on kaupunki Tšekin tasavallassa läntisessä Böömissä. Se on Plzeňin läänin pääkaupunki,
+    ja se sijaitsee noin 90 kilometriä Prahasta lounaaseen. Kaupungissa asui vuoden 2025 arvion mukaan 187 928 asukasta.
+    Plzeň sijaitsee viljavalla Plzeňin tasangolla, jossa monet pienet sivujoet yhtyvät Berounka-jokeen. Sen kautta
+    kulkee vanha kauppareitti Prahasta Baijeriin.
+  title: Plzeň
+  url: https://fi.wikipedia.org/wiki/Plze%C5%88
 Podgorica:
   checked: '2026-12-12'
   fetched: '2026-11-14'
@@ -1572,6 +1779,15 @@ Przemyśl:
     strategisesti tärkeä sotilas- ja kaupankäynnin tukikohta.
   title: Przemyśl
   url: https://fi.wikipedia.org/wiki/Przemy%C5%9Bl
+Pécs:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24390429
+  source: wikipedia
+  text: Pécs (saks. Fünfkirchen) on Unkarin viidenneksi suurin kaupunki. Se oli yksi kolmesta Euroopan kulttuuripääkaupungista
+    vuonna 2010.
+  title: Pécs
+  url: https://fi.wikipedia.org/wiki/P%C3%A9cs
 Rabat:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1583,6 +1799,17 @@ Rabat:
     Saléssa noin 800 000.
   title: Rabat
   url: https://fi.wikivoyage.org/wiki/Rabat
+Regensburg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 21746851
+  source: wikipedia
+  text: Regensburg (ransk. Ratisbonne, lat., esp. ja ital. Ratisbona, puol. Ratyzbona, tšek. Řezno, engl. aiemmin
+    Ratisbon, lat. aiemmin Castra Regina) on kaupunki Tonavan varrella Baijerin osavaltiossa Saksassa. Hallinnollisesti
+    Regensburg on piirikuntaan kuulumaton (saks. kreisfreie Stadt) eli suoraan osavaltion alaisuudessa oleva kaupunki.
+    Kaupunki on Oberpfalzin hallintopiirin pääkaupunki.
+  title: Regensburg
+  url: https://fi.wikipedia.org/wiki/Regensburg
 Reggio di Calabria:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1678,6 +1905,16 @@ Salerno:
     vuonna 1943 ja se oli sen jälkeen hetken ajan Italian pääkaupunki ennen Rooman valloitusta.
   title: Salerno
   url: https://fi.wikipedia.org/wiki/Salerno
+Salzburg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24025662
+  source: wikipedia
+  text: Salzburg on Itävallan neljänneksi suurin kaupunki ja Salzburgin osavaltion pääkaupunki. Kaupunki sijaitsee
+    Salzachjoen varrella Alppien juurella. Sen väkiluku oli vuoden 2019 alussa noin 154 200. Salzburg on tunnettu
+    ennen kaikkea Mozartin syntymäkaupunkina, historiastaan ja barokkiarkkitehtuurista.
+  title: Salzburg
+  url: https://fi.wikipedia.org/wiki/Salzburg
 San Marino:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1762,6 +1999,15 @@ Sheffield:
     Donjoen.
   title: Sheffield
   url: https://fi.wikipedia.org/wiki/Sheffield
+Sibiu:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24355417
+  source: wikipedia
+  text: Sibiu (saks. Hermannstadt, unk. Nagyszeben) on kaupunki Transilvaniassa, Romaniassa. Sibiu on samannimisen
+    piirikunnan pääkaupunki. Vuoden 2011 väestönlaskennan mukaan siellä asui 147 245 asukasta.
+  title: Sibiu
+  url: https://fi.wikipedia.org/wiki/Sibiu
 Skopje:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -1984,6 +2230,17 @@ Thessaloniki:
     metropolialueen väkiluku 1 012 058 (vuonna 2011).
   title: Thessaloniki
   url: https://fi.wikipedia.org/wiki/Thessaloniki
+Timișoara:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24429509
+  source: wikipedia
+  text: Timișoara (romaniaksi (ohje), unk. Temesvár, saks. Temeschburg) on kaupunki Baanaatissa Länsi-Romaniassa.
+    Se on maan kolmanneksi suurin, asukkaita oli vuonna 2011 noin 319 000. Kaupunki on ollut vanhastaan monikulttuurinen.
+    Se on mainittu bysanttilaisissa teksteissä jo vuonna 1019, mutta lienee sitäkin vanhempi. Timisoara sijaitsee
+    Begajoen varrella Länsi-Romaniassa.
+  title: Timișoara
+  url: https://fi.wikipedia.org/wiki/Timi%C8%99oara
 Tirana:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2007,6 +2264,17 @@ Torino:
     asukasta.
   title: Torino
   url: https://fi.wikipedia.org/wiki/Torino
+Toruń:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 22991540
+  source: wikipedia
+  text: Toruń (saks. Thorn) on kaupunki Pohjois-Puolassa Veikseljoen varrella Kujavia-Pommerin voivodikunnassa.
+    Vuoden 2019 arvion mukaan siellä asui 201 447 asukasta. Toruńin keskiaikainen vanhakaupunki on otettu Unescon
+    maailmanperintöluetteloon vuonna 1997. Kaupungin linna on rakennettu 1230. Keskiaikaisten kohteiden ohella kaupungissa
+    on hyvin säilyneitä preussilaisia sotilasvarustuksia 1880-luvulta.
+  title: Toruń
+  url: https://fi.wikipedia.org/wiki/Toru%C5%84
 Toulouse:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2266,6 +2534,17 @@ Wroclaw:
     oli 642 296, mikä tekee siitä asukasluvultaan Puolan neljänneksi suurimman kaupungin.
   title: Wrocław
   url: https://fi.wikipedia.org/wiki/Wroc%C5%82aw
+Würzburg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24015299
+  source: wikipedia
+  text: Würzburg on kaupunki Saksan Baijerissa Main-joen varrella. Sen pinta-ala on 87,63 neliökilometriä ja vuoden
+    2020 lopussa siellä asui 126 954 asukasta. Würzburg on niin sanottu piiritön kaupunki (saks. kreisfreie Stadt)
+    eli se ei kuulu mihinkään Saksan piirikunnista. Kaupunki on kuitenkin sitä ympäröivän Würzburgin piirikunnan
+    keskus.
+  title: Würzburg
+  url: https://fi.wikipedia.org/wiki/W%C3%BCrzburg
 Zagreb:
   checked: '2026-12-11'
   fetched: '2026-11-13'

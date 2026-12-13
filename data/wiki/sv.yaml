@@ -157,6 +157,16 @@ Badajoz:
     1 440,66 km². Badajoz grundades på 800-talet, då morerna dominerade den Iberiska halvön.
   title: Badajoz
   url: https://sv.wikipedia.org/wiki/Badajoz
+Bamberg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59481902
+  source: wikipedia
+  text: Bamberg är en kretsfri stad i Oberfranken i den norra delen av det tyska förbundslandet Bayern. Folkmängden
+    uppgår till cirka 77 000 invånare, och staden har ett flertal funktioner och egenskaper, som förvaltnings-,
+    biskops-, universitets- och ölstad. Bamberg är sedan 1993 ett världsarv.
+  title: Bamberg
+  url: https://sv.wikipedia.org/wiki/Bamberg
 Bar:
   checked: '2026-12-12'
   fetched: '2026-11-14'
@@ -358,6 +368,17 @@ Bratislava:
     sträckan mellan två europeiska huvudstäder. Bratislava är Slovakiens politiska, kulturella och ekonomiska centrum.
   title: Bratislava
   url: https://sv.wikipedia.org/wiki/Bratislava
+Brașov:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59795685
+  source: wikipedia
+  text: Brașov är en stad (municipiu) i det historiska landskapet Transsylvanien i mellersta Rumänien. Den utgör
+    residensstad i länet Brașov och hade 253 200 invånare enligt folkräkningen oktober 2011. Ungrarna erövrade staden
+    från bulgarerna f o m 895 och blev ungerskt fram till 1920. Staden är gammal och välbevarad. Brașov heter Kronstadt
+    på tyska och hade tidigare en stor tysktalande befolkning.
+  title: Brașov
+  url: https://sv.wikipedia.org/wiki/Bra%C8%99ov
 Bremen:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -440,6 +461,17 @@ Budapest:
     av en romersk stad från 100-talet, vid namn Aquincum. 1361 blev Buda Ungerns huvudstad.
   title: Budapest
   url: https://sv.wikipedia.org/wiki/Budapest
+Burgas:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59795679
+  source: wikipedia
+  text: Burgas är en stad i Bulgarien med 203 017 invånare (2015), vilket gör den till den näst största staden på
+    den bulgariska svartahavskusten. Den är även fjärde störst i landet efter Sofia, Plovdiv och Varna. Staden,
+    som ligger i Burgasbukten, har Bulgariens näst största hamn med viktig fiskeindustri. Söder om staden ligger
+    viktig petrokemisk industri.
+  title: Burgas
+  url: https://sv.wikipedia.org/wiki/Burgas
 Cagliari:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -483,6 +515,17 @@ Chania:
     även här.
   title: Chania
   url: https://sv.wikivoyage.org/wiki/Chania
+Cherbourg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 55811912
+  source: wikipedia
+  text: Cherbourg-en-Cotentin är en kommun i departementet Manche i regionen Normandie i norra Frankrike vid Engelska
+    kanalen. I kommunen ligger staden Cherbourg som har en av världens största konstgjorda hamnar. Kommunen har
+    78 258 invånare (2023). Kommunen grundades den 1 januari 2016 genom en sammanslagning av kommunerna Cherbourg-Octeville,
+    Équeurdreville-Hainneville, La Glacerie, Querqueville och Tourlaville.
+  title: Cherbourg-en-Cotentin
+  url: https://sv.wikipedia.org/wiki/Cherbourg-en-Cotentin
 Chisinau:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -494,6 +537,15 @@ Chisinau:
     staden är Moldaviens viktigaste, innehåller den ett brett urval utbildningsinstitutioner.
   title: Chișinău
   url: https://sv.wikipedia.org/wiki/Chi%C8%99in%C4%83u
+Cluj-Napoca:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59963612
+  source: wikipedia
+  text: Cluj-Napoca är en stad (municipiu) i det historiska landskapet Transsylvanien i nordöstra Rumänien. Den
+    utgör residensstad i länet Cluj och är Transsylvaniens största och samtidigt Rumäniens näst största stad.
+  title: Cluj-Napoca
+  url: https://sv.wikipedia.org/wiki/Cluj-Napoca
 Copenhagen:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -611,6 +663,16 @@ Edinburgh:
     under en halv miljon invånare.
   title: Edinburgh
   url: https://sv.wikipedia.org/wiki/Edinburgh
+Eger:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59233296
+  source: wikipedia
+  text: Eger är en stad och huvudort i provinsen Heves i norra Ungern. Eger har 51 168 invånare (2021), på en yta
+    av 92,21 km². Eger är mest känd för sitt slott, tempererade bad, historiska byggnader (inkluderat den nordligaste
+    osmanska minareten), och för sina röda viner.
+  title: Eger
+  url: https://sv.wikipedia.org/wiki/Eger
 Essen:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -664,6 +726,15 @@ Frankfurt:
     några mils avstånd bor det ändå bortåt 4 miljoner invånare.
   title: Frankfurt am Main
   url: https://sv.wikivoyage.org/wiki/Frankfurt_am_Main
+Freiburg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 55769556
+  source: wikipedia
+  text: Freiburg im Breisgau är en kretsfri stad med cirka 240 000 invånare och den fjärde största staden i den
+    tyska förbundslandet Baden-Württemberg. Freiburgs gamla stad och kyrka besöks årligen av över tre miljoner människor.
+  title: Freiburg im Breisgau
+  url: https://sv.wikipedia.org/wiki/Freiburg_im_Breisgau
 Galway:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -720,6 +791,17 @@ Glasgow:
     känd för sin rederiindustri.
   title: Glasgow
   url: https://sv.wikivoyage.org/wiki/Glasgow
+Gorna Oryahovitsa:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59578837
+  source: wikipedia
+  text: Gorna Orjachovitsa är en stad som utgör centralort i kommunen Gorna Orjachovitsa i regionen Veliko Tărnovo
+    i norra Bulgarien. Den har 24 768 invånare (2025) och ligger nordöst om regionens huvudort Veliko Tărnovo, cirka
+    200 kilometer öster om huvudstaden Sofia. 2012 hade den 38 553 invånare. Gorna Orjachovitsa flygplats ligger
+    nordöst om staden.
+  title: Gorna Orjachovitsa
+  url: https://sv.wikipedia.org/wiki/Gorna_Orjachovitsa
 Granada:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -730,6 +812,16 @@ Granada:
     1531 av den tysk-romerske kejsaren Karl V, är ett av de mest prestigefyllda i Spanien.
   title: Granada
   url: https://sv.wikipedia.org/wiki/Granada
+Graz:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59501226
+  source: wikipedia
+  text: Graz (tidigare även skrivet Grätz) är huvudstad i det österrikiska förbundslandet Steiermark. Staden ligger
+    140 km sydväst om landets huvudstad Wien. Graz ligger 363 meter över havet och har 305 314 invånare (2025).
+    Staden är därmed Österrikes näst största stad. Graz har fyra universitet och fyra högskolor.
+  title: Graz
+  url: https://sv.wikipedia.org/wiki/Graz
 Göteborg:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -772,6 +864,17 @@ Haparanda:
     den finländska staden Torneå.'
   title: Haparanda
   url: https://sv.wikivoyage.org/wiki/Haparanda
+Heidelberg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59960960
+  source: wikipedia
+  text: Heidelberg är en kretsfri stad i den nordvästra delen av det tyska förbundslandet Baden-Württemberg belägen
+    vid floden Neckars nedre lopp, cirka 22 kilometer från utflödet i Rhen och cirka 20 kilometer sydost om Mannheim.
+    Staden har cirka 156 000 invånare och utgör tillsammans med Mannheim och Ludwigshafen am Rhein kärnområdet i
+    Rhen-Neckar, ett storstadsområde med över 1,8 miljoner invånare.
+  title: Heidelberg
+  url: https://sv.wikipedia.org/wiki/Heidelberg
 Helsinki:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -835,6 +938,17 @@ Innsbruck:
     Alpen. Innsbruck är även en stor studentstad, med ungefär 20 000 studenter.
   title: Innsbruck
   url: https://sv.wikivoyage.org/wiki/Innsbruck
+Interlaken:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 57601706
+  source: wikipedia
+  text: Interlaken är en ort och kommun i distriktet Interlaken-Oberhasli i kantonen Bern i centrala Schweiz. Kommunen
+    har 6 123 invånare (2024). Interlaken ligger vid floden Aare i Berner Oberland, cirka 568 meter över havet.
+    Interlaken är sammanvuxet med orterna Unterseen och Matten. Samhället växte fram kring ett augustinerkloster,
+    grundlagt omkring år 1133. Interlaken var känt som Aarmühle fram till 1891.
+  title: Interlaken
+  url: https://sv.wikipedia.org/wiki/Interlaken
 Irun:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -897,6 +1011,15 @@ Kaunas:
     Warszawa till Riga och Tallinn. Avståndet till Vilnius är cirka 90 kilometer.
   title: Kaunas
   url: https://sv.wikipedia.org/wiki/Kaunas
+Kiruna:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 97748
+  source: wikivoyage
+  text: Kiruna är en stad i Lappland, centralort i Kiruna kommun tillika Sveriges nordligaste stad. Kommunen är
+    den största i Sverige, sett till ytan. Själva staden är helt präglad av gruvindustrin och gruvföretaget LKAB.
+  title: Kiruna
+  url: https://sv.wikivoyage.org/wiki/Kiruna
 Koblenz:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -917,6 +1040,16 @@ Kolding:
     Staden ligger på Jyllands östkust där Koldingån mynnar ut i Koldingfjorden nära Lilla Bält.
   title: Kolding
   url: https://sv.wikipedia.org/wiki/Kolding
+Košice:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 58104724
+  source: wikipedia
+  text: Košice är en stad i Slovakien. Košice är Slovakiens näst största stad, med en yta av cirka 242,768 km² och
+    en befolkning som 2015 uppgick till 239 200 invånare. Staden är kulturellt och ekonomiskt centrum för den östra
+    halvan av landet.
+  title: Košice
+  url: https://sv.wikipedia.org/wiki/Ko%C5%A1ice
 Krakow:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1042,6 +1175,17 @@ Lille:
     städerna Roubaix och Tourcoing.
   title: Lille
   url: https://sv.wikipedia.org/wiki/Lille
+Linz:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59795658
+  source: wikipedia
+  text: Linz är huvudstad i det österrikiska förbundslandet Oberösterreich och ligger vid floden Donau. Med sina
+    cirka 210 000 invånare är Linz efter Wien och Graz den tredje största staden i Österrike. Den urbana agglomerationen
+    (‘tätorten’), som inkluderar främst de med Linz sammanvuxna förstäderna Leonding och Traun, har omkring 275
+    000 invånare.
+  title: Linz
+  url: https://sv.wikipedia.org/wiki/Linz
 Lisbon:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1104,6 +1248,26 @@ London:
     i den romerska provinsen Britannia, för vilken staden också utgjorde hamnstad vid floden Themsen.
   title: London (Storbritannien)
   url: https://sv.wikivoyage.org/wiki/London_%28Storbritannien%29
+Lublin:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 57925668
+  source: wikipedia
+  text: Lublin är en stad i sydöstra Polen med 343 144 invånare (2014), belägen 155 kilometer sydöst om Warszawa.
+    Staden är huvudort i vojvodskapet Lubelszczyzna. Lublins flygplats ligger omkring 10 km öster om stadscentrum.
+  title: Lublin
+  url: https://sv.wikipedia.org/wiki/Lublin
+Lucerne:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 58955069
+  source: wikipedia
+  text: Luzern är en stad och kommun i kantonen Luzern i mellersta Schweiz. Luzern är kantonens huvudort och ligger
+    vid Vierwaldstättersjön. Luzern är ett handelscentrum, men här finns också en del industri. Det är en populär
+    turiststad. I väster ligger stadsdelen Littau som tidigare var en egen kommun, men som inkorporerades i Luzern
+    1 januari 2010.
+  title: Luzern
+  url: https://sv.wikipedia.org/wiki/Luzern
 Lugano:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1199,6 +1363,15 @@ Manchester:
     kallas för norra Englands huvudstad.
   title: Manchester
   url: https://sv.wikivoyage.org/wiki/Manchester
+Maribor:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59811249
+  source: wikipedia
+  text: Maribor är Sloveniens näst folkrikaste stad och kommun. Staden ligger i slovenska Steiermark (Štajerska),
+    nära österrikiska gränsen i utkanten av Alperna och genomflytes av floden Drava.
+  title: Maribor
+  url: https://sv.wikipedia.org/wiki/Maribor
 Marrakech:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1398,6 +1571,17 @@ Offenburg:
     tillsammans med kommunerna Durbach, Hohberg, Ortenberg och Schutterwald.
   title: Offenburg
   url: https://sv.wikipedia.org/wiki/Offenburg
+Olomouc:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59795714
+  source: wikipedia
+  text: Olomouc är en stad i östra Tjeckien. Staden, som har 100 154 invånare (2016), (452 016 invånare i hela storstadsområdet)
+    är tillsammans med Ostrava den ekonomiskt viktigaste staden i norra Mähren. Den är belägen vid floden Morava,
+    som är en vänsterbiflod till Donau. Några kilometer från staden finns Oders källflöden. Staden är huvudort i
+    regionen Olomouc. I Olomouc finns världsarvet Trefaldighetskolonnen i Olomouc.
+  title: Olomouc
+  url: https://sv.wikipedia.org/wiki/Olomouc
 Oslo:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1482,6 +1666,28 @@ Penzance:
     och grönsaker. Staden är en turist- och badort.
   title: Penzance
   url: https://sv.wikipedia.org/wiki/Penzance
+Plovdiv:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59795737
+  source: wikipedia
+  text: Plovdiv är Bulgariens näst största stad med 345 213 invånare (2017). Staden, som har industrier inom ett
+    flertal olika branscher, är belägen vid floden Maritsa, cirka 130 km öster om huvudstaden Sofia, 15 km nord
+    om Rodopi (bergskedja i Bulgarien) samt 50 km söder om Balkanbergen. Plovdiv har förbindelse med järnväg till
+    Sofia och ligger även vid den viktiga motorvägen mellan Sofia och gränsen till Turkiet.
+  title: Plovdiv
+  url: https://sv.wikipedia.org/wiki/Plovdiv
+Plzeň:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59836563
+  source: wikipedia
+  text: Plzeň, även känt som Pilsen (svenska och tyska) är en stad i västra Tjeckien med 169 858 invånare (2016),
+    vilket gör staden till landets fjärde största stad (efter Prag, Brno och Ostrava). Staden är känd för sina bryggerier,
+    däribland Pivovar Prazdroj (grundade 1842, mest kända för Pilsner Urquell), som producerade Pilsener Bier (därav
+    det svenska ordet pilsner).
+  title: Plzeň
+  url: https://sv.wikipedia.org/wiki/Plze%C5%88
 Podgorica:
   checked: '2026-12-12'
   fetched: '2026-11-14'
@@ -1575,6 +1781,17 @@ Przemyśl:
     och där Ryssland avgick med seger.
   title: Przemyśl
   url: https://sv.wikipedia.org/wiki/Przemy%C5%9Bl
+Pécs:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59233140
+  source: wikipedia
+  text: Pécs är en stad i södra Ungern belägen nära den kroatiska gränsen. Staden ligger vid foten av Mecsekbergen.
+    Pécs har 156 049 invånare (2011) och är regionhuvudstad i Dél-Dunántúl (Södra Transdanubien) och provinshuvudstad
+    i Baranya. Staden är känd för att vara en av de mest romantiska städerna i landet. Här finns också lämningar
+    från keltisk och romersk tid.
+  title: Pécs
+  url: https://sv.wikipedia.org/wiki/P%C3%A9cs
 Rabat:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1586,6 +1803,17 @@ Rabat:
     den franska kulturen i Marocko, och tidigare även för den franska administrationen.
   title: Rabat
   url: https://sv.wikipedia.org/wiki/Rabat
+Regensburg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 58270549
+  source: wikipedia
+  text: Regensburg är en kretsfri stad i den östra delen av det tyska förbundslandet Bayern. Folkmängden uppgår
+    till cirka 152 000 invånare, vilket gör den till Bayerns fjärde största stad efter München, Nürnberg och Augsburg.
+    Staden ligger omkring 90 kilometer sydost om Nürnberg och omkring 100 kilometer nordost om München. Floden Donau
+    rinner genom staden. Motorvägarna A3 och A93 korsar varandra i staden.
+  title: Regensburg
+  url: https://sv.wikipedia.org/wiki/Regensburg
 Reggio di Calabria:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1680,6 +1908,16 @@ Salerno:
     Mot inlandet tornar bergen upp sig varav ett kröns av en antik borg.
   title: Salerno
   url: https://sv.wikipedia.org/wiki/Salerno
+Salzburg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 91197
+  source: wikivoyage
+  text: Salzburg är en stad i delstaten Salzburg i Österrike och är kanske mest känd som födelseorten för kompositören
+    Wolfgang Amadeus Mozart, men även för sin rikhaltiga barockarkitektur, sin historia och som inkörsport till
+    Alperna. Gamla staden (Altstadt) upptogs 1996 på Unescos lista över världsarv
+  title: Salzburg (stad)
+  url: https://sv.wikivoyage.org/wiki/Salzburg_%28stad%29
 San Marino:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1763,6 +2001,17 @@ Sheffield:
     åtta största engelska städerna utanför London.
   title: Sheffield
   url: https://sv.wikipedia.org/wiki/Sheffield
+Sibiu:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59831941
+  source: wikipedia
+  text: Sibiu är en stad (municipiu) i det historiska landskapet Transsylvanien i centrala Rumänien. Staden är en
+    av Transsylvaniens största och hade 137 026 invånare (2011). Den utgör residensstad i länet Sibiu. Fram till
+    slutet av 1930-talet var de flesta av stadens invånare tyskar. Vid folkräkningen 2002 var dock mindre än två
+    procent av befolkningen av denna härkomst.
+  title: Sibiu
+  url: https://sv.wikipedia.org/wiki/Sibiu
 Skopje:
   checked: '2026-12-12'
   fetched: '2026-11-14'
@@ -2004,6 +2253,17 @@ Thessaloniki:
     hamn genom vilken majoriteten av Balkanländernas förnödenheter transporteras.
   title: Thessaloniki
   url: https://sv.wikipedia.org/wiki/Thessaloniki
+Timișoara:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59795700
+  source: wikipedia
+  text: Timișoara är en stad (municipiu) i det historiska landskapet Banatet i västra Rumänien. Staden ligger vid
+    floden Bega, cirka 40 kilometer från den ungerska respektive den serbiska gränsen. Den utgör residensstad i
+    länet Timiș och har 250 849 invånare (2021). Vid folkräkningen i oktober 2011 hade staden 319 279 invånare,
+    vilket gjorde den till landets vid tidpunkten näst folkrikaste stad.
+  title: Timișoara
+  url: https://sv.wikipedia.org/wiki/Timi%C8%99oara
 Tirana:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2026,6 +2286,17 @@ Torino:
     de olympiska vinterspelen 2006.
   title: Turin
   url: https://sv.wikipedia.org/wiki/Turin
+Toruń:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 57224754
+  source: wikipedia
+  text: Toruń är en stad belägen i mellersta Polen. Staden hade 203 148 invånare år 2014. Den är tillsammans med
+    Bydgoszcz huvudstad i Kujavien-Pommerns vojvodskap (provins). Toruń ligger cirka 45 kilometer öster om Bydgoszcz
+    och 180 km nordväst om Warszawa, vid floden Wisła. Staden har traditionell ylleindustri, samt tillverkning av
+    optiska instrument och elektroniska produkter.
+  title: Toruń
+  url: https://sv.wikipedia.org/wiki/Toru%C5%84
 Toulouse:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2305,6 +2576,17 @@ Wroclaw:
     Ślęza, Widawa, Bystrzyca, Dobra.
   title: Wrocław
   url: https://sv.wikivoyage.org/wiki/Wroc%C5%82aw
+Würzburg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59194179
+  source: wikipedia
+  text: Würzburg är en kretsfri stad i det tyska förbundslandet Bayern med cirka 134 000 invånare. Den är den femte
+    största staden i Bayern (efter München, Nürnberg, Augsburg och Regensburg) och huvudstad i regeringsområdet
+    Unterfranken. Medelåldern är 41 år, vilket innebär att Würzburg har en av Tysklands yngsta befolkningar. Många
+    invånare talar en frankisk dialekt.
+  title: Würzburg
+  url: https://sv.wikipedia.org/wiki/W%C3%BCrzburg
 Zagreb:
   checked: '2026-12-11'
   fetched: '2026-11-13'
