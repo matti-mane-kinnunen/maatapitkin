@@ -6280,3 +6280,9 @@ legs:
   - {from: Göteborg, to: Frederikshavn, dep: "09:00", arr: "12:35", service: "Stena Line 09:00", mode: ferry, checked: 2026-12-13, source: manual}
   - {from: Göteborg, to: Frederikshavn, dep: "15:45", arr: "19:20", service: "Stena Line 15:45", mode: ferry, checked: 2026-12-13, source: manual}
   - {from: Göteborg, to: Frederikshavn, dep: "18:30", arr: "22:05", service: "Stena Line 18:30", mode: ferry, checked: 2026-12-13, source: manual}
+  - {from: Bodø, to: Moskenes, dep: "02:00", arr: "05:15", service: "Bodø-Moskenes 02:00", mode: ferry, night: true, checked: 2026-12-13, source: manual}
+  - {from: Bodø, to: Moskenes, dep: "06:00", arr: "13:00", service: "Bodø-Moskenes 06:00", mode: ferry, checked: 2026-12-13, source: manual}
+  - {from: Bodø, to: Moskenes, dep: "17:45", arr: "21:00", service: "Bodø-Moskenes 17:45", mode: ferry, checked: 2026-12-13, source: manual}
+  - {from: Moskenes, to: Bodø, dep: "09:00", arr: "12:15", service: "Moskenes-Bodø 09:00", mode: ferry, checked: 2026-12-13, source: manual}
+  - {from: Moskenes, to: Bodø, dep: "13:15", arr: "16:30", service: "Moskenes-Bodø 13:15", mode: ferry, checked: 2026-12-13, source: manual}
+  - {from: Moskenes, to: Bodø, dep: "21:30", arr: "00:45", service: "Moskenes-Bodø 21:30", mode: ferry, checked: 2026-12-13, source: manual}

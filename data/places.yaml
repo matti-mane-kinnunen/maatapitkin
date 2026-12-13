@@ -246,6 +246,7 @@ places:
   Karlstad: {lat: 59.378, lon: 13.499, country: SE}  # set by hand 13.12.2026 (Nordic countries, Matti)
   Visby: {lat: 57.640, lon: 18.288, country: SE, aliases: ["Gotland"]}  # set by hand 13.12.2026 (Nordic countries, Matti); the ferry terminal (Destination Gotland from Nynäshamn)
   Bodø: {lat: 67.288, lon: 14.397, country: NO, aliases: ["Bodo", "Bodoe"]}  # set by hand 13.12.2026 (Nordic countries, Matti)
+  Moskenes: {lat: 67.899, lon: 13.049, country: NO, aliases: [Lofoten, "Moskenes ferjekai", Å]}  # the ferry quay, set by hand 13.12.2026 (Matti: Bodø - Moskenes ferry); Lofoten
   Kristiansand: {lat: 58.145, lon: 7.989, country: NO}  # set by hand 13.12.2026 (Nordic countries, Matti)
   Odense: {lat: 55.402, lon: 10.386, country: DK}  # set by hand 13.12.2026 (Nordic countries, Matti)
   Aalborg: {lat: 57.043, lon: 9.917, country: DK, aliases: ["Ålborg"]}  # set by hand 13.12.2026 (Nordic countries, Matti)

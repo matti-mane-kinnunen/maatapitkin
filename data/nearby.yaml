@@ -143,7 +143,5 @@ Malmö:
   - {name: Lund, by: train, time: "0:12", every: 10}
 Bergen:
   - {name: Flåm, by: train, time: "2:45", daily: 4, aliases: [Flam, Myrdal]}
-Bodø:
-  - {name: Lofoten, by: ferry, time: "3:30", daily: 2, aliases: [Moskenes, Svolvær]}
 Kolding:
   - {name: Legoland, by: bus, time: "1:00", every: 60, aliases: [Billund]}

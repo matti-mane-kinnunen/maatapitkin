@@ -1701,3 +1701,11 @@ Frederikshavn -> Göteborg : Stena Line 23:05 ferry 23:05-03:05   # Stena Danica
 Göteborg -> Frederikshavn : Stena Line 09:00 ferry 09:00-12:35   # Stena Danica (Matti, stenaline 14.12.2026; every day assumed)
 Göteborg -> Frederikshavn : Stena Line 15:45 ferry 15:45-19:20   # Stena Jutlandica (Matti, stenaline 14.12.2026; every day assumed)
 Göteborg -> Frederikshavn : Stena Line 18:30 ferry 18:30-22:05   # Stena Danica (Matti, stenaline 14.12.2026; every day assumed)
+
+# -- Lofoten: Bodø - Moskenes ferry (Matti 13.12.2026); B-route via Værøy / Røst
+Bodø -> Moskenes : Bodø-Moskenes 02:00 ferry night 02:00-05:15   # A-route; leaves inside the quiet hours, so marked night (Matti, 13.12.2026; every day assumed)
+Bodø -> Moskenes : Bodø-Moskenes 06:00 ferry 06:00-13:00   # B-route, 7 h (Matti, 13.12.2026; every day assumed)
+Bodø -> Moskenes : Bodø-Moskenes 17:45 ferry 17:45-21:00   # A-route (Matti, 13.12.2026; every day assumed)
+Moskenes -> Bodø : Moskenes-Bodø 09:00 ferry 09:00-12:15   # A-route (Matti, 13.12.2026; every day assumed)
+Moskenes -> Bodø : Moskenes-Bodø 13:15 ferry 13:15-16:30   # B-route (Matti, 13.12.2026; every day assumed)
+Moskenes -> Bodø : Moskenes-Bodø 21:30 ferry 21:30-00:45   # A-route, arrives after midnight (Matti, 13.12.2026; every day assumed)
