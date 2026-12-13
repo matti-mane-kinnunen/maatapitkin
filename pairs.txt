@@ -1607,8 +1607,10 @@ Rome -> Pisa : *
 Pisa -> Rome : *
 Amsterdam -> Groningen : *
 Groningen -> Amsterdam : *
-Groningen -> Bremen : *
-Bremen -> Groningen : *
+#Groningen -> Bremen : *   # found nothing (13.12.2026); own times below
+Groningen -> Bremen : RS4 / RE6 / RE IC56 every 120 07:17-19:17 2:49   # Matti, bahn.de 13.12.2026: Transitous found none; changes at Winschoten and Leer, regional trains; 07:17-10:06
+#Bremen -> Groningen : *   # found nothing (13.12.2026); own times below
+Bremen -> Groningen : RE1 / RE6 / RS4 every 120 06:53-18:53 2:50   # Matti, bahn.de 13.12.2026: Transitous found none; changes at Winschoten and Leer, regional trains; 06:53-09:43
 Liège -> Maastricht : *
 Maastricht -> Liège : *
 Amsterdam -> Maastricht : *
