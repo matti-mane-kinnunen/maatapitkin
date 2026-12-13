@@ -54,7 +54,8 @@ function rate(ca, cb, cfg) {
   const r = cfg.rates;
   if (!r) return cfg.separate.per_km;
   const region = c => Object.values(r.regions || {}).find(g => g.countries.split(" ").includes(c)) || {};
-  const one = (c, k) => ((r.countries || {})[c] || {})[k] ?? region(c)[k] ?? r.all[k];
+  const own = (cfg.separate || {}).country_rates || {};           // by hand first (Morocco: no Greenpeace routes)
+  const one = (c, k) => (own[c] || {})[k] ?? ((r.countries || {})[c] || {})[k] ?? region(c)[k] ?? r.all[k];
   return ca === cb ? one(ca, "domestic") : (one(ca, "cross_border") + one(cb, "cross_border")) / 2;
 }
 

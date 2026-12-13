@@ -392,3 +392,20 @@
   cheapest: true
   route_costs: {fastest: 342}
 
+# A country outside Interrail (Morocco): its trains are not included, priced at the country's own rate (country_rates).
+- name: fares - Morocco - trains not in Interrail, priced at its own rate
+  places: {A: {country: MA}, B: {country: MA}, C: {country: ES}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: TGV}
+    - {from: B, to: C, dep: "11:00", arr: "13:00", service: T2}
+  stops: [[B, 0]]
+  end: C
+  residence: FI
+  fares:
+    separate: {per_km: 1.0, route_factor: 1.0, low: 1.0, high: 1.0, night_berth: 40, country_rates: {MA: {domestic: 0.5}}}
+    rates: {all: {domestic: 1.0, cross_border: 1.0}, low: 1.0, high: 1.0, soon_days: 7, soon_factor: 1.0, regions: {}, countries: {}}
+    passes: []
+    rules: [{countries: [MA, MA], cover: none}]
+  cheapest: true
+  costs: {"Separate tickets": 111}
+  route_costs: {fastest: 167}

@@ -617,7 +617,7 @@ function planNow() {
     ? T("too_close", { a: oname(f.options[0]), b: oname(f.options[1]) })
     : T("cheapest", { name: oname(f.best) })));
   if (f.uncovered.length) box.append(el("p", { class: "note" }, T("not_included", {
-    list: f.uncovered.map(l => `${LN(l.from)}–${LN(l.to)} (${T(l.mode === "ferry" ? "mode_ferry" : "mode_bus")})`).join(", "),
+    list: f.uncovered.map(l => `${LN(l.from)}–${LN(l.to)} (${T(l.mode === "ferry" ? "mode_ferry" : l.mode === "bus" ? "mode_bus" : "mode_train_no_pass")})`).join(", "),
     low: eur(f.uncoveredEstimate[0]), high: eur(f.uncoveredEstimate[2]) })));
   (f.noteKeys || f.notes.map(x => ({ text: x }))).forEach(nt => box.append(el("p", { class: "note" },
     nt.k ? T(nt.k, { ...nt, res: nt.res ? cname(nt.res) : "" }) : nt.text)));

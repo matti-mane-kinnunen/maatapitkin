@@ -117,6 +117,7 @@ var_both: "fewest hotel nights, no trains with reservation fees"
 mode_train: "train"
 mode_ferry: "ferry"
 mode_bus: "bus"
+mode_train_no_pass: "train, not in Interrail"
 goon_text: "Nothing takes you on from {place} after {time} on {date} – the last {what} that day leaves at {at} ({service}). Going on then gets you home about {n} h sooner. "
 goon_btn: "Go on from {place} at {at}"
 
