@@ -58,6 +58,7 @@ Krakow:
   - {name: Zakopane, by: bus, time: "2:00", every: 30}
   - {name: Oświęcim, by: bus, time: "1:30", every: 60, aliases: [Auschwitz, Auschwitz-Birkenau, Oswiecim]}
 Budapest:
+  - {name: Cluj-Napoca, by: train, time: "6:30", daily: 2, aliases: [Cluj, Kolozsvár, Klausenburg]}
   - {name: Szentendre, by: train, time: "0:40", every: 20}
 Ljubljana:
   - {name: Bled, by: bus, time: "1:15", every: 60, aliases: [Lake Bled]}
@@ -67,6 +68,7 @@ Split:
   - {name: Trogir, by: bus, time: "0:30", every: 30}
   - {name: Hvar, by: ferry, time: "1:00", daily: 6}
   - {name: Dubrovnik, by: bus, time: "4:30", every: 120}
+  - {name: Zadar, by: bus, time: "2:30", every: 60}
 Podgorica:
   - {name: Kotor, by: bus, time: "2:00", every: 60}
 Sarajevo:
@@ -95,3 +97,18 @@ Nice:
   - {name: Cannes, by: train, time: "0:30", every: 30}
 Marseille:
   - {name: Cassis, by: train, time: "0:25", every: 60}
+# added 13.12.2026 (Matti: the most visited places still missing); times approximate (Claude, general knowledge) - to check
+Zürich:
+  - {name: Lucerne, by: train, time: "0:45", every: 30, aliases: [Luzern, Lucerna]}
+Bern:
+  - {name: Interlaken, by: train, time: "0:55", every: 30, aliases: [Interlaken Ost]}
+Tallinn:
+  - {name: Tartu, by: train, time: "2:10", daily: 10, aliases: [Dorpat]}
+Trieste:
+  - {name: Pula, by: bus, time: "2:45", daily: 3, aliases: [Pola]}
+Skopje:
+  - {name: Ohrid, by: bus, time: "3:00", every: 120, aliases: [Охрид]}
+Bucharest:
+  - {name: Sibiu, by: bus, time: "4:30", every: 120, aliases: [Hermannstadt, Nagyszeben]}
+Edinburgh:
+  - {name: Inverness, by: train, time: "3:30", every: 120}
