@@ -1601,3 +1601,17 @@ Limerick -> Galway : *
 Galway -> Limerick : *
 Dublin -> Rosslare : *
 Rosslare -> Dublin : *
+
+# -- Wales - Ireland: trains to Pembroke Dock, Irish Ferries Pembroke - Rosslare (Matti 13.12.2026)
+Cardiff -> Carmarthen : *
+Carmarthen -> Cardiff : *
+Carmarthen -> Pembroke : *
+Pembroke -> Carmarthen : *
+London -> Swansea : *
+Swansea -> London : *
+Swansea -> Pembroke : *
+Pembroke -> Swansea : *
+Pembroke -> Rosslare : Irish Ferries 02:45 ferry night 02:45-06:46   # leaves inside the quiet hours, so marked night (Matti, irishferries 14.12.2026; every day assumed)
+Pembroke -> Rosslare : Irish Ferries 14:45 ferry 14:45-18:46   # (Matti, irishferries 14.12.2026; every day assumed)
+Rosslare -> Pembroke : Irish Ferries 08:45 ferry 08:45-12:46   # (Matti, irishferries 14.12.2026; every day assumed)
+Rosslare -> Pembroke : Irish Ferries 20:45 ferry 20:45-00:46   # arrives after midnight (Matti, irishferries 14.12.2026; every day assumed)
