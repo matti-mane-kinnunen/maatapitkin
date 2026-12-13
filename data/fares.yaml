@@ -96,19 +96,20 @@ rules:
   - {service: "^ICE? ?52\\d|^ICN", countries: [HR, HR], fee: 40}                            # Zagreb - Split tilting train
   # Night trains: a berth to book (placeholder: the separate.night_berth value; the real fees
   # vary by train and berth, see interrail.com night-train reservation fees)
-  - {service: "^(NJ|EN|ICN|RegioJet|Snälltåget|SJ|94|93|Lov|402|493)", night: true, fee: night_berth}
+  - {service: "^(NJ|EN|ICN|RegioJet|Snälltåget|SJ|TCDD|94|93|Lov|402|493|Kyiv)", night: true, fee: night_berth}
   # ... and the night trains the names above missed (13.12.2026): Nightjet, European Sleeper (also "ES 4xx"),
-  # Chisinau - Bucharest (INT 401), the Sicily "LP... / ICN ...", Chopin (Warsaw - Vienna / Munich),
-  # Istanbul - Sofia 12503, Norway's F4/F5/F6 night trains. Ukraine and Turkey: no fees (Matti 13.12.2026).
+  # Ankara Ekspresi, Kyiv - Budapest (D 40...), Chisinau - Bucharest (INT 401), Ukrainian UZ, the Sicily
+  # "LP... / ICN ...", Chopin (Warsaw - Vienna / Munich), Istanbul - Sofia 12503, Norway's F4/F5/F6 night trains.
+  # Ukraine and Turkey: no fee on day trains, EUR 40 on night trains (Matti 13.12.2026).
   # Only with the night flag, so day runs of the same names stay free.
-  - {service: "Nightjet|European Sleeper|^ES ?4\\d\\d|^INT ?401|/ ?ICN|Chopin|^12503|^F[456]$", night: true, fee: night_berth}
+  - {service: "Nightjet|European Sleeper|^ES ?4\\d\\d|Ankara Ekspres|^D ?40\\d|^INT ?401|^UZ|/ ?ICN|Chopin|^12503|^F[456]$", night: true, fee: night_berth}
   # Hungary: InterCity seat reservation EUR 3, a night train EUR 40 (Matti 13.12.2026); Norway: EUR 9 (Matti) -
   # after the night trains above, so Norway's night trains F4-F6 keep the berth
   - {service: "InterCity|^IC\\b|^EN", countries: [HU, "*"], night: true, fee: night_berth}
   - {service: "InterCity|^IC\\b", countries: [HU, "*"], fee: 3}
   - {service: "^F\\d", countries: ["NO", "NO"], fee: 9}   # "NO" quoted: unquoted YAML reads it as false
-  # No reservation fees (Matti 13.12.2026): Poland, Finland, Greece, Turkey, Ukraine - no rule, covered free
+  # No reservation fees (Matti 13.12.2026): Poland, Finland, Greece, Turkey and Ukraine day trains - no rule, covered free
   # Not covered by Interrail
   - {service: "^(Flix|Lux|Kamil|Ecolines|Coach)", cover: none}
-  # Swedish SJ long-distance trains: reservation with a pass (Claude, from memory - unverified), fee not collected
-  - {service: "^\\d+$", countries: [SE, SE], fee: null}
+  # Swedish trains with only a number (mostly SJ long-distance, many X2): EUR 7 as X2 (Matti 13.12.2026: close enough)
+  - {service: "^\\d+$", countries: [SE, SE], fee: 7}
