@@ -82,19 +82,32 @@ rules:
   - {service: "^TGV", countries: [FR, BE], fee: 20}
   - {service: "^TGV", countries: [FR, LU], fee: 20}                              # placeholder: as to Brussels
   - {service: "^(TGV|OUIGO)", countries: [FR, FR], fee: [10, 20]}
-  # Italy, Spain, Poland (compulsory)
+  # Italy, Spain (compulsory)
   - {service: "^(FR|FA)\\b|^FR ?\\d|^Frecciarossa", fee: 13}
   - {service: "^FB\\b|^FB ?\\d|^Frecciabianca", fee: 10}
-  - {service: "^(AVE|EUROMED|Alvia|ALVIA|Avant|AVANT|AVLO)", countries: [ES, ES], fee: 10}  # AVE 10; the others assumed the same
-  - {service: "^EIP", countries: [PL, PL], fee: 10}
+  - {service: "(^|/ ?)AVE\\b", fee: 10}                                          # AVE 10, also France - Spain "AVE INT" (Matti 13.12.2026)
+  - {service: "^(EUROMED|Alvia|ALVIA|Avant|AVANT|AVLO)", countries: [ES, ES], fee: 10}  # assumed as AVE (not checked)
+  # Spain, Portugal, Italy, France, Sweden, Croatia: compulsory seat reservations (Matti 13.12.2026)
+  - {service: "^(Intercity|IC\\b|A ?\\d|Renfe|IR\\b)", countries: [ES, ES], fee: 5}     # Renfe Intercity, Media Distancia ...
+  - {service: "^(AP|IC)\\b", countries: [PT, "*"], fee: 5}                                  # Alfa Pendular, Intercidades (also to Vigo / Santiago)
+  - {service: "^IC\\b", countries: [IT, IT], fee: 3}                                       # Intercity (not ICN - a night train)
+  - {service: "^IC\\b", countries: [FR, FR], fee: 10}                                      # Intercités
+  - {service: "^X2", countries: [SE, "*"], fee: 7}                                         # SJ X2 (high-speed)
+  - {service: "^ICE? ?52\\d|^ICN", countries: [HR, HR], fee: 40}                            # Zagreb - Split tilting train
   # Night trains: a berth to book (placeholder: the separate.night_berth value; the real fees
   # vary by train and berth, see interrail.com night-train reservation fees)
-  - {service: "^(NJ|EN|ICN|RegioJet|Snälltåget|SJ|TCDD|94|93|Lov|402|493|Kyiv)", night: true, fee: night_berth}
+  - {service: "^(NJ|EN|ICN|RegioJet|Snälltåget|SJ|94|93|Lov|402|493)", night: true, fee: night_berth}
   # ... and the night trains the names above missed (13.12.2026): Nightjet, European Sleeper (also "ES 4xx"),
-  # Ankara Ekspresi, Kyiv - Budapest (D 40...), Chisinau - Bucharest (INT 401), Ukrainian UZ, the Sicily
-  # "LP... / ICN ...", Chopin (Warsaw - Vienna / Munich), Istanbul - Sofia 12503, Norway's F4/F5/F6 night trains.
+  # Chisinau - Bucharest (INT 401), the Sicily "LP... / ICN ...", Chopin (Warsaw - Vienna / Munich),
+  # Istanbul - Sofia 12503, Norway's F4/F5/F6 night trains. Ukraine and Turkey: no fees (Matti 13.12.2026).
   # Only with the night flag, so day runs of the same names stay free.
-  - {service: "Nightjet|European Sleeper|^ES ?4\\d\\d|Ankara Ekspres|^D ?40\\d|^INT ?401|^UZ|/ ?ICN|Chopin|^12503|^F[456]$", night: true, fee: night_berth}
+  - {service: "Nightjet|European Sleeper|^ES ?4\\d\\d|^INT ?401|/ ?ICN|Chopin|^12503|^F[456]$", night: true, fee: night_berth}
+  # Hungary: InterCity seat reservation EUR 3, a night train EUR 40 (Matti 13.12.2026); Norway: EUR 9 (Matti) -
+  # after the night trains above, so Norway's night trains F4-F6 keep the berth
+  - {service: "InterCity|^IC\\b|^EN", countries: [HU, "*"], night: true, fee: night_berth}
+  - {service: "InterCity|^IC\\b", countries: [HU, "*"], fee: 3}
+  - {service: "^F\\d", countries: ["NO", "NO"], fee: 9}   # "NO" quoted: unquoted YAML reads it as false
+  # No reservation fees (Matti 13.12.2026): Poland, Finland, Greece, Turkey, Ukraine - no rule, covered free
   # Not covered by Interrail
   - {service: "^(Flix|Lux|Kamil|Ecolines|Coach)", cover: none}
   # Swedish SJ long-distance trains: reservation with a pass (Claude, from memory - unverified), fee not collected
