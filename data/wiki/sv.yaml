@@ -336,6 +336,17 @@ Bologna:
     som är ett samarbete mellan europeiska utbildningsministrar. Bologna är ett ärkebiskopssäte.
   title: Bologna
   url: https://sv.wikipedia.org/wiki/Bologna
+Bolzano:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59159426
+  source: wikipedia
+  text: Bolzano är en stad och kommun i provinsen Sydtyrolen i regionen Trentino-Sydtyrolen i norra Italien. Det
+    är provinsens huvudort och tillika största stad. Kommunen har 106 463 invånare (2025), på en yta av 52,29 km².
+    Bolzano gränsar till kommunerna Eppan an der Weinstraße, Karneid, Laives, Deutschnofen, Ritten, Jenesien, Terlan
+    och Vadena.
+  title: Bolzano
+  url: https://sv.wikipedia.org/wiki/Bolzano
 Bonn:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -588,6 +599,16 @@ Copenhagen:
     för regeringen samt för Danmarks kung.
   title: Köpenhamn
   url: https://sv.wikipedia.org/wiki/K%C3%B6penhamn
+Cork:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59795702
+  source: wikipedia
+  text: För grevskapet se Cork (grevskap). För den tyska orten Kork i Baden-Würtemberg, se Kork, Tyskland Cork är
+    en stad i Irland och republikens näst största stad med 224 004 invånare (2022) i centralorten och 327 649 invånare
+    (2022) i storstadsområdet. Staden är belägen i södra delen av landet i provinsen Munster.
+  title: Cork
+  url: https://sv.wikipedia.org/wiki/Cork
 Cádiz:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -885,6 +906,16 @@ Graz:
     Staden är därmed Österrikes näst största stad. Graz har fyra universitet och fyra högskolor.
   title: Graz
   url: https://sv.wikipedia.org/wiki/Graz
+Groningen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59795959
+  source: wikipedia
+  text: Groningen är en stad i Nederländerna och huvudort för provinsen Groningen. Staden har cirka 198 000 invånare
+    (2014) och är den sjunde största staden i Nederländerna. Groningen är en universitetsstad med omkring 40 000
+    studenter. Det finns en högskola och ett universitet.
+  title: Groningen
+  url: https://sv.wikipedia.org/wiki/Groningen
 Göteborg:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1248,6 +1279,16 @@ Lille:
     städerna Roubaix och Tourcoing.
   title: Lille
   url: https://sv.wikipedia.org/wiki/Lille
+Limerick:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59897333
+  source: wikipedia
+  text: Limerick är Irlands tredje största stad och residensstad i grevskapet County Limerick i provinsen Munster,
+    som ligger i västra delen av landet. Staden ligger vid Shannonfloden, som kan korsas på tre ställen på kort
+    avstånd från stadskärnan. Staden har också gett upphov till en diktform, nämligen limerick.
+  title: Limerick
+  url: https://sv.wikipedia.org/wiki/Limerick
 Linz:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1394,6 +1435,17 @@ Lübeck:
     de bevarade medeltida delarna av stadskärnan ett Unesco-världsarv.
   title: Lübeck
   url: https://sv.wikipedia.org/wiki/L%C3%BCbeck
+Maastricht:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59437000
+  source: wikipedia
+  text: Maastricht är huvudstad i den nederländska provinsen Limburg. Den är Nederländernas äldsta stad, grundlagd
+    under sen romartiden vid floden Maas och del av Nederländerna sedan 1815. Maastricht är en viktig knutpunkt
+    för kommunikationer och har på senare år blivit förknippad med Maastrichtfördraget, vilket 1993 ledde till bildandet
+    av Europeiska unionen. 2019 hade Maastricht knappt 120 000 invånare.
+  title: Maastricht
+  url: https://sv.wikipedia.org/wiki/Maastricht
 Madrid:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1740,6 +1792,16 @@ Patras:
     efter dem kring Aten och Thessaloniki.
   title: Patras
   url: https://sv.wikipedia.org/wiki/Patras
+Pembroke:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 51027414
+  source: wikipedia
+  text: Pembroke är en stad och community i kommunen Pembrokeshire i västra Wales. Vid folkräkningen 2011 hade staden
+    7 552 invånare. En plats av intresse är Pembroke Castle, de imponerande ruinerna av ett medeltida slott där
+    Henrik VII av England föddes. Hamnen Pembroke Dock är en egen ort, cirka 3 km nordväst om Pembroke.
+  title: Pembroke, Wales
+  url: https://sv.wikipedia.org/wiki/Pembroke%2C_Wales
 Penzance:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1750,6 +1812,16 @@ Penzance:
     och grönsaker. Staden är en turist- och badort.
   title: Penzance
   url: https://sv.wikipedia.org/wiki/Penzance
+Pisa:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59977487
+  source: wikipedia
+  text: Pisa är en universitetsstad och kommun i Toscana i västra Italien med 88 880 invånare (2018). Pisa är mest
+    känt för sitt lutande torn. Staden är huvudort i provinsen Pisa. Pisa är en av de äldsta städerna i Italien,
+    förr en mäktig medtävlare till Venedig och Genua. Pisa ligger på ömse sidor om Arnofloden, 10 km från dess mynning.
+  title: Pisa
+  url: https://sv.wikipedia.org/wiki/Pisa
 Plovdiv:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1950,6 +2022,17 @@ Rome:
     invånare och den är landets största stad.
   title: Rom
   url: https://sv.wikipedia.org/wiki/Rom
+Rosslare:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 51653564
+  source: wikipedia
+  text: Rosslare Europort är en hamnanläggning i grevskapet Wexford i Republiken Irland. Hamnen ligger vid byn Rosslare
+    Harbour, vilket också var hamnens tidigare namn. Hamnen grundades under 1900-talet eftersom den tidigare hamnen
+    inte klarade av större skepp på grund av skiftande sandbankar. Hamnen drivs av Iarnród Éireann, det iriska nationella
+    tågbolaget.
+  title: Rosslare Europort
+  url: https://sv.wikipedia.org/wiki/Rosslare_Europort
 Rostock:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2228,6 +2311,17 @@ Sundsvall:
     norr om staden finns det välbesökta handelsområdet Birsta.
   title: Sundsvall
   url: https://sv.wikivoyage.org/wiki/Sundsvall
+Swansea:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 56337422
+  source: wikipedia
+  text: Swansea är en stad i kommunen City and County of Swansea i södra Wales. Själva staden ligger vid kusten,
+    rakt öster om Gowerhalvön i det traditionella grevskapet Glamorgan. Man menar att namnet Swansea kommer från
+    "Sweyn's Ey" ("Sveins ö"), och blev infört i perioden då vikingar plundrade kusten av Wales. Staden fick status
+    som city så sent som år 1969, i samband med insättningen av prins Charles.
+  title: Swansea
+  url: https://sv.wikipedia.org/wiki/Swansea
 Syracuse:
   checked: '2026-12-11'
   fetched: '2026-11-13'

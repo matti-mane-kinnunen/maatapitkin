@@ -346,6 +346,17 @@ Bologna:
     cityscape, and lots to see and do. The city had a population just under 395,000 in 2020.
   title: Bologna
   url: https://en.wikivoyage.org/wiki/Bologna
+Bolzano:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5395549
+  source: wikivoyage
+  text: Bolzano (Italian) or Bozen (German), is the capital city of South Tyrol, the German-speaking region in the
+    northern part of Italy. Bolzano is the largest city in the region. Its archaeology museum is famous worldwide
+    as the home of the alpine iceman "Ötzi". It is also known as the Italian Capital of Christmas thanks to its
+    characteristic Christmas market.
+  title: Bolzano
+  url: https://en.wikivoyage.org/wiki/Bolzano
 Bonn:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -603,6 +614,16 @@ Copenhagen:
     navigate. Overlooking the Øresund Strait, connected to Sweden by a 15-km bridge-tunnel.
   title: Copenhagen
   url: https://en.wikivoyage.org/wiki/Copenhagen
+Cork:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5454116
+  source: wikivoyage
+  text: Cork is the principal city of County Cork in southwest Ireland. Known as "the Rebel City" the "real capital
+    of Ireland", Cork has a strong independence and Corkonians are proud of its role in Irish history. This historic
+    merchant port has a lot of Georgian architecture and lively arts, music and food scenes.
+  title: Cork
+  url: https://en.wikivoyage.org/wiki/Cork
 Cádiz:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -913,6 +934,17 @@ Graz:
     it a pleasant city to visit most of the year.
   title: Graz
   url: https://en.wikivoyage.org/wiki/Graz
+Groningen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5458293
+  source: wikivoyage
+  text: Groningen is a lively student city in the Northern Netherlands. It is the capital of a province with the
+    same name and home to about 217,000 inhabitants (2023), making it the largest city in the north. A university
+    town with some 50,000 students gives the city its famous vibe; a pleasant youthful atmosphere, some fine historic
+    heritage and with plenty of things to do.
+  title: Groningen
+  url: https://en.wikivoyage.org/wiki/Groningen
 Göteborg:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1282,6 +1314,16 @@ Lille:
     a very large student population, it has lively nightlife.
   title: Lille
   url: https://en.wikivoyage.org/wiki/Lille
+Limerick:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5445210
+  source: wikivoyage
+  text: Limerick (Luimneach) is a city in County Limerick in the Shannon Region of Ireland, with a population of
+    about 102,000 in 2022. It's a miniature Dublin with its Georgian streets, historic sights, and many visitor
+    amenities, and is a good base for visiting its surrounding county plus County Clare and County Tipperary.
+  title: Limerick
+  url: https://en.wikivoyage.org/wiki/Limerick
 Linz:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1435,6 +1477,17 @@ Lübeck:
     the 12th century.
   title: Lübeck
   url: https://en.wikivoyage.org/wiki/L%C3%BCbeck
+Maastricht:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5446726
+  source: wikivoyage
+  text: Considered to be one of the most beautiful cities of the country, Maastricht is the southernmost city in
+    the Netherlands. It's the capital of the province of Limburg and famous for what the Dutch call the "Burgundian"
+    way of life. Dutch and international visitors alike flock in to enjoy this "joie de vivre" and indulge in the
+    many fine dining, arts, culture and shopping opportunities in town.
+  title: Maastricht
+  url: https://en.wikivoyage.org/wiki/Maastricht
 Madrid:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1792,6 +1845,17 @@ Patras:
     with Italy.
   title: Patras
   url: https://en.wikivoyage.org/wiki/Patras
+Pembroke:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5077340
+  section: Understand
+  source: wikivoyage
+  text: Pembroke is an historic town in south-west Wales features a number of historic buildings, town walls, complexes
+    and Pembroke Castle which was the birthplace of Henry Tudor, who became Henry VII of England. Pembroke is the
+    traditional county town of Pembrokeshire. However, the administrative centre and de facto county town is Haverfordwest.
+  title: Pembroke (Wales)
+  url: https://en.wikivoyage.org/wiki/Pembroke_%28Wales%29
 Penzance:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1803,6 +1867,17 @@ Penzance:
     long association with the arts.
   title: Penzance
   url: https://en.wikivoyage.org/wiki/Penzance
+Pisa:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5453973
+  source: wikivoyage
+  text: Pisa is a city in Tuscany, Italy, best known for its world-famous leaning tower. But the tower isn't the
+    only thing to see – there are other architectural and artistic marvels in this beautiful city. The half-hour
+    walk from the Campo dei Miracoli to the train station runs through a pedestrian street with many interesting
+    sights, shops, and restaurants.
+  title: Pisa
+  url: https://en.wikivoyage.org/wiki/Pisa
 Plovdiv:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -2002,6 +2077,16 @@ Rome:
     ever, and has exerted a huge influence over the world in its circa 2500 years of existence.
   title: Rome
   url: https://en.wikivoyage.org/wiki/Rome
+Rosslare:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1390461869
+  source: wikipedia
+  text: Rosslare Europort is a modern seaport located at Rosslare Harbour in County Wexford, Ireland, near the south
+    eastern most point of the island of Ireland. It is the primary Irish port serving the European Continent with
+    36 direct services to the Continent weekly.
+  title: Rosslare Europort
+  url: https://en.wikipedia.org/wiki/Rosslare_Europort
 Rostock:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2278,6 +2363,16 @@ Sundsvall:
     power generation.
   title: Sundsvall
   url: https://en.wikivoyage.org/wiki/Sundsvall
+Swansea:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5455030
+  source: wikivoyage
+  text: Rural Swansea is covered in a separate article. Swansea is a city on the beautiful Gower Peninsula — the
+    United Kingdom's first designated "Area of Outstanding Natural Beauty". It is home to about 247,000 people (2023).
+    It is the second largest city in Wales and is known for its Blue Flag beaches and stunning coastal walks.
+  title: Swansea
+  url: https://en.wikivoyage.org/wiki/Swansea
 Syracuse:
   checked: '2026-12-11'
   fetched: '2026-12-11'

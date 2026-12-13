@@ -331,6 +331,16 @@ Bologna:
     elämästäni. Ehkä elämäni kauneimmat. Pier Paolo Pasolini (1922-1975)
   title: Bologna
   url: https://fi.wikivoyage.org/wiki/Bologna
+Bolzano:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23881656
+  source: wikipedia
+  text: Bolzano (saks. Bozen) on autonomisen Etelä-Tirolin alueen pääkaupunki Italian pohjoisosassa. Kaupungissa
+    oli vuoden 2021 alussa 107 467 asukasta. Vuonna 2011 kaupungin väestöstä noin 73,8 % puhui äidinkielenään italiaa,
+    25,5 % saksaa ja 0,7 % ladinia. Kaupunkia ympäröivällä Etelä-Tirolin alueella saksa on enemmistökielenä.
+  title: Bolzano
+  url: https://fi.wikipedia.org/wiki/Bolzano
 Bonn:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -587,6 +597,17 @@ Copenhagen:
     pärjää hyvin jalan.
   title: Kööpenhamina
   url: https://fi.wikivoyage.org/wiki/K%C3%B6%C3%B6penhamina
+Cork:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23460433
+  source: wikipedia
+  text: Cork (iiriksi Corcaigh) on Irlannin tasavallan toiseksi suurin kaupunki ja kaupunkikreivikunta maan etelärannikolla
+    Munsterin provinssissa. Asukasluku on 119 143 (2006), ja Suur-Corkin alueen väkiluku on noin 274 000. Cork on
+    tärkeä satamakaupunki ja teollisuuskeskus, ja siellä on kansainvälinen lentoasema. Kaupungissa on muun muassa
+    autoteollisuutta. Cork oli Euroopan kulttuuripääkaupunki vuonna 2005.
+  title: Cork
+  url: https://fi.wikipedia.org/wiki/Cork
 Cádiz:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -881,6 +902,15 @@ Graz:
     on 269 997 asukasta (2014). Grazin vanhakaupunki on listattu UNESCOn maailmanperintöluetteloon.
   title: Graz
   url: https://fi.wikipedia.org/wiki/Graz
+Groningen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 48374
+  source: wikivoyage
+  text: Groningen on provinssi Alankomaiden koillisosassa, jota rajaa idässä Saksa, etelässä Drenthe, lännessä Friesland
+    sekä pohjoisessa Vattimeri. Provinssissa asuu n. 574 000 ihmistä (2006) ja sen pääkaupunki on Groningen.
+  title: Groningen
+  url: https://fi.wikivoyage.org/wiki/Groningen
 Göteborg:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1247,6 +1277,15 @@ Lille:
     sen arvioitu väkimäärä oli 1 727 525 vuonna 2000, mikä teki siitä yhden Euroopan merkittävistä suurkaupunkialueista.
   title: Lille
   url: https://fi.wikipedia.org/wiki/Lille
+Limerick:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24162256
+  source: wikipedia
+  text: Limerick (iiriksi Luimneach) on Irlannin kolmanneksi suurin kaupunki. Se sijaitsee Limerickin kreivikunnassa,
+    Munsterin provinssissa Länsi-Irlannissa. Limerickin asukasluku oli noin 94 192 vuonna 2016.
+  title: Limerick
+  url: https://fi.wikipedia.org/wiki/Limerick
 Linz:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1397,6 +1436,16 @@ Lübeck:
     edustavia.
   title: Lyypekki
   url: https://fi.wikipedia.org/wiki/Lyypekki
+Maastricht:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23230526
+  source: wikipedia
+  text: Maastricht on noin 122 000 asukkaan kaupunki Alankomaissa. Se on Limburgin maakunnan pääkaupunki ja sijaitsee
+    Maasjoen varrella maan eteläosassa, Belgian ja Saksan väliin jäävällä kapealla alueella. Matkaa Belgian rajalle
+    on vain pari kilometriä.
+  title: Maastricht
+  url: https://fi.wikipedia.org/wiki/Maastricht
 Madrid:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1751,6 +1800,14 @@ Patras:
     suurin kaupunki ja läntisen Kreikan merkittävin satamakaupunki.
   title: Patras
   url: https://fi.wikipedia.org/wiki/Patras
+Pisa:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23157571
+  source: wikipedia
+  text: Pisa on kaupunki Italiassa, Toscanassa, Arnojoen suulla Välimeren rannalla. Pisassa on noin 90 000 asukasta.
+  title: Pisa
+  url: https://fi.wikipedia.org/wiki/Pisa
 Plovdiv:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -2205,6 +2262,17 @@ Sundsvall:
     laivayhteys Suomen kaupunkeihin Vaasaan ja Poriin.
   title: Sundsvall
   url: https://fi.wikipedia.org/wiki/Sundsvall
+Swansea:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24178622
+  source: wikipedia
+  text: Swansea (kymriksi Abertawe) on Yhdistyneen kuningaskunnan kaupunki, joka muodostaa yhden Walesin hallintoalueista.
+    Se sijaitsee Walesin etelärannikolla ja on Walesin toiseksi suurin kaupunki Cardiffin jälkeen. Swansean pinta-ala
+    on 378 km² ja väkiluku oli vuoden 2016 puolivälissä 245 000. Koko Swanseata ympäröivän kaupungistuneen alueen
+    (Swansea Urban Area) asukasluku on 300 000.
+  title: Swansea
+  url: https://fi.wikipedia.org/wiki/Swansea
 Syracuse:
   checked: '2026-12-11'
   fetched: '2026-11-13'

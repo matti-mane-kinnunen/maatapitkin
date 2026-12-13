@@ -350,6 +350,18 @@ Bologna:
     dans la ville) à 1 945 m d'altitude du Corno alle Scale (dans la province).
   title: Bologne
   url: https://fr.wikivoyage.org/wiki/Bologne
+Bolzano:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 657921
+  section: Comprendre
+  source: wikivoyage
+  text: Bolzano ou Bolzane (en allemand Bozen) est une ville du Trentin-Haut-Adige en Italie. Bolzano (ou Bozen
+    en allemand) est la capitale du Tyrol du Sud, la région de langue allemande dans la partie nord de l'Italie.
+    Bolzano est la plus grande ville de la région. Son musée d'archéologie est célèbre dans le monde entier comme
+    la maison du de l'homme du glacier "Ötzi".
+  title: Bolzano
+  url: https://fr.wikivoyage.org/wiki/Bolzano
 Bonn:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -611,6 +623,17 @@ Copenhagen:
     1 891 871 habitants.
   title: Copenhague
   url: https://fr.wikipedia.org/wiki/Copenhague
+Cork:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241502399
+  source: wikipedia
+  text: Cork est par le nombre d'habitants la deuxième ville de la république d'Irlande et la troisième ville de
+    l’île d’Irlande après Dublin et Belfast. C'est la principale ville et la capitale administrative et économique
+    du comté de Cork. En 2019, la ville a une population d'environ 210 000 habitants. Le comté de Cork compte quant
+    à lui 416 574 habitants et la province de Munster 1 280 394.
+  title: Cork
+  url: https://fr.wikipedia.org/wiki/Cork
 Cádiz:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -924,6 +947,16 @@ Graz:
     dans la zone de transition entre les Alpes et les reliefs transdanubiens, au cœur d'une vallée, orientée nord-sud.
   title: Graz
   url: https://fr.wikivoyage.org/wiki/Graz
+Groningen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 240716415
+  source: wikipedia
+  text: Groningue est une ville néerlandaise, chef-lieu de la province de Groningue, dans le Nord des Pays-Bas.
+    Dans la province et dans la majeure partie de la province limitrophe de Drenthe, on l'appelle simplement Stad.
+    Groningue est également une commune, dont la ville de Groningue constitue le principal centre urbain.
+  title: Groningue (ville)
+  url: https://fr.wikipedia.org/wiki/Groningue_%28ville%29
 Göteborg:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1290,6 +1323,15 @@ Lille:
     étendue des communes de la MEL.
   title: Lille
   url: https://fr.wikivoyage.org/wiki/Lille
+Limerick:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241502394
+  source: wikipedia
+  text: Limerick est une ville d'Irlande, chef-lieu du comté du même nom. Avec près de 100 000 habitants, elle se
+    place au troisième rang des villes les plus peuplées du pays après Dublin et Cork.
+  title: Limerick
+  url: https://fr.wikipedia.org/wiki/Limerick
 Linz:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1443,6 +1485,16 @@ Lübeck:
     portuaire « Travemünde »).
   title: Lübeck
   url: https://fr.wikivoyage.org/wiki/L%C3%BCbeck
+Maastricht:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241196880
+  source: wikipedia
+  text: Maastricht, Maestricht ou Maëstricht est une commune et ville néerlandaise, située dans le sud de la province
+    du Limbourg, dont elle est le chef-lieu. En 2024, elle compte 125 563 habitants. Maastricht se développe à partir
+    d'une colonie romaine en un centre religieux, puis en une ville de garnison et enfin en une ville pré-industrielle.
+  title: Maastricht
+  url: https://fr.wikipedia.org/wiki/Maastricht
 Madrid:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1801,6 +1853,16 @@ Patras:
     homonyme ouvrant sur la mer Ionienne.
   title: Patras
   url: https://fr.wikipedia.org/wiki/Patras
+Pembroke:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 242270266
+  source: wikipedia
+  text: Pembroke (en gallois, Penfro) est le nom de l'ancienne capitale du comté du même nom, ou Pembrokeshire,
+    au sud-ouest du pays de Galles, célèbre pour son château commencé en 1093 et achevé pour sa plus grande part
+    en 1296.
+  title: Pembroke (pays de Galles)
+  url: https://fr.wikipedia.org/wiki/Pembroke_%28pays_de_Galles%29
 Penzance:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1810,6 +1872,18 @@ Penzance:
     dans le sud-ouest de l'Angleterre, en Cornouailles.
   title: Penzance
   url: https://fr.wikipedia.org/wiki/Penzance
+Pisa:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 650981
+  section: Comprendre
+  source: wikivoyage
+  text: Pise est une ville de Toscane, avec une population d'environ 91 000 habitants. Pise est mondialement célèbre
+    pour sa Tour penchée, mais ceux qui viennent en pensant que la Tour est la seule chose à voir risquent de passer
+    à côté des merveilles architecturales et artistiques de cette ville. La meilleure façon de visiter Pise est
+    à pied en explorant les rues du petit centre-ville pour s'imprégner de l'atmosphère.
+  title: Pise
+  url: https://fr.wikivoyage.org/wiki/Pise
 Plovdiv:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -2015,6 +2089,15 @@ Rome:
     av.
   title: Rome
   url: https://fr.wikivoyage.org/wiki/Rome
+Rosslare:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 209679164
+  source: wikipedia
+  text: Rosslare Europort est un port situé à Rosslare Harbour, près de Rosslare Strand, dans le Comté de Wexford
+    à la pointe sud-est de l'Irlande.
+  title: Rosslare Europort
+  url: https://fr.wikipedia.org/wiki/Rosslare_Europort
 Rostock:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2295,6 +2378,16 @@ Sundsvall:
     Sundsvall.
   title: Sundsvall
   url: https://fr.wikipedia.org/wiki/Sundsvall
+Swansea:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 238024800
+  source: wikipedia
+  text: Swansea est une ville côtière de 246 500 habitants située dans le sud du pays de Galles. Dans ce pays, elle
+    est connue aussi sous le nom gallois de Abertawe. Elle a le statut de « cité-comté » dans l'organisation administrative
+    du pays de Galles depuis le 1er juin 2012.
+  title: Swansea
+  url: https://fr.wikipedia.org/wiki/Swansea
 Syracuse:
   checked: '2026-12-11'
   fetched: '2026-12-11'

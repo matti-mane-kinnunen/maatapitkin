@@ -343,6 +343,18 @@ Bologna:
     das berühmte Gericht formen.
   title: Bologna
   url: https://de.wikivoyage.org/wiki/Bologna
+Bolzano:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1813707
+  section: Hintergrund
+  source: wikivoyage
+  text: 'Bozen ist die Hauptstadt von Südtirol, am Zusammenfluss von Etsch (Adige) und Eisack und hat etwa 100.000
+    Einwohner. Die Stadt ist zweisprachig, der italienische Bevölkerungsanteil beträgt etwa 65%. Bozen ist in 5
+    Stadtteile gegliedert: Zentrum-Bozner Boden-Rentsch: der Stadtteil umfasst die historische Altstadt. Er wird
+    begrenzt im Nordwesten von der Talfer, im Nordosten liegen die Hänge des Ritten.'
+  title: Bozen
+  url: https://de.wikivoyage.org/wiki/Bozen
 Bonn:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -605,6 +617,18 @@ Copenhagen:
     extremer Kontrast zum kleinräumigen und sehr ruhigen ländlichen Dänemark.
   title: Kopenhagen
   url: https://de.wikivoyage.org/wiki/Kopenhagen
+Cork:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1806460
+  section: Hintergrund
+  source: wikivoyage
+  text: Cork ist die Hauptstadt des County Cork in Irland und die zweitgrößte Stadt der Republik Irland. Für das
+    Jahr 2005 wurde Cork der Titel Kulturhauptstadt Europas verliehen. Die Universitätsstadt Cork mit rund 125.000
+    Einwohnern ist einer der wichtigsten Industriestandorte in Irland. Bedeutung hat die Stadt an der irischen Südküste
+    auch als Fährhafen und durch ihren 8 km südlich gelegenen internationalen Flughafen.
+  title: Cork
+  url: https://de.wikivoyage.org/wiki/Cork
 Cádiz:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -924,6 +948,18 @@ Graz:
     sich die Spirale eindreiviertel Mal um die Innere Stadt.
   title: Graz
   url: https://de.wikivoyage.org/wiki/Graz
+Groningen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1801189
+  section: Hintergrund
+  source: wikivoyage
+  text: Groningen ist die Hauptstadt der Provinz Groningen in den Niederlanden. Die lebendige Universitätsstadt
+    besitzt eine attraktive Altstadt, in der Menschen zu Fuß und Fahrräder das Flair bestimmen. Groningen ist Hauptstadt
+    der gleichnamigen Provinz. Die Provinz Groningen ist die 7. größte Provinz der Niederlande. Die erste urkundliche
+    Erwähnung war im Jahr 1040.
+  title: Groningen
+  url: https://de.wikivoyage.org/wiki/Groningen
 Göteborg:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1313,6 +1349,17 @@ Lille:
     aus dem Jahr 2008 (der im ca.
   title: Lille
   url: https://de.wikivoyage.org/wiki/Lille
+Limerick:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 271823968
+  source: wikipedia
+  text: Limerick ist die Hauptstadt des gleichnamigen Countys in der Provinz Munster im Südwesten der Republik Irland.
+    Die Stadt hat 62.702 Einwohner, mit Vororten sind es 102.287. Sie ist historisches Zentrum der Region und in
+    einigen Bereichen Zentrum für den Westen Irlands. Der größte Fluss Irlands, der Shannon, durchfließt die Stadt
+    und mündet hinter Limerick als Shannon Estuary in den Atlantik.
+  title: Limerick
+  url: https://de.wikipedia.org/wiki/Limerick
 Linz:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1463,6 +1510,17 @@ Lübeck:
     die Ostsee mündet.
   title: Lübeck
   url: https://de.wikivoyage.org/wiki/L%C3%BCbeck
+Maastricht:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1747616
+  section: Hintergrund
+  source: wikivoyage
+  text: Maastricht ist die Hauptstadt der niederländischen Provinz Limburg. Die Stadt an der Maas kann in ihrer
+    Geschichte bis auf keltische Siedlungen um 500 v. Chr. zurück blicken. Maastricht ist mit rund 120.000 Einwohnern
+    heute eine der größten Orte in der Provinz Limburg - und zugleich auch deren Hauptstadt.
+  title: Maastricht
+  url: https://de.wikivoyage.org/wiki/Maastricht
 Madrid:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1838,6 +1896,16 @@ Patras:
     auf den zweiten Blick etwas zu bieten.
   title: Patras
   url: https://de.wikivoyage.org/wiki/Patras
+Pembroke:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 266806994
+  source: wikipedia
+  text: Pembroke (wal. Penfro) ist eine flämische Stadtgründung des Mittelalters am Eingang zum Mündungsgebiet Milford
+    Haven in Südwales. Pembroke war ursprünglich Hauptstadt der Grafschaft Pembrokeshire und hat 7.214 Einwohner
+    (Stand 2001).
+  title: Pembroke (Pembrokeshire)
+  url: https://de.wikipedia.org/wiki/Pembroke_%28Pembrokeshire%29
 Penzance:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1849,6 +1917,17 @@ Penzance:
     Districts Penwith. Penzance und Umgebung sind stark durch den Tourismus geprägt.
   title: Penzance
   url: https://de.wikipedia.org/wiki/Penzance
+Pisa:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1709115
+  source: wikivoyage
+  text: 'Pisa ist eine Provinzstadt in der Toskana in Italien. Sie hat vorwiegend durch den Schiefen Turm Weltruhm
+    erlangte, aber auch sonst als Universitätsstadt und Zentrum eines mittelalterlichen Stadtstaats sehenswert ist.
+    Aus Pisa stammt der Physiker, Mathematiker und Astronom Galileo Galilei. Die Altstadt ist in vier Stadtquartiere
+    geteilt: zwei südlich und zwei nördlich des Flusses Arno.'
+  title: Pisa
+  url: https://de.wikivoyage.org/wiki/Pisa
 Plovdiv:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -2055,6 +2134,15 @@ Rome:
     ist der Papst, der außerdem Oberhaupt der katholischen Kirche und zugleich Bischof Roms ist.
   title: Rom
   url: https://de.wikivoyage.org/wiki/Rom
+Rosslare:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1706461
+  source: wikivoyage
+  text: Rosslare Europort, landessprachlich Calafort Ros Láir, ist ein Fährhafen im Südosten der Republik Irland
+    und liegt in der Region Wexford.
+  title: Rosslare Europort
+  url: https://de.wikivoyage.org/wiki/Rosslare_Europort
 Rostock:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2339,6 +2427,18 @@ Sundsvall:
     der historischen Provinz Medelpad. Sie ist Hauptort der gleichnamigen Gemeinde.
   title: Sundsvall
   url: https://de.wikipedia.org/wiki/Sundsvall
+Swansea:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1758806
+  section: Hintergrund
+  source: wikivoyage
+  text: Swansea - ihr walisischer Name ist Abertawe - ist eine Stadt in Wales, Großbritannien. Der berühmte Ausspruch
+    von Dylan Thomas, Swansea sei eine „ugly, lovely Town“, ist ebenso zum geflügelten Wort und inoffiziellem Motto
+    von Swansea geworden, wie es „Dirty Old Town“ für Salford wurde. Partnerstädte von Swansea sind Mannheim in
+    Deutschland (seit 1959), Pau in Frankreich und Cork in Irland.
+  title: Swansea
+  url: https://de.wikivoyage.org/wiki/Swansea
 Syracuse:
   checked: '2026-12-11'
   fetched: '2026-11-13'

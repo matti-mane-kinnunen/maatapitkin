@@ -360,6 +360,17 @@ Bologna:
     Università e la "rossa", come il colore dei muri delle sue case.
   title: Bologna
   url: https://it.wikivoyage.org/wiki/Bologna
+Bolzano:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 922850
+  section: Da sapere
+  source: wikivoyage
+  text: Bolzano (Bozen in tedesco) è il capoluogo dell'Alto Adige. In questa provincia vivono insieme tre gruppi
+    linguistici (italiani, tedeschi e ladini), nelle istituzioni pubbliche ci si può esprimere con la propria lingua
+    madre. Bolzano aderisce alla rete Alleanza per il clima.
+  title: Bolzano
+  url: https://it.wikivoyage.org/wiki/Bolzano
 Bonn:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -637,6 +648,18 @@ Copenhagen:
     rilassate. La capitale danese è una delle città più vivibili al mondo.
   title: Copenaghen
   url: https://it.wikivoyage.org/wiki/Copenaghen
+Cork:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 923011
+  section: Da sapere
+  source: wikivoyage
+  text: Cork è una città irlandese nella provincia di Munster, capoluogo della contea omonima. Per molti turisti,
+    anche Italiani, Cork costituisce uno degli ingressi principali in Irlanda grazie al suo aeroporto internazionale.
+    Pur essendo la seconda città della Repubblica Irlandese, Cork rimane una città dalle dimensioni umane e vale
+    qualche giorno di permanenza prima di "fuggire" per Kinsale e per gli altri centri turistici del sud-ovest dell'Irlanda.
+  title: Cork
+  url: https://it.wikivoyage.org/wiki/Cork
 Cádiz:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -965,6 +988,18 @@ Graz:
     Nel 2003 Graz fu eletta come città della Cultura europea.
   title: Graz
   url: https://it.wikivoyage.org/wiki/Graz
+Groningen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 911687
+  section: Da sapere
+  source: wikivoyage
+  text: Groninga è una città dei Paesi Bassi settentrionali, capoluogo della provincia omonima. A luglio e agosto
+    gli studenti vanno in vacanza e senza di essi Groninga perde molto in vivacità. Se volete visitare la città
+    nel periodo invernale preparatevi ad affrontare temperature anche di una decina di gradi sotto lo zero e frequenti
+    nevicate.
+  title: Groninga
+  url: https://it.wikivoyage.org/wiki/Groninga
 Göteborg:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1349,6 +1384,17 @@ Lille:
     Lilla è uno dei principali centri universitari nel paese.
   title: Lilla (Francia)
   url: https://it.wikivoyage.org/wiki/Lilla_%28Francia%29
+Limerick:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 942026
+  section: Da sapere
+  source: wikivoyage
+  text: Limerick è il capoluogo dell'omonima contea in Irlanda. Terzo centro dell'Irlanda per numero di abitanti,
+    Limerick detiene anche il triste primato di città con il più alto tasso di criminalità legato alla disoccupazione
+    e allo spaccio di stupefacenti, fatto che le è valso il nomignolo di "Stab City", città dalle coltellate (facili).
+  title: Limerick
+  url: https://it.wikivoyage.org/wiki/Limerick
 Linz:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1511,6 +1557,17 @@ Lübeck:
     dichiarato patrimonio dell'umanità dall'UNESCO e presenta numerosi esempi di gotico baltico.
   title: Lubecca
   url: https://it.wikipedia.org/wiki/Lubecca
+Maastricht:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 922718
+  section: Da sapere
+  source: wikivoyage
+  text: Maastricht è il capoluogo del Limburgo, una delle 13 province dei Paesi Bassi. Maastricht è una meta turistica
+    molto frequentata soprattutto nei week end. Accoglie visitatori dal Belgio e dalla Germania ma anche dalla più
+    lontana Francia.
+  title: Maastricht
+  url: https://it.wikivoyage.org/wiki/Maastricht
 Madrid:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1882,6 +1939,18 @@ Patras:
     all'Acaia da un grandioso ponte, il ponte di Rio-Antirio.
   title: Patrasso
   url: https://it.wikivoyage.org/wiki/Patrasso
+Pembroke:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 923980
+  section: Da sapere
+  source: wikivoyage
+  text: Pembroke è una città storica del Galles del sud nella contea del Pembrokeshire. La città comprende numerosi
+    edifici storici, mura cittadine, complessi e il castello di Pembroke, luogo di nascita di Enrico Tudor, che
+    divenne poi Enrico VII d'Inghilterra. Pembroke è stata il primo capoluogo del Pembrokeshire. Tuttavia, il centro
+    amministrativo e di fatto capoluogo di contea è Haverfordwest.
+  title: Pembroke (Regno Unito)
+  url: https://it.wikivoyage.org/wiki/Pembroke_%28Regno_Unito%29
 Penzance:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1892,6 +1961,17 @@ Penzance:
     The Pirates of Penzance di Gilbert e Sullivan.
   title: Penzance
   url: https://it.wikipedia.org/wiki/Penzance
+Pisa:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 153809458
+  source: wikipedia
+  text: Pisa è un comune italiano di 90 746 abitanti, capoluogo dell'omonima provincia nel nord ovest della Toscana.
+    Si inserisce nel territorio metropolitano con caratteristiche omogenee, denominato area pisana, o Pian di Pisa,
+    che con i vicini comuni di Calci, Cascina, San Giuliano Terme, Vecchiano e Vicopisano, arriva a formare un sistema
+    urbano di circa 195 000 abitanti distribuiti su 475 km².
+  title: Pisa
+  url: https://it.wikipedia.org/wiki/Pisa
 Plovdiv:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -2106,6 +2186,16 @@ Rome:
     al potere temporale dei papi, e del Regno d'Italia (dal 1871).
   title: Roma
   url: https://it.wikivoyage.org/wiki/Roma
+Rosslare:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 148011348
+  source: wikipedia
+  text: Il Rosslare Europort (in irlandese Calafort Ros Láir) è un moderno porto situato a Rosslare Harbour, nella
+    contea di Wexford in Irlanda, all'estremità sudorientale della costa irlandese. Vi attraccano traghetti merci
+    e passeggeri da e per il Galles e la Francia.
+  title: Rosslare Europort
+  url: https://it.wikipedia.org/wiki/Rosslare_Europort
 Rostock:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2407,6 +2497,18 @@ Sundsvall:
     Sundsvall è la quattordicesima città più grande della Svezia.
   title: Sundsvall
   url: https://it.wikipedia.org/wiki/Sundsvall
+Swansea:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 913449
+  section: Da sapere
+  source: wikivoyage
+  text: Swansea (in gallese Abertawe) è una città della contea di Glamorgan nel Galles del sud con un panorama spettacolare
+    sulla vicina costa e molti eventi culturali. Nel medioevo, Swansea era una città mercato prospera, poi guadagnò
+    un certo rilievo come località termale. E' stato durante la rivoluzione industriale, tuttavia, che la città
+    è fiorita e la sua popolazione è cresciuta.
+  title: Swansea
+  url: https://it.wikivoyage.org/wiki/Swansea
 Syracuse:
   checked: '2026-12-11'
   fetched: '2026-12-11'

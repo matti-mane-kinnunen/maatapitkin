@@ -14,9 +14,15 @@ _Door-to-door times to capitals for Tue 24.11.2026, compared with Tue 17.11.2026
 
 ### Copenhagen
 
-- from 06:00, **faster:** Bratislava −34 min (18 h 22 → 17 h 48)
-- without night trains, **faster:** Bratislava −34 min (18 h 22 → 17 h 48)
-- without night trains, **now reachable:** Kyiv (60 h 48)
+- from 06:00, **faster:** Ankara −23 h 51 (100 h 54 → 77 h 03); Sarajevo −14 h 11 (62 h 33 → 48 h 22); Oslo −5 h 42 (15 h 00 → 9 h 18); Belfast −4 h 13 (40 h 45 → 36 h 32); Rome −2 h 56 (30 h 48 → 27 h 52); Vatican −2 h 56 (31 h 28 → 28 h 32); Kyiv −2 h 26 (36 h 48 → 34 h 22); Valletta −1 h 51 (64 h 53 → 63 h 02); Warsaw −1 h 49 (14 h 38 → 12 h 49); Rabat −51 min (63 h 00 → 62 h 09); Stockholm −50 min (6 h 22 → 5 h 32); Dublin −36 min (36 h 08 → 35 h 32)
+- from 06:00, **slower:** Edinburgh +3 h 17 (26 h 08 → 29 h 25); Luxembourg +2 h 09 (15 h 27 → 17 h 36); Prague +1 h 59 (11 h 03 → 13 h 02); Brussels +1 h 09 (12 h 13 → 13 h 22); Sofia +55 min (61 h 19 → 62 h 14)
+- from 06:00, **now reachable:** Vaduz (28 h 14)
+- without night trains, **faster:** Ankara −25 h 35 (124 h 54 → 99 h 19); Sofia −22 h 32 (85 h 19 → 62 h 47); Dublin −18 h 06 (53 h 38 → 35 h 32); Oslo −5 h 42 (15 h 00 → 9 h 18); Warsaw −1 h 49 (14 h 38 → 12 h 49); Rabat −51 min (63 h 00 → 62 h 09); Stockholm −50 min (6 h 22 → 5 h 32)
+- without night trains, **slower:** Luxembourg +2 h 09 (15 h 27 → 17 h 36); Prague +1 h 59 (11 h 03 → 13 h 02); Brussels +1 h 09 (12 h 13 → 13 h 22)
+- without night trains, **now reachable:** Kyiv (56 h 45); Podgorica (74 h 57); Vaduz (28 h 14); Valletta (87 h 02)
+- from 16:00, **faster:** Ankara −40 h 21 (107 h 24 → 67 h 03); Rabat −17 h 21 (69 h 30 → 52 h 09); Bucharest −16 h 21 (55 h 31 → 39 h 10); Chisinau −16 h 21 (70 h 08 → 53 h 47); Lisbon −16 h 21 (66 h 08 → 49 h 47); Sarajevo −16 h 21 (69 h 03 → 52 h 42); Skopje −16 h 21 (69 h 53 → 53 h 32); Tirana −16 h 21 (60 h 48 → 44 h 27); Sofia −15 h 35 (67 h 49 → 52 h 14); Zagreb −14 h 19 (41 h 31 → 27 h 12); Riga −11 h 29 (58 h 42 → 47 h 13); Kyiv −10 h 50 (43 h 18 → 32 h 28); Madrid −10 h 08 (40 h 37 → 30 h 29); Ljubljana −9 h 50 (34 h 08 → 24 h 18); San Marino −7 h 21 (33 h 08 → 25 h 47); Warsaw −6 h 43 (21 h 08 → 14 h 25); Belfast −5 h 45 (41 h 06 → 35 h 21); Dublin −4 h 45 (36 h 08 → 31 h 23); Monaco −4 h 41 (30 h 55 → 26 h 14); Vilnius −4 h 35 (40 h 33 → 35 h 58); Pristina −2 h 51 (52 h 08 → 49 h 17); Prague −2 h 35 (15 h 23 → 12 h 48); Budapest −1 h 21 (23 h 43 → 22 h 22); Berlin −30 min (8 h 30 → 8 h 00)
+- from 16:00, **slower:** Valletta +29 h 39 (47 h 23 → 77 h 02); Oslo +9 h 42 (7 h 33 → 17 h 15); Tunis +7 h 39 (94 h 38 → 102 h 17); Podgorica +7 h 39 (53 h 52 → 61 h 31); Athens +7 h 39 (64 h 38 → 72 h 17); Algiers +7 h 39 (89 h 08 → 96 h 47); Amsterdam +6 h 45 (14 h 09 → 20 h 54); London +4 h 12 (17 h 05 → 21 h 17); Cardiff +4 h 05 (20 h 18 → 24 h 23); Brussels +4 h 03 (13 h 43 → 17 h 46); Luxembourg +3 h 41 (16 h 57 → 20 h 38); Edinburgh +3 h 41 (22 h 42 → 26 h 23); Vatican +2 h 44 (23 h 27 → 26 h 11); Rome +2 h 44 (22 h 47 → 25 h 31); Bern +2 h 39 (15 h 04 → 17 h 43); Paris +2 h 22 (14 h 59 → 17 h 21); Andorra la Vella +1 h 54 (40 h 08 → 42 h 02); Belgrade +1 h 39 (39 h 23 → 41 h 02)
+- from 16:00, **now reachable:** Vaduz (20 h 14)
 
 ### Hamburg
 

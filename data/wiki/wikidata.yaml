@@ -194,6 +194,12 @@ Bologna:
   km: 1.3
   label: Bologna
   wd: Q1891
+Bolzano:
+  checked: '2026-12-13'
+  description: capital of South Tyrol, Italy
+  km: 0.3
+  label: Bolzano
+  wd: Q6526
 Bonn:
   checked: '2026-11-13'
   description: city in Germany and capital of former West Germany
@@ -308,6 +314,12 @@ Cardiff:
   km: 0.6
   label: Cardiff
   wd: Q10690
+Carmarthen:
+  checked: '2026-12-13'
+  description: Welsh parish
+  km: 0.6
+  label: Carmarthen
+  wd: Q110216391
 Casablanca:
   checked: '2026-11-13'
   description: largest city of Morocco
@@ -344,6 +356,12 @@ Copenhagen:
   km: 0.4
   label: Copenhagen
   wd: Q1748
+Cork:
+  checked: '2026-12-13'
+  description: city in County Cork, Munster Province, Ireland
+  km: 1.1
+  label: Cork
+  wd: Q36647
 Cádiz:
   checked: '2026-11-17'
   description: municipality and capital city of the province of Cádiz, Spain
@@ -518,6 +536,12 @@ Graz:
   km: 1.6
   label: Graz
   wd: Q13298
+Groningen:
+  checked: '2026-12-13'
+  description: capital city of the province of Groningen, the Netherlands
+  km: 0.9
+  label: Groningen
+  wd: Q749
 Göteborg:
   checked: '2026-11-13'
   description: second-largest city in Sweden and capital of the Västra Götaland County
@@ -728,6 +752,12 @@ Lille:
   km: 1.5
   label: Lille
   wd: Q648
+Limerick:
+  checked: '2026-12-13'
+  description: city in Ireland in the province of Munster
+  km: 0.7
+  label: Limerick
+  wd: Q133315
 Linz:
   checked: '2026-12-13'
   description: capital city of Upper Austria, Austria
@@ -806,6 +836,12 @@ Lübeck:
   km: 1.1
   label: Lübeck
   wd: Q2843
+Maastricht:
+  checked: '2026-12-13'
+  description: city, municipality and capital of province Limburg, the Netherlands
+  km: 2.4
+  label: Maastricht
+  wd: Q1309
 Madrid:
   checked: '2026-11-13'
   description: capital of Spain
@@ -1010,12 +1046,24 @@ Patras:
   km: 0.2
   label: Patras
   wd: Q133123
+Pembroke:
+  checked: '2026-12-13'
+  description: town, community and former county town of Pembrokeshire in West Wales
+  km: 2.5
+  label: Pembroke
+  wd: Q1762242
 Penzance:
   checked: '2026-11-13'
   description: town and civil parish in Cornwall, England, UK
   km: 0.4
   label: Penzance
   wd: Q208209
+Pisa:
+  checked: '2026-12-13'
+  description: city in Tuscany, Central Italy
+  km: 1.0
+  label: Pisa
+  wd: Q13375
 Plovdiv:
   checked: '2026-12-13'
   description: city in Plovdiv municipality, Plovdiv oblast, Bulgaria
@@ -1130,6 +1178,12 @@ Rome:
   km: 1.7
   label: Rome
   wd: Q220
+Rosslare:
+  checked: '2026-12-13'
+  description: Rosslare Harbour, County Wexford, Ireland
+  km: 0.5
+  label: Rosslare Europort
+  wd: Q2281650
 Rostock:
   checked: '2026-11-13'
   description: city in Mecklenburg-Vorpommern, Germany
@@ -1286,6 +1340,12 @@ Sundsvall:
   km: 1.5
   label: Sundsvall
   wd: Q26476
+Swansea:
+  checked: '2026-12-13'
+  description: city in Wales
+  km: 1.1
+  label: Swansea
+  wd: Q23051
 Syracuse:
   checked: '2026-11-13'
   description: Italian municipality

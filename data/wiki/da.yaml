@@ -326,6 +326,16 @@ Bologna:
     navnet Felsina. I det 16. århundrede kom byen under Pavestaten.
   title: Bologna
   url: https://da.wikipedia.org/wiki/Bologna
+Bolzano:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 10848479
+  source: wikipedia
+  text: Der er for få eller ingen kildehenvisninger i denne artikel, hvilket er et problem. Du kan hjælpe ved at
+    angive troværdige kilder til de påstande, som fremføres i artiklen. Bolzano er en by i regionen Trentino-Sydtyrol
+    i det nordlige Italien. Byen har en stor tysktalende befolkningsgruppe og hedder på tysk Bozen.
+  title: Bolzano
+  url: https://da.wikipedia.org/wiki/Bolzano
 Bonn:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -562,6 +572,17 @@ Copenhagen:
     dog også store områder der ligger på øen Amager, samt på opfyldte arealer mellem de to øer.
   title: København
   url: https://da.wikipedia.org/wiki/K%C3%B8benhavn
+Cork:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12357645
+  source: wikipedia
+  text: Cork er den næststørste by i republikken Irland og øen Irlands trediestørste efter Dublin og Belfast. Cork
+    er det administrative center for County Cork og er den største by i den sydlige provins Munster. Selve byen
+    har en befolkning på 125.657 indb. (2016). I forstæderne omkring byen bor der yderligere 85.000 indbyggere (hvilket
+    år?). Cork var i 2005 europæisk kulturhovedstad.
+  title: Cork
+  url: https://da.wikipedia.org/wiki/Cork
 Cádiz:
   checked: '2026-11-17'
   fetched: '2026-11-17'
@@ -836,6 +857,15 @@ Graz:
     og i 2003 var Graz Europas kulturhovedstad.
   title: Graz
   url: https://da.wikipedia.org/wiki/Graz
+Groningen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12101784
+  source: wikipedia
+  text: Groningen er en by i den nordlige del af Holland. Byen, der har 238.147(2023) indbyggere, er administrationsby
+    i provinsen Groningen.
+  title: Groningen
+  url: https://da.wikipedia.org/wiki/Groningen
 Göteborg:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1167,6 +1197,16 @@ Lille:
     tidligere hovedby i grevskabet Flandern.
   title: Lille
   url: https://da.wikipedia.org/wiki/Lille
+Limerick:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12339446
+  source: wikipedia
+  text: Limerick er mellemstor by og administrativt centrum i County Limerick i provinsen Munster i den midtvestlige
+    del af Republikken Irland. Limerick har 62.702 (2022) indbyggere og ligger ved floden Shannon, som krydses af
+    tre større broer nær byens centrum. Med forstæder har den 90.757 (2006) indbyggere.
+  title: Limerick (by)
+  url: https://da.wikipedia.org/wiki/Limerick_%28by%29
 Linz:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1313,6 +1353,16 @@ Lübeck:
     den befolkningsmæssigt næststørste kommune i delstaten Slesvig-Holsten efter Kiel.
   title: Lübeck
   url: https://da.wikipedia.org/wiki/L%C3%BCbeck
+Maastricht:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 11851843
+  source: wikipedia
+  text: Maastricht er en kommune og en by, beliggende i den sydlige provins Limburg i Nederlandene. Kommunens areal
+    er på 60,03 km², og indbyggertallet er på 122.418 pr. 1. april 2016. Byen ligger nordøst for grænsen til Belgien
+    og vest for grænsen til Tyskland, og der er togforbindelser til Belgien, Heerlen og Eindhoven.
+  title: Maastricht
+  url: https://da.wikipedia.org/wiki/Maastricht
 Madrid:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1655,6 +1705,17 @@ Patras:
     provins Achaea, efter den romerske af erobring af Grækenland i 146 f.Kr.
   title: Patras
   url: https://da.wikipedia.org/wiki/Patras
+Pembroke:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12316838
+  source: wikipedia
+  text: 'Pembroke er en by og community i Pembrokeshire, Wales. I 2011 havde den et indbyggertal på 7.552. Navnet
+    på byen og countiet (hvis county town er Haverfordwest) har samme oprindelse; de er begge afledt af Cantref
+    of Penfro: Pen, "hoved" eller "ende", og bro, "region", "land", der er blevet fortolket som enten "Landets End"
+    eller "hovedland". Byen ligger ned til floden pembroke.'
+  title: Pembroke (Pembrokeshire)
+  url: https://da.wikipedia.org/wiki/Pembroke_%28Pembrokeshire%29
 Penzance:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1665,6 +1726,17 @@ Penzance:
     færgerute fra byens havn til Scillyøerne.
   title: Penzance
   url: https://da.wikipedia.org/wiki/Penzance
+Pisa:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12375316
+  source: wikipedia
+  text: Pisa er en by i Toscana i det centrale Italien, hvor den ligger ud til floden Arno, lige inden den munder
+    ud i Det Liguriske Hav. Det er hovedstaden i Provinsen Pisa. Selvom byen er verdenkendt for sit skæve tårn (et
+    klokketårn til byens katedral), indeholder byen med over 91.104 indbyggere (og omkring 200.000 i metropolområdet)
+    mere end 20 historiske kirker, adskillige middelalderlige paladser og forskellige broer over Arno.
+  title: Pisa
+  url: https://da.wikipedia.org/wiki/Pisa
 Plovdiv:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -2107,6 +2179,17 @@ Sundsvall:
     län. Byen blev grundlagt af den svenske kong Gustav II Adolf i 1624.
   title: Sundsvall
   url: https://da.wikipedia.org/wiki/Sundsvall
+Swansea:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12325024
+  source: wikipedia
+  text: Swansea er en kystby og et amt i Wales. Beliggende ved den sandede kyst i det sydlige Wales, omfatter amtet
+    også Gower Peninsula og Lliw uplands. Byen og amtet Swansea havde i 2011 239.000 indbyggere, hvilket gør det
+    til det næstmest befolkede administrative område i Wales efter hovedstaden Cardiff. Byområdet Swansea har 270.506
+    (2001) indbyggere og består desuden af byerne Neath, Port Talbot og Pontardawe/Clydach.
+  title: Swansea
+  url: https://da.wikipedia.org/wiki/Swansea
 Syracuse:
   checked: '2026-12-11'
   fetched: '2026-12-11'
