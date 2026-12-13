@@ -88,7 +88,7 @@ function analyse(steps, places, cfg, startDay, residence, today = null, travelle
              day, dep: s.dep, soon, ...c, price: separatePrice(s.leg, places, cfg, c.berth, soon, factor),
              home: residence != null && (dep.country === residence || arr.country === residence) };
   });
-  const notes = [];
+  const notes = [], noteKeys = [];     // noteKeys: the same notes as text keys for the page (D-79)
   // the home country (Interrail Global Pass): one journey out - the trains up to the first one that
   // arrives abroad - and one back - from the last one that leaves from abroad -, each on one day;
   // any other train in the home country needs its own ticket
@@ -100,7 +100,7 @@ function analyse(steps, places, cfg, startDay, residence, today = null, travelle
     const homeLegs = legs.filter(l => l.cover === "pass" && l.home);
     if (homeLegs.length && firstOut < 0) {
       homeLegs.forEach(l => { l.cover = "separate"; });
-      notes.push(`The whole trip is in your country of residence (${residence}), where an Interrail Global Pass doesn't apply.`);
+      notes.push(`The whole trip is in your country of residence (${residence}), where an Interrail Global Pass doesn't apply.`); noteKeys.push({ k: "note_home_only", res: residence });
     } else if (homeLegs.length) {
       const dayOf = l => (l || {}).day;
       const outDay = dayOf(legs.find((l, i) => i <= firstOut && l.cover === "pass" && l.home));
@@ -112,12 +112,12 @@ function analyse(steps, places, cfg, startDay, residence, today = null, travelle
         else if (!(isOut && l.day === outDay) && !(isIn && l.day === inDay)) { l.cover = "separate"; l.why = "second day"; }
       });
       if (legs.some(l => l.why === "middle"))
-        notes.push(`Trains in ${residence} in the middle of the trip need their own tickets: a Global Pass covers only one journey out of your country and one back.`);
+        notes.push(`Trains in ${residence} in the middle of the trip need their own tickets: a Global Pass covers only one journey out of your country and one back.`); noteKeys.push({ k: "note_home_middle", res: residence });
       if (legs.some(l => l.why === "second day"))
-        notes.push(`The journey out of (or back into) ${residence} takes more than one day; the pass covers only one of them.`);
+        notes.push(`The journey out of (or back into) ${residence} takes more than one day; the pass covers only one of them.`); noteKeys.push({ k: "note_home_long", res: residence });
     }
   }
-  if (legs.some(l => l.unknownFee)) notes.push("Some trains need a reservation whose fee isn't in our data yet; it is not counted.");
+  if (legs.some(l => l.unknownFee)) { notes.push("Some trains need a reservation whose fee isn't in our data yet; it is not counted."); noteKeys.push({ k: "note_unknown_fee" }); }
   // pass days: distinct departure dates of covered legs
   const byDay = new Map();
   for (const l of legs) if (l.cover === "pass") {
@@ -166,7 +166,7 @@ function analyse(steps, places, cfg, startDay, residence, today = null, travelle
   }
   const best = shown[0], second = shown[1];
   const close = !!second && second.typical - best.typical < 0.1 * best.typical;
-  return { legs, days, uncovered, separateOnly, options: shown, best, close, notes,
+  return { legs, days, uncovered, separateOnly, options: shown, best, close, notes, noteKeys,
            uncoveredEstimate: [sum(uncovered, l => l.price[0]), sum(uncovered, l => l.price[1]), sum(uncovered, l => l.price[2])] };
 }
 

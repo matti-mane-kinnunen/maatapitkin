@@ -1851,6 +1851,17 @@ to find. The comparison roughly doubles the work for trips with fee trains; it r
 
 ---
 
+## D-79 The trip planner in seven languages
+**Date:** 13.12.2026 · **Status:** Accepted
+
+**Context.** The maps are in seven languages (en, fi, sv, da, de, fr, it); trip.html was English only.
+
+**Decision.** trip.html gets a language menu in the top right corner. Its texts are in `data/i18n/trip/<lang>.yaml`, English the master; a text missing in a language shows in English. A value with `one`/`other` is chosen by the number (`Intl.PluralRules`). The language comes from `?lang=` in the address (not the `#` link, where residence codes such as `fi` would clash), else the visitor's last choice, else the browser's language, else English. Place names show as on the maps (names.yaml, D-50); country names and weekdays come from the browser (`Intl`). Links, slugs and routing keep the English place keys. Interrail pass names stay English (Interrail's own names). The sentence box still reads English only, and the page says so in each language.
+
+**Why.** One page for everyone, like the maps. A separate folder keeps the maps' own `check_i18n.py` as it is. fares.js keeps its English notes for trip.py and adds the same notes as keys (`noteKeys`) for the page.
+
+**Consequences.** New page texts need a key in en.yaml and ideally in the six other files. The translations were written by Claude; native speakers should check them. Next: the sentence reader in other languages (step 3), one language at a time – Swedish and German first, then Finnish.
+
 ## Template for a new decision
 
 ```

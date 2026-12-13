@@ -78,6 +78,29 @@ def head_tags(root: Path, data: Path) -> str:
     return "\n".join(tags)
 
 
+LANGS = ("en", "fi", "sv", "da", "de", "fr", "it")     # as the maps (D-50); the page's language menu (D-79)
+
+
+def texts(data: Path) -> dict:
+    """data/i18n/trip/<lang>.yaml: the page's texts in each language; English is the master."""
+    out = {}
+    for lang in LANGS:
+        f = data / "i18n" / "trip" / f"{lang}.yaml"
+        if f.exists():
+            out[lang] = yaml.safe_load(f.read_text()) or {}
+    return out
+
+
+def display_names(data: Path) -> dict:
+    """{lang: {place: name}} from data/names.yaml (D-50), "all" for the spelling in every language."""
+    f = data / "names.yaml"
+    out: dict = {}
+    for place, names in ((yaml.safe_load(f.read_text()) or {}) if f.exists() else {}).items():
+        for lang, name in (names or {}).items():
+            out.setdefault(lang, {})[place] = str(name)
+    return out
+
+
 def fares(data: Path) -> dict:
     """data/fares.yaml with the separate-ticket rates (data/fares_rates.yaml, fares_from_greenpeace.py) as "rates"."""
     f = yaml.safe_load((data / "fares.yaml").read_text())
@@ -102,7 +125,7 @@ def build(root: Path, site: Path, data: Path | None = None) -> Path:
             places[k]["cap"] = 1
     w, h = make_map.size()
     page_data = {"places": places, "vocab": vocab(data), "fares": fares(data),
-                 "examples": EXAMPLES,
+                 "examples": EXAMPLES, "i18n": texts(data), "display": display_names(data),
                  "goatcounter": (yaml.safe_load((data / "places.yaml").read_text()).get("settings") or {}).get("goatcounter")}
     tpl = (root / "src" / "trip_template.html").read_text().replace("<!--__HEAD__-->", head_tags(root, data))
     src = {k: (root / "src" / f).read_text() for k, f in

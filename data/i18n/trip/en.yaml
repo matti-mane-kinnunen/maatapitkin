@@ -1,0 +1,167 @@
+# Texts of the trip planner page (trip.html), English: the master (D-79).
+# Other languages: data/i18n/trip/<lang>.yaml with the same keys; a missing key shows the English text.
+# {name} is filled in by the page. A value with one/other is chosen by the number {n}.
+# Keys used with data-ih (howto_*, tip_*, sub_html, footer_*) may hold HTML.
+page_title: "Overland train, ferry and bus trip planner without AI – Maata pitkin"
+lang_aria: "Language"
+h1: "Overland train, ferry and bus trip planner without AI"
+sub_html: 'Say where you''d like to go – get a train trip across Europe, and a rough answer to "<a href="https://interrail.eu" target="_blank" rel="noopener">Interrail pass</a> or separate tickets?". A sketch: check and book with the train, ferry and bus companies. <a href="index.html">See also train holiday maps</a>'
+howto: "How to use"
+howto_1: '<b>Describe your trip</b> in the box, for example "From Stockholm to London via Amsterdam and Paris and back". The planner reads it and lists your cities on the right. Open <b>Examples</b> for more ideas.'
+howto_2: "<b>Or click the map.</b> Your first click sets the start and end city, and each further click adds a stop on the way."
+howto_3: "<b>Adjust the list on the right</b> if the planner got something wrong. You can add, remove or reorder cities."
+howto_4: "<b>Choose the nights</b> in each city with <b>+</b> and <b>–</b>. Zero nights means you only pass through, changing trains without staying."
+howto_5: "<b>Set when you leave each city.</b> A later departure sometimes brings up a night train."
+howto_6: "<b>Choose how to travel:</b> whether <b>night trains</b> are allowed, whether to avoid ferries with <b>No ferries</b> (for example to reach the Balkans over land instead of via Ancona or Bari), and whether <b>faster buses</b> may replace trains where the bus is quicker."
+howto_7: "<b>Tell us where you live</b> (<b>I live in</b>) for the Interrail prices. Under 28 or 60 and over? Choose <b>Youth</b> or <b>Senior</b> under <b>Traveller</b>."
+howto_8: '<b>Click "Plan the trip".</b> You get the route on the map, a day-by-day timetable, and an estimate of which Interrail pass is cheapest, or whether separate tickets are cheaper.'
+howto_note: "The planner gives you a sketch, not a booking: check the trains and buy tickets from the train, ferry and bus companies."
+q_ph: "e.g. From Stockholm to London via Amsterdam, Lyon and Paris and back"
+examples: "Examples"
+ex_pick: "Pick one to try – then change it to your own trip."
+ex_english: ""
+tip_1: "<code>From X to Y via A, B and C</code> – ends in Y; add <code>and back</code> to return to X"
+tip_2: "Nights: <code>2 nights in Paris</code>, <code>Paris 2</code>, <code>one night in each</code> – 1 night if not said"
+tip_3: "Just changing trains: <code>change in Turin</code> or <code>through Turin</code>"
+tip_4: "<code>no night trains</code>, a date: <code>on 3 May</code> or <code>3.5.</code>"
+tip_5: "Anything not understood can be fixed in the list below."
+add_ph: "+ add a city"
+lbl_leave: "Leave"
+lbl_goon: "Go on at"
+goon_hint: "after each stay"
+lbl_night: "Night trains"
+night_hint: "allowed"
+lbl_noferry: "No ferries"
+noferry_hint: "e.g. to the Balkans over land, not via Ancona or Bari"
+lbl_fastbus: "Faster buses"
+fastbus_hint: "where a bus beats the train"
+lbl_res: "I live in"
+lbl_who: "Traveller"
+who_hint: "2nd class"
+plan: "Plan the trip"
+zoom_in: "Zoom in"
+zoom_out: "Zoom out"
+zoom_fit: "Show all"
+leg_train: "train"
+leg_night: "night train"
+leg_ferry: "ferry or bus"
+footer_1: 'Trains and times come from the network behind the <a href="index.html">Maata pitkin maps</a> (a typical week''s timetable as given by <a href="https://transitous.org" target="_blank" rel="noopener">Transitous</a>, bahn.de, national railway companies, ferry companies, FlixBus and other bus companies). Prices are rough: Interrail Global Pass list prices (adult, youth or senior, 2nd class), Interrail''s reservation fees, and for separate tickets average prices per km from <a href="https://www.greenpeace.org/eu-unit/issues/climate-energy/47717/low-cost-flights-up-to-26-times-cheaper-than-trains/" target="_blank" rel="noopener">Greenpeace''s 2025 Europe-wide study of plane and train fares</a> – thank you, Greenpeace. Nothing you type leaves your browser. Visits and the use of "Plan the trip" are counted anonymously with <a href="https://www.goatcounter.com" target="_blank" rel="noopener">GoatCounter</a> – no cookies, nothing you type or choose; not counted when your browser asks not to be tracked.'
+footer_2: 'Developed with Claude by <a href="mailto:mane@iki.fi">mane@iki.fi</a> – see <a href="https://mattikinnunen.blogspot.com/" target="_blank" rel="noopener">blog</a>'
+
+# nearby towns (D-64); {time} is like "1 h 30"
+by_train: "by train"
+by_bus: "by bus"
+by_ferry: "by ferry"
+near_msg: "{town} isn't a stop on our map: it is about {time} {by} from {place}, so {place} is used."
+near_opt: "near {place}, {time} {by}"
+
+# the list
+res_outside: "outside Europe"
+trav_adult: "Adult (28-59)"
+trav_youth: "Youth (12-27)"
+trav_senior: "Senior (60+)"
+tag_start: "Start"
+tag_end: "End"
+nights_title: "nights"
+night_less: "one night less"
+night_more: "one night more"
+nights_word: {one: "night", other: "nights"}
+leave_title: "leave at (empty: the trip's time)"
+go_on_at: "go on at "
+move_up: "move up"
+remove: "remove"
+
+# the sentence
+none_found: "No places found yet."
+found: "Found: {route}"
+found_date: " · leaving {date}"
+found_nonight: " · no night trains"
+not_found: "Not found: {names} – add the nearest city on the list."
+
+# the map
+tip_add: " · click to add"
+tip_start: " · click to start here"
+
+# the plan
+working: "Working it out…"
+error: "Something went wrong: {msg}"
+fail_none: "No connection from {from} to {to} in our data yet."
+fail_oneway: "Many connections are in our data one way only – we are adding the way back. Try ending the trip somewhere else for now."
+fail_try_ferries: "Try allowing ferries, or another city on the way."
+fail_try_night: "Try allowing night trains, or another city on the way."
+fail_try: "Try another city on the way."
+sum_days: {one: "{n} day", other: "{n} days"}
+sum_leave: "leave {when}"
+sum_back: "back in {place} {when}"
+sum_in: "in {place} {when}"
+sum_passdays: {one: "{n} Interrail travel day", other: "{n} Interrail travel days"}
+sum_hotels: {one: "{n} hotel night on the way", other: "{n} hotel nights on the way"}
+
+# cheaper route (IDEA-28)
+later_h: "home about {n} h later"
+later_same: "home at about the same time"
+cost: "{total} (tickets {ticket})"
+cost_hotels: {one: "{total} (tickets {ticket} + {n} hotel night × {price})", other: "{total} (tickets {ticket} + {n} hotel nights × {price})"}
+hint_cheaper: "A cheaper route: about {cost} instead of {fast} – {label}, {later}. "
+btn_cheaper: "Show the cheaper route"
+hint_showing: "Showing the cheapest route we found: about {cost} instead of {fast} for the fastest – {label}, {later}. "
+btn_fastest: "Show the fastest route"
+fastest_cheapest: "The fastest route is also the cheapest we found."
+looking_cheaper: "Looking for a cheaper route…"
+var_fastest: "the fastest route"
+var_nofees: "no trains with reservation fees"
+var_hotels: "fewest hotel nights"
+var_both: "fewest hotel nights, no trains with reservation fees"
+
+# go on earlier
+mode_train: "train"
+mode_ferry: "ferry"
+mode_bus: "bus"
+goon_text: "Nothing takes you on from {place} after {time} on {date} – the last {what} that day leaves at {at} ({service}). Going on then gets you home about {n} h sooner. "
+goon_btn: "Go on from {place} at {at}"
+
+# tickets
+tickets_h: "Tickets: pass or separate?"
+th_option: "Option"
+th_pass: "Pass"
+th_total: "Total (typical)"
+th_range: "Range"
+separate_tickets: "Separate tickets"
+paid_days: "+ separate tickets on {days}"
+too_close: "Too close to call between {a} and {b} – it depends on when you book."
+cheapest: "Cheapest: {name}."
+not_included: "Not included above: {list} – about {low}–{high}, the same with or without a pass."
+note_home_only: "The whole trip is in your country of residence ({res}), where an Interrail Global Pass doesn't apply."
+note_home_middle: "Trains in {res} in the middle of the trip need their own tickets: a Global Pass covers only one journey out of your country and one back."
+note_home_long: "The journey out of (or back into) {res} takes more than one day; the pass covers only one of them."
+note_unknown_fee: "Some trains need a reservation whose fee isn't in our data yet; it is not counted."
+
+# how is this worked out?
+how_h: "How is this worked out?"
+how_days: "Interrail travel days: each date on which you board a train the pass covers (a night train boarded before midnight counts once). Buses and most ferries need their own tickets."
+how_pass: "Pass prices: Interrail Global Pass list prices 2026, {who}, 2nd class (sales are common). Reservation fees: Interrail's own fee tables (e.g. Eurostar, TGV, Frecciarossa, AVE); night-train berths are an estimate ({berth})."
+how_sep_simple: "Separate tickets: about {per100} per 100 km, shown from ×{low} to ×{high}. Real prices vary much more – check before you buy."
+how_sep_1: "Separate tickets: average prices per km from "
+how_sep_2: " (the cheapest train fares found on {n} of their routes, booked a month or more ahead) – inside a country its own average, across a border the two countries' average; distance: straight line × {rf}. Ferries: as a train over the same distance, plus {hotel} for each night on board. Buses: ×{bf} of the train price (long-distance buses in Germany cost about 60% of the train per km: "
+how_sep_3: "). Trains within a week of today: ×{soon} (bought late){used}. Shown from ×{low} to ×{high}, as their fares spread.{trav} Real prices vary more – check before you buy. Thank you, Greenpeace!"
+how_sep_used: " – used above"
+how_sep_trav: " {who}: ×{x} of the adult price – our rough guess; discounts on ordinary tickets differ by country and often need a railcard."
+how_fastbus: "Faster buses (off unless ticked): buses where a train goes too but the bus is much quicker, such as Vitoria-Gasteiz – Bilbao or Tallinn – Riga – Vilnius – Warsaw. With them ticked the trip uses them when they get you there sooner."
+how_cheapest: "Cheapest route: the trip is also worked out without trains that need a paid reservation (TGV, Frecciarossa, Eurostar, AVE …) and with the fewest hotel nights; a route at most a day slower than the fastest is suggested when it saves at least {saving}; ferries and buses no pass covers are counted at their estimate. Each hotel night the route itself adds (on the way, or a stay made longer) counts as {hotel} – a cheap bed; your own nights in the cities are the same on every route and not counted."
+how_flexi: "A Flexi pass may cover only the dearest days: on cheap days a separate ticket can cost less than using a pass day. Your home country: a Global Pass covers one journey out of it and one back."
+how_flexi_res: "A Flexi pass may cover only the dearest days: on cheap days a separate ticket can cost less than using a pass day. The country you live in ({res}): a Global Pass covers one journey out of it and one back."
+
+# day by day
+day_by_day: "Day by day"
+day_head: "Day {n} · {date}"
+pass_day: "pass day {n}"
+overnight: " · overnight"
+bahn_title: "Opens Deutsche Bahn's journey planner at this departure. It may suggest other trains; night trains and Eurostar may show no price."
+bahn_check: "Check {from} → {to} on bahn.de ↗"
+hotel_on_way: "Hotel night in {place} on the way"
+wait_until: "Wait in {place} until {time}"
+change_in: "Change in {place}"
+visit: "{place} · {nights} – arrive {arr}, go on {date} {time}"
+visit_nights: {one: "{n} night", other: "{n} nights"}
+night_added: " (a night added: late arrival)"
+times_local: "Times are local. Times come from a typical week; check the exact trains and buy tickets with the operators (e.g. bahn.de for most trains)."

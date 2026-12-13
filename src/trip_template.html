@@ -106,39 +106,46 @@ h2 { font-size: 18px; margin: 22px 0 8px; }
 .day li.visit { font-weight: 600; border-color: var(--stop); background: var(--soft); }
 .t1 { font-variant-numeric: tabular-nums; display: inline-block; min-width: 46px; }
 footer { color: var(--muted); font-size: 13px; padding-bottom: 30px; }
+header { position: relative; }
+.langw { position: absolute; top: 14px; right: 16px; }
+.ex-en:empty { display: none; }
+.langw select { font: inherit; font-size: 13.5px; padding: 3px 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); }
+h1 { padding-right: 120px; }
 </style>
 </head>
 <body>
 <header>
-  <h1>Overland train, ferry and bus trip planner without AI</h1>
-  <p class="sub">Say where you'd like to go – get a train trip across Europe, and a rough answer to "<a href="https://interrail.eu" target="_blank" rel="noopener">Interrail pass</a> or separate tickets?". A sketch: check and book with the train, ferry and bus companies. <a href="index.html">See also train holiday maps</a></p>
+  <div class="langw"><select id="lang" aria-label="Language" data-ia="lang_aria"></select></div>
+  <h1 data-i="h1">Overland train, ferry and bus trip planner without AI</h1>
+  <p class="sub" data-ih="sub_html"></p>
   <details class="howto">
-    <summary>How to use</summary>
+    <summary data-i="howto">How to use</summary>
     <ol>
-      <li><b>Describe your trip</b> in the box, for example "From Stockholm to London via Amsterdam and Paris and back". The planner reads it and lists your cities on the right. Open <b>Examples</b> for more ideas.</li>
-      <li><b>Or click the map.</b> Your first click sets the start and end city, and each further click adds a stop on the way.</li>
-      <li><b>Adjust the list on the right</b> if the planner got something wrong. You can add, remove or reorder cities.</li>
-      <li><b>Choose the nights</b> in each city with <b>+</b> and <b>–</b>. Zero nights means you only pass through, changing trains without staying.</li>
-      <li><b>Set when you leave each city.</b> A later departure sometimes brings up a night train.</li>
-      <li><b>Choose how to travel:</b> whether <b>night trains</b> are allowed, whether to avoid ferries with <b>No ferries</b> (for example to reach the Balkans over land instead of via Ancona or Bari), and whether <b>faster buses</b> may replace trains where the bus is quicker.</li>
-      <li><b>Tell us where you live</b> (<b>I live in</b>) for the Interrail prices. Under 28 or 60 and over? Choose <b>Youth</b> or <b>Senior</b> under <b>Traveller</b>.</li>
-      <li><b>Click "Plan the trip".</b> You get the route on the map, a day-by-day timetable, and an estimate of which Interrail pass is cheapest, or whether separate tickets are cheaper.</li>
+      <li data-ih="howto_1"></li>
+      <li data-ih="howto_2"></li>
+      <li data-ih="howto_3"></li>
+      <li data-ih="howto_4"></li>
+      <li data-ih="howto_5"></li>
+      <li data-ih="howto_6"></li>
+      <li data-ih="howto_7"></li>
+      <li data-ih="howto_8"></li>
     </ol>
-    <p class="muted">The planner gives you a sketch, not a booking: check the trains and buy tickets from the train, ferry and bus companies.</p>
+    <p class="muted" data-i="howto_note"></p>
   </details>
   <div class="qwrap">
-    <textarea id="q" rows="2" placeholder="e.g. From Stockholm to London via Amsterdam, Lyon and Paris and back"></textarea>
+    <textarea id="q" rows="2" data-ip="q_ph"></textarea>
     <div class="exw" id="exw">
-      <button id="exbtn" type="button" aria-expanded="false" aria-controls="exlist">Examples</button>
+      <button id="exbtn" type="button" aria-expanded="false" aria-controls="exlist" data-i="examples">Examples</button>
       <div id="exlist" hidden>
-        <div class="muted">Pick one to try – then change it to your own trip.</div>
+        <div class="muted" data-i="ex_pick"></div>
+        <div class="muted ex-en" data-i="ex_english"></div>
         <ul id="exul"></ul>
         <ul class="tips">
-          <li><code>From X to Y via A, B and C</code> – ends in Y; add <code>and back</code> to return to X</li>
-          <li>Nights: <code>2 nights in Paris</code>, <code>Paris 2</code>, <code>one night in each</code> – 1 night if not said</li>
-          <li>Just changing trains: <code>change in Turin</code> or <code>through Turin</code></li>
-          <li><code>no night trains</code>, a date: <code>on 3 May</code> or <code>3.5.</code></li>
-          <li>Anything not understood can be fixed in the list below.</li>
+          <li data-ih="tip_1"></li>
+          <li data-ih="tip_2"></li>
+          <li data-ih="tip_3"></li>
+          <li data-ih="tip_4"></li>
+          <li data-i="tip_5"></li>
         </ul>
       </div>
     </div>
@@ -149,32 +156,32 @@ footer { color: var(--muted); font-size: 13px; padding-bottom: 30px; }
   <div class="cols">
     <div class="panel" id="listpanel">
       <div id="list"></div>
-      <div class="row"><span class="tag"></span><input type="text" id="add" list="placelist" placeholder="+ add a city" class="nm"></div>
+      <div class="row"><span class="tag"></span><input type="text" id="add" list="placelist" data-ip="add_ph" class="nm"></div>
       <div class="opts">
-        <label for="date">Leave</label><span><input type="date" id="date"> <input type="time" id="time" value="06:00"></span>
-        <label for="leave">Go on at</label><span><input type="time" id="leave" value="09:00"> <span class="muted">after each stay</span></span>
-        <label for="night">Night trains</label><span><input type="checkbox" id="night" checked> <span class="muted">allowed</span></span>
-        <label for="noferry">No ferries</label><span><input type="checkbox" id="noferry"> <span class="muted">e.g. to the Balkans over land, not via Ancona or Bari</span></span>
-        <label for="fastbus">Faster buses</label><span><input type="checkbox" id="fastbus"> <span class="muted">where a bus beats the train</span></span>
-        <label for="res">I live in</label><select id="res"></select>
-        <label for="who">Traveller</label><span><select id="who"></select> <span class="muted">2nd class</span></span>
+        <label for="date" data-i="lbl_leave">Leave</label><span><input type="date" id="date"> <input type="time" id="time" value="06:00"></span>
+        <label for="leave" data-i="lbl_goon">Go on at</label><span><input type="time" id="leave" value="09:00"> <span class="muted" data-i="goon_hint"></span></span>
+        <label for="night" data-i="lbl_night">Night trains</label><span><input type="checkbox" id="night" checked> <span class="muted" data-i="night_hint"></span></span>
+        <label for="noferry" data-i="lbl_noferry">No ferries</label><span><input type="checkbox" id="noferry"> <span class="muted" data-i="noferry_hint"></span></span>
+        <label for="fastbus" data-i="lbl_fastbus">Faster buses</label><span><input type="checkbox" id="fastbus"> <span class="muted" data-i="fastbus_hint"></span></span>
+        <label for="res" data-i="lbl_res">I live in</label><select id="res"></select>
+        <label for="who" data-i="lbl_who">Traveller</label><span><select id="who"></select> <span class="muted" data-i="who_hint"></span></span>
       </div>
-      <button id="plan">Plan the trip</button>
+      <button id="plan" data-i="plan">Plan the trip</button>
     </div>
     <div id="mapbox">
       <svg id="map" viewBox="0 0 __W__ __H__" xmlns="http://www.w3.org/2000/svg">
         <g class="land">__BASEMAP__</g><g class="edges"></g><g class="dots"></g><g class="route"></g><g class="stops"></g><g class="labs"></g><circle class="hov" r="0"></circle>
       </svg>
       <div id="tip" hidden></div>
-      <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zfit" aria-label="Show all">⤢</button></div>
+      <div class="zoom"><button id="zin" data-ia="zoom_in" aria-label="Zoom in">+</button><button id="zout" data-ia="zoom_out" aria-label="Zoom out">−</button><button id="zfit" data-ia="zoom_fit" aria-label="Show all">⤢</button></div>
     </div>
-    <div class="legend"><span><svg viewBox="0 0 26 10"><line x1="2" y1="5" x2="24" y2="5" stroke="var(--route)" stroke-width="3"/></svg>train</span><span><svg viewBox="0 0 26 10"><line x1="2" y1="5" x2="24" y2="5" stroke="var(--night)" stroke-width="3"/></svg>night train</span><span><svg viewBox="0 0 26 10"><line x1="2" y1="5" x2="24" y2="5" stroke="var(--route)" stroke-width="3" stroke-dasharray="6 5"/></svg>ferry or bus</span></div>
+    <div class="legend"><span><svg viewBox="0 0 26 10"><line x1="2" y1="5" x2="24" y2="5" stroke="var(--route)" stroke-width="3"/></svg><span data-i="leg_train">train</span></span><span><svg viewBox="0 0 26 10"><line x1="2" y1="5" x2="24" y2="5" stroke="var(--night)" stroke-width="3"/></svg><span data-i="leg_night">night train</span></span><span><svg viewBox="0 0 26 10"><line x1="2" y1="5" x2="24" y2="5" stroke="var(--route)" stroke-width="3" stroke-dasharray="6 5"/></svg><span data-i="leg_ferry">ferry or bus</span></span></div>
   </div>
   <section id="result"></section>
 </main>
 <footer>
-  <p>Trains and times come from the network behind the <a href="index.html">Maata pitkin maps</a> (a typical week's timetable as given by <a href="https://transitous.org" target="_blank" rel="noopener">Transitous</a>, bahn.de, national railway companies, ferry companies, FlixBus and other bus companies). Prices are rough: Interrail Global Pass list prices (adult, youth or senior, 2nd class), Interrail's reservation fees, and for separate tickets average prices per km from <a href="https://www.greenpeace.org/eu-unit/issues/climate-energy/47717/low-cost-flights-up-to-26-times-cheaper-than-trains/" target="_blank" rel="noopener">Greenpeace's 2025 Europe-wide study of plane and train fares</a> – thank you, Greenpeace. Nothing you type leaves your browser. Visits and the use of "Plan the trip" are counted anonymously with <a href="https://www.goatcounter.com" target="_blank" rel="noopener">GoatCounter</a> – no cookies, nothing you type or choose; not counted when your browser asks not to be tracked.</p>
-  <p>Developed with Claude by <a href="mailto:mane@iki.fi">mane@iki.fi</a> – see <a href="https://mattikinnunen.blogspot.com/" target="_blank" rel="noopener">blog</a></p>
+  <p data-ih="footer_1"></p>
+  <p data-ih="footer_2"></p>
 </footer>
 <datalist id="placelist"></datalist>
 <script src="router-data.js"></script>
@@ -196,6 +203,25 @@ const $ = id => document.getElementById(id);
 const SVGNS = "http://www.w3.org/2000/svg";
 const V = P.makeVocab(D.vocab);
 const keys = Object.keys(D.places).sort((a, b) => a.localeCompare(b));
+
+// ---- language (D-79): page texts from data/i18n/trip/<lang>.yaml, English when a text is missing.
+// The sentence box reads English only for now. Chosen: ?lang=, then the last choice, then the browser's.
+const LANGS = { en: "English", fi: "Suomi", sv: "Svenska", da: "Dansk", de: "Deutsch", fr: "Français", it: "Italiano" };
+const pickLang = () => {
+  try { const q = new URLSearchParams(location.search).get("lang"); if (q && D.i18n[q]) return q; } catch (e) { }
+  try { const s = localStorage.getItem("mp-trip-lang"); if (s && D.i18n[s]) return s; } catch (e) { }
+  for (const l of navigator.languages || [navigator.language || ""]) { const b = String(l).slice(0, 2).toLowerCase(); if (D.i18n[b]) return b; }
+  return "en";
+};
+let LANG = pickLang(), plural = new Intl.PluralRules(LANG);
+const T = (k, v = {}) => {
+  let t = (D.i18n[LANG] || {})[k]; if (t == null || t === "") t = D.i18n.en[k]; if (t == null) return k;
+  if (typeof t === "object") { const f = t[plural.select(v.n ?? 0)]; t = f != null ? f : t.other; }
+  return String(t).replace(/\{(\w+)\}/g, (m, x) => v[x] != null ? v[x] : m);
+};
+const LN = p => ((D.display || {})[LANG] || {})[p] || ((D.display || {}).all || {})[p] || p;   // place names as the maps (D-50)
+let regionNames = null;
+const cname = c => { try { regionNames = regionNames || new Intl.DisplayNames([LANG], { type: "region" }); return regionNames.of(c) || c; } catch (e) { return c; } };
 const el = (tag, attrs = {}, text) => { const e = document.createElement(tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
 const sv = (tag, attrs = {}, text) => { const e = document.createElementNS(SVGNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
 const pad = n => String(n).padStart(2, "0");
@@ -204,7 +230,8 @@ function nextMonday() { const d = new Date(); d.setDate(d.getDate() + ((8 - d.ge
 const placeOf = s => { const n = P.norm(s); if (!n) return null; const e = V.byName.get(n); return e ? e.place : null; };
 // a nearby town (nearby.yaml, D-64) typed in a city box: its hub is used, and the page says so, as the sentence reader does
 const nearOf = s => { const e = V.byName.get(P.norm(s)); return e && e.near ? e : null; };
-const nearMsg = e => `${e.near.town} isn't a stop on our map: it is about ${e.near.time.replace(":", " h ")} by ${e.near.by} from ${e.place}, so ${e.place} is used.`;
+const byWord = b => T("by_" + b) === "by_" + b ? b : T("by_" + b);
+const nearMsg = e => T("near_msg", { town: e.near.town, time: e.near.time.replace(":", " h "), by: byWord(e.near.by), place: LN(e.place) });
 function showNear(raw) { const e = nearOf(raw); if (e) { const f = $("found"); f.textContent = ""; f.append(el("div", {}, nearMsg(e))); } }
 
 // ---- state --------------------------------------------------------------------------------
@@ -213,16 +240,28 @@ let planned = null, planToken = 0;
 
 // ---- the list ---------------------------------------------------------------------------------
 const dl = $("placelist");
-for (const k of keys) dl.appendChild(el("option", { value: k }));
-for (const [name, place, near] of D.vocab) if (near && name === near.town)        // nearby towns too: "Versailles - near Paris"
-  dl.appendChild(el("option", { value: name, label: `near ${place}, ${near.time.replace(":", " h ")} by ${near.by}` }));
-const countries = [...new Set(Object.values(D.places).map(p => p.c).filter(Boolean))].sort();
+function fillPlaceList() {
+  dl.textContent = "";
+  for (const k of keys) dl.appendChild(el("option", { value: LN(k) }));
+  for (const [name, place, near] of D.vocab) if (near && name === near.town)        // nearby towns too: "Versailles - near Paris"
+    dl.appendChild(el("option", { value: name, label: T("near_opt", { place: LN(place), time: near.time.replace(":", " h "), by: byWord(near.by) }) }));
+}
+const countries = [...new Set(Object.values(D.places).map(p => p.c).filter(Boolean))];
 const resSel = $("res");
-resSel.appendChild(el("option", { value: "" }, "–"));             // until a start city sets it
-for (const c of countries) resSel.appendChild(el("option", { value: c }, c));
-resSel.appendChild(el("option", { value: "-" }, "outside Europe"));
-resSel.value = "";
-for (const [k, t] of Object.entries(D.fares.travellers || { adult: { label: "Adult" } })) $("who").appendChild(el("option", { value: k }, t.label));
+function fillResidence() {
+  const v = resSel.value; resSel.textContent = "";
+  resSel.appendChild(el("option", { value: "" }, "–"));             // until a start city sets it
+  for (const c of [...countries].sort((a, b) => cname(a).localeCompare(cname(b), LANG))) resSel.appendChild(el("option", { value: c }, cname(c)));
+  resSel.appendChild(el("option", { value: "-" }, T("res_outside")));
+  resSel.value = v;
+}
+function fillTravellers() {
+  const w = $("who"), v = w.value; w.textContent = "";
+  for (const [k, t] of Object.entries(D.fares.travellers || { adult: { label: "Adult" } })) w.appendChild(el("option", { value: k }, D.i18n.en["trav_" + k] ? T("trav_" + k) : t.label));
+  if (v) w.value = v;
+}
+const travLabel = k => D.i18n.en["trav_" + k] ? T("trav_" + k) : ((D.fares.travellers || {})[k] || {}).label || k;
+fillPlaceList(); fillResidence(); fillTravellers();
 const traveller = () => $("who").value || "adult";
 const residence = () => resSel.value && resSel.value !== "-" ? resSel.value : null;
 resSel.addEventListener("change", () => { S.resTouched = true; stale(); });
@@ -231,34 +270,34 @@ $("date").value = nextMonday(); $("date").min = todayIso();
 
 function placeInput(value, onSet) {
   const i = el("input", { type: "text", list: "placelist", class: "nm" });
-  i.value = value || "";
+  i.value = value ? LN(value) : "";
   i.addEventListener("change", () => {
     const p = placeOf(i.value);
-    if (p) { showNear(i.value); i.value = p; i.style.borderColor = ""; onSet(p); } else i.style.borderColor = "var(--warn)";
+    if (p) { showNear(i.value); i.value = LN(p); i.style.borderColor = ""; onSet(p); } else i.style.borderColor = "var(--warn)";
   });
   return i;
 }
 function renderList() {
   const box = $("list"); box.textContent = "";
-  const r0 = el("div", { class: "row" }); r0.append(el("span", { class: "tag" }, "Start"), placeInput(S.start, p => { S.start = p; if (!S.endTouched) S.end = p; afterEdit(); }));
+  const r0 = el("div", { class: "row" }); r0.append(el("span", { class: "tag" }, T("tag_start")), placeInput(S.start, p => { S.start = p; if (!S.endTouched) S.end = p; afterEdit(); }));
   box.append(r0);
   S.stops.forEach((s, i) => {
     const r = el("div", { class: "srow" });
-    const n = el("span", { class: "n", title: "nights" });
-    const minus = el("button", { "aria-label": "one night less" }, "−"), plus = el("button", { "aria-label": "one night more" }, "+");
-    n.append(minus, el("span", {}, String(s.nights)), plus, el("span", { class: "muted" }, s.nights === 1 ? "night" : "nights"));
+    const n = el("span", { class: "n", title: T("nights_title") });
+    const minus = el("button", { "aria-label": T("night_less") }, "−"), plus = el("button", { "aria-label": T("night_more") }, "+");
+    n.append(minus, el("span", {}, String(s.nights)), plus, el("span", { class: "muted" }, T("nights_word", { n: s.nights })));
     minus.onclick = () => { s.nights = Math.max(0, s.nights - 1); afterEdit(); };
     plus.onclick = () => { s.nights = Math.min(14, s.nights + 1); afterEdit(); };
-    const lv = el("input", { type: "time", title: "leave at (empty: the trip's time)" }); lv.value = s.leave || ""; lv.style.width = "78px";
+    const lv = el("input", { type: "time", title: T("leave_title") }); lv.value = s.leave || ""; lv.style.width = "78px";
     lv.onchange = () => { s.leave = lv.value || null; stale(); };
-    const up = el("button", { "aria-label": "move up" }, "↑"); up.onclick = () => { if (i) { [S.stops[i - 1], S.stops[i]] = [S.stops[i], S.stops[i - 1]]; afterEdit(); } };
-    const x = el("button", { class: "x", "aria-label": "remove" }, "×"); x.onclick = () => { S.stops.splice(i, 1); afterEdit(); };
-    const ctl = el("div", { class: "ctl" }), lvl = el("label", { class: "muted" }, "go on at ");
+    const up = el("button", { "aria-label": T("move_up") }, "↑"); up.onclick = () => { if (i) { [S.stops[i - 1], S.stops[i]] = [S.stops[i], S.stops[i - 1]]; afterEdit(); } };
+    const x = el("button", { class: "x", "aria-label": T("remove") }, "×"); x.onclick = () => { S.stops.splice(i, 1); afterEdit(); };
+    const ctl = el("div", { class: "ctl" }), lvl = el("label", { class: "muted" }, T("go_on_at"));
     lvl.append(lv); ctl.append(n, lvl);
     r.append(el("span", { class: "num" }, String(i + 1)), placeInput(s.place, p => { s.place = p; afterEdit(); }), up, x, ctl);
     box.append(r);
   });
-  const re = el("div", { class: "row" }); re.append(el("span", { class: "tag" }, "End"), placeInput(S.end, p => { S.end = p; S.endTouched = true; afterEdit(); }));
+  const re = el("div", { class: "row" }); re.append(el("span", { class: "tag" }, T("tag_end")), placeInput(S.end, p => { S.end = p; S.endTouched = true; afterEdit(); }));
   box.append(re);
   $("plan").disabled = !(S.start && S.end && (S.stops.length || S.start !== S.end));   // "from A to B" needs no stops
 }
@@ -299,15 +338,15 @@ $("q").addEventListener("input", () => { clearTimeout(tmr); tmr = setTimeout(rea
 function readSentence() {
   const r = P.parse($("q").value, V, todayIso());
   const f = $("found"); f.textContent = "";
-  if (!r.start) { f.textContent = $("q").value.trim() ? "No places found yet." : ""; return; }
+  if (!r.start) { f.textContent = $("q").value.trim() ? T("none_found") : ""; return; }
   S.start = r.start; S.end = r.end; S.endTouched = r.end !== r.start;
   S.stops = r.stops.map(s => ({ place: s.place, nights: s.nights, leave: null }));
   if (r.date) $("date").value = r.date;
   if (r.night !== null) $("night").checked = r.night;
-  const parts = [`${r.start} → ${r.stops.map(s => `${s.place} (${s.nights})`).join(" → ") || "…"} → ${r.end}`];
-  f.append(el("span", {}, "Found: " + parts[0] + (r.date ? ` · leaving ${r.date}` : "") + (r.night === false ? " · no night trains" : "")));
+  const route = `${LN(r.start)} → ${r.stops.map(s => `${LN(s.place)} (${s.nights})`).join(" → ") || "…"} → ${LN(r.end)}`;
+  f.append(el("span", {}, T("found", { route }) + (r.date ? T("found_date", { date: r.date }) : "") + (r.night === false ? T("found_nonight") : "")));
   for (const n of r.notes) f.append(el("div", {}, n));
-  if (r.unknown.length) f.append(el("div", { class: "unk" }, `Not found: ${r.unknown.join(", ")} – add the nearest city on the list.`));
+  if (r.unknown.length) f.append(el("div", { class: "unk" }, T("not_found", { names: r.unknown.join(", ") })));
   afterEdit();
 }
 
@@ -329,7 +368,7 @@ function drawBase() {
   const d = map.querySelector(".dots");
   for (const k of keys) {
     const p = D.places[k], c = sv("circle", { cx: p.x, cy: p.y, r: p.cap ? 2.6 : 1.6, class: "dot" + (p.cap ? " cap" : "") });
-    c.appendChild(sv("title", {}, k)); d.appendChild(c);
+    c.appendChild(sv("title", {}, LN(k))); c.dataset.k = k; d.appendChild(c);
   }
 }
 function tripPlaces() { return [S.start, ...S.stops.map(s => s.place), S.end].filter(Boolean); }
@@ -356,12 +395,12 @@ function drawLabels() {
   const boxes = [], fits = b => !boxes.some(o => b[0] < o[2] && o[0] < b[2] && b[1] < o[3] && o[1] < b[3]);
   const place = (p, size, cls, always) => {
     const a = xy(p); if (!a) return;
-    const w = p.length * size * .58, h = size;
+    const nm = LN(p), w = nm.length * size * .58, h = size;
     for (const [dx, anchor] of [[9 * k, "start"], [-9 * k, "end"]]) {
       const x0 = anchor === "start" ? a[0] + dx : a[0] + dx - w, b = [x0, a[1] - h * .55, x0 + w, a[1] + h * .55];
       if (!always && !fits(b)) continue;
       boxes.push(b);
-      g.appendChild(sv("text", { x: a[0] + dx, y: a[1] + 4 * k, "font-size": size, "text-anchor": anchor, class: cls }, p));
+      g.appendChild(sv("text", { x: a[0] + dx, y: a[1] + 4 * k, "font-size": size, "text-anchor": anchor, class: cls }, nm));
       return;
     }
   };
@@ -404,7 +443,7 @@ function hover(k, e) {
   if (!k) { tip.hidden = true; hov.setAttribute("r", 0); return; }
   const p = D.places[k], box = $("mapbox").getBoundingClientRect();
   hov.setAttribute("cx", p.x); hov.setAttribute("cy", p.y); hov.setAttribute("r", 6 * vb[2] / W);
-  tip.replaceChildren(k, el("span", {}, S.start ? " · click to add" : " · click to start here"));
+  tip.replaceChildren(LN(k), el("span", {}, S.start ? T("tip_add") : T("tip_start")));
   tip.style.left = (e.clientX - box.left) + "px"; tip.style.top = (e.clientY - box.top) + "px"; tip.hidden = false;
 }
 map.addEventListener("pointerdown", e => { drag = [e.clientX, e.clientY, vb[0], vb[1], false]; map.setPointerCapture(e.pointerId); });
@@ -434,21 +473,23 @@ function fitTo(places) {
 }
 
 // ---- planning ------------------------------------------------------------------------------------
-const WD = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+let wdFmt = null;
+const WDn = d => { try { wdFmt = wdFmt || new Intl.DateTimeFormat(LANG, { weekday: "short", timeZone: "UTC" }); return wdFmt.format(d).replace(/\.$/, ""); } catch (e) { return ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][d.getUTCDay()]; } };
 const dayNo = t => Math.floor(t / R.DAY);
 const clk = t => { const m = ((t % R.DAY) + R.DAY) % R.DAY; return pad(Math.floor(m / 60)) + ":" + pad(m % 60); };
 const eur = x => "€" + Math.round(x);
-function dateOf(router, t) { const d = new Date((router.startDay + dayNo(t)) * 864e5); return `${WD[d.getUTCDay()]} ${d.getUTCDate()}.${d.getUTCMonth() + 1}.`; }
+function dateOf(router, t) { const d = new Date((router.startDay + dayNo(t)) * 864e5); return `${WDn(d)} ${d.getUTCDate()}.${d.getUTCMonth() + 1}.`; }
 
 $("plan").addEventListener("click", plan);
 function plan() {
   const box = $("result"); box.classList.remove("stale"); box.textContent = "";
-  box.append(el("p", { class: "muted" }, "Working it out…"));
+  box.append(el("p", { class: "muted" }, T("working")));
   setTimeout(() => {
-    try { planNow(); } catch (e) { box.textContent = ""; box.append(el("p", { class: "err" }, "Something went wrong: " + e.message)); }
+    try { planNow(); } catch (e) { box.textContent = ""; box.append(el("p", { class: "err" }, T("error", { msg: e.message }))); }
   }, 20);
 }
 // the visitor's choices for every route the page works out (as the maps' own settings: avoid, D-68 faster buses)
+const oname = o => o.kind === "separate" ? T("separate_tickets") : o.name;   // pass names stay English (Interrail's own)
 const routerOpt = () => ({ nightTrains: $("night").checked, alternatives: $("fastbus").checked, avoid: $("noferry").checked ? ["ferry"] : [] });
 function planNow() {
   const box = $("result"); box.textContent = "";
@@ -480,10 +521,9 @@ function planNow() {
   if (res.fail !== undefined) {
     const seq = [S.start, ...S.stops.map(s => s.place), S.end], to = seq[res.fail + 1], from = seq[res.fail];
     planned = { legs: res.steps.filter(s => s.kind === "leg") }; drawRoute(planned.legs); drawLabels();
-    box.append(el("p", { class: "err" }, `No connection from ${from} to ${to} in our data yet.`));
-    box.append(el("p", { class: "muted" }, res.fail === S.stops.length
-      ? "Many connections are in our data one way only – we are adding the way back. Try ending the trip somewhere else for now."
-      : ($("noferry").checked ? "Try allowing ferries, or " : !$("night").checked ? "Try allowing night trains, or " : "Try ") + "another city on the way."));
+    box.append(el("p", { class: "err" }, T("fail_none", { from: LN(from), to: LN(to) })));
+    box.append(el("p", { class: "muted" }, res.fail === S.stops.length ? T("fail_oneway")
+      : T($("noferry").checked ? "fail_try_ferries" : !$("night").checked ? "fail_try_night" : "fail_try")));
     return;
   }
   const legs = res.steps.filter(s => s.kind === "leg");
@@ -491,35 +531,37 @@ function planNow() {
   const f = shown.f;
   const end = legs[legs.length - 1].arr, start = legs[0].dep;
   const hotels = res.steps.filter(s => s.kind === "stay").reduce((k, s) => k + s.nights, 0);
-  box.append(el("p", { class: "summary" },
-    `${dayNo(end) - dayNo(start) + 1} days · leave ${dateOf(router, start)} ${clk(start)} · ${S.end === S.start ? "back in" : "in"} ${S.end} ${dateOf(router, end)} ${clk(end)} · ${f.days.length} Interrail travel days` +
-    (hotels ? ` · ${hotels} hotel night${hotels > 1 ? "s" : ""} on the way` : "")));
+  box.append(el("p", { class: "summary" }, [T("sum_days", { n: dayNo(end) - dayNo(start) + 1 }),
+    T("sum_leave", { when: `${dateOf(router, start)} ${clk(start)}` }),
+    T(S.end === S.start ? "sum_back" : "sum_in", { place: LN(S.end), when: `${dateOf(router, end)} ${clk(end)}` }),
+    T("sum_passdays", { n: f.days.length }), ...(hotels ? [T("sum_hotels", { n: hotels })] : [])].join(" · ")));
   // the cheapest route (IDEA-28): tickets + €hotel_night for each night the route itself adds
   const slot = el("div"); box.append(slot);
   const showHint = rr => {
     slot.textContent = "";
-    const hn = D.fares.hotel_night ?? 60, later = (a, b) => { const h = Math.round((a - b) / 60); return h >= 1 ? `home about ${h} h later` : "home at about the same time"; };
-    const cost = x => `${eur(x.total)} (tickets ${eur(x.ticket)}${x.hotels ? ` + ${x.hotels} hotel night${x.hotels > 1 ? "s" : ""} × ${eur(hn)}` : ""})`;
+    const hn = D.fares.hotel_night ?? 60, later = (a, b) => { const h = Math.round((a - b) / 60); return h >= 1 ? T("later_h", { n: h }) : T("later_same"); };
+    const cost = x => x.hotels ? T("cost_hotels", { total: eur(x.total), ticket: eur(x.ticket), n: x.hotels, price: eur(hn) }) : T("cost", { total: eur(x.total), ticket: eur(x.ticket) });
+    const vlabel = x => D.i18n.en["var_" + x.key] ? T("var_" + x.key) : x.label;
     if (!rr.fastest) return;
     if (rr.cheapest && shown.key === "fastest") {
       const c = rr.cheapest, p = el("p", { class: "note hint" },
-        `A cheaper route: about ${cost(c)} instead of ${cost(rr.fastest)} – ${c.label}, ${later(c.end, rr.fastest.end)}. `);
-      const b = el("button", { type: "button" }, "Show the cheaper route");
+        T("hint_cheaper", { cost: cost(c), fast: cost(rr.fastest), label: vlabel(c), later: later(c.end, rr.fastest.end) }));
+      const b = el("button", { type: "button" }, T("btn_cheaper"));
       b.onclick = () => { S.cheapest = true; plan(); };
       p.append(b); slot.append(p);
     } else if (shown.key !== "fastest") {
       const p = el("p", { class: "note hint" },
-        `Showing the cheapest route we found: about ${cost(shown)} instead of ${cost(rr.fastest)} for the fastest – ${shown.label}, ${later(shown.end, rr.fastest.end)}. `);
-      const b = el("button", { type: "button" }, "Show the fastest route");
+        T("hint_showing", { cost: cost(shown), fast: cost(rr.fastest), label: vlabel(shown), later: later(shown.end, rr.fastest.end) }));
+      const b = el("button", { type: "button" }, T("btn_fastest"));
       b.onclick = () => { S.cheapest = false; plan(); };
       p.append(b); slot.append(p);
     } else if (S.cheapest) {
-      slot.append(el("p", { class: "note" }, "The fastest route is also the cheapest we found."));
+      slot.append(el("p", { class: "note" }, T("fastest_cheapest")));
     }
   };
   if (rr) showHint(rr);
   else {
-    slot.append(el("p", { class: "muted" }, "Looking for a cheaper route…"));
+    slot.append(el("p", { class: "muted" }, T("looking_cheaper")));
     setTimeout(() => {                       // after the plan is on screen; a newer plan wins
       if (token !== planToken) return;
       try { showHint(compare()); } catch (e) { slot.textContent = ""; }
@@ -550,82 +592,84 @@ function planNow() {
     const r2 = new R.Router(n, date, routerOpt())
       .trip(S.start, stops2, S.end, R.hm($("time").value || "06:00"), { leave: R.hm($("leave").value || "09:00") });
     if (r2.fail !== undefined || endOf(r2) >= end) continue;
-    const what = best.leg.mode === "ferry" ? "ferry" : best.leg.mode === "bus" ? "bus" : "train";
+    const what = T(best.leg.mode === "ferry" ? "mode_ferry" : best.leg.mode === "bus" ? "mode_bus" : "mode_train");
     const saved = Math.round((end - endOf(r2)) / 60), idx = si, at = clk(best.t);
     const hint = el("p", { class: "note hint" },
-      `Nothing takes you on from ${st.place} after ${clk(want)} on ${dateOf(router, want)} – the last ${what} that day leaves at ${at} (${best.leg.service}). Going on then gets you home about ${saved} h sooner. `);
-    const b = el("button", { type: "button" }, `Go on from ${st.place} at ${at}`);
+      T("goon_text", { place: LN(st.place), time: clk(want), date: dateOf(router, want), what, at, service: best.leg.service, n: saved }));
+    const b = el("button", { type: "button" }, T("goon_btn", { place: LN(st.place), at }));
     b.onclick = () => { S.stops[idx].leave = at; renderList(); plan(); };
     hint.append(b);
     box.append(hint);
   }
   // tickets
-  box.append(el("h2", {}, "Tickets: pass or separate?"));
+  box.append(el("h2", {}, T("tickets_h")));
   const t = el("table", { class: "t" }), hd = el("tr");
-  ["Option", "Pass", "Total (typical)", "Range"].forEach((h, i) => hd.append(el("th", i ? { class: "r" } : {}, h)));
+  [T("th_option"), T("th_pass"), T("th_total"), T("th_range")].forEach((h, i) => hd.append(el("th", i ? { class: "r" } : {}, h)));
   t.append(hd);
   f.options.forEach((o, i) => {
-    const tr = el("tr", i === 0 ? { class: "best" } : {}), td = el("td", {}, o.name);
-    if (o.paidDays && o.paidDays.length) td.append(el("div", { class: "muted" }, `+ separate tickets on ${o.paidDays.map(d => d.slice(8) + "." + +d.slice(5, 7) + ".").join(", ")}`));
+    const tr = el("tr", i === 0 ? { class: "best" } : {}), td = el("td", {}, oname(o));
+    if (o.paidDays && o.paidDays.length) td.append(el("div", { class: "muted" }, T("paid_days", { days: o.paidDays.map(d => +d.slice(8) + "." + +d.slice(5, 7) + ".").join(", ") })));
     tr.append(td, el("td", { class: "r" }, o.price ? eur(o.price) : "–"), el("td", { class: "r" }, eur(o.typical)), el("td", { class: "r muted" }, `${eur(o.low)}–${eur(o.high)}`));
     t.append(tr);
   });
   box.append(t);
   if (f.options.length) box.append(el("p", { class: "verdict" }, f.close
-    ? `Too close to call between ${f.options[0].name} and ${f.options[1].name} – it depends on when you book.`
-    : `Cheapest: ${f.best.name}.`));
-  if (f.uncovered.length) box.append(el("p", { class: "note" },
-    `Not included above: ${f.uncovered.map(l => `${l.from}–${l.to} (${l.mode === "ferry" ? "ferry" : "bus"})`).join(", ")} – about ${eur(f.uncoveredEstimate[0])}–${eur(f.uncoveredEstimate[2])}, the same with or without a pass.`));
-  for (const nt of f.notes) box.append(el("p", { class: "note" }, nt));
-  const how = el("details"); how.append(el("summary", {}, "How is this worked out?"));
-  [`Interrail travel days: each date on which you board a train the pass covers (a night train boarded before midnight counts once). Buses and most ferries need their own tickets.`,
-   `Pass prices: Interrail Global Pass list prices 2026, ${(D.fares.travellers[traveller()] || {}).label || "adult"}, 2nd class (sales are common). Reservation fees: Interrail's own fee tables (e.g. Eurostar, TGV, Frecciarossa, AVE); night-train berths are an estimate (€${D.fares.separate.night_berth}).`,
+    ? T("too_close", { a: oname(f.options[0]), b: oname(f.options[1]) })
+    : T("cheapest", { name: oname(f.best) })));
+  if (f.uncovered.length) box.append(el("p", { class: "note" }, T("not_included", {
+    list: f.uncovered.map(l => `${LN(l.from)}–${LN(l.to)} (${T(l.mode === "ferry" ? "mode_ferry" : "mode_bus")})`).join(", "),
+    low: eur(f.uncoveredEstimate[0]), high: eur(f.uncoveredEstimate[2]) })));
+  (f.noteKeys || f.notes.map(x => ({ text: x }))).forEach(nt => box.append(el("p", { class: "note" },
+    nt.k ? T(nt.k, { ...nt, res: nt.res ? cname(nt.res) : "" }) : nt.text)));
+  const how = el("details"); how.append(el("summary", {}, T("how_h")));
+  [T("how_days"),
+   T("how_pass", { who: travLabel(traveller()), berth: "€" + D.fares.separate.night_berth }),
    (() => { const R = D.fares.rates, p = el("p", { class: "muted" });
-     if (!R) { p.append(`Separate tickets: about €${(D.fares.separate.per_km * 100).toFixed(0)} per 100 km, shown from ×${D.fares.separate.low} to ×${D.fares.separate.high}. Real prices vary much more – check before you buy.`); return p; }
-     p.append("Separate tickets: average prices per km from ", el("a", { href: R.url, target: "_blank", rel: "noopener" }, R.credit),
-       ` (the cheapest train fares found on ${R.routes_used} of their routes, booked a month or more ahead) – inside a country its own average, across a border the two countries' average; distance: straight line × ${D.fares.separate.route_factor}. ` +
-       `Ferries: as a train over the same distance, plus ${eur(D.fares.hotel_night ?? 60)} for each night on board. Buses: ×${D.fares.separate.bus_factor ?? 1} of the train price (long-distance buses in Germany cost about 60% of the train per km: `,
+     if (!R) { p.append(T("how_sep_simple", { per100: "€" + (D.fares.separate.per_km * 100).toFixed(0), low: D.fares.separate.low, high: D.fares.separate.high })); return p; }
+     p.append(T("how_sep_1"), el("a", { href: R.url, target: "_blank", rel: "noopener" }, R.credit),
+       T("how_sep_2", { n: R.routes_used, rf: D.fares.separate.route_factor, hotel: eur(D.fares.hotel_night ?? 60), bf: D.fares.separate.bus_factor ?? 1 }),
        el("a", { href: "https://www.zug-ticket-kaufen.de/studien/preis-pro-km-2026", target: "_blank", rel: "noopener" }, "zug-ticket-kaufen.de, 2026"),
-       `). Trains within a week of today: ×${R.soon_factor} (bought late)${f.legs.some(l => l.soon) ? " – used above" : ""}. Shown from ×${R.low} to ×${R.high}, as their fares spread.${traveller() !== "adult" ? ` ${D.fares.travellers[traveller()].label}: ×${D.fares.travellers[traveller()].separate} of the adult price – our rough guess; discounts on ordinary tickets differ by country and often need a railcard.` : ""} Real prices vary more – check before you buy. Thank you, Greenpeace!`);
+       T("how_sep_3", { soon: R.soon_factor, used: f.legs.some(l => l.soon) ? T("how_sep_used") : "", low: R.low, high: R.high,
+         trav: traveller() !== "adult" ? T("how_sep_trav", { who: travLabel(traveller()), x: D.fares.travellers[traveller()].separate }) : "" }));
      return p; })(),
-   `Faster buses (off unless ticked): buses where a train goes too but the bus is much quicker, such as Vitoria-Gasteiz – Bilbao or Tallinn – Riga – Vilnius – Warsaw. With them ticked the trip uses them when they get you there sooner.`,
-   `Cheapest route: the trip is also worked out without trains that need a paid reservation (TGV, Frecciarossa, Eurostar, AVE …) and with the fewest hotel nights; a route at most a day slower than the fastest is suggested when it saves at least ${eur(D.fares.cheapest_min_saving ?? 20)}; ferries and buses no pass covers are counted at their estimate. Each hotel night the route itself adds (on the way, or a stay made longer) counts as ${eur(D.fares.hotel_night ?? 60)} – a cheap bed; your own nights in the cities are the same on every route and not counted.`,
-   `A Flexi pass may cover only the dearest days: on cheap days a separate ticket can cost less than using a pass day. The ${residence() ? "country you live in (" + residence() + ")" : "home country"}: a Global Pass covers one journey out of it and one back.`]
+   T("how_fastbus"),
+   T("how_cheapest", { saving: eur(D.fares.cheapest_min_saving ?? 20), hotel: eur(D.fares.hotel_night ?? 60) }),
+   residence() ? T("how_flexi_res", { res: cname(residence()) }) : T("how_flexi")]
     .forEach(s => how.append(typeof s === "string" ? el("p", { class: "muted" }, s) : s));
   box.append(how);
   // days
-  box.append(el("h2", {}, "Day by day"));
+  box.append(el("h2", {}, T("day_by_day")));
   const passDays = new Map(f.days.map((d, i) => [d.day - router.startDay, i + 1]));
   let cur = null, ul = null;
   const stretches = railStretches(res.steps);
   const head = t0 => {
     const d = dayNo(t0); if (d === cur) return; cur = d;
-    const sec = el("div", { class: "day" }), h = el("h3", {}, `Day ${d - dayNo(start) + 1} · ${dateOf(router, t0)}`);
-    if (passDays.has(d)) h.append(el("span", { class: "pd" }, `pass day ${passDays.get(d)}`));
+    const sec = el("div", { class: "day" }), h = el("h3", {}, T("day_head", { n: d - dayNo(start) + 1, date: dateOf(router, t0) }));
+    if (passDays.has(d)) h.append(el("span", { class: "pd" }, T("pass_day", { n: passDays.get(d) })));
     ul = el("ul"); sec.append(h, ul); box.append(sec);
   };
   for (const s of res.steps) {
     if (s.kind === "leg") {
       head(s.dep);
       const li = el("li", { class: "leg" + (s.leg.night && (s.leg.mode || "train") === "train" ? " night" : "") });
-      li.append(el("span", { class: "t1" }, clk(s.dep)), document.createTextNode(` ${s.leg.frm} → ${s.leg.to} `),
+      li.append(el("span", { class: "t1" }, clk(s.dep)), document.createTextNode(` ${LN(s.leg.frm)} → ${LN(s.leg.to)} `),
         el("span", { class: "t1" }, clk(s.arr) + (dayNo(s.arr) > dayNo(s.dep) ? " +" + (dayNo(s.arr) - dayNo(s.dep)) : "")),
-        el("span", { class: "muted svc" }, ` · ${s.leg.service}${s.leg.mode !== "train" ? " (" + s.leg.mode + ")" : ""}${s.leg.night ? " · overnight" : ""}`));
+        el("span", { class: "muted svc" }, ` · ${s.leg.service}${s.leg.mode !== "train" ? " (" + T("mode_" + s.leg.mode) + ")" : ""}${s.leg.night ? T("overnight") : ""}`));
       ul.append(li);
       const st = stretches.get(s), url = st && bahnUrl(st.from, st.to, st.dep, router);
       if (url) { const b = el("li", { class: "bahn" }), a = el("a", { href: url, target: "_blank", rel: "noopener",
-        title: "Opens Deutsche Bahn's journey planner at this departure. It may suggest other trains; night trains and Eurostar may show no price." }, `Check ${st.from} → ${st.to} on bahn.de ↗`);
+        title: T("bahn_title") }, T("bahn_check", { from: LN(st.from), to: LN(st.to) }));
         b.append(a); ul.append(b); }
-    } else if (s.kind === "stay") { head(s.from); ul.append(el("li", { class: "stay" }, `Hotel night in ${s.place} on the way`)); }
-    else if (s.kind === "change" && s.to - s.from >= 120) { head(s.from); ul.append(el("li", { class: "stay" }, `Wait in ${s.place} until ${clk(s.to)}`)); }
+    } else if (s.kind === "stay") { head(s.from); ul.append(el("li", { class: "stay" }, T("hotel_on_way", { place: LN(s.place) }))); }
+    else if (s.kind === "change" && s.to - s.from >= 120) { head(s.from); ul.append(el("li", { class: "stay" }, T("wait_until", { place: LN(s.place), time: clk(s.to) }))); }
     else if (s.kind === "stopover") {
       head(s.from);
-      ul.append(el("li", { class: "visit" }, s.asked === 0 ? `Change in ${s.place}`
-        : `${s.place} · ${s.nights} night${s.nights === 1 ? "" : "s"} – arrive ${clk(s.from)}, go on ${dateOf(router, s.to)} ${clk(s.to)}` +
-          (s.added ? " (a night added: late arrival)" : "")));
+      ul.append(el("li", { class: "visit" }, s.asked === 0 ? T("change_in", { place: LN(s.place) })
+        : T("visit", { place: LN(s.place), nights: T("visit_nights", { n: s.nights }), arr: clk(s.from), date: dateOf(router, s.to), time: clk(s.to) }) +
+          (s.added ? T("night_added") : "")));
     }
   }
-  box.append(el("p", { class: "muted" }, "Times are local. Times come from a typical week; check the exact trains and buy tickets with the operators (e.g. bahn.de for most trains)."));
+  box.append(el("p", { class: "muted" }, T("times_local")));
 }
 
 // "Check on bahn.de" (as the maps, IDEA-14, D-54): one link per rail stretch - the trains between two
@@ -708,8 +752,31 @@ $("plan").addEventListener("click", e => {
   gc({ p: "ui-trip-plan", t: "Trip planner", e: "true" });
 });
 
+// ---- language -----------------------------------------------------------------------------------
+function applyLang() {
+  document.documentElement.lang = LANG;
+  if (LANG !== "en") document.title = T("page_title");
+  for (const e of document.querySelectorAll("[data-i]")) e.textContent = T(e.dataset.i);
+  for (const e of document.querySelectorAll("[data-ih]")) e.innerHTML = T(e.dataset.ih);     // our own texts (data/i18n/trip)
+  for (const e of document.querySelectorAll("[data-ip]")) e.placeholder = T(e.dataset.ip);
+  for (const e of document.querySelectorAll("[data-ia]")) e.setAttribute("aria-label", T(e.dataset.ia));
+  for (const e of document.querySelectorAll("[data-ia]:not(select)")) e.title = T(e.dataset.ia);
+  for (const c of map.querySelectorAll(".dots circle")) { const t = c.querySelector("title"); if (t && c.dataset.k) t.textContent = LN(c.dataset.k); }
+}
+const langSel = $("lang");
+for (const [k, name] of Object.entries(LANGS)) if (D.i18n[k]) langSel.appendChild(el("option", { value: k }, name));
+langSel.value = LANG;
+langSel.addEventListener("change", () => {
+  LANG = langSel.value; plural = new Intl.PluralRules(LANG); regionNames = null; wdFmt = null;
+  try { localStorage.setItem("mp-trip-lang", LANG); } catch (e) { }
+  try { const u = new URL(location.href); if (LANG === "en") u.searchParams.delete("lang"); else u.searchParams.set("lang", LANG); history.replaceState(null, "", u); } catch (e) { }
+  applyLang(); fillPlaceList(); fillResidence(); fillTravellers(); renderList(); drawStops();
+  $("found").textContent = "";                    // the list keeps the visitor's own edits
+  if ($("result").childNodes.length) plan();
+});
+
 // ---- start --------------------------------------------------------------------------------------
-drawBase(); setVB(); renderList();
+applyLang(); drawBase(); setVB(); renderList();
 if (readLink()) { renderList(); drawStops(); plan(); }
 })();
 </script>
