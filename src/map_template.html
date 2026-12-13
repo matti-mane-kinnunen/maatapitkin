@@ -1107,7 +1107,16 @@ function updateFoot() { document.getElementById("foot").textContent =
   (curStart && curStart !== DEF_START ? T("foot_latest", { def: DEF_START }) : "") +
   T("foot_night", { night: S.night_point, morning: S.morning }) +
   T("foot_quiet", { quiet: S.quiet || "00:00–05:00" }) +
-  T("foot_issues", { n: NET.warnings.length }); }
+  T("foot_issues", { n: NET.warnings.length });
+  linkSources(document.getElementById("foot")); }
+// the timetable sources named in the footer, as links (Matti, 13.12.2026); the text stays plain text from T()
+function linkSources(el) {
+  const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  let html = esc(el.textContent);
+  for (const [name, url] of [["Transitous", "https://transitous.org"], ["Seat61", "https://www.seat61.com"]])
+    html = html.replace(name, `<a href="${url}" target="_blank" rel="noopener">${name}</a>`);
+  el.innerHTML = html;
+}
 updateFoot();
 
 // rough CO2 compared with a direct flight (IDEA-07, D-41): round numbers only - it reassures, it does not account
