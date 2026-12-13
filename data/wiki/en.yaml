@@ -11,6 +11,16 @@ Aarhus:
     for many years and has the youngest population.'
   title: Aarhus
   url: https://en.wikivoyage.org/wiki/Aarhus
+Aberdeen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5447913
+  source: wikivoyage
+  text: Aberdeen is the chief city of Aberdeenshire and the third-largest in Scotland, with a population of 232,000
+    in 2024. It stands on the northeast coast 120 miles north of Edinburgh, at the outflow of the rivers Dee and
+    Don. Built of grey granite, it’s a major seaport, regional centre, and the hub of Britain’s North Sea oil industry.
+  title: Aberdeen
+  url: https://en.wikivoyage.org/wiki/Aberdeen
 Abrantes:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -485,6 +495,26 @@ Burgas:
     Sozopol.
   title: Burgas
   url: https://en.wikivoyage.org/wiki/Burgas
+Burgos:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5396188
+  source: wikivoyage
+  text: Burgos is a city in Castile and León in northern Spain, with a population of 175,000 in 2023. It's best
+    known for its cathedral, a UNESCO World Heritage site and stopover on the Camino de Santiago pilgrimage trail.
+    The mediaeval hero El Cid was born near Burgos and is buried in the cathedral.
+  title: Burgos (city)
+  url: https://en.wikivoyage.org/wiki/Burgos_%28city%29
+Caen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5440272
+  source: wikivoyage
+  text: Caen is the capital and largest city of the Calvados department in Normandy. Situated a few miles from the
+    coast, the landing beaches, the bustling resorts of Deauville and Cabourg, as well as Norman Switzerland and
+    the Pays d'Auge, Caen is often considered the archetype of Normandy.
+  title: Caen
+  url: https://en.wikivoyage.org/wiki/Caen
 Cagliari:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -583,6 +613,16 @@ Cádiz:
     industry. In 2025 the population was 110,000.
   title: Cádiz
   url: https://en.wikivoyage.org/wiki/C%C3%A1diz
+Córdoba:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5450736
+  source: wikivoyage
+  text: Córdoba is a mid-sized city of 326,000 inhabitants (2018) and the capital of the province of Córdoba in
+    the centre of Andalucia. A great cultural reference point in Europe, this ancient city has been declared a World
+    Heritage Site and contains a mixture of the diverse cultures that have settled it throughout history.
+  title: Córdoba (city, Spain)
+  url: https://en.wikivoyage.org/wiki/C%C3%B3rdoba_%28city%2C_Spain%29
 Daugavpils:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -594,6 +634,17 @@ Daugavpils:
     throughout the city.
   title: Daugavpils
   url: https://en.wikivoyage.org/wiki/Daugavpils
+Dijon:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5434993
+  source: wikivoyage
+  text: Dijon is the largest city in the eastern French region of Bourgogne-Franche-Comté. Dijon is best known for
+    its mustard (named after the town), which is no longer produced in its metropolitan area. The main city of Côte-d'Or
+    department is one of the most beautiful cities in France, and its historic buildings and byways were not heavily
+    damaged by bombing in World War II and are largely intact.
+  title: Dijon
+  url: https://en.wikivoyage.org/wiki/Dijon
 Donostia:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -710,6 +761,18 @@ Essen:
     city was the European Capital of Culture in 2010 and the European Green Capital for 2017.
   title: Essen
   url: https://en.wikivoyage.org/wiki/Essen
+Exeter:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5429741
+  section: Understand
+  source: wikivoyage
+  text: Exeter is the county town of Devon and historically the administrative capital of the south-west peninsula.
+    A historic mid-sized cathedral city with a good blend of arts, education, retail and history. In AD 50 a Roman
+    military base was built at a strategic crossing point on the banks of the river Exe, seven years after the Roman
+    invasion of Britain.
+  title: Exeter
+  url: https://en.wikivoyage.org/wiki/Exeter
 Faro:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -974,6 +1037,17 @@ Interlaken:
     and travel in the surrounding Bernese Oberland Alps. Interlaken itself is a superb holiday destination.
   title: Interlaken
   url: https://en.wikivoyage.org/wiki/Interlaken
+Inverness:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5405304
+  source: wikivoyage
+  text: Inverness is a city in The Great Glen and Strathspey area of the Scottish Highlands, at the point where
+    the River Ness flows out into the Moray Firth. Inverness is the only city of any size in the Highlands, and
+    is the region's commercial and administrative centre. It's an agreeable Victorian town that has no stand-out
+    tourist attractions of its own, but has good transport and choice of lodging and eating places.
+  title: Inverness
+  url: https://en.wikivoyage.org/wiki/Inverness
 Irun:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1667,6 +1741,16 @@ Oulu:
     been selected as the European Capital of Culture for 2026.
   title: Oulu
   url: https://en.wikivoyage.org/wiki/Oulu
+Oviedo:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5375264
+  source: wikivoyage
+  text: Oviedo is a cathedral city, capital of the Principality of Asturias in northern Spain. It's mostly modern
+    but has a small old town, with monuments cited on the UNESCO World Heritage List. In the Asturian language it's
+    called Uviéu and had a population of 220,000 in 2024.
+  title: Oviedo
+  url: https://en.wikivoyage.org/wiki/Oviedo
 Palermo:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1875,6 +1959,16 @@ Reggio di Calabria:
     tourist destinations of the city on the Strait.'
   title: Reggio Calabria
   url: https://en.wikivoyage.org/wiki/Reggio_Calabria
+Rennes:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5415674
+  source: wikivoyage
+  text: Rennes is the chief city of Brittany in northwest France. It's mostly modern and industrial, but has many
+    grand 18th and 19th century buildings, and survivors of earlier times. It's also well-endowed with cultural
+    attractions. In 2020 the city population was 222,485, with about 150,000 more living in the wider metropolis.
+  title: Rennes
+  url: https://en.wikivoyage.org/wiki/Rennes
 Riga:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -2352,6 +2446,18 @@ Toulouse:
     in France (after Paris, Marseille and Lyon), with a metropolitan population of almost 1½ million in 2020.
   title: Toulouse
   url: https://en.wikivoyage.org/wiki/Toulouse
+Tours:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5432523
+  section: Understand
+  source: wikivoyage
+  text: Tours (with a silent s) is an important city in the Loire Valley of west-central France. With a city population
+    of 137,000, and 360,000 in the agglomeration (2020), Tours is the largest city in Centre-Val de Loire, though
+    the status of regional capital is held by Orléans. Tours sits on both the river Loire and on its large tributary
+    the Cher, with the city centre located between the two.
+  title: Tours
+  url: https://en.wikivoyage.org/wiki/Tours
 Travemünde:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -2634,6 +2740,17 @@ Würzburg:
     is a beautiful, historic, and lively city that is often overlooked by foreign visitors.
   title: Würzburg
   url: https://en.wikivoyage.org/wiki/W%C3%BCrzburg
+York:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5442994
+  source: wikivoyage
+  text: The ancient cathedral city of York has a history dating back over 2000 years. Romans, Saxons, Vikings, and
+    Britons from all eras have each left their mark. It is home to some of Europe's best-preserved historical buildings
+    and structures, including York Minster and dozens of other churches, the Shambles medieval shopping street,
+    countless handsome townhouses, and the city's walls and gatehouses.
+  title: York
+  url: https://en.wikivoyage.org/wiki/York
 Zagreb:
   checked: '2026-12-11'
   fetched: '2026-12-11'

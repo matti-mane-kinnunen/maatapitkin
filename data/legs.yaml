@@ -47,7 +47,7 @@ legs:
   # --- Ireland --------------------------------------------------------------
 
   # --- Balkans, Greece, Turkey ---------------------------------------------
-  - {from: Sofia,     to: Istanbul,  dep: "18:40", arr: "06:34", service: 493 / 12504, mode: train, night: true}
+  - {from: Sofia, to: Istanbul, dep: "17:50", arr: "07:21", service: "493 / 12504", mode: train, night: true, checked: 2026-12-13, source: manual}
   - {from: Bari, to: Patras, dep: "19:30", arr: "13:00", service: "Anek Superfast", mode: ferry, night: true, runs: "mon-sat", checked: 2026-10-31, source: manual}
   - {from: Ancona, to: Split, dep: "19:45", arr: "07:00", service: "Jadrolinija 53", mode: ferry, night: true, runs: "tue,fri", checked: 2026-10-31, source: manual}
   - {from: Bucharest, to: Chisinau,  dep: "19:20", arr: "08:10", service: "402", mode: train, night: true}
@@ -394,7 +394,6 @@ legs:
   - {from: Stockholm, to: Malmö, service: "519", mode: train, runs: "sat", times: ["18:45-23:45", "23:35-09:15"], query: "*", checked: 2026-12-07, source: transitous}
   - {from: Stockholm, to: Malmö, service: "519", mode: train, runs: "sun", times: ["19:21-23:59"], query: "*", checked: 2026-12-07, source: transitous}
   - {from: Bucharest, to: Ruse, dep: "10:46", arr: "13:40", service: "1095", mode: train, checked: 2026-10-30, source: manual}
-  - {from: Ruse, to: Sofia, dep: "14:25", arr: "20:41", service: "IC463", mode: train, checked: 2026-10-30, source: manual}
   - {from: Patras, to: Athens, dep: "14:30", arr: "17:30", service: "?", mode: bus, checked: 2026-10-30, source: manual}
   - {from: Durrës, to: Tirana, dep: "10:00", arr: "12:40", service: "?", mode: bus, checked: 2026-10-30, source: manual}
   - {from: Lisbon, to: Faro, service: "IC", mode: train, times: ["08:31-11:27", "10:14-13:31", "14:14-17:39", "17:31-20:23", "18:44-22:03"], query: "*", checked: 2026-12-07, source: transitous}
@@ -4827,8 +4826,6 @@ legs:
   - {from: Cherbourg, to: Dublin, dep: "16:30", arr: "11:30", service: "Irish Ferries 16:30", mode: ferry, night: true, runs: "wed,fri,sun", checked: 2026-12-13, source: manual}
   - {from: Dublin, to: Cherbourg, dep: "18:30", arr: "15:30", service: "Irish Ferries 18:30", mode: ferry, night: true, runs: "mon,wed,fri", checked: 2026-12-13, source: manual}
   - {from: Dublin, to: Cherbourg, dep: "16:30", arr: "12:30", service: "Irish Ferries 16:30", mode: ferry, night: true, runs: "tue,thu,sat", checked: 2026-12-13, source: manual}
-  - {from: Boden, to: Kiruna, service: "7158", mode: train, runs: "fri", times: ["06:06-09:13"], query: "*", checked: 2026-12-13, source: transitous}
-  - {from: Boden, to: Kiruna, service: "7158", mode: train, runs: "mon-thu,sun", times: ["17:16-20:39"], query: "*", checked: 2026-12-13, source: transitous}
   - {from: Paris, to: Cherbourg, service: "TER", mode: train, runs: "fri,sat,sun", times: ["08:59-12:08"], query: "*", checked: 2026-12-13, source: transitous}
   - {from: Paris, to: Cherbourg, service: "TER", mode: train, runs: "mon-fri", times: ["16:59-20:16", "18:59-22:19"], query: "*", checked: 2026-12-13, source: transitous}
   - {from: Paris, to: Cherbourg, service: "TER", mode: train, runs: "mon-fri,sun", times: ["12:59-16:07", "14:59-18:10"], query: "*", checked: 2026-12-13, source: transitous}
@@ -5453,3 +5450,598 @@ legs:
       "16:35-22:15", "23:10-06:32"], query: "*", checked: 2026-12-13, source: transitous}
   - {from: Plovdiv, to: Burgas, service: "БВ", mode: train, times: ["02:00-06:12", "09:22-12:55", "16:08-19:52", "18:30-21:55"], query: "*", checked: 2026-12-13, source: transitous}
   - {from: Burgas, to: Plovdiv, service: "БВ", mode: train, times: ["06:50-10:32", "08:20-11:37", "15:50-19:16", "23:10-03:21"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Genoa, to: Milan, service: "IC", mode: train, times: ["06:44-08:26", "07:05-08:36", "07:19-09:01", "08:19-09:56", "09:18-10:56", "11:19-12:56",
+      "12:19-13:56", "13:19-14:56", "14:19-15:56", "16:19-17:56", "17:19-18:56", "18:18-20:01",
+      "19:03-20:41", "19:22-21:01", "20:19-21:56", "21:22-22:56"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Genoa, to: Milan, service: "IC", mode: train, runs: "fri", times: ["15:44-17:39"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Genoa, to: Milan, service: "IC", mode: train, runs: "sat", times: ["21:44-23:39"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Genoa, to: Milan, service: "IC", mode: train, runs: "sat,sun", times: ["15:20-16:56"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Boden, to: Kiruna, dep: "06:06", arr: "09:13", service: "SJ 94", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Boden, to: Kiruna, dep: "09:26", arr: "12:52", service: "Norrtåg 7152", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Boden, to: Kiruna, dep: "11:41", arr: "15:03", service: "Norrtåg 7154", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Boden, to: Kiruna, dep: "17:16", arr: "20:39", service: "Norrtåg 7158", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Kiruna, to: Boden, dep: "05:50", arr: "09:15", service: "Norrtåg 7153", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Kiruna, to: Boden, dep: "10:06", arr: "13:12", service: "Norrtåg 7155", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Kiruna, to: Boden, dep: "13:32", arr: "17:11", service: "Norrtåg 7157", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Kiruna, to: Boden, dep: "16:08", arr: "19:25", service: "Norrtåg 7159", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Kiruna, to: Boden, dep: "18:32", arr: "21:49", service: "SJ 93", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Plovdiv, to: Istanbul, dep: "20:57", arr: "07:21", service: "493 / 12504", mode: train, night: true, checked: 2026-12-13, source: manual}
+  - {from: Istanbul, to: Plovdiv, dep: "23:13", arr: "05:50", service: "492 / 12503", mode: train, night: true, checked: 2026-12-13, source: manual}
+  - {from: Sofia, to: Gorna Oryahovitsa, dep: "06:45", arr: "10:17", service: "E 201", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Sofia, to: Gorna Oryahovitsa, dep: "09:00", arr: "12:38", service: "IC 2631", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Sofia, to: Gorna Oryahovitsa, dep: "15:10", arr: "18:38", service: "E 203", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Sofia, to: Gorna Oryahovitsa, dep: "20:10", arr: "00:19", service: "IC 9647", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Sofia, to: Gorna Oryahovitsa, dep: "23:00", arr: "02:56", service: "IC 2627", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Gorna Oryahovitsa, to: Sofia, dep: "09:43", arr: "13:15", service: "E 202", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Gorna Oryahovitsa, to: Sofia, dep: "13:10", arr: "16:43", service: "IC 2632", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Gorna Oryahovitsa, to: Sofia, dep: "16:45", arr: "20:37", service: "IC 463", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Gorna Oryahovitsa, to: Sofia, dep: "17:30", arr: "21:27", service: "IC 2616", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Gorna Oryahovitsa, to: Sofia, dep: "18:42", arr: "22:10", service: "E 204", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Ruse, to: Gorna Oryahovitsa, dep: "06:11", arr: "08:14", service: "IC 4611", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Ruse, to: Gorna Oryahovitsa, dep: "14:30", arr: "16:30", service: "IC 463", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Ruse, to: Gorna Oryahovitsa, dep: "23:18", arr: "01:26", service: "IC 9646", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Gorna Oryahovitsa, to: Ruse, dep: "00:24", arr: "02:19", service: "IC 9647", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Gorna Oryahovitsa, to: Ruse, dep: "11:35", arr: "13:31", service: "IC 462", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Gorna Oryahovitsa, to: Ruse, dep: "19:48", arr: "21:55", service: "IC 4610", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Varna, to: Gorna Oryahovitsa, dep: "06:30", arr: "09:37", service: "E 202", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Varna, to: Gorna Oryahovitsa, dep: "07:50", arr: "11:13", service: "IC 2612", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Varna, to: Gorna Oryahovitsa, dep: "10:45", arr: "14:08", service: "IC 2614", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Varna, to: Gorna Oryahovitsa, dep: "13:55", arr: "17:18", service: "IC 2616", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Varna, to: Gorna Oryahovitsa, dep: "15:30", arr: "18:35", service: "E 204", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Varna, to: Gorna Oryahovitsa, dep: "16:35", arr: "20:07", service: "IC 2654", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Varna, to: Gorna Oryahovitsa, dep: "22:05", arr: "01:32", service: "IC 2626", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Gorna Oryahovitsa, to: Varna, dep: "08:25", arr: "11:58", service: "IC 2655", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Gorna Oryahovitsa, to: Varna, dep: "10:22", arr: "13:30", service: "E 201", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Gorna Oryahovitsa, to: Varna, dep: "11:21", arr: "14:50", service: "IC 2611", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Gorna Oryahovitsa, to: Varna, dep: "14:18", arr: "17:47", service: "IC 2613", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Gorna Oryahovitsa, to: Varna, dep: "17:23", arr: "20:55", service: "IC 2615", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Gorna Oryahovitsa, to: Varna, dep: "18:43", arr: "21:48", service: "E 203", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Paris, to: Rennes, service: "TGV INOUI", mode: train, times: ["08:43-10:25", "10:23-12:19", "10:57-12:25", "13:35-15:25"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Rennes, service: "TGV INOUI", mode: train, runs: "fri", times: ["13:21-14:52", "15:54-17:27", "16:46-18:19", "17:49-19:21", "18:15-19:43", "18:43-21:02",
+      "20:15-22:11", "21:01-22:29", "22:15-00:25"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Rennes, service: "TGV INOUI", mode: train, runs: "fri,sat,sun", times: ["17:15-19:09"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Rennes, service: "TGV INOUI", mode: train, runs: "mon-fri", times: ["06:58-08:25", "07:35-09:25", "09:57-11:25", "13:00-14:25"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Rennes, service: "TGV INOUI", mode: train, runs: "mon-fri,sat", times: ["06:48-08:15", "07:02-09:04", "14:57-16:25"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Rennes, service: "TGV INOUI", mode: train, runs: "mon-fri,sun", times: ["20:00-21:25"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Rennes, service: "TGV INOUI", mode: train, runs: "mon-thu", times: ["17:13-19:09", "18:00-19:25"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Rennes, service: "TGV INOUI", mode: train, runs: "mon-thu,sat,sun", times: ["15:44-17:17", "16:57-18:25", "19:00-20:25", "21:15-23:09"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Rennes, service: "TGV INOUI", mode: train, runs: "mon-thu,sun", times: ["18:15-20:10"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Rennes, service: "TGV INOUI", mode: train, runs: "sat", times: ["08:13-09:43"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Rennes, service: "TGV INOUI", mode: train, runs: "sat,sun", times: ["09:55-11:25", "11:57-13:25", "12:57-14:25"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Rennes, service: "TGV INOUI", mode: train, runs: "sun", times: ["06:46-08:15", "08:21-09:56", "14:47-16:19", "17:52-19:25", "20:15-22:26", "21:06-22:33"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Paris, service: "TGV INOUI", mode: train, times: ["11:35-13:15", "13:30-14:58", "13:35-15:04", "15:35-17:02", "17:54-19:34", "21:35-23:04"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Paris, service: "TGV INOUI", mode: train, runs: "fri", times: ["18:35-20:07"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Paris, service: "TGV INOUI", mode: train, runs: "fri,sat", times: ["16:07-17:44"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Paris, service: "TGV INOUI", mode: train, runs: "fri,sun", times: ["12:52-14:21"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-fri", times: ["05:33-07:45", "06:35-08:15", "07:00-08:45", "08:35-10:02", "16:35-18:04", "17:35-19:11"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-fri,sat", times: ["07:35-09:04", "09:35-11:04"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-fri,sun", times: ["07:48-09:45", "19:35-21:16"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-thu,sat,sun", times: ["18:35-20:04"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Paris, service: "TGV INOUI", mode: train, runs: "sat", times: ["06:48-08:45", "12:27-14:00"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Paris, service: "TGV INOUI", mode: train, runs: "sat,sun", times: ["16:35-18:05"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Paris, service: "TGV INOUI", mode: train, runs: "sun", times: ["09:55-11:29", "20:35-22:06", "21:48-23:45", "22:35-00:04"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Brest, service: "TGV INOUI", mode: train, times: ["08:22-10:34", "12:33-14:50", "17:35-19:55"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Brest, service: "TGV INOUI", mode: train, runs: "fri", times: ["12:01-14:17", "15:35-17:52", "18:26-20:35", "20:41-22:59", "21:33-23:53", "22:37-00:43"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Brest, service: "TGV INOUI", mode: train, runs: "fri,sat", times: ["19:37-21:57"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Brest, service: "TGV INOUI", mode: train, runs: "mon-fri", times: ["06:01-08:19", "07:01-09:19", "09:33-11:44", "11:30-13:26", "17:01-19:18"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Brest, service: "TGV INOUI", mode: train, runs: "mon-fri,sat", times: ["14:33-16:29", "16:33-18:39"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Brest, service: "TGV INOUI", mode: train, runs: "mon-thu", times: ["19:33-21:29", "21:33-23:39"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Brest, service: "TGV INOUI", mode: train, runs: "mon-thu,sat,sun", times: ["18:33-20:39", "20:35-22:55"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Brest, service: "TGV INOUI", mode: train, runs: "sat", times: ["09:51-11:57", "10:40-12:59"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Brest, service: "TGV INOUI", mode: train, runs: "sat,sun", times: ["10:33-12:44", "14:37-16:55"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Rennes, to: Brest, service: "TGV INOUI", mode: train, runs: "sun", times: ["13:35-15:52", "16:25-18:30", "19:33-21:39", "21:40-23:58", "22:37-00:39"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Brest, to: Rennes, service: "TGV INOUI", mode: train, times: ["11:15-13:25", "14:13-16:29"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Brest, to: Rennes, service: "TGV INOUI", mode: train, runs: "fri", times: ["15:09-17:25", "17:06-19:25"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Brest, to: Rennes, service: "TGV INOUI", mode: train, runs: "fri,sat", times: ["13:53-15:59"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Brest, to: Rennes, service: "TGV INOUI", mode: train, runs: "mon-fri", times: ["05:37-07:56", "06:30-08:29", "15:31-17:29", "20:12-22:30"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Brest, to: Rennes, service: "TGV INOUI", mode: train, runs: "mon-fri,sat", times: ["05:18-07:29", "07:19-09:29", "09:09-11:29"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Brest, to: Rennes, service: "TGV INOUI", mode: train, runs: "mon-fri,sun", times: ["13:06-15:25", "17:22-19:29", "18:06-20:25", "19:22-21:29"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Brest, to: Rennes, service: "TGV INOUI", mode: train, runs: "mon-thu,sun", times: ["13:31-15:29"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Brest, to: Rennes, service: "TGV INOUI", mode: train, runs: "sat", times: ["09:31-11:50", "15:50-18:05", "19:08-21:25"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Brest, to: Rennes, service: "TGV INOUI", mode: train, runs: "sat,sun", times: ["15:04-17:20", "16:15-18:25"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Brest, to: Rennes, service: "TGV INOUI", mode: train, runs: "sun", times: ["09:05-11:29", "10:34-12:52", "16:33-18:50", "19:43-22:00", "20:19-22:29"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Dijon, service: "TGV INOUI", mode: train, times: ["07:54-09:27", "10:22-11:56", "11:18-12:56", "12:22-13:57", "15:35-18:26", "17:18-18:57",
+      "17:50-19:24", "18:22-19:56", "19:18-20:58"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Dijon, service: "TGV INOUI", mode: train, runs: "mon-fri", times: ["06:52-08:31", "09:20-10:56", "11:42-15:21", "13:35-16:26"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Dijon, service: "TGV INOUI", mode: train, runs: "mon-fri,sat", times: ["11:50-13:26"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Dijon, service: "TGV INOUI", mode: train, runs: "mon-fri,sun", times: ["14:52-16:32", "16:52-18:31", "20:22-21:56"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Dijon, service: "TGV INOUI", mode: train, runs: "sat", times: ["11:42-15:25", "14:35-17:26", "19:27-22:25"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Dijon, service: "TGV INOUI", mode: train, runs: "sat,sun", times: ["09:18-10:58", "13:35-16:25"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Dijon, service: "TGV INOUI", mode: train, runs: "sun", times: ["11:50-13:25", "21:22-23:01"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Dijon, to: Paris, service: "TGV INOUI", mode: train, times: ["09:06-10:43", "09:34-11:08", "12:02-13:38", "14:44-16:23", "16:02-17:38", "18:03-19:38",
+      "18:31-20:06", "19:02-20:44"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Dijon, to: Paris, service: "TGV INOUI", mode: train, runs: "fri", times: ["13:23-15:10"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Dijon, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-fri", times: ["06:26-08:08", "07:35-10:27"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Dijon, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-fri,sat", times: ["07:00-08:43", "07:27-09:10"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Dijon, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-fri,sun", times: ["16:59-18:41", "20:30-22:12"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Dijon, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-thu", times: ["13:23-15:15"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Dijon, to: Paris, service: "TGV INOUI", mode: train, runs: "sat", times: ["05:35-08:25", "07:35-10:26", "16:11-20:16", "19:33-22:26"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Dijon, to: Paris, service: "TGV INOUI", mode: train, runs: "sat,sun", times: ["13:26-15:08"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Dijon, to: Paris, service: "TGV INOUI", mode: train, runs: "sun", times: ["07:25-09:09"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Dijon, to: Lyon, service: "TER", mode: train, times: ["06:41-08:42", "08:49-10:42", "09:21-10:59", "10:23-12:04", "10:42-12:43", "11:21-13:00",
+      "15:21-17:03", "18:48-20:42"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Dijon, to: Lyon, service: "TER", mode: train, runs: "mon-fri", times: ["05:49-07:42", "07:41-09:42", "09:41-11:42", "11:41-13:42", "12:41-14:42", "13:41-15:42",
+      "14:41-16:42", "15:41-17:42", "16:13-17:57", "16:44-18:43", "17:41-19:42", "19:41-21:42",
+      "20:47-22:44", "21:12-22:52"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Dijon, to: Lyon, service: "TER", mode: train, runs: "sat,sun", times: ["11:41-13:40", "12:41-14:43", "14:42-16:42", "16:13-17:58", "16:49-18:43", "21:12-22:51"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Dijon, to: Lyon, service: "TER", mode: train, runs: "sun", times: ["20:42-22:44"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Lyon, to: Dijon, service: "TER", mode: train, times: ["07:04-08:44", "08:32-09:57", "11:18-13:11", "11:40-13:22", "13:18-15:12", "15:18-17:14",
+      "16:01-17:40", "17:00-18:46", "17:18-19:12", "18:00-19:40", "19:18-21:11"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Lyon, to: Dijon, service: "TER", mode: train, runs: "mon-fri", times: ["06:18-08:19", "07:18-09:11", "09:17-11:19", "10:18-12:19", "12:18-14:19", "14:18-16:19",
+      "16:18-18:19", "18:18-20:19", "20:18-22:19"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Lyon, to: Dijon, service: "TER", mode: train, runs: "sat", times: ["14:38-16:48"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Lyon, to: Dijon, service: "TER", mode: train, runs: "sat,sun", times: ["07:18-09:12", "09:18-11:12"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Lyon, to: Dijon, service: "TER", mode: train, runs: "sun", times: ["14:26-16:40"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Tours, service: "TGV INOUI", mode: train, runs: "fri", times: ["12:37-14:54", "15:27-16:44", "16:26-17:49", "19:16-20:20", "23:06-01:35"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Tours, service: "TGV INOUI", mode: train, runs: "fri,sat", times: ["20:05-21:29"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Tours, service: "TGV INOUI", mode: train, runs: "fri,sat,sun", times: ["07:37-09:41"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Tours, service: "TGV INOUI", mode: train, runs: "mon-fri", times: ["07:25-08:44", "17:26-18:49", "17:53-19:17", "18:37-20:41"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Tours, service: "TGV INOUI", mode: train, runs: "mon-fri,sat", times: ["12:24-13:42"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Tours, service: "TGV INOUI", mode: train, runs: "mon-fri,sun", times: ["18:27-19:45"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Tours, service: "TGV INOUI", mode: train, runs: "mon-thu", times: ["07:40-09:44", "16:41-18:03", "19:44-21:06"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Tours, service: "TGV INOUI", mode: train, runs: "sat", times: ["06:28-07:32", "09:37-11:40", "11:07-13:16", "12:37-14:40", "14:11-15:13", "17:26-18:52",
+      "20:37-22:40", "23:37-01:40"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Tours, service: "TGV INOUI", mode: train, runs: "sat,sun", times: ["07:25-08:34", "17:37-19:40", "19:16-20:19"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Tours, service: "TGV INOUI", mode: train, runs: "sun", times: ["12:25-13:33", "16:35-18:03", "16:37-18:40", "20:56-22:19", "23:06-01:17"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Paris, service: "TGV INOUI", mode: train, times: ["20:57-21:57"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Paris, service: "TGV INOUI", mode: train, runs: "fri", times: ["16:16-17:30", "19:16-20:30"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Paris, service: "TGV INOUI", mode: train, runs: "fri,sat,sun", times: ["17:18-18:36"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Paris, service: "TGV INOUI", mode: train, runs: "fri,sun", times: ["15:11-17:23"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-fri", times: ["06:04-07:18", "06:42-07:59", "07:46-09:00"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-fri,sun", times: ["12:13-13:30", "18:57-20:11"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Paris, service: "TGV INOUI", mode: train, runs: "mon-thu", times: ["15:12-17:24", "17:19-18:35"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Paris, service: "TGV INOUI", mode: train, runs: "sat", times: ["06:12-08:23", "08:14-09:37", "08:42-10:53", "09:15-10:13", "18:12-20:29", "18:49-19:49"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Paris, service: "TGV INOUI", mode: train, runs: "sat,sun", times: ["11:09-13:23", "13:46-14:47", "15:36-16:34"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Paris, service: "TGV INOUI", mode: train, runs: "sun", times: ["08:40-10:53", "16:08-18:23", "21:16-22:30"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Nantes, service: "TER", mode: train, times: ["08:08-09:50", "15:59-17:46"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Nantes, service: "TER", mode: train, runs: "fri", times: ["06:52-08:46", "09:24-11:09", "14:40-16:47"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Nantes, service: "TER", mode: train, runs: "mon-fri", times: ["12:37-14:16"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Nantes, service: "TER", mode: train, runs: "mon-fri,sat", times: ["18:07-19:46"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Nantes, service: "TER", mode: train, runs: "mon-fri,sun", times: ["11:36-13:19"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Nantes, service: "TER", mode: train, runs: "mon-thu", times: ["06:52-08:43"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Nantes, service: "TER", mode: train, runs: "sat", times: ["14:32-16:11", "20:36-22:19"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Nantes, service: "TER", mode: train, runs: "sat,sun", times: ["14:58-16:49", "17:10-18:50", "20:30-22:07"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Tours, to: Nantes, service: "TER", mode: train, runs: "sun", times: ["19:07-20:46"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Nantes, to: Tours, service: "TER", mode: train, runs: "mon-fri", times: ["07:12-08:52", "09:12-10:54", "11:12-12:49", "16:12-18:01", "17:12-19:01", "18:12-19:51",
+      "18:40-20:24"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Nantes, to: Tours, service: "TER", mode: train, runs: "mon-thu", times: ["14:46-16:30"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Nantes, to: Tours, service: "TER", mode: train, runs: "sat", times: ["06:26-08:08", "18:40-20:31", "20:14-21:53"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Nantes, to: Tours, service: "TER", mode: train, runs: "sat,sun", times: ["09:12-10:50", "11:48-13:29"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Nantes, to: Tours, service: "TER", mode: train, runs: "sun", times: ["07:12-08:48", "19:16-21:04", "20:12-21:51", "22:13-23:52"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Caen, service: "TER", mode: train, runs: "fri", times: ["08:29-10:36", "17:09-19:16"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Caen, service: "TER", mode: train, runs: "fri,sat,sun", times: ["08:59-10:53"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Caen, service: "TER", mode: train, runs: "mon-fri", times: ["13:56-16:01", "16:59-19:02", "18:59-21:05"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Caen, service: "TER", mode: train, runs: "mon-fri,sun", times: ["12:59-14:53", "14:59-16:58"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Caen, service: "TER", mode: train, runs: "mon-thu", times: ["08:29-10:37", "17:59-20:05", "20:59-22:57"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Caen, service: "TER", mode: train, runs: "mon-thu,sat", times: ["19:59-22:01"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Caen, service: "TER", mode: train, runs: "sat", times: ["17:59-19:54", "22:29-00:33"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Caen, service: "TER", mode: train, runs: "sat,sun", times: ["07:59-09:53"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Paris, to: Caen, service: "TER", mode: train, runs: "sun", times: ["10:59-12:52", "11:59-14:05", "14:28-16:32", "17:59-19:53", "19:59-21:54"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Caen, to: Paris, service: "TER", mode: train, runs: "fri", times: ["19:04-21:03"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Caen, to: Paris, service: "TER", mode: train, runs: "fri,sun", times: ["12:02-14:02"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Caen, to: Paris, service: "TER", mode: train, runs: "mon-fri", times: ["08:26-10:31", "14:02-15:56", "20:34-22:51"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Caen, to: Paris, service: "TER", mode: train, runs: "mon-thu", times: ["17:59-19:56", "19:00-21:03"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Caen, to: Paris, service: "TER", mode: train, runs: "sat", times: ["06:55-09:03", "14:24-16:30", "15:58-18:02"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Caen, to: Paris, service: "TER", mode: train, runs: "sat,sun", times: ["10:04-12:02", "13:05-15:02", "18:02-19:57"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Caen, to: Paris, service: "TER", mode: train, runs: "sun", times: ["08:25-10:31", "17:05-19:04", "19:06-21:03", "20:45-22:54"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Caen, to: Cherbourg, service: "TER", mode: train, times: ["14:56-16:07", "17:01-18:10"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Caen, to: Cherbourg, service: "TER", mode: train, runs: "fri", times: ["21:55-23:07"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Caen, to: Cherbourg, service: "TER", mode: train, runs: "fri,sat,sun", times: ["10:56-12:08", "22:57-00:08"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Caen, to: Cherbourg, service: "TER", mode: train, runs: "mon-fri", times: ["05:31-06:43", "05:50-07:02", "06:30-07:42", "06:50-08:02", "08:27-09:37", "12:30-13:42",
+      "12:55-14:05", "16:30-17:42", "17:55-19:06", "19:05-20:16", "20:08-21:20", "21:08-22:19"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Caen, to: Cherbourg, service: "TER", mode: train, runs: "mon-thu", times: ["10:40-11:52", "23:00-00:09"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Caen, to: Cherbourg, service: "TER", mode: train, runs: "sat", times: ["08:24-09:36", "09:56-11:07"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Caen, to: Cherbourg, service: "TER", mode: train, runs: "sat,sun", times: ["12:55-14:06", "18:56-20:08", "20:58-22:09"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Caen, to: Cherbourg, service: "TER", mode: train, runs: "sun", times: ["09:29-10:42", "19:56-21:07"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Cherbourg, to: Caen, service: "TER", mode: train, times: ["08:50-10:01", "10:48-11:59"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Cherbourg, to: Caen, service: "TER", mode: train, runs: "fri", times: ["17:51-19:01"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Cherbourg, to: Caen, service: "TER", mode: train, runs: "mon-fri", times: ["05:47-06:57", "06:18-07:30", "06:47-07:57", "07:18-08:30", "11:47-12:56", "12:49-13:59",
+      "14:44-15:55", "15:18-16:30", "16:47-17:56", "18:18-19:30", "19:16-20:31"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Cherbourg, to: Caen, service: "TER", mode: train, runs: "mon-thu", times: ["17:47-18:57"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Cherbourg, to: Caen, service: "TER", mode: train, runs: "sat", times: ["09:49-11:01", "13:50-15:00"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Cherbourg, to: Caen, service: "TER", mode: train, runs: "sat,sun", times: ["06:53-08:03", "12:52-14:03", "14:43-15:55", "16:49-17:59", "18:50-20:00"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Cherbourg, to: Caen, service: "TER", mode: train, runs: "sun", times: ["19:31-20:42", "20:48-21:59"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Madrid, to: Córdoba, service: "AVE", mode: train, times: ["07:05-09:01", "07:20-09:05", "08:30-10:14", "09:00-10:57", "09:25-11:17", "11:00-12:46",
+      "11:35-13:19", "12:05-14:02", "13:00-14:44", "13:35-15:19", "14:35-16:21", "15:00-17:01",
+      "16:00-17:44", "16:30-18:23", "16:40-18:33", "17:05-19:02", "18:00-19:44", "18:05-19:52",
+      "18:35-20:33", "19:00-20:44", "19:50-21:34", "20:35-22:19"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Madrid, to: Córdoba, service: "AVE", mode: train, runs: "fri", times: ["21:20-23:04"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Madrid, to: Córdoba, service: "AVE", mode: train, runs: "fri,sat,sun", times: ["10:35-12:33", "12:00-13:44", "21:05-23:01"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Madrid, to: Córdoba, service: "AVE", mode: train, runs: "mon-fri,sat", times: ["07:00-08:53", "08:00-09:44", "09:35-11:24", "10:00-11:45"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Madrid, to: Córdoba, service: "AVE", mode: train, runs: "mon-fri,sun", times: ["12:35-14:19", "14:00-15:44", "16:25-18:10", "20:05-21:50"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Madrid, to: Córdoba, service: "AVE", mode: train, runs: "sun", times: ["07:30-09:14"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Madrid, service: "AVE", mode: train, times: ["06:47-08:53", "08:02-10:06", "09:04-11:07", "10:17-12:12", "11:35-13:33", "11:40-13:49",
+      "12:15-14:11", "12:38-14:38", "12:50-14:46", "13:59-16:07", "15:13-17:08", "16:00-18:03",
+      "16:39-18:34", "16:43-18:39", "18:37-20:32", "19:38-21:46", "19:58-21:53", "20:22-22:19",
+      "20:56-22:58", "21:36-23:43"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Madrid, service: "AVE", mode: train, runs: "fri,sat,sun", times: ["15:27-17:36"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Madrid, service: "AVE", mode: train, runs: "fri,sun", times: ["13:13-15:08"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Madrid, service: "AVE", mode: train, runs: "mon-fri", times: ["06:52-09:01", "07:42-09:36", "15:45-17:41"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Madrid, service: "AVE", mode: train, runs: "mon-fri,sat", times: ["08:42-10:36", "09:15-11:12", "10:28-12:23"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Madrid, service: "AVE", mode: train, runs: "mon-fri,sun", times: ["10:33-12:36", "17:14-19:10", "18:46-20:41", "20:16-22:10"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Madrid, service: "AVE", mode: train, runs: "mon-thu", times: ["07:18-09:14"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Madrid, service: "AVE", mode: train, runs: "sat,sun", times: ["08:30-10:26"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Madrid, service: "AVE", mode: train, runs: "sun", times: ["18:00-19:56", "18:10-20:10", "21:54-23:49"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Sevilla, to: Córdoba, service: "AVE", mode: train, times: ["06:05-06:45", "07:18-08:00", "07:40-08:24", "07:51-08:35", "08:00-09:02", "08:44-09:26",
+      "09:34-10:15", "09:55-10:39", "10:52-11:33", "11:32-12:13", "12:17-13:01", "13:08-13:52",
+      "13:15-13:57", "14:30-15:11", "14:53-15:58", "15:20-16:03", "15:55-16:37", "16:17-16:59",
+      "16:48-17:30", "17:53-18:35", "18:54-19:36", "19:15-19:59", "20:16-21:00", "20:52-21:34"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Sevilla, to: Córdoba, service: "AVE", mode: train, runs: "fri,sun", times: ["12:30-13:11"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Sevilla, to: Córdoba, service: "AVE", mode: train, runs: "mon-fri", times: ["06:20-07:04", "17:07-17:49", "21:36-22:24"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Sevilla, to: Córdoba, service: "AVE", mode: train, runs: "mon-fri,sat", times: ["08:32-09:13"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Sevilla, to: Córdoba, service: "AVE", mode: train, runs: "mon-fri,sun", times: ["16:31-17:12", "19:32-20:14"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Sevilla, to: Córdoba, service: "AVE", mode: train, runs: "mon-thu", times: ["06:35-07:16"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Sevilla, to: Córdoba, service: "AVE", mode: train, runs: "sat", times: ["19:25-20:20"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Sevilla, to: Córdoba, service: "AVE", mode: train, runs: "sun", times: ["17:17-17:58"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Sevilla, service: "AVE", mode: train, times: ["08:16-09:10", "10:27-11:19", "10:59-11:52", "11:20-12:31", "12:41-13:35", "12:48-13:41",
+      "13:36-14:33", "14:04-15:14", "14:46-15:39", "15:05-16:00", "15:24-16:18", "17:03-17:55",
+      "17:46-18:38", "18:17-19:14", "19:04-19:57", "19:27-20:28", "19:46-20:39", "20:14-21:07",
+      "20:46-21:39", "20:47-21:52"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Sevilla, service: "AVE", mode: train, runs: "fri,sat,sun", times: ["13:46-14:39", "23:03-23:57"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Sevilla, service: "AVE", mode: train, runs: "mon-fri", times: ["06:20-07:12", "06:40-08:22", "07:52-08:49", "17:30-18:24"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Sevilla, service: "AVE", mode: train, runs: "mon-fri,sat", times: ["08:55-09:48", "09:03-10:14", "09:46-10:39", "11:47-12:40"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Sevilla, service: "AVE", mode: train, runs: "mon-fri,sun", times: ["15:46-16:39", "18:12-19:04", "21:52-22:45"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Sevilla, service: "AVE", mode: train, runs: "sat", times: ["21:50-22:50"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Sevilla, service: "AVE", mode: train, runs: "sun", times: ["09:16-10:08"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Malaga, to: Córdoba, service: "AVE", mode: train, times: ["09:12-10:22", "10:35-11:38", "11:56-12:48", "14:11-15:19", "15:38-16:41", "15:55-17:03",
+      "18:18-19:22", "18:47-19:56", "20:00-20:54", "20:28-21:45"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Malaga, to: Córdoba, service: "AVE", mode: train, runs: "fri,sat,sun", times: ["14:22-15:25"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Malaga, to: Córdoba, service: "AVE", mode: train, runs: "mon-fri", times: ["05:47-06:50", "06:35-07:47", "14:51-15:43", "16:21-17:25"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Malaga, to: Córdoba, service: "AVE", mode: train, runs: "mon-fri,sat", times: ["07:48-08:40"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Malaga, to: Córdoba, service: "AVE", mode: train, runs: "mon-fri,sun", times: ["09:27-10:31", "17:52-18:44"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Malaga, to: Córdoba, service: "AVE", mode: train, runs: "sat,sun", times: ["07:25-08:28"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Malaga, to: Córdoba, service: "AVE", mode: train, runs: "sun", times: ["21:00-21:52"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Malaga, service: "AVE", mode: train, times: ["08:40-10:02", "09:07-10:35", "10:16-11:24", "13:21-14:24", "13:51-15:03", "13:57-15:16",
+      "16:23-17:28", "18:25-19:41", "20:35-21:50", "21:05-22:17", "22:21-23:39"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Malaga, service: "AVE", mode: train, runs: "fri", times: ["23:06-00:10"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Malaga, service: "AVE", mode: train, runs: "fri,sat,sun", times: ["12:35-13:49"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Malaga, service: "AVE", mode: train, runs: "mon-fri", times: ["07:09-08:26", "17:54-19:13"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Malaga, service: "AVE", mode: train, runs: "mon-fri,sat", times: ["11:26-12:33"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Córdoba, to: Malaga, service: "AVE", mode: train, runs: "mon-fri,sun", times: ["14:21-15:25", "21:36-22:45"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Burgos, to: Vitoria-Gasteiz, service: "Intercity", mode: train, times: ["09:15-10:46", "09:43-10:58", "13:18-14:37", "14:58-16:21", "19:31-20:55"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Burgos, to: Vitoria-Gasteiz, service: "Intercity", mode: train, runs: "fri", times: ["19:23-20:50"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Burgos, to: Vitoria-Gasteiz, service: "Intercity", mode: train, runs: "mon-fri,sat", times: ["08:26-09:52"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Burgos, to: Vitoria-Gasteiz, service: "Intercity", mode: train, runs: "mon-fri,sun", times: ["16:29-17:44", "16:55-18:15", "21:43-23:00"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Burgos, to: Vitoria-Gasteiz, service: "Intercity", mode: train, runs: "sat", times: ["17:00-18:21"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Vitoria-Gasteiz, to: Burgos, service: "Intercity", mode: train, times: ["10:32-11:55", "14:03-15:28", "16:01-17:19", "18:43-20:16", "18:54-20:19"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Vitoria-Gasteiz, to: Burgos, service: "Intercity", mode: train, runs: "mon-fri", times: ["07:51-09:14"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Vitoria-Gasteiz, to: Burgos, service: "Intercity", mode: train, runs: "mon-fri,sat", times: ["07:40-08:59", "13:07-14:24"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Vitoria-Gasteiz, to: Burgos, service: "Intercity", mode: train, runs: "sun", times: ["13:06-14:22", "16:11-17:41", "17:20-18:42"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Leon, to: Oviedo, service: "Intercity", mode: train, times: ["13:43-14:51", "17:12-18:13", "21:14-22:22"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Leon, to: Oviedo, service: "Intercity", mode: train, runs: "mon-fri", times: ["09:27-10:33"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Leon, to: Oviedo, service: "Intercity", mode: train, runs: "mon-fri,sun", times: ["11:38-12:44", "18:45-19:48"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Leon, to: Oviedo, service: "Intercity", mode: train, runs: "sat", times: ["09:50-10:55"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Leon, to: Oviedo, service: "Intercity", mode: train, runs: "sun", times: ["09:29-12:11"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Oviedo, to: Leon, service: "Intercity", mode: train, times: ["11:40-12:44", "15:57-17:07", "18:56-20:07"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Oviedo, to: Leon, service: "Intercity", mode: train, runs: "mon-fri", times: ["06:29-07:34"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Oviedo, to: Leon, service: "Intercity", mode: train, runs: "mon-fri,sun", times: ["09:20-10:28", "17:40-18:51"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Oviedo, to: Leon, service: "Intercity", mode: train, runs: "sat", times: ["09:24-10:32"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: York, service: "LNER", mode: train, times: ["08:30-10:16", "09:03-11:03", "10:03-12:03", "10:33-12:26", "11:03-13:03", "12:03-14:03",
+      "12:30-14:16", "13:00-14:49", "13:03-15:03", "13:33-15:26", "14:03-16:03", "14:30-16:16",
+      "15:03-17:03", "16:00-18:03", "16:30-18:17", "17:03-19:03"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: York, service: "LNER", mode: train, runs: "fri", times: ["23:08-01:50"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: York, service: "LNER", mode: train, runs: "mon-fri", times: ["05:48-08:02", "06:33-08:27", "07:33-09:27", "07:48-09:55", "09:33-11:27", "09:47-11:50",
+      "10:30-12:16", "11:00-12:51", "11:33-13:27", "12:33-14:26", "14:33-16:27", "16:33-18:30",
+      "17:33-19:32", "18:00-20:03", "18:33-20:31", "18:45-20:52", "19:00-21:03", "19:27-21:14",
+      "19:33-21:29", "20:03-22:02", "20:33-22:28", "21:03-23:08", "22:03-00:14"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: York, service: "LNER", mode: train, runs: "mon-fri,sat", times: ["06:30-08:16", "07:03-09:03", "07:30-09:16", "07:45-09:51", "08:03-10:03", "08:33-10:26",
+      "09:30-11:16", "11:30-13:16", "11:47-13:52", "13:30-15:16", "13:47-15:51", "15:00-16:50",
+      "15:30-17:17", "15:33-17:27", "15:47-17:52", "17:00-18:49", "17:30-19:16", "19:30-21:18"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: York, service: "LNER", mode: train, runs: "mon-fri,sun", times: ["18:30-20:17"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: York, service: "LNER", mode: train, runs: "mon-thu", times: ["23:08-01:53"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: York, service: "LNER", mode: train, runs: "sat", times: ["05:48-08:03", "06:33-08:26", "07:33-09:30", "08:00-09:55", "09:33-11:28", "09:47-11:51",
+      "10:30-12:17", "11:00-12:49", "16:33-18:29", "17:33-19:30", "18:03-20:03", "18:30-20:16",
+      "18:33-20:30", "18:47-20:54", "19:00-21:02", "19:25-21:14", "19:33-21:26", "20:33-22:30",
+      "21:03-23:05"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: York, service: "LNER", mode: train, runs: "sat,sun", times: ["11:33-13:26", "12:33-14:27", "14:33-16:26", "20:03-22:03"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: York, service: "LNER", mode: train, runs: "sun", times: ["09:30-11:15", "09:33-11:26", "10:00-11:48", "10:30-12:15", "11:30-13:15", "11:43-13:53",
+      "13:30-15:15", "13:43-15:50", "14:58-16:49", "15:30-17:16", "15:33-17:26", "15:50-17:53",
+      "16:33-18:32", "17:00-18:47", "17:30-19:15", "17:34-19:29", "18:03-20:04", "18:33-20:32",
+      "19:00-20:48", "19:03-21:03", "19:30-21:19", "19:34-21:28", "20:33-22:27", "21:03-23:06",
+      "21:33-23:41", "22:03-00:09"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: London, service: "LNER", mode: train, times: ["15:55-18:01", "19:11-21:02"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: London, service: "LNER", mode: train, runs: "fri", times: ["22:02-00:34", "22:59-01:39"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: London, service: "LNER", mode: train, runs: "mon-fri", times: ["06:30-08:34", "07:00-09:17", "07:31-09:47", "08:18-10:17", "08:30-10:33", "08:56-11:02",
+      "09:17-11:10", "09:31-11:32", "10:08-12:06", "10:17-12:17", "10:31-12:31", "10:56-13:02",
+      "11:55-14:02", "12:32-14:31", "13:31-15:32", "14:11-16:07", "16:17-18:10", "16:32-18:31",
+      "17:11-19:07", "17:31-19:31", "17:55-20:01", "18:17-20:11", "20:32-22:47", "21:04-23:09",
+      "21:30-23:20"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: London, service: "LNER", mode: train, runs: "mon-fri,sat", times: ["04:40-07:00", "05:57-08:01", "06:10-08:16", "07:56-09:50", "08:04-10:03", "09:55-12:01",
+      "11:17-13:10", "11:31-13:32", "13:17-15:10", "13:55-16:02", "14:17-16:17", "14:31-16:32",
+      "14:56-17:02", "15:17-17:10", "15:31-17:32", "16:55-19:01", "17:17-19:17", "18:31-20:31",
+      "19:17-21:11", "19:31-21:31", "19:55-22:01"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: London, service: "LNER", mode: train, runs: "mon-fri,sun", times: ["12:17-14:11", "12:55-15:01", "20:18-22:10"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: London, service: "LNER", mode: train, runs: "mon-thu", times: ["22:02-00:35", "22:59-01:55"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: London, service: "LNER", mode: train, runs: "sat", times: ["06:31-08:39", "07:01-09:09", "07:30-09:47", "08:17-10:14", "08:31-10:32", "08:56-11:01",
+      "09:17-11:11", "10:11-12:09", "10:17-12:18", "10:31-12:30", "10:56-13:04", "11:55-14:03",
+      "12:17-14:12", "12:31-14:31", "12:55-15:02", "13:31-15:33", "14:11-16:06", "16:17-18:11",
+      "16:31-18:32", "17:11-19:06", "17:32-19:31", "17:55-20:02", "18:17-20:10", "20:16-22:09",
+      "20:30-22:47", "21:31-23:55"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: London, service: "LNER", mode: train, runs: "sat,sun", times: ["09:31-11:33", "18:55-21:01"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: London, service: "LNER", mode: train, runs: "sun", times: ["07:58-09:58", "08:55-10:58", "09:17-11:13", "09:55-12:02", "10:08-12:05", "10:17-12:11",
+      "10:31-12:33", "10:55-13:01", "11:17-13:12", "11:32-13:33", "11:55-14:01", "12:11-14:02",
+      "12:31-14:33", "13:17-15:11", "13:31-15:37", "13:55-15:59", "14:12-16:05", "14:17-16:12",
+      "14:31-16:33", "14:55-17:02", "15:16-17:11", "15:31-17:34", "16:12-18:05", "16:17-18:12",
+      "16:31-18:33", "16:55-18:59", "17:17-19:11", "17:31-19:33", "17:56-20:01", "18:17-20:09",
+      "18:31-20:33", "19:18-21:12", "19:31-21:33", "19:55-21:59", "20:31-22:45", "21:05-23:10",
+      "21:31-23:21", "22:16-00:51"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Leeds, to: York, service: "TPE TP507600", mode: train, times: ["09:13-09:36", "11:10-11:32", "11:13-11:36", "11:30-11:57", "12:10-12:32", "12:13-12:36",
+      "12:30-12:58", "12:41-13:07", "13:10-13:32", "13:13-13:36", "13:17-13:48", "13:30-13:57",
+      "14:10-14:32", "15:13-15:36", "15:17-15:48", "15:30-15:57", "16:10-16:32", "17:10-17:32",
+      "17:30-17:58", "18:10-18:32", "18:17-18:48", "18:30-18:57", "19:10-19:32", "19:13-19:36",
+      "19:30-19:57"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Leeds, to: York, service: "TPE TP507600", mode: train, runs: "fri", times: ["02:03-02:41", "19:17-19:49", "22:13-22:36", "22:30-23:07", "23:13-23:37", "23:30-23:55",
+      "23:33-00:10"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Leeds, to: York, service: "TPE TP507600", mode: train, runs: "mon-fri", times: ["01:09-01:46", "02:26-03:06", "04:17-04:54", "05:18-05:57", "05:52-06:16", "06:10-06:34",
+      "06:52-07:14", "07:01-07:34", "07:32-07:58", "08:10-08:33", "08:29-08:57", "08:43-09:07",
+      "09:10-09:33", "09:52-10:16", "10:10-10:33", "10:52-11:16", "11:52-12:16", "12:51-13:15",
+      "13:43-14:07", "14:13-14:36", "14:42-15:08", "14:52-15:15", "15:43-16:07", "15:52-16:16",
+      "16:43-17:09", "16:51-17:14", "17:17-17:49", "17:52-18:21", "18:14-18:37", "18:42-19:08",
+      "19:45-20:07", "19:52-20:16", "20:06-20:30", "20:30-20:59", "20:42-21:10", "21:06-21:30",
+      "21:17-21:56", "21:30-21:59", "22:47-23:22"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Leeds, to: York, service: "TPE TP507600", mode: train, runs: "mon-fri,sat", times: ["06:15-06:37", "06:18-06:52", "06:37-07:07", "07:15-07:38", "07:43-08:06", "07:46-08:14",
+      "07:51-08:19", "08:13-08:37", "08:17-08:48", "08:52-09:16", "09:17-09:48", "09:30-09:57",
+      "09:42-10:07", "10:13-10:36", "10:17-10:49", "10:30-10:57", "10:43-11:07", "11:17-11:48",
+      "11:42-12:07", "13:52-14:15", "14:17-14:50", "14:30-14:57", "15:10-15:32", "16:13-16:37",
+      "16:17-16:48", "16:30-16:58", "17:13-17:37", "17:42-18:07", "18:52-19:15", "20:17-20:49",
+      "20:52-21:14", "21:51-22:31"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Leeds, to: York, service: "TPE TP507600", mode: train, runs: "mon-fri,sun", times: ["12:17-12:48", "20:13-20:36", "21:14-21:36"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Leeds, to: York, service: "TPE TP507600", mode: train, runs: "mon-thu", times: ["01:43-02:40", "22:15-22:37", "23:54-00:35"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Leeds, to: York, service: "TPE TP507600", mode: train, runs: "mon-thu,sat,sun", times: ["19:17-19:48"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Leeds, to: York, service: "TPE TP507600", mode: train, runs: "sat", times: ["00:25-00:50", "01:20-01:47", "02:10-02:48", "04:29-04:54", "05:18-05:56", "05:52-06:15",
+      "06:51-07:13", "07:02-07:36", "07:32-08:01", "08:10-08:32", "08:30-08:57", "08:44-09:09",
+      "09:52-10:14", "10:52-11:14", "11:52-12:15", "12:17-12:50", "12:51-13:14", "13:43-14:08",
+      "14:13-14:37", "14:52-15:14", "15:41-16:07", "15:52-16:15", "16:43-17:08", "16:52-17:14",
+      "17:17-17:50", "17:52-18:20", "18:14-18:36", "19:46-20:08", "20:06-20:28", "20:13-20:35",
+      "20:30-20:58", "20:44-21:08", "21:13-21:37", "21:17-21:53", "21:30-21:57", "22:12-22:34",
+      "22:20-22:42", "22:30-23:03", "22:43-23:09", "23:29-23:52", "23:33-00:12", "23:53-00:15"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Leeds, to: York, service: "TPE TP507600", mode: train, runs: "sat,sun", times: ["09:10-09:32", "10:10-10:32", "14:42-15:07", "18:42-19:07", "19:52-20:15"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Leeds, to: York, service: "TPE TP507600", mode: train, runs: "sun", times: ["08:17-08:50", "08:41-09:07", "09:17-09:49", "09:30-10:03", "09:41-10:06", "09:53-10:15",
+      "10:13-10:35", "10:16-10:48", "10:31-10:58", "10:42-11:07", "10:51-11:15", "11:16-11:47",
+      "11:40-12:07", "11:51-12:13", "12:50-13:14", "13:40-14:06", "13:49-14:15", "14:14-14:35",
+      "14:17-14:49", "14:30-14:58", "14:51-15:14", "15:07-15:29", "15:42-16:07", "15:51-16:15",
+      "16:13-16:36", "16:17-16:49", "16:30-16:57", "16:41-17:06", "16:52-17:17", "17:13-17:36",
+      "17:17-17:48", "17:41-18:07", "17:49-18:15", "18:13-18:36", "18:49-19:13", "19:43-20:07",
+      "20:07-20:29", "20:17-20:48", "20:30-20:57", "20:41-21:06", "20:52-21:15", "21:17-21:48",
+      "21:30-21:58", "21:42-22:10", "21:49-22:14", "22:09-22:33", "22:17-22:51", "22:30-22:58",
+      "23:01-23:36", "23:16-23:38", "23:30-00:05", "23:54-00:18"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Leeds, service: "TPE TP500500", mode: train, times: ["09:49-10:12", "11:08-11:40", "12:08-12:40", "12:20-12:43", "12:49-13:12", "13:08-13:40",
+      "13:20-13:43", "13:24-13:53", "14:08-14:40", "14:20-14:43", "14:24-14:53", "15:08-15:40",
+      "15:20-15:43", "15:49-16:12", "16:08-16:40", "16:20-16:43", "16:24-16:53", "18:04-18:27",
+      "18:20-18:43", "18:49-19:12", "20:21-20:43"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Leeds, service: "TPE TP500500", mode: train, runs: "fri", times: ["02:35-03:15", "05:02-05:41", "22:21-22:55", "22:44-23:11", "23:19-23:47", "23:40-00:06"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Leeds, service: "TPE TP500500", mode: train, runs: "mon-fri", times: ["01:30-02:08", "05:42-06:22", "06:17-06:42", "06:42-07:06", "06:46-07:11", "09:42-10:04",
+      "10:07-10:40", "11:05-11:27", "11:46-12:09", "12:42-13:07", "14:41-15:06", "15:44-16:08",
+      "17:21-17:44", "17:42-18:04", "18:43-19:08", "19:07-19:41", "19:42-20:08", "20:07-20:40",
+      "20:41-21:04", "21:47-22:10"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Leeds, service: "TPE TP500500", mode: train, runs: "mon-fri,sat", times: ["05:32-05:59", "06:20-06:55", "06:37-07:03", "07:04-07:27", "07:08-07:39", "07:17-07:42",
+      "07:43-08:05", "07:49-08:13", "08:04-08:28", "08:08-08:40", "08:19-08:43", "08:22-08:55",
+      "08:41-09:08", "08:48-09:12", "09:08-09:40", "09:21-09:43", "09:24-09:53", "10:20-10:43",
+      "10:24-10:53", "10:42-11:04", "10:44-11:09", "11:21-11:43", "11:24-11:53", "12:04-12:27",
+      "13:04-13:27", "13:42-14:06", "13:45-14:13", "14:04-14:27", "14:48-15:12", "15:05-15:27",
+      "15:24-15:53", "16:04-16:27", "16:42-17:08", "16:48-17:12", "17:03-17:27", "17:07-17:40",
+      "17:25-17:56", "17:45-18:10", "18:09-18:40", "18:24-18:55", "19:04-19:27", "19:20-19:44",
+      "19:24-19:53", "19:49-20:12", "20:04-20:27", "20:24-20:54", "20:56-21:36", "21:08-21:46",
+      "21:24-21:54"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Leeds, service: "TPE TP500500", mode: train, runs: "mon-fri,sun", times: ["09:04-09:27", "10:04-10:27", "11:42-12:05", "12:24-12:53", "20:45-21:08", "22:05-22:28"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Leeds, service: "TPE TP500500", mode: train, runs: "mon-thu", times: ["02:33-03:15", "05:00-05:41", "22:11-23:25", "22:45-23:59", "23:40-00:18"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Leeds, service: "TPE TP500500", mode: train, runs: "sat", times: ["01:52-02:18", "02:52-03:18", "05:02-05:42", "05:16-05:54", "05:43-06:22", "06:17-06:43",
+      "06:46-07:10", "09:05-09:28", "09:43-10:06", "10:05-10:27", "11:04-11:27", "11:42-12:04",
+      "11:47-12:12", "12:24-12:55", "12:41-13:03", "15:44-16:06", "17:22-17:44", "17:42-18:05",
+      "18:42-19:08", "19:43-20:05", "20:42-21:07", "20:47-21:13", "21:48-22:10", "22:06-22:28",
+      "22:19-22:53", "23:15-23:50"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Leeds, service: "TPE TP500500", mode: train, runs: "sat,sun", times: ["10:08-10:40", "14:41-15:03", "19:08-19:40", "20:08-20:40"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Leeds, service: "TPE TP500500", mode: train, runs: "sun", times: ["08:15-08:38", "08:18-08:53", "08:34-08:57", "09:07-09:40", "09:10-09:43", "09:23-09:53",
+      "09:35-09:59", "10:14-10:43", "10:22-10:53", "10:35-10:57", "10:49-11:12", "11:04-11:28",
+      "11:20-11:43", "11:23-11:53", "11:48-12:12", "12:04-12:29", "12:43-13:05", "13:04-13:29",
+      "13:42-14:04", "13:48-14:12", "14:04-14:28", "14:49-15:12", "15:04-15:28", "15:24-15:54",
+      "15:42-16:04", "16:04-16:29", "16:40-17:02", "16:49-17:13", "17:04-17:29", "17:08-17:40",
+      "17:20-17:43", "17:24-17:53", "17:41-18:05", "17:48-18:12", "18:08-18:40", "18:24-18:53",
+      "18:42-19:04", "19:04-19:28", "19:21-19:43", "19:24-19:54", "19:42-20:05", "19:47-20:12",
+      "20:04-20:28", "20:24-20:55", "20:42-21:04", "20:47-21:31", "21:08-21:40", "21:24-21:53",
+      "21:49-22:12", "22:08-22:40", "23:19-23:45", "23:39-00:06"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Newcastle, to: York, service: "LNER", mode: train, times: ["08:58-09:52", "09:24-10:14", "09:27-10:28", "10:24-11:14", "10:58-11:52", "11:24-12:14",
+      "11:58-12:52", "12:02-13:01", "12:24-13:14", "12:27-13:28", "12:58-13:52", "13:24-14:14",
+      "13:58-14:53", "14:24-15:14", "14:27-15:28", "15:02-16:01", "15:24-16:14", "15:27-16:29",
+      "16:02-17:01", "16:24-17:14", "17:24-18:14", "17:58-18:52", "20:04-21:02"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Newcastle, to: York, service: "LNER", mode: train, runs: "mon-fri", times: ["04:21-05:37", "05:18-06:22", "05:56-06:57", "06:23-07:20", "06:27-07:28", "06:41-07:39",
+      "07:41-08:38", "07:58-08:52", "08:35-09:34", "08:40-09:38", "09:02-10:01", "10:02-11:03",
+      "10:34-11:34", "10:39-11:39", "11:40-12:39", "12:33-13:34", "13:37-14:39", "14:01-15:03",
+      "15:40-16:38", "16:27-17:28", "16:34-17:34", "16:38-17:39", "17:40-18:40", "18:27-19:29",
+      "18:33-19:35", "19:38-20:39", "19:43-20:44", "20:30-21:27", "20:58-22:00", "21:58-22:56",
+      "21:59-23:06", "22:41-23:59"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Newcastle, to: York, service: "LNER", mode: train, runs: "mon-fri,sat", times: ["04:35-05:53", "05:27-06:28", "06:01-07:01", "07:01-07:53", "07:04-08:01", "07:27-08:28",
+      "08:02-09:02", "08:24-09:14", "08:27-09:28", "09:40-10:38", "09:58-10:53", "10:27-11:28",
+      "13:02-14:01", "14:34-15:34", "14:41-15:39", "14:58-15:52", "16:58-17:52", "18:01-19:01",
+      "18:24-19:14", "19:02-20:01", "19:24-20:14", "19:27-20:28", "21:02-22:03"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Newcastle, to: York, service: "LNER", mode: train, runs: "mon-fri,sun", times: ["11:02-12:01", "11:27-12:29", "12:40-13:39", "13:27-14:29", "15:58-16:53", "17:02-18:01",
+      "17:27-18:28", "18:40-19:39", "18:58-19:52"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Newcastle, to: York, service: "LNER", mode: train, runs: "sat", times: ["04:21-05:38", "05:56-06:58", "06:22-07:21", "06:27-07:27", "06:40-07:39", "07:40-08:38",
+      "07:57-08:52", "08:35-09:33", "08:41-09:39", "09:02-10:02", "10:02-11:01", "10:33-11:34",
+      "10:40-11:38", "11:02-12:02", "11:27-12:28", "11:40-12:38", "12:34-13:34", "12:40-13:38",
+      "13:27-14:28", "13:40-14:39", "14:01-15:02", "15:38-16:39", "15:58-16:52", "16:27-17:30",
+      "16:33-17:36", "16:37-17:39", "17:01-18:01", "17:27-18:29", "18:27-19:28", "18:33-19:32",
+      "18:40-19:40", "18:58-19:53", "19:38-20:37", "19:43-20:43", "20:30-21:28", "21:24-22:31",
+      "21:57-23:01"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Newcastle, to: York, service: "LNER", mode: train, runs: "sat,sun", times: ["17:39-18:38"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Newcastle, to: York, service: "LNER", mode: train, runs: "sun", times: ["07:55-08:52", "08:00-09:01", "08:23-09:14", "08:26-09:28", "08:30-09:31", "09:01-10:02",
+      "09:36-10:33", "09:58-10:52", "10:01-11:01", "10:27-11:29", "10:40-11:37", "11:39-12:37",
+      "13:02-14:02", "13:40-14:38", "14:02-15:02", "14:39-15:38", "14:57-15:52", "15:40-16:37",
+      "16:27-17:29", "16:35-17:35", "16:40-17:38", "16:57-17:52", "18:02-19:01", "18:24-19:15",
+      "18:27-19:27", "18:33-19:31", "19:02-20:02", "19:24-20:15", "19:27-20:29", "19:38-20:35",
+      "19:41-20:43", "20:28-21:29", "20:48-22:03", "20:58-22:14", "21:51-23:24", "22:10-23:39"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Newcastle, service: "LNER", mode: train, times: ["10:19-11:08", "10:22-11:24", "11:06-12:00", "12:06-13:00", "12:22-13:24", "13:36-14:38",
+      "14:06-15:00", "14:22-15:24", "17:06-18:00", "18:06-19:00", "19:22-20:24"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Newcastle, service: "LNER", mode: train, runs: "fri", times: ["23:14-00:31"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Newcastle, service: "LNER", mode: train, runs: "mon-fri", times: ["05:45-06:46", "06:18-07:24", "06:36-07:33", "07:18-08:25", "08:24-09:26", "08:39-09:45",
+      "09:19-10:08", "09:30-10:35", "09:36-10:37", "10:36-11:38", "11:19-12:08", "11:22-12:25",
+      "11:30-12:35", "11:36-12:37", "13:06-14:01", "13:20-14:09", "13:23-14:25", "13:31-14:36",
+      "14:26-15:27", "14:30-15:35", "15:19-16:09", "15:22-16:26", "15:30-16:36", "15:36-16:38",
+      "16:29-17:36", "17:23-18:27", "17:35-18:37", "18:19-19:09", "18:22-19:24", "18:27-19:27",
+      "18:33-19:37", "19:19-20:09", "19:34-20:39", "19:37-20:41", "20:20-21:09", "20:23-21:27",
+      "20:35-21:40", "21:05-22:00", "21:21-22:12", "21:32-22:41", "21:45-22:45", "22:05-23:03",
+      "22:23-23:37", "22:31-23:52", "23:11-00:28", "23:23-00:49"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Newcastle, service: "LNER", mode: train, runs: "mon-fri,sat", times: ["00:17-01:38", "07:02-08:00", "08:06-09:00", "08:20-09:09", "08:30-09:35", "08:36-09:37",
+      "09:06-10:00", "09:22-10:24", "10:06-11:00", "10:26-11:27", "10:30-11:35", "12:19-13:11",
+      "12:26-13:27", "12:30-13:35", "12:36-13:37", "14:19-15:11", "14:36-15:37", "15:06-16:00",
+      "16:06-17:00", "16:19-17:08", "17:19-18:09", "17:30-18:35", "18:36-19:39", "19:06-20:00"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Newcastle, service: "LNER", mode: train, runs: "mon-fri,sun", times: ["16:22-17:24", "16:26-17:27", "16:36-17:38", "20:06-21:01", "20:32-21:30"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Newcastle, service: "LNER", mode: train, runs: "mon-thu", times: ["22:39-00:20"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Newcastle, service: "LNER", mode: train, runs: "sat", times: ["05:46-06:46", "06:18-07:23", "06:36-07:36", "07:19-08:25", "08:23-09:25", "08:39-09:44",
+      "09:19-10:09", "09:33-10:37", "09:36-10:39", "11:30-12:36", "11:36-12:38", "13:19-14:09",
+      "13:22-14:23", "13:30-14:36", "14:26-15:28", "14:29-15:35", "15:30-16:35", "15:36-16:37",
+      "16:22-17:26", "16:25-17:29", "16:30-17:35", "16:36-17:37", "17:22-18:27", "18:23-19:25",
+      "18:26-19:28", "18:32-19:37", "19:19-20:11", "19:33-20:37", "19:36-20:40", "20:06-21:00",
+      "20:23-21:12", "20:31-21:29", "20:34-21:39", "21:04-22:02", "21:20-22:15", "21:27-22:27",
+      "21:34-22:40", "22:05-23:08", "22:20-23:19", "22:50-00:04", "23:07-00:08", "23:13-00:17"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Newcastle, service: "LNER", mode: train, runs: "sat,sun", times: ["10:36-11:37", "11:18-12:08", "11:22-12:24", "13:06-14:00", "15:18-16:08", "15:22-16:24",
+      "17:36-18:37", "18:20-19:09"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: York, to: Newcastle, service: "LNER", mode: train, runs: "sun", times: ["09:05-10:00", "09:18-10:24", "09:33-10:32", "10:03-10:57", "10:29-11:35", "11:29-12:35",
+      "11:36-12:36", "12:19-13:08", "12:29-13:34", "12:36-13:38", "13:22-14:11", "13:25-14:27",
+      "13:30-14:35", "14:19-15:09", "14:30-15:36", "14:36-15:39", "14:42-15:45", "15:06-16:01",
+      "15:30-16:28", "15:34-16:42", "16:05-17:00", "16:19-17:10", "16:29-17:35", "17:19-18:08",
+      "17:22-18:24", "17:29-18:35", "18:23-19:24", "18:27-19:28", "18:34-19:32", "18:37-19:42",
+      "19:06-20:01", "19:19-20:10", "19:32-20:37", "19:36-20:39", "20:19-21:09", "20:22-21:25",
+      "20:25-21:27", "20:35-21:36", "21:06-22:00", "21:22-22:29", "21:28-22:56", "21:33-23:08",
+      "22:05-23:37", "22:22-23:52", "22:30-00:02", "23:08-00:41"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Newcastle, to: Edinburgh, service: "LNER", mode: train, times: ["13:03-14:27", "16:03-17:32", "19:41-21:09"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Newcastle, to: Edinburgh, service: "LNER", mode: train, runs: "mon-fri", times: ["05:26-07:15", "07:37-09:04", "08:05-09:38", "09:12-10:38", "09:39-11:09", "10:11-11:38",
+      "10:39-12:12", "11:03-12:30", "11:12-12:37", "12:40-14:11", "13:08-14:32", "13:14-14:39",
+      "14:12-15:38", "14:40-16:07", "15:08-16:35", "15:15-16:42", "16:11-17:36", "16:40-18:10",
+      "17:04-18:28", "17:40-19:11", "18:14-20:01", "18:40-20:05", "19:03-20:29", "20:14-21:40",
+      "20:43-22:14", "21:04-22:35", "21:12-22:40", "21:19-23:04", "21:34-23:07", "22:02-23:36",
+      "22:15-23:40", "23:05-00:38", "23:10-00:42"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Newcastle, to: Edinburgh, service: "LNER", mode: train, runs: "mon-fri,sat", times: ["06:16-07:58", "06:52-08:32", "07:18-09:01", "08:31-09:57", "09:03-10:28", "09:17-11:01",
+      "10:03-11:33", "11:15-12:59", "11:40-13:10", "12:03-13:32", "12:11-13:38", "13:17-14:59",
+      "14:03-15:34", "15:19-17:05", "15:40-17:09", "17:08-18:35", "17:11-18:41", "19:12-20:36"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Newcastle, to: Edinburgh, service: "LNER", mode: train, runs: "mon-fri,sun", times: ["13:40-15:10", "15:03-16:27", "18:03-19:33", "18:11-19:36", "20:03-21:34"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Newcastle, to: Edinburgh, service: "LNER", mode: train, runs: "sat", times: ["05:28-07:15", "07:40-09:10", "08:05-09:40", "09:12-10:41", "09:40-11:11", "10:12-11:38",
+      "10:42-12:13", "11:03-12:32", "11:12-12:38", "12:40-14:10", "13:08-14:38", "13:14-14:44",
+      "13:40-15:09", "14:11-15:38", "14:40-16:10", "15:03-16:28", "15:08-16:32", "15:15-16:39",
+      "16:10-17:35", "16:40-18:09", "17:03-18:29", "17:40-19:10", "18:03-19:31", "18:11-19:39",
+      "18:15-20:02", "18:41-20:06", "20:03-21:35", "20:13-21:39", "20:42-22:13", "21:08-22:35",
+      "21:15-22:44", "21:20-23:03", "21:35-23:06"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Newcastle, to: Edinburgh, service: "LNER", mode: train, runs: "sat,sun", times: ["19:03-20:30", "21:03-22:34"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Newcastle, to: Edinburgh, service: "LNER", mode: train, runs: "sun", times: ["08:42-10:25", "09:24-11:06", "10:02-11:31", "10:33-12:06", "11:02-12:29", "11:13-12:39",
+      "11:24-13:06", "11:40-13:11", "12:03-13:31", "12:08-13:33", "12:12-13:39", "12:39-14:09",
+      "13:11-14:38", "13:24-15:05", "14:03-15:31", "14:08-15:32", "14:15-15:41", "14:40-16:13",
+      "15:13-16:41", "15:24-17:06", "15:41-17:11", "16:08-17:33", "16:12-17:41", "16:31-17:59",
+      "17:02-18:27", "17:13-18:40", "17:24-19:05", "17:40-19:08", "18:39-20:10", "19:08-20:32",
+      "19:14-20:40", "19:18-20:58", "20:15-21:39", "20:41-22:10", "21:11-22:40", "21:32-23:01",
+      "21:39-23:13", "21:42-23:24", "22:09-23:36"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Newcastle, service: "LNER", mode: train, times: ["09:30-10:55", "10:00-11:21", "10:30-11:55", "11:00-12:21", "11:30-12:55", "12:00-13:21",
+      "13:00-14:21", "13:30-14:55", "14:00-15:21", "15:00-16:21", "15:30-16:55", "16:00-17:21",
+      "17:00-18:21", "17:30-18:55", "18:00-19:21", "18:30-20:02"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Newcastle, service: "LNER", mode: train, runs: "fri", times: ["16:08-17:55", "16:30-17:56"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Newcastle, service: "LNER", mode: train, runs: "mon-fri", times: ["06:02-07:32", "06:30-07:55", "08:08-09:35", "10:05-11:34", "10:08-11:52", "11:04-12:32",
+      "12:04-13:31", "14:06-15:32", "14:09-15:52", "14:30-15:56", "16:05-17:35", "19:00-20:27",
+      "19:20-20:45", "20:06-21:34", "20:20-21:54", "20:23-22:03", "21:00-22:38", "22:00-23:41"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Newcastle, service: "LNER", mode: train, runs: "mon-fri,sat", times: ["05:37-06:58", "05:43-07:20", "05:50-07:24", "06:26-07:49", "07:00-08:21", "07:03-08:38",
+      "07:30-08:55", "08:00-09:21", "08:26-09:52", "08:30-09:55", "09:00-10:21", "09:05-10:33",
+      "09:08-10:52", "11:25-12:51", "12:08-13:52", "12:30-13:55", "13:05-14:33", "15:04-16:36",
+      "15:26-16:52", "17:04-18:36", "17:33-19:16", "18:04-19:35"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Newcastle, service: "LNER", mode: train, runs: "mon-fri,sun", times: ["19:25-20:55"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Newcastle, service: "LNER", mode: train, runs: "mon-thu,sat,sun", times: ["16:30-17:55"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Newcastle, service: "LNER", mode: train, runs: "sat", times: ["06:02-07:33", "06:30-07:54", "08:08-09:36", "10:06-11:33", "10:09-11:52", "11:05-12:33",
+      "12:05-13:34", "14:04-15:32", "14:08-15:52", "16:05-17:33", "17:21-18:52", "19:00-20:28",
+      "20:16-21:54", "20:35-22:16", "20:56-22:21"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Newcastle, service: "LNER", mode: train, runs: "sat,sun", times: ["14:30-15:55"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Newcastle, service: "LNER", mode: train, runs: "sun", times: ["08:55-10:19", "09:00-10:23", "09:08-10:32", "10:08-11:35", "10:26-11:52", "11:07-12:35",
+      "12:05-13:36", "12:30-13:54", "13:06-14:34", "14:08-15:35", "14:26-15:52", "15:05-16:33",
+      "16:07-17:34", "16:26-17:52", "17:05-18:36", "18:05-19:36", "18:26-19:51", "19:00-20:26",
+      "19:33-21:16", "20:27-21:55", "20:30-22:05", "21:00-22:41", "21:08-22:48"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Inverness, service: "LNER", mode: train, runs: "mon-fri", times: ["08:38-12:07", "10:33-14:16", "13:32-17:02", "16:33-20:08", "17:33-21:23", "19:34-23:19"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Inverness, service: "LNER", mode: train, runs: "sat", times: ["08:37-12:07", "10:33-14:15", "13:33-17:02", "16:33-20:05", "17:36-21:14", "19:35-23:17"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Inverness, service: "LNER", mode: train, runs: "sun", times: ["09:25-13:19", "13:53-17:25", "15:52-19:10", "16:32-20:10"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Inverness, to: Edinburgh, service: "LNER", mode: train, runs: "mon-fri", times: ["04:54-09:38", "06:38-10:16", "09:42-13:14", "10:50-14:30", "18:52-22:15"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Inverness, to: Edinburgh, service: "LNER", mode: train, runs: "mon-fri,sat", times: ["07:55-11:16", "12:48-16:33"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Inverness, to: Edinburgh, service: "LNER", mode: train, runs: "sat", times: ["04:54-09:35", "06:44-10:15", "09:42-13:18", "10:50-14:28", "18:53-22:20"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Inverness, to: Edinburgh, service: "LNER", mode: train, runs: "sun", times: ["09:40-13:22", "10:52-14:06", "13:25-16:45", "15:21-18:37", "18:52-22:16"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Glasgow, to: Inverness, service: "SR040100", mode: train, runs: "mon-fri", times: ["10:08-13:25", "19:07-22:42"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Glasgow, to: Inverness, service: "SR040100", mode: train, runs: "mon-fri,sat", times: ["07:07-10:29", "12:07-15:29", "15:07-18:26"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Glasgow, to: Inverness, service: "SR040100", mode: train, runs: "sat", times: ["10:07-13:25", "19:06-22:42"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Glasgow, to: Inverness, service: "SR040100", mode: train, runs: "sun", times: ["11:11-14:29", "14:38-17:45", "18:03-21:26"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Inverness, to: Glasgow, service: "SR042300", mode: train, runs: "mon-fri", times: ["05:35-08:56", "14:50-18:14", "15:44-19:23", "17:25-20:44", "20:22-23:57"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Inverness, to: Glasgow, service: "SR042300", mode: train, runs: "mon-fri,sat", times: ["08:42-12:14"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Inverness, to: Glasgow, service: "SR042300", mode: train, runs: "sat", times: ["05:36-08:57", "14:50-18:15", "15:44-19:22", "17:25-20:45", "20:21-23:42"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Inverness, to: Glasgow, service: "SR042300", mode: train, runs: "sun", times: ["12:37-16:07", "16:25-19:42"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Inverness, service: "LNER", mode: train, runs: "mon-fri", times: ["12:03-20:08", "21:10-08:45"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Inverness, service: "LNER", mode: train, runs: "sat", times: ["12:03-20:05"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Inverness, service: "LNER", mode: train, runs: "sun", times: ["12:03-20:10", "21:00-08:45"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Inverness, to: London, service: "LNER", mode: train, runs: "mon-fri", times: ["20:40-08:00"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Inverness, to: London, service: "LNER", mode: train, runs: "mon-fri,sat", times: ["07:55-16:02"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Inverness, to: London, service: "LNER", mode: train, runs: "sun", times: ["09:40-18:01", "20:20-08:00"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Aberdeen, service: "LNER", mode: train, runs: "mon-fri", times: ["05:30-08:12", "07:30-10:06", "08:31-10:59", "09:30-11:52", "13:28-15:58", "14:32-17:06",
+      "16:29-19:00", "17:30-20:09", "18:14-20:44", "19:31-21:55", "20:34-23:10", "21:29-00:08"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Aberdeen, service: "LNER", mode: train, runs: "mon-fri,sat", times: ["05:28-07:57", "06:30-08:56", "10:31-13:03", "11:30-13:50", "15:30-17:54", "18:36-21:14"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Aberdeen, service: "LNER", mode: train, runs: "sat", times: ["05:30-08:13", "07:31-10:06", "08:29-10:59", "09:30-11:49", "13:30-15:58", "14:32-17:07",
+      "16:30-19:00", "17:33-20:09", "18:13-20:44", "19:30-21:55", "21:30-00:08"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Edinburgh, to: Aberdeen, service: "LNER", mode: train, runs: "sun", times: ["08:05-10:51", "09:10-11:48", "09:35-12:15", "10:50-13:26", "12:38-15:05", "14:34-17:11",
+      "16:00-18:38", "17:00-19:27", "18:13-20:43", "18:35-21:11", "21:00-23:37"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Aberdeen, to: Edinburgh, service: "LNER", mode: train, runs: "mon-fri", times: ["05:57-08:35", "07:10-09:38", "08:20-10:54", "09:05-11:23", "11:01-13:23", "12:07-14:28",
+      "13:11-15:29", "14:03-16:24", "14:52-17:25", "16:04-18:32", "18:18-20:49", "19:11-21:49",
+      "20:05-22:46", "21:06-23:30"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Aberdeen, to: Edinburgh, service: "LNER", mode: train, runs: "mon-fri,sat", times: ["07:52-10:25", "09:52-12:25", "21:35-23:59"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Aberdeen, to: Edinburgh, service: "LNER", mode: train, runs: "sat", times: ["05:57-08:28", "07:10-09:35", "08:20-10:55", "09:05-11:25", "11:01-13:22", "12:07-14:31",
+      "13:11-15:28", "14:03-16:25", "14:52-17:26", "16:04-18:33", "19:11-21:50", "20:05-22:48",
+      "21:06-23:32"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Aberdeen, to: Edinburgh, service: "LNER", mode: train, runs: "sun", times: ["09:47-12:24", "11:47-14:21", "12:44-15:23", "13:47-16:22", "15:08-17:42", "17:04-19:28",
+      "19:04-21:38", "20:08-22:42", "21:20-23:36"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Aberdeen, service: "LNER", mode: train, runs: "mon-fri", times: ["10:03-17:06", "16:00-23:10"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Aberdeen, service: "LNER", mode: train, runs: "mon-fri,sat", times: ["05:48-13:03", "14:03-21:14"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Aberdeen, service: "LNER", mode: train, runs: "sat", times: ["10:03-17:07"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Aberdeen, service: "LNER", mode: train, runs: "sun", times: ["10:03-17:11", "14:03-21:11"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Aberdeen, to: London, service: "LNER", mode: train, runs: "mon-fri", times: ["07:52-15:01"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Aberdeen, to: London, service: "LNER", mode: train, runs: "mon-fri,sat", times: ["09:52-17:02", "14:52-22:01"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Aberdeen, to: London, service: "LNER", mode: train, runs: "sat", times: ["07:52-15:02"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Aberdeen, to: London, service: "LNER", mode: train, runs: "sun", times: ["09:47-17:02", "11:47-18:59", "13:47-21:01"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Exeter, service: "GWR GW430300", mode: train, times: ["11:03-13:13", "13:03-15:13", "16:36-19:03"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Exeter, service: "GWR GW430300", mode: train, runs: "fri", times: ["23:45-03:08"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Exeter, service: "GWR GW430300", mode: train, runs: "mon-fri", times: ["06:00-08:44", "07:02-09:27", "08:03-10:08", "09:34-11:54", "10:03-12:04", "10:36-13:07",
+      "12:05-14:12", "12:35-15:08", "14:03-16:12", "14:36-16:59", "15:03-17:15", "16:03-18:15",
+      "17:03-19:15", "17:36-20:05", "18:36-21:09", "19:04-21:14", "20:03-22:29", "21:04-23:32"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Exeter, service: "GWR GW430300", mode: train, runs: "mon-fri,sat", times: ["09:03-11:12"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Exeter, service: "GWR GW430300", mode: train, runs: "mon-fri,sun", times: ["18:03-20:12"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Exeter, service: "GWR GW430300", mode: train, runs: "mon-thu", times: ["23:45-04:14"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Exeter, service: "GWR GW430300", mode: train, runs: "sat", times: ["08:03-10:11", "08:33-11:08", "10:03-12:13", "10:36-13:01", "12:03-14:10", "12:33-15:05",
+      "14:03-16:13", "14:36-17:01", "15:03-17:12", "16:03-18:18", "17:03-19:12", "18:03-20:13",
+      "19:03-21:34", "20:33-23:41"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Exeter, service: "GWR GW430300", mode: train, runs: "sat,sun", times: ["20:03-22:32"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: London, to: Exeter, service: "GWR GW430300", mode: train, runs: "sun", times: ["07:51-10:27", "08:33-11:05", "10:03-12:17", "10:36-13:03", "12:03-14:12", "12:36-15:02",
+      "14:03-16:10", "15:03-17:28", "16:03-18:11", "17:03-19:13", "19:03-21:13", "21:03-23:13",
+      "21:20-00:47", "23:50-03:44"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Exeter, to: London, service: "GWR GW121800", mode: train, runs: "fri", times: ["01:07-05:05", "11:43-14:17"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Exeter, to: London, service: "GWR GW121800", mode: train, runs: "mon-fri", times: ["05:52-08:36", "06:52-09:00", "07:52-09:56", "09:16-11:28", "09:44-12:07", "10:15-12:30",
+      "11:15-13:30", "12:15-14:30", "13:15-15:30", "13:42-16:17", "14:15-16:30", "14:43-17:08",
+      "15:15-17:30", "15:42-18:08", "16:15-18:26", "17:15-19:25", "17:52-20:24", "19:18-21:25",
+      "19:56-22:30", "20:25-23:55", "20:57-23:59"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Exeter, to: London, service: "GWR GW121800", mode: train, runs: "mon-thu", times: ["01:07-05:04"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Exeter, to: London, service: "GWR GW121800", mode: train, runs: "sat", times: ["01:28-05:17", "05:10-08:49", "07:00-09:33", "07:51-10:13", "07:57-10:32", "09:16-11:32",
+      "09:46-12:13", "10:16-12:32", "11:16-13:32", "11:44-14:12", "12:16-14:32", "13:16-15:32",
+      "13:45-16:12", "14:16-16:32", "15:16-17:32", "15:42-18:13", "16:16-18:32", "16:25-19:49",
+      "17:17-19:32", "17:53-20:33", "19:18-21:43", "19:25-22:58", "20:52-23:55"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Exeter, to: London, service: "GWR GW121800", mode: train, runs: "sun", times: ["08:30-11:04", "09:32-12:04", "10:14-12:32", "11:07-13:32", "12:06-14:32", "13:06-15:29",
+      "14:06-16:32", "15:18-17:32", "15:35-18:12", "16:15-18:29", "17:17-19:33", "17:40-20:12",
+      "18:15-20:33", "18:52-21:04", "19:15-21:33", "19:25-22:54", "20:50-23:33", "21:14-00:15"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Exeter, to: Penzance, service: "GWR GW111600", mode: train, runs: "fri", times: ["21:18-00:41"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Exeter, to: Penzance, service: "GWR GW111600", mode: train, runs: "mon-fri", times: ["04:37-07:55", "06:53-10:12", "08:09-11:12", "08:46-11:43", "10:12-13:07", "10:27-13:40",
+      "11:27-14:38", "12:06-15:03", "12:55-16:25", "14:14-17:14", "15:27-18:43", "16:14-19:25",
+      "17:17-20:16", "18:20-21:30", "19:20-22:27", "20:14-23:00", "20:31-23:40"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Exeter, to: Penzance, service: "GWR GW111600", mode: train, runs: "mon-fri,sat", times: ["07:42-10:38", "09:27-12:40", "14:49-17:42"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Exeter, to: Penzance, service: "GWR GW111600", mode: train, runs: "mon-thu", times: ["21:31-00:34"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Exeter, to: Penzance, service: "GWR GW111600", mode: train, runs: "sat", times: ["04:10-07:54", "06:28-09:35", "08:00-11:12", "08:34-11:41", "10:15-13:12", "10:28-13:35",
+      "12:15-15:13", "12:19-15:40", "14:15-17:14", "15:15-18:14", "16:15-19:12", "16:27-19:40",
+      "17:18-20:10", "17:27-20:49", "19:18-22:16", "20:15-23:15"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Exeter, to: Penzance, service: "GWR GW111600", mode: train, runs: "sun", times: ["10:29-13:30", "11:07-14:05", "11:26-14:29", "11:53-14:41", "12:18-15:09", "13:20-16:34",
+      "14:15-17:05", "15:27-18:33", "16:15-19:08", "16:27-19:32", "17:52-20:45", "18:14-21:08",
+      "18:27-21:37", "19:13-22:07", "20:15-23:12"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Penzance, to: Exeter, service: "GWR GW141000", mode: train, runs: "mon-fri", times: ["05:03-07:50", "05:40-08:52", "06:05-09:14", "07:45-10:51", "08:50-11:54", "09:10-12:12",
+      "10:20-13:13", "10:50-13:54", "11:15-14:25", "12:15-15:12", "12:50-15:55", "14:15-17:12",
+      "16:15-19:16", "16:50-19:49", "17:45-20:55", "18:13-21:03", "19:15-22:38", "21:45-01:01"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Penzance, to: Exeter, service: "GWR GW141000", mode: train, runs: "mon-fri,sat", times: ["07:10-10:13", "08:15-11:13"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Penzance, to: Exeter, service: "GWR GW141000", mode: train, runs: "sat", times: ["05:40-08:53", "06:12-09:13", "06:40-09:56", "08:50-11:58", "09:11-12:13", "10:15-13:15",
+      "10:48-13:53", "11:15-14:26", "12:17-15:13", "12:50-15:56", "13:50-16:56", "14:20-17:15",
+      "16:20-19:16", "17:44-20:51", "18:15-21:07"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Penzance, to: Exeter, service: "GWR GW141000", mode: train, runs: "sun", times: ["08:10-11:03", "08:47-11:55", "09:09-12:02", "10:12-13:05", "10:47-13:54", "11:30-14:25",
+      "11:49-14:54", "12:18-15:15", "13:49-16:54", "14:18-17:13", "14:50-18:03", "15:18-18:13",
+      "15:37-18:25", "16:18-19:13", "17:55-20:48", "20:25-23:33", "21:15-00:23"], query: "*", checked: 2026-12-13, source: transitous}

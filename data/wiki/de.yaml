@@ -9,6 +9,18 @@ Aarhus:
     Ostsee in der Region Jütland. 2017 war Århus zusammen mit Paphos auf Zypern Kulturhauptstadt Europas.
   title: Aarhus
   url: https://de.wikivoyage.org/wiki/Aarhus
+Aberdeen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1758861
+  section: Hintergrund
+  source: wikivoyage
+  text: Die Stadt Aberdeen liegt an der Nordseeküste in Schottland. Die Stadt liegt an den Mündungen der Flüsse
+    Dee und Don, welche hier in die Nordsee fließen. Sie gilt als Ölhauptstadt Großbritanniens, denn der Seehafen
+    ist Ausgangsort vieler Versorgungsschiffe für die Ölplattformen in der Nordsee. Daneben ist er auch ein wichtiger
+    Seehandelshafen.
+  title: Aberdeen
+  url: https://de.wikivoyage.org/wiki/Aberdeen
 Abrantes:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -481,6 +493,29 @@ Burgas:
     der Schwarzmeermarine und der Küstenwache. Die Stadt ist das Zentrum der bulgarischen Fischfang- und Fischverarbeitungsindustrie.
   title: Burgas
   url: https://de.wikivoyage.org/wiki/Burgas
+Burgos:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1769329
+  section: Hintergrund
+  source: wikivoyage
+  text: Burgos ist eine Stadt in Spanien im Norden der Provinz Burgos in der autonomen Region Kastilien-León. Burgos
+    ist Heimatort des mittelalterlichen Kriegers El Cid. Der Ort stieg im 11. Jahrhundert zur Krönungsstadt der
+    Könige von Kastilien auf. Die gigantischen gotische Kathedrale baute man im 13. Jahrhundert. Die Stadt und ihre
+    Burg war Opfer zweier Belagerungen.
+  title: Burgos
+  url: https://de.wikivoyage.org/wiki/Burgos
+Caen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1780234
+  section: Hintergrund
+  source: wikivoyage
+  text: Caen ist die Hauptstadt des Département Calvados. Sie liegt am Fluss Orne und ist gut 15 Kilometer von der
+    Mündung in den Ärmelkanal entfernt. Die Stadt Caen hat ihren Ursprung in einer alten keltischen Siedlung. Unter
+    Wilhelm dem Eroberer wuchs Caen beachtlich.
+  title: Caen
+  url: https://de.wikivoyage.org/wiki/Caen
 Cagliari:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -582,6 +617,16 @@ Cádiz:
     Archäologisch bewiesen ist eine Siedlung ab dem 8. Jahrhundert vor Christus.
   title: Cádiz
   url: https://de.wikivoyage.org/wiki/C%C3%A1diz
+Córdoba:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1771422
+  source: wikivoyage
+  text: Córdoba ist die Hauptstadt der gleichnamigen Provinz in Andalusien, Spanien. Hauptanziehungspunkt für Touristen
+    ist das Unesco-Weltkulturerbe der Mezquita, einer großen Moschee, in die eine Kirche gebaut wurde, sowie das
+    umliegende Altstadtviertel, die Juderia.
+  title: Córdoba (Spanien)
+  url: https://de.wikivoyage.org/wiki/C%C3%B3rdoba_%28Spanien%29
 Daugavpils:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -594,6 +639,17 @@ Daugavpils:
     wechselte die Zugehörigkeit mehrfach zwischen Polen-Litauen und dem Russischen Reich.
   title: Daugavpils
   url: https://de.wikivoyage.org/wiki/Daugavpils
+Dijon:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1788359
+  source: wikivoyage
+  text: Dijon ist die zentrale Stadt Burgunds und Hauptstadt des Départements Côte-d’Or. Gourmets in aller Welt
+    verbinden sie mit hervorragendem Senf und Johannisbeerlikör. Es ist aber auch eine sehenswerte und geschichtsträchtige
+    Stadt mit dem Herzogspalast aus dem 17. Jahrhundert, einer Innenstadt mit Patrizierhäusern aus dem Mittelalter
+    und der Renaissance sowie einem der bedeutendsten Kunstmuseen Frankreichs.
+  title: Dijon
+  url: https://de.wikivoyage.org/wiki/Dijon
 Donostia:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -713,6 +769,18 @@ Essen:
     (Stand 2012).
   title: Essen
   url: https://de.wikivoyage.org/wiki/Essen
+Exeter:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1744421
+  section: Hintergrund
+  source: wikivoyage
+  text: Exeter ist eine Stadt in der Grafschaft Devon im Westen von England. Die Stadt liegt am Fluss Exe nur wenige
+    Kilometer vom Ärmelkanal entfernt. In der Nähe befindet sich der Nationalpark Dartmoor. Um 50 n. Chr., 7 Jahre
+    nach der Invasion der Römer, wurde an strategisch günstiger Position an einer Furt durch den River Exe ein Fort
+    errichtet.
+  title: Exeter (England)
+  url: https://de.wikivoyage.org/wiki/Exeter_%28England%29
 Faro:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -988,6 +1056,16 @@ Interlaken:
     oder auf das Jungfraujoch.
   title: Interlaken
   url: https://de.wikivoyage.org/wiki/Interlaken
+Inverness:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1806017
+  source: wikivoyage
+  text: Inverness ist eine Stadt in Schottland. Sie ist die Hauptstadt der Highlands, sowohl informell als auch
+    formell als Verwaltungssitz des Bezirks Highlands. Die nördlichste Stadt der britischen Inseln ist für Reisende
+    der wichtigste Verkehrsknotenpunkt und das größte Versorgungszentrum im nördlichen Schottland.
+  title: Inverness
+  url: https://de.wikivoyage.org/wiki/Inverness
 Irun:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1705,6 +1783,18 @@ Oulu:
     ab – dies war das verheerendste der zehn Großfeuer der Geschichte. Im 19.
   title: Oulu
   url: https://de.wikivoyage.org/wiki/Oulu
+Oviedo:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1783303
+  section: Hintergrund
+  source: wikivoyage
+  text: Oviedo ist die Hauptstadt der spanischen Provinz Asturien. Als industriell geprägte Stadt gibt es außer
+    der Altstadt mit seiner Kathedrale wenig zu sehen. Im 8. Jahrhundert hatten die Mauren fast die gesamte iberische
+    Halbinsel erobert. Die Region nördlich des kantabrischen Gebirges konnten sie jedoch nicht unter ihre Herrschaft
+    bringen. Aus diesem Gebiet entstand das Königreich Asturien mit der Hauptstadt Oviedo.
+  title: Oviedo
+  url: https://de.wikivoyage.org/wiki/Oviedo
 Palermo:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1921,6 +2011,16 @@ Reggio di Calabria:
     ist mit rund 170.000 Einwohnern zugleich die größte Stadt Kalabriens und außerdem Universitätsstadt.
   title: Reggio di Calabria
   url: https://de.wikivoyage.org/wiki/Reggio_di_Calabria
+Rennes:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1797711
+  section: Hintergrund
+  source: wikivoyage
+  text: Rennes ist die Hauptstadt der Region Bretagne und die Präfektur des Departments Ille-et-Vilaine. Beim großen
+    Brand von 1720 wurden mehrere Stadtviertel zerstört. Sie wurden im einheitlichen Stil wiederaufgebaut.
+  title: Rennes
+  url: https://de.wikivoyage.org/wiki/Rennes
 Riga:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2417,6 +2517,18 @@ Toulouse:
     auch die Rote Stadt (frz. ville rose) genannt.
   title: Toulouse
   url: https://de.wikivoyage.org/wiki/Toulouse
+Tours:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1777387
+  section: Hintergrund
+  source: wikivoyage
+  text: Tours, die Hauptstadt von Indre-et-Loire, liegt in einer fruchtbaren Ebene am linken Ufer der Loire, über
+    welche eine 434 m lange, steinerne Brücke führt. Tours hieß zur Römerzeit Caesarodunum, später Turones und war
+    die Hauptstadt der Turones, kam dann unter westgotische und nachher unter fränkische Herrschaft und stand bis
+    in das 11. Jh. unter eignen Grafen.
+  title: Tours
+  url: https://de.wikivoyage.org/wiki/Tours
 Travemünde:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -2697,6 +2809,16 @@ Würzburg:
     liegt inmitten von Weinbergen, überragt von seinem Wahrzeichen, der Festung Marienberg am Main.
   title: Würzburg
   url: https://de.wikivoyage.org/wiki/W%C3%BCrzburg
+York:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1744916
+  source: wikivoyage
+  text: York ist eine historische Stadt im Norden von England, das mittelalterliche Stadtbild ist gut erhalten.
+    Die Stadt liegt im Vale of York in North Yorkshire. Nördlich der Stadt befindet sich der Nationalpark North
+    York Moors, östlich die Küste und im Westen der Höhenzug Pennines sowie der Ballungsraum Leeds/Bradford.
+  title: York
+  url: https://de.wikivoyage.org/wiki/York
 Zagreb:
   checked: '2026-12-11'
   fetched: '2026-11-13'

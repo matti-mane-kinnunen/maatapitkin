@@ -10,6 +10,16 @@ Aarhus:
     kaupunki, mutta vuoden 1970 kuntauudistuksessa kaupunkikäsitteestä luovuttiin Tanskassa.
   title: Aarhus
   url: https://fi.wikipedia.org/wiki/Aarhus
+Aberdeen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23722605
+  source: wikipedia
+  text: Aberdeen on kaupunki Skotlannin itärannikolla ja yksi Skotlannin 32 hallintoalueesta. Sitä ympäröi Aberdeenshire,
+    joka on kuitenkin oma erillinen hallintoalueensa. Aberdeen on Skotlannin kolmanneksi suurin kaupunki. Varsinaisessa
+    kaupungissa oli lähes 180 000 asukasta vuonna 2006, kun taas hallintoalueella eli 209 260 henkeä vuonna 2007.
+  title: Aberdeen
+  url: https://fi.wikipedia.org/wiki/Aberdeen
 Abrantes:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -472,6 +482,27 @@ Burgas:
     1878.
   title: Burgas
   url: https://fi.wikipedia.org/wiki/Burgas
+Burgos:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 21798025
+  source: wikipedia
+  text: Burgos on kaupunki Pohjois-Espanjassa, Kastilia ja Leónin itsehallintoalueella ja Burgosin maakunnan pääkaupunki.
+    Kaupungissa oli lähes 176 100 asukasta vuonna 2018, ja se sijaitsee noin 860 metrin korkeudella merenpinnasta.
+    Kaupunki on tunnettu 1200–1500-luvuilla rakennetusta goottilaisesta katedraalistaan, joka on 1000-luvun kansallissankarin
+    El Cidin hautapaikka.
+  title: Burgos
+  url: https://fi.wikipedia.org/wiki/Burgos
+Caen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23230814
+  source: wikipedia
+  text: Caen ( (ohje)) on 115 000 asukkaan kaupunki Luoteis-Ranskassa Calvadosin departementissa, Ala-Normandian
+    hallintoalueella. Kaikkiaan Caenin kaupunkialueella on 420 000 asukasta.lähde? Kaupunki tunnetaan Vilhelm Valloittajan
+    aikaisista rakennuksista ja hänen hautapaikastaan, sekä toisessa maailmansodassa vuonna 1944 kokemistaan iskuista.
+  title: Caen
+  url: https://fi.wikipedia.org/wiki/Caen
 Cagliari:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -567,6 +598,17 @@ Cádiz:
     Real.
   title: Cádiz
   url: https://fi.wikipedia.org/wiki/C%C3%A1diz
+Córdoba:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24286656
+  source: wikipedia
+  text: Córdoba on kaupunki Espanjassa, Andalusian itsehallintoalueella ja on Córdoban maakunnan pääkaupunki. Se
+    sijaitsee Guadalquivirjoen varrella. Córdoban asukasluku on 327 362 (1.1.2015). Córdoban vanhassakaupungissa
+    on useita jäänteitä kaupungin asemasta Córdoban kalifaatin pääkaupunkina. Jo Rooman vallan aikana Córdoba oli
+    Hispania Baetican pääkaupunki.
+  title: Córdoba (Espanja)
+  url: https://fi.wikipedia.org/wiki/C%C3%B3rdoba_%28Espanja%29
 Daugavpils:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -577,6 +619,15 @@ Daugavpils:
     rajoja. Maan pääkaupunkiin Riikaan on noin 230 km.
   title: Daugavpils
   url: https://fi.wikipedia.org/wiki/Daugavpils
+Dijon:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 22738233
+  source: wikipedia
+  text: Dijon ( (ohje)) on kaupunki Ranskassa, Côte-d’Orin departementissa, Burgundi-Franche-Comtén alueella. Kaupunki
+    on sekä Côte-d’Orin departementin pääkaupunki että Burgundin aluekeskus.
+  title: Dijon
+  url: https://fi.wikipedia.org/wiki/Dijon
 Donostia:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -686,6 +737,16 @@ Essen:
     mutta nykyisin niiden merkitys työllistäjänä on vähentynyt voimakkaasti.
   title: Essen
   url: https://fi.wikipedia.org/wiki/Essen
+Exeter:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24285925
+  source: wikipedia
+  text: Exeter on noin 130 000 asukkaan katedraalikaupunki (city) ja hallintopiiri Lounais-Englannissa. Se sijaitsee
+    Exejoen estuaarin alkupäässä, noin 16 kilometrin päässä Englannin kanaalista. Exeter on Devonin kreivikunnan
+    pääkaupunki ja Plymouthin ohella toinen Devonin kahdesta suuresta kaupungista.
+  title: Exeter
+  url: https://fi.wikipedia.org/wiki/Exeter
 Faro:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -948,6 +1009,17 @@ Interlaken:
     maan keskiosassa sijaitseva kaupunki on tunnettu matkailukohde. Aarejoki virtaa kaupungin läpi.
   title: Interlaken
   url: https://fi.wikipedia.org/wiki/Interlaken
+Inverness:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24034575
+  source: wikipedia
+  text: Inverness (gaeliksi Inbhir Nis) on ainoa Skotlannin Ylämailla sijaitseva kaupunki. Sen väkiluku vuonna 2001
+    oli 51 832. Matkailu on kaupungille tärkeä elinkeino. Kaupungin aseman sille myönsi kuningatar Elisabet II vuonna
+    2000. Inverness sijaitsee Loch Nessistä virtaavan Nessjoen suulla. Sen suojaisa luonnonsatama houkutti paikalle
+    asutusta jo 500-luvulla.
+  title: Inverness
+  url: https://fi.wikipedia.org/wiki/Inverness
 Irun:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1627,6 +1699,16 @@ Oulu:
     1605 perustettu Oulu on Pohjois-Suomen vanhin kaupunki.
   title: Oulu
   url: https://fi.wikipedia.org/wiki/Oulu
+Oviedo:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23370487
+  source: wikipedia
+  text: Oviedo (asturiaksi Uviéu) on Asturian itsehallintoalueen ja maakunnan pääkaupunki Pohjois-Espanjassa. Se
+    on alueen hallinnollinen ja taloudellinen keskus, joka tunnetaan myös yliopistokaupunkina. Kaupungin asukasluku
+    vuonna 2018 oli 220 020 ja pinta-ala noin 187 km². Munkit Máximo ja Fromestano perustivat kaupungin vuonna 761.
+  title: Oviedo
+  url: https://fi.wikipedia.org/wiki/Oviedo
 Palermo:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1820,6 +1902,17 @@ Reggio di Calabria:
     metropolikaupungin pääkaupunki. Kaupunki on liikenteellinen portti mantereelta Sisiliaan.
   title: Reggio di Calabria
   url: https://fi.wikipedia.org/wiki/Reggio_di_Calabria
+Rennes:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23507995
+  source: wikipedia
+  text: Rennes (galloksi Resnn, bretoniksi Roazhon) on Ille-et-Vilainen departementin sekä Bretagnen pääkaupunki
+    Ranskassa. Vuonna 2018 kaupungissa asui 217 728 asukasta. Siellä on mekaanista, elektronista, graafista ja autoteollisuutta.
+    Kaupungin ensimmäinen yliopisto perustettiin vuonna 1735. Sen lisäksi kaupungissa ovat muun muassa rautatieristeys,
+    arkkipiispanistuin ja oikeuspalatsi, joka on rakennettu 1618–1654.
+  title: Rennes
+  url: https://fi.wikipedia.org/wiki/Rennes
 Riga:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2286,6 +2379,17 @@ Toulouse:
     hän suurella todennäköisyydellä Finnairin työntekijä joka on tullut kouluttautumaan.
   title: Toulouse
   url: https://fi.wikivoyage.org/wiki/Toulouse
+Tours:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 22901056
+  source: wikipedia
+  text: Tours on kaupunki Ranskan keskiosissa, Loirejoen varressa, Orléansin ja Atlantin rannikon välissä. Alue
+    on tunnettua viininviljelyseutua. Toursissa oli 138 588 asukasta vuonna 2009. Toursin seudun ranskan kieltä
+    pidetään lähimpänä kirjakieltä olevana murteena.lähde? Kaupungin keskustassa on paljon puistoja, ja sitä kutsutaan
+    Ranskan puutarhakaupungiksi. Vanhassa kaupungissa on säilynyt keskiaikaisia taloja.lähde?
+  title: Tours
+  url: https://fi.wikipedia.org/wiki/Tours
 Travemünde:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -2545,6 +2649,17 @@ Würzburg:
     keskus.
   title: Würzburg
   url: https://fi.wikipedia.org/wiki/W%C3%BCrzburg
+York:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23671596
+  source: wikipedia
+  text: York on noin 165 000 asukkaan katedraalikaupunki (city) ja 211 000 asukkaan yhtenäishallintopiiri North
+    Yorkshiren kreivikunnassa Yorkshiren ja Humberinin alueella Pohjois-Englannissa. Yorkin kaupunki muodostaa viereisen
+    Earswickin kylän kanssa 196 000 asukkaan yhtenäisen kaupunkialueen. Yhtenäishallintopiiriin kuuluu Yorkin kaupungin
+    lisäksi maaseutua ja kyliä.
+  title: York
+  url: https://fi.wikipedia.org/wiki/York
 Zagreb:
   checked: '2026-12-11'
   fetched: '2026-11-13'

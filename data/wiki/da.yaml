@@ -10,6 +10,17 @@ Aarhus:
     Aarhus hovedsageligt indenfor den indre Ringgade.
   title: Aarhus
   url: https://da.wikipedia.org/wiki/Aarhus
+Aberdeen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 11831029
+  source: wikipedia
+  text: Aberdeen er en havneby i Skotland. Byen er Skotlands tredjestørste og har 200.680(2016) indbyggere. Byens
+    mest berømte uddannelsesinstitution er University of Aberdeen, der blev grundlagt i 1495. Byen rummer en række
+    museer bl.a. Aberdeen Art Gallery, Aberdeen Science Centre, Gordon Highlanders Museum, King's Museum, Marischal
+    Museum, Aberdeen Maritime Museum, The Tolbooth
+  title: Aberdeen
+  url: https://da.wikipedia.org/wiki/Aberdeen
 Abrantes:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -460,6 +471,26 @@ Burgas:
     årligt tusindvis af turister. Desuden er byens havn Bulgariens største.
   title: Burgas
   url: https://da.wikipedia.org/wiki/Burgas
+Burgos:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 11932920
+  source: wikipedia
+  text: Burgos er en by i regionen Castilien og Leon i det nordlige Spanien, med et indbyggertal på 177.402 (2025).
+    Byen ligger knap 250 kilometer nord for landets hovedstad Madrid. Burgos blev grundlagt i år 880. Vuelta a España
+    2021 begyndte i Burgos på grund af Katedralen i Burgos samme år fylder 800 år.
+  title: Burgos
+  url: https://da.wikipedia.org/wiki/Burgos
+Caen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12163753
+  source: wikipedia
+  text: Caen er en by og en kommune i det nordvestlige Frankrig. Den er administrativ hovedby (præfektur) for departementet
+    Calvados og hovedstad for den administrative region Basse-Normandie. Befolkningstallet er ca. 115.000, med en
+    total befolkning i det bymæssige område omkring 420 000. Indbyggerne kaldes Caennais.
+  title: Caen
+  url: https://da.wikipedia.org/wiki/Caen
 Cagliari:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -540,6 +571,16 @@ Cádiz:
     i provinsen af samme navn. Den har et indbyggertal på 109.950 (2025) indbyggere.
   title: Cádiz
   url: https://da.wikipedia.org/wiki/C%C3%A1diz
+Córdoba:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12079097
+  source: wikipedia
+  text: Córdoba er en by i Andalusien i Spanien med berømte mauriske bygningsværker. Byen er en af de ældste i Spanien,
+    og blev grundlagt før romernes tid. Den var hovedstad i Hispania Baetica, og Seneca og Lucan blev født der.
+    Efter den muslimske erobring blev Cordoba til hovedstad i al-Andalus.
+  title: Córdoba
+  url: https://da.wikipedia.org/wiki/C%C3%B3rdoba
 Daugavpils:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -550,6 +591,15 @@ Daugavpils:
     fra 1275.
   title: Daugavpils
   url: https://da.wikipedia.org/wiki/Daugavpils
+Dijon:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 11288245
+  source: wikipedia
+  text: Dijon er en by i det østlige Frankrig med omkring 150.000 indbyggere. Byen er préfecture (administrativ
+    by) i Côte-d'Or-départementet og den historiske hovedby i regionen Bourgogne. Byen er kendt for sin sennep.
+  title: Dijon
+  url: https://da.wikipedia.org/wiki/Dijon
 Donostia:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -650,6 +700,16 @@ Essen:
     slog sig ned i området. Det første stålværk i byen blev etableret i 1811.
   title: Essen
   url: https://da.wikipedia.org/wiki/Essen
+Exeter:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12136558
+  source: wikipedia
+  text: Exeter er en by og county town i Devon i det sydvestlige England. Den ligger nær floden Exe omkring 58 km
+    fra Plymouth og 105 km sydvest for Bristol. Byen har 124.180(2016) indbyggere. I Romersk Britannien blev Exeter
+    grundlagt som base for Legio II Augusta under Vespasian personlige kontrol, og de kaldte den Isca Dumnoniorum.
+  title: Exeter
+  url: https://da.wikipedia.org/wiki/Exeter
 Faro:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -890,6 +950,17 @@ Interlaken:
     570 meter over havets overflade.
   title: Interlaken
   url: https://da.wikipedia.org/wiki/Interlaken
+Inverness:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 11976891
+  source: wikipedia
+  text: Denne artikel omhandler byen i Skotland. Opslagsordet har også en anden betydning, se Inverness. Inverness
+    er den største by i det skotske højland i det nordvestlige Skotland. Byen er administrativt centrum i regionen
+    Highland. Fra 2001 til 2012 voksede befolkningstallet fra 40.969 til 46.969 ifølge World Population Review,
+    og det er dermed blandt Skotlands største byer.
+  title: Inverness
+  url: https://da.wikipedia.org/wiki/Inverness
 Irun:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1534,6 +1605,15 @@ Oulu:
     landet. Bortset fra Murmansk i Rusland, findes der ikke nogle større byer der ligger nordligere.
   title: Oulu
   url: https://da.wikipedia.org/wiki/Oulu
+Oviedo:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 11881063
+  source: wikipedia
+  text: Oviedo er hovedstad i den autonome region Asturien i Spanien. Under den Spanske borgerkrig blev Oviedo belejret
+    i 3 måneder. Formel 1 køren Fernando Alonso blev født her
+  title: Oviedo
+  url: https://da.wikipedia.org/wiki/Oviedo
 Palermo:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1734,6 +1814,15 @@ Reggio di Calabria:
     var hovedby i Calabrien indtil 1970, hvor Catanzaro overtog værdigheden. Reggio har 167.440(2026)indbyggere.
   title: Reggio di Calabria
   url: https://da.wikipedia.org/wiki/Reggio_di_Calabria
+Rennes:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 10304197
+  source: wikipedia
+  text: Rennes er Bretagnes hovedby. Det er Frankrigs ellevtestørste by med omkring 212.000 indbyggere. Den ligger
+    i departementet Ille-et-Vilaine ved floderne la Vilaine og la Rance.
+  title: Rennes
+  url: https://da.wikipedia.org/wiki/Rennes
 Riga:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -2177,6 +2266,15 @@ Toulouse:
     2001 eksploderede kemifabrikken AZF. Eksplosionen blev målt til 3,4 på Richterskalaen.
   title: Toulouse
   url: https://da.wikipedia.org/wiki/Toulouse
+Tours:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 11671834
+  source: wikipedia
+  text: Tours er hovedstad i det franske departement Indre-et-Loire. Byen ligger hvor floderne Cher og Loire mødes.
+    Cykelklassikeren Paris-Tours køres hvert år i oktober og er sæsonens sidste i Pro-Touren.
+  title: Tours
+  url: https://da.wikipedia.org/wiki/Tours
 Travemünde:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -2431,6 +2529,16 @@ Würzburg:
     sit 1300-årsjubilæum.
   title: Würzburg
   url: https://da.wikipedia.org/wiki/W%C3%BCrzburg
+York:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12147018
+  source: wikipedia
+  text: York eller City of York er en nordengelsk by med jern-, tekstil- og læderindustri. York har 208.400(2016)
+    indbyggere. Byen har et ærkebispesæde og en domkirke. York har et delvis middelalderligt præg med ringmur. Den
+    gotiske York Minster er Englands største middelalderlige kirke.
+  title: York
+  url: https://da.wikipedia.org/wiki/York
 Zagreb:
   checked: '2026-12-11'
   fetched: '2026-11-13'

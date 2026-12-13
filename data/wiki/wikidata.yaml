@@ -6,6 +6,12 @@ Aarhus:
   km: 0.8
   label: Aarhus
   wd: Q25319
+Aberdeen:
+  checked: '2026-12-13'
+  description: city in Scotland, United Kingdom
+  km: 0.7
+  label: Aberdeen
+  wd: Q36405
 Abrantes:
   checked: '2026-11-13'
   description: municipality in Santarém District, Portugal
@@ -272,6 +278,18 @@ Burgas:
   km: 1.4
   label: Burgas
   wd: Q6509
+Burgos:
+  checked: '2026-12-13'
+  description: municipality in Castile and Leon, Spain
+  km: 4.1
+  label: Burgos
+  wd: Q9580
+Caen:
+  checked: '2026-12-13'
+  description: commune in Calvados, France
+  km: 1.2
+  label: Caen
+  wd: Q41185
 Cagliari:
   checked: '2026-12-12'
   description: Italian municipality, capital of Sardinia
@@ -332,12 +350,24 @@ Cádiz:
   km: 1.0
   label: Cádiz
   wd: Q15682
+Córdoba:
+  checked: '2026-12-13'
+  description: municipality in the province of Córdoba, Spain
+  km: 0.8
+  label: Córdoba
+  wd: Q5818
 Daugavpils:
   checked: '2026-12-12'
   description: state city in south-eastern Latvia
   km: 1.0
   label: Daugavpils
   wd: Q80021
+Dijon:
+  checked: '2026-12-13'
+  description: city and commune in Côte-d'Or, France
+  km: 1.1
+  label: Dijon
+  wd: Q7003
 Donostia:
   checked: '2026-11-13'
   description: municipality in Basque Country, Spain
@@ -404,6 +434,12 @@ Essen:
   km: 0.1
   label: Essen
   wd: Q2066
+Exeter:
+  checked: '2026-12-13'
+  description: city in Devon, England
+  km: 1.3
+  label: Exeter
+  wd: Q134672
 Faro:
   checked: '2026-11-13'
   description: municipality in Portugal
@@ -554,6 +590,12 @@ Interlaken:
   km: 0.4
   label: Interlaken
   wd: Q68103
+Inverness:
+  checked: '2026-12-13'
+  description: city in the Highlands of Scotland, United Kingdom
+  km: 0.5
+  label: Inverness
+  wd: Q160493
 Irun:
   checked: '2026-11-13'
   description: municipality of Basque Country, Spain
@@ -938,6 +980,12 @@ Oulu:
   km: 0.7
   label: Oulu
   wd: Q47048
+Oviedo:
+  checked: '2026-12-13'
+  description: municipality of Asturias, Spain
+  km: 0.7
+  label: Oviedo
+  wd: Q14317
 Palermo:
   checked: '2026-11-13'
   description: capital of Sicily, Italy
@@ -1058,6 +1106,12 @@ Reggio di Calabria:
   km: 7.8
   label: Reggio Calabria
   wd: Q8471
+Rennes:
+  checked: '2026-12-13'
+  description: capital city of the region of Brittany, France
+  km: 1.4
+  label: Rennes
+  wd: Q647
 Riga:
   checked: '2026-11-13'
   description: capital and largest city of Latvia
@@ -1328,6 +1382,12 @@ Toulouse:
   km: 1.1
   label: Toulouse
   wd: Q7880
+Tours:
+  checked: '2026-12-13'
+  description: city and commune in Indre-et-Loire, Centre-Val de Loire, France
+  km: 0.5
+  label: Tours
+  wd: Q288
 Travemünde:
   checked: '2026-12-12'
   description: seaport and borough of Lübeck, Schleswig-Holstein, Germany
@@ -1484,6 +1544,12 @@ Würzburg:
   km: 1.0
   label: Würzburg
   wd: Q2999
+York:
+  checked: '2026-12-13'
+  description: city in North Yorkshire, England, United Kingdom
+  km: 1.1
+  label: York
+  wd: Q42462
 Zagreb:
   checked: '2026-11-13'
   description: capital city of Croatia

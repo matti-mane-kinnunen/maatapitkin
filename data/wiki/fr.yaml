@@ -12,6 +12,17 @@ Aarhus:
     elle a une des moyennes d'âge les plus basses d'Europe.
   title: Aarhus
   url: https://fr.wikivoyage.org/wiki/Aarhus
+Aberdeen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 242215170
+  source: wikipedia
+  text: Aberdeen (Obar Dheathain en gaélique écossais et Aiberdeen en scots) est la troisième ville d'Écosse, située
+    dans le Nord-Est de la Grande-Bretagne, sur les bords de la mer du Nord, grâce à laquelle elle est la capitale
+    européenne du pétrole offshore. Depuis 1891, Aberdeen possède officiellement le statut de cité, de council area
+    et région de lieutenance.
+  title: Aberdeen
+  url: https://fr.wikipedia.org/wiki/Aberdeen
 Abrantes:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -493,6 +504,28 @@ Burgas:
     centres économiques du littoral bulgare.
   title: Bourgas
   url: https://fr.wikipedia.org/wiki/Bourgas
+Burgos:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 672714
+  source: wikivoyage
+  text: Burgos est une ville du nord de l'Espagne, dans la Communauté autonome de Castille-et-León. Berceau de la
+    Vieille-Castille, elle est établie sur un plateau culminant à 900 mètres d'altitude. Peuplée par près de 180
+    000 personnes, elle est renommée pour son centre historique que domine la masse de la cathédrale Sainte-Marie,
+    une des plus célèbres du pays.
+  title: Burgos
+  url: https://fr.wikivoyage.org/wiki/Burgos
+Caen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 672490
+  section: Comprendre
+  source: wikivoyage
+  text: Caen est une ville du nord-ouest de la France, plus grande ville et chef-lieu de la région Normandie et
+    du département du Calvados. Elle se situe à environ 20 km de la mer et fait partie de la Communauté d’agglomération
+    de Caen-la-Mer. Caen est une ville principalement universitaire, donc très active pendant l'année scolaire.
+  title: Caen
+  url: https://fr.wikivoyage.org/wiki/Caen
 Cagliari:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -590,6 +623,18 @@ Cádiz:
     fondée sous le nom de Gadès en 1104 av.
   title: Cadix
   url: https://fr.wikivoyage.org/wiki/Cadix
+Córdoba:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 652348
+  source: wikivoyage
+  text: Cordoue est une ville de la Communauté autonome d'Andalousie, dans le sud de l'Espagne. Forte de près de
+    330 000 habitants, c'est la troisième plus importante ville de la région. Riche d'un important patrimoine monumental
+    hérité tant de la période arabo-andalouse que de celle qui a suivi la Reconquista, elle déploie ses maisons
+    traditionnelles blanchies à la chaux le long du Guadalquivir, au pied de son imposante cathédrale (ancienne
+    grande mosquée).
+  title: Cordoue
+  url: https://fr.wikivoyage.org/wiki/Cordoue
 Daugavpils:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -601,6 +646,17 @@ Daugavpils:
     Daugava. Elle est très proche des frontières lituanienne, biélorusse et russe.
   title: Daugavpils
   url: https://fr.wikipedia.org/wiki/Daugavpils
+Dijon:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 664112
+  source: wikivoyage
+  text: Dijon est le chef-lieu de la région de Bourgogne-Franche-Comté et la préfecture du département de la Côte-d'Or
+    ainsi que, anciennement, la capitale de la région historique du duché de Bourgogne. En 2018, l'Insee indique
+    qu'elle compte 156 854 habitants (sans doubles comptes) intra-muros et son aire métropolitaine « Dijon Métropole
+    » 253 859 habitants en 2017.
+  title: Dijon
+  url: https://fr.wikivoyage.org/wiki/Dijon
 Donostia:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -719,6 +775,16 @@ Essen:
     en 2010, avec toute la région de la Ruhr, dans le cadre du projet RUHR.2010 - Capitale européenne de la culture.
   title: Essen
   url: https://fr.wikipedia.org/wiki/Essen
+Exeter:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 237881769
+  source: wikipedia
+  text: Exeter est le chef-lieu du comté de Devon en Angleterre. La ville est située au nord-est de Plymouth. Sa
+    population est de 115 000 habitants. Connue pour son ancienne cathédrale et ses ports des XIIe et XIVe siècles,
+    Exeter possède le statut de cité.
+  title: Exeter
+  url: https://fr.wikipedia.org/wiki/Exeter
 Faro:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -984,6 +1050,17 @@ Interlaken:
     administratif d'Interlaken-Oberhasli. En 2025, elle compte 6 123 habitants.
   title: Interlaken
   url: https://fr.wikipedia.org/wiki/Interlaken
+Inverness:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 235162076
+  source: wikipedia
+  text: Inverness est le centre administratif du council area du Highland en Écosse et auparavant la capitale du
+    comté d'Inverness-shire et de l'ancienne région du Highland (ainsi que du district d'Inverness au sein de cette
+    région). Elle est, de manière plus générale, la plus grande ville et le pôle d'attraction de toute la région
+    des Highlands. La ville, qui a le statut de city, s'est autoproclamée capitale des Highlands.
+  title: Inverness (Écosse)
+  url: https://fr.wikipedia.org/wiki/Inverness_%28%C3%89cosse%29
 Irun:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1671,6 +1748,16 @@ Oulu:
     de Finlande. C'est le centre administratif, culturel et commercial de la Finlande du nord et du centre.
   title: Oulu
   url: https://fr.wikipedia.org/wiki/Oulu
+Oviedo:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241596740
+  source: wikipedia
+  text: Oviedo est une commune et la capitale de la communauté autonome et de la province des Asturies (qui est
+    également une principauté), en Espagne. En 2025, la ville compte 223 968 habitants. D'aventureux habitants d'Oviedo
+    ont baptisé du même nom trois villes au Paraguay, en République dominicaine et aux États-Unis.
+  title: Oviedo
+  url: https://fr.wikipedia.org/wiki/Oviedo
 Palermo:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1881,6 +1968,17 @@ Reggio di Calabria:
     C'est également le troisième pôle économique du Mezzogiorno continental.
   title: Reggio de Calabre
   url: https://fr.wikipedia.org/wiki/Reggio_de_Calabre
+Rennes:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 659439
+  source: wikivoyage
+  text: Rennes est une ville du nord ouest de la France, capitale de la Bretagne et préfecture d'Ille-et-Vilaine.
+    La population de la ville est de 227 830 habitants au recensement de 2022 et son aire urbaine compte 375 940
+    habitants en 2022. La situation démographique de la ville évolue à un rythme très élevé, l'aire urbaine accueillant
+    plus de 10 000 nouveaux résidents chaque année.
+  title: Rennes
+  url: https://fr.wikivoyage.org/wiki/Rennes
 Riga:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2372,6 +2470,16 @@ Toulouse:
     dont on tire bonbons et liqueurs.
   title: Toulouse
   url: https://fr.wikivoyage.org/wiki/Toulouse
+Tours:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 657464
+  source: wikivoyage
+  text: Tours est une ville du centre ouest de la France, la plus peuplée de la région Centre-Val de Loire et la
+    préfecture du département d'Indre-et-Loire. Capitale de la Touraine, elle fut longtemps bordée au Nord par la
+    Loire et au Sud par le Cher mais s'est, depuis une quarantaine d'années, étendue au delà de ces deux cours d'eau.
+  title: Tours
+  url: https://fr.wikivoyage.org/wiki/Tours
 Travemünde:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -2648,6 +2756,18 @@ Würzburg:
     patrimoine mondial de l'UNESCO).
   title: Wurtzbourg
   url: https://fr.wikivoyage.org/wiki/Wurtzbourg
+York:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 660333
+  section: Comprendre
+  source: wikivoyage
+  text: 'York est l''ancienne capitale du comté traditionnel du Yorkshire en Angleterre, et la capitale de l’autorité
+    unitaire de la Cité d’York (City of York). Ville UNESCO des arts médiatiques, York organise un festival pour
+    chaque occasion, célébrant tout ce qui a façonné la culture de la ville au fil des siècles: musique, danse,
+    chocolat, théâtre, littérature, courses de chevaux, médias numériques.'
+  title: York
+  url: https://fr.wikivoyage.org/wiki/York
 Zagreb:
   checked: '2026-12-11'
   fetched: '2026-11-13'

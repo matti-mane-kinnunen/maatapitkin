@@ -11,6 +11,16 @@ Aarhus:
     hamn.
   title: Århus
   url: https://sv.wikipedia.org/wiki/%C3%85rhus
+Aberdeen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59215535
+  source: wikipedia
+  text: Aberdeen är en hamnstad i nordöstra Skottland. Staden är administrativ huvudort för Aberdeenshire, även
+    om staden idag inte ligger i själva regionen. Aberdeen är Skottlands befolkningsmässigt tredje största stad,
+    med cirka 200 000 invånare. Staden utgör kärnan i kommunen Aberdeen City.
+  title: Aberdeen
+  url: https://sv.wikipedia.org/wiki/Aberdeen
 Abrantes:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -472,6 +482,28 @@ Burgas:
     viktig petrokemisk industri.
   title: Burgas
   url: https://sv.wikipedia.org/wiki/Burgas
+Burgos:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59523160
+  source: wikipedia
+  text: Burgos är en stad i Spanien, huvudstad i provinsen Burgos i den autonoma regionen Kastilien och León i norra
+    delen av landet, 210 km norr om huvudstaden Madrid. Staden ligger på Jakobsvägen, och korsas av floderna Arlanzón,
+    Pico och Vena. Antalet invånare är 177 402 (2025). Burgos är känd under namnen Caput Castellae (Kastiliens Huvud),
+    Camera regia (Kungliga rummet), Prima voce et fide (Först i tal och tro).
+  title: Burgos
+  url: https://sv.wikipedia.org/wiki/Burgos
+Caen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 54956970
+  source: wikipedia
+  text: Caen är en stad och kommun i departementet Calvados i regionen Normandie i nordvästra Frankrike, cirka 15
+    km söder om Engelska kanalen. Staden sträcker sig längs floden Orne. Caen är huvudort i departementet Calvados
+    och var administrativt centrum för den tidigare regionen Basse-Normandie. Kommunen är chef-lieu för 10 kantoner
+    och arrondissementet Caen. År 2023 hade Caen 109 400 invånare.
+  title: Caen
+  url: https://sv.wikipedia.org/wiki/Caen
 Cagliari:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -567,6 +599,17 @@ Cádiz:
     bebodd oavbrutet.
   title: Cádiz
   url: https://sv.wikipedia.org/wiki/C%C3%A1diz
+Córdoba:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59887599
+  source: wikipedia
+  text: Córdoba är en stad och kommun i regionen Andalusien i södra Spanien. Den ligger cirka 130 kilometer norr
+    om turistområdet Costa del Sol. Folkmängden uppgår till cirka 300 000 invånare. Córdoba är en industristad med
+    livsmedels-, metall- och kemisk industri. Staden är också bekant för sitt konsthantverk med rötter i den moriska
+    tiden – bland annat filigranarbeten i silver och speciell keramik.
+  title: Córdoba, Spanien
+  url: https://sv.wikipedia.org/wiki/C%C3%B3rdoba%2C_Spanien
 Daugavpils:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -577,6 +620,15 @@ Daugavpils:
     genom staden.
   title: Daugavpils
   url: https://sv.wikipedia.org/wiki/Daugavpils
+Dijon:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 55883982
+  source: wikipedia
+  text: Dijon är en stad och kommun i departementet Côte-d'Or i östra Frankrike och är huvudort i regionen Bourgogne-Franche-Comté.
+    Dijon är känd för Dijonsenap. År 2017 hade Dijon 156 920 invånare.
+  title: Dijon
+  url: https://sv.wikipedia.org/wiki/Dijon
 Donostia:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -683,6 +735,17 @@ Essen:
     Staden var Europeisk kulturhuvudstad 2010 tillsammans med städerna Pécs och Istanbul.
   title: Essen
   url: https://sv.wikipedia.org/wiki/Essen
+Exeter:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59705401
+  source: wikipedia
+  text: Exeter är en gammal stad (city) i distriktet med samma namn i Devon i sydvästra England. Staden hade 106
+    772 invånare (2001). Exeter är Devons huvudort och säte för det administrativa grevskapet Devon. Staden ligger
+    vid floden Exe, cirka 60 kilometer nordost om Plymouth och 110 kilometer sydväst om Bristol. Exeter var den
+    sydvästligaste romerska befästa orten i Britannia.
+  title: Exeter
+  url: https://sv.wikipedia.org/wiki/Exeter
 Faro:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -949,6 +1012,16 @@ Interlaken:
     grundlagt omkring år 1133. Interlaken var känt som Aarmühle fram till 1891.
   title: Interlaken
   url: https://sv.wikipedia.org/wiki/Interlaken
+Inverness:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 55035373
+  source: wikipedia
+  text: Inverness (Inbhir Nis på skotsk gaeliska vilket betyder "floden Ness' mynning") är en stad i norra Skottland.
+    Staden är administrativt centrum för kommunen Highland, och har cirka 47 000 invånare (2012). Staden ligger
+    där floden Ness mynnar i havsviken Moray Firth och är av den anledningen en naturlig knutpunkt för transport.
+  title: Inverness
+  url: https://sv.wikipedia.org/wiki/Inverness
 Irun:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1614,6 +1687,17 @@ Oulu:
     Till största delen finskatalande.
   title: Uleåborg
   url: https://sv.wikivoyage.org/wiki/Ule%C3%A5borg
+Oviedo:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 58010748
+  source: wikipedia
+  text: Oviedo är en stad och kommun i den autonoma regionen Asturien i nordvästra Spanien. Staden är regionens
+    huvudort och ligger cirka 372 kilometer nordväst om Madrid. Kommunen har 223 968 invånare (2025), på en yta
+    av 186,10 km². Oviedo ligger 25 kilometer ifrån Biscayabukten och utgör tillsammans med städerna Gijón och Avilés
+    ett av Spaniens största industridistrikt.
+  title: Oviedo
+  url: https://sv.wikipedia.org/wiki/Oviedo
 Palermo:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1824,6 +1908,17 @@ Reggio di Calabria:
     Kommunen hade 168 028 invånare (2025).
   title: Reggio di Calabria
   url: https://sv.wikipedia.org/wiki/Reggio_di_Calabria
+Rennes:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 55885138
+  source: wikipedia
+  text: Rennes är en stad och kommun i departementet Ille-et-Vilaine i regionen Bretagne i nordvästra Frankrike.
+    Staden är huvudort i såväl regionen Bretagne som departementet Ille-et-Vilaine. Staden delas in i elva kantoner.
+    År 2017 hade Rennes 216 815 invånare. Rennes ligger där floderna Ille och Vilaine flyter samman och är den viktigaste
+    hamnstaden i Bretagne. Det finns två universitet och även många skolor i Rennes.
+  title: Rennes
+  url: https://sv.wikipedia.org/wiki/Rennes
 Riga:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2308,6 +2403,17 @@ Toulouse:
     2015.
   title: Toulouse
   url: https://sv.wikipedia.org/wiki/Toulouse
+Tours:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 55187685
+  source: wikipedia
+  text: Tours, stad och kommun i mellersta Frankrike belägen vid Loires vänstra strand, mellan Orléans och Atlanten.
+    Staden är huvudstad i departementet Indre-et-Loire och har 139 259 invånare (2023). Det är en industri- och
+    utbildningsstad och ett kulturcentrum. Tours är mest känt för slaget vid Tours 732 och för katedralen som började
+    byggas 1170. Staden är också målgång i cykelloppet Paris-Tours.
+  title: Tours
+  url: https://sv.wikipedia.org/wiki/Tours
 Travemünde:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -2587,6 +2693,16 @@ Würzburg:
     invånare talar en frankisk dialekt.
   title: Würzburg
   url: https://sv.wikipedia.org/wiki/W%C3%BCrzburg
+York:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 92423
+  source: wikivoyage
+  text: 'York är en stad i Yorkshire i Storbritannien och en mycket populär turistort. Den historiskt och kulturellt
+    intresserade turisten kan här få sitt lystmäte. För nordbon är York en viktig stad sett ur historisk synvinkel:
+    danska vikingar var en gång mycket betydande invånare i dåtidens York, Jorvik.'
+  title: York
+  url: https://sv.wikivoyage.org/wiki/York
 Zagreb:
   checked: '2026-12-11'
   fetched: '2026-11-13'

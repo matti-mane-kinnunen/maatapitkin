@@ -7,7 +7,7 @@
   "2026-12-20"
  ],
  "draft": false,
- "departures": 18477,
+ "departures": 20733,
  "warnings": 0,
  "capitals": {
   "2026-12-15": {
@@ -28,10 +28,10 @@
   }
  },
  "places_reached": {
-  "2026-12-15": 247,
-  "2026-12-18": 247,
-  "2026-12-19": 247,
-  "2026-12-20": 247
+  "2026-12-15": 260,
+  "2026-12-18": 260,
+  "2026-12-19": 260,
+  "2026-12-20": 260
  },
  "reached": {
   "capitals": [
@@ -136,6 +136,7 @@
   ],
   "places": [
    "Aarhus",
+   "Aberdeen",
    "Abrantes",
    "Aix en Provence",
    "Algeciras",
@@ -180,6 +181,8 @@
    "Bucharest",
    "Budapest",
    "Burgas",
+   "Burgos",
+   "Caen",
    "Cagliari",
    "Cairnryan",
    "Cardiff",
@@ -190,7 +193,9 @@
    "Cluj-Napoca",
    "Copenhagen",
    "C\u00e1diz",
+   "C\u00f3rdoba",
    "Daugavpils",
+   "Dijon",
    "Donostia",
    "Dortmund",
    "Dresden",
@@ -202,6 +207,7 @@
    "Eger",
    "Entroncamento",
    "Essen",
+   "Exeter",
    "Faro",
    "Florence",
    "Foggia",
@@ -212,6 +218,7 @@
    "Geneve",
    "Genoa",
    "Glasgow",
+   "Gorna Oryahovitsa",
    "Granada",
    "Graz",
    "G\u00f6teborg",
@@ -225,6 +232,7 @@
    "Iasi",
    "Innsbruck",
    "Interlaken",
+   "Inverness",
    "Irun",
    "Istanbul",
    "Ivalo",
@@ -278,6 +286,7 @@
    "Naples",
    "Narva",
    "Narvik",
+   "Newcastle",
    "Nice",
    "Novi Sad",
    "Nuremberg",
@@ -288,6 +297,7 @@
    "Oslo",
    "Osnabr\u00fcck",
    "Oulu",
+   "Oviedo",
    "Palermo",
    "Palma",
    "Paris",
@@ -307,6 +317,7 @@
    "P\u00e9cs",
    "Rabat",
    "Regensburg",
+   "Rennes",
    "Riga",
    "Rimini",
    "Rome",
@@ -351,6 +362,7 @@
    "Torino",
    "Toru\u0144",
    "Toulouse",
+   "Tours",
    "Travem\u00fcnde",
    "Trieste",
    "Trondheim",
@@ -377,6 +389,7 @@
    "Warsaw",
    "Wroclaw",
    "W\u00fcrzburg",
+   "York",
    "Zagreb",
    "Zaragoza",
    "Z\u00fcrich",
@@ -394,7 +407,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 18477,
+   "departures": 20733,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -415,10 +428,10 @@
     }
    },
    "places_reached": {
-    "2026-12-15": 247,
-    "2026-12-18": 247,
-    "2026-12-19": 247,
-    "2026-12-20": 247
+    "2026-12-15": 260,
+    "2026-12-18": 260,
+    "2026-12-19": 260,
+    "2026-12-20": 260
    },
    "reached": {
     "capitals": [
@@ -523,6 +536,7 @@
     ],
     "places": [
      "Aarhus",
+     "Aberdeen",
      "Abrantes",
      "Aix en Provence",
      "Algeciras",
@@ -567,6 +581,8 @@
      "Bucharest",
      "Budapest",
      "Burgas",
+     "Burgos",
+     "Caen",
      "Cagliari",
      "Cairnryan",
      "Cardiff",
@@ -577,7 +593,9 @@
      "Cluj-Napoca",
      "Copenhagen",
      "C\u00e1diz",
+     "C\u00f3rdoba",
      "Daugavpils",
+     "Dijon",
      "Donostia",
      "Dortmund",
      "Dresden",
@@ -589,6 +607,7 @@
      "Eger",
      "Entroncamento",
      "Essen",
+     "Exeter",
      "Faro",
      "Florence",
      "Foggia",
@@ -599,6 +618,7 @@
      "Geneve",
      "Genoa",
      "Glasgow",
+     "Gorna Oryahovitsa",
      "Granada",
      "Graz",
      "G\u00f6teborg",
@@ -613,6 +633,7 @@
      "Iasi",
      "Innsbruck",
      "Interlaken",
+     "Inverness",
      "Irun",
      "Istanbul",
      "Ivalo",
@@ -666,6 +687,7 @@
      "Naples",
      "Narva",
      "Narvik",
+     "Newcastle",
      "Nice",
      "Novi Sad",
      "Nuremberg",
@@ -676,6 +698,7 @@
      "Oslo",
      "Osnabr\u00fcck",
      "Oulu",
+     "Oviedo",
      "Palermo",
      "Palma",
      "Paris",
@@ -695,6 +718,7 @@
      "P\u00e9cs",
      "Rabat",
      "Regensburg",
+     "Rennes",
      "Riga",
      "Rimini",
      "Rome",
@@ -738,6 +762,7 @@
      "Torino",
      "Toru\u0144",
      "Toulouse",
+     "Tours",
      "Travem\u00fcnde",
      "Trieste",
      "Trondheim",
@@ -764,6 +789,7 @@
      "Warsaw",
      "Wroclaw",
      "W\u00fcrzburg",
+     "York",
      "Zagreb",
      "Zaragoza",
      "Z\u00fcrich",
@@ -781,7 +807,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 18477,
+   "departures": 20733,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -802,10 +828,10 @@
     }
    },
    "places_reached": {
-    "2026-12-15": 247,
-    "2026-12-18": 247,
-    "2026-12-19": 247,
-    "2026-12-20": 247
+    "2026-12-15": 260,
+    "2026-12-18": 260,
+    "2026-12-19": 260,
+    "2026-12-20": 260
    },
    "reached": {
     "capitals": [
@@ -910,6 +936,7 @@
     ],
     "places": [
      "Aarhus",
+     "Aberdeen",
      "Abrantes",
      "Aix en Provence",
      "Algeciras",
@@ -954,6 +981,8 @@
      "Bucharest",
      "Budapest",
      "Burgas",
+     "Burgos",
+     "Caen",
      "Cagliari",
      "Cairnryan",
      "Cardiff",
@@ -963,7 +992,9 @@
      "Chisinau",
      "Cluj-Napoca",
      "C\u00e1diz",
+     "C\u00f3rdoba",
      "Daugavpils",
+     "Dijon",
      "Donostia",
      "Dortmund",
      "Dresden",
@@ -975,6 +1006,7 @@
      "Eger",
      "Entroncamento",
      "Essen",
+     "Exeter",
      "Faro",
      "Florence",
      "Foggia",
@@ -985,6 +1017,7 @@
      "Geneve",
      "Genoa",
      "Glasgow",
+     "Gorna Oryahovitsa",
      "Granada",
      "Graz",
      "G\u00f6teborg",
@@ -999,6 +1032,7 @@
      "Iasi",
      "Innsbruck",
      "Interlaken",
+     "Inverness",
      "Irun",
      "Istanbul",
      "Ivalo",
@@ -1052,6 +1086,7 @@
      "Naples",
      "Narva",
      "Narvik",
+     "Newcastle",
      "Nice",
      "Novi Sad",
      "Nuremberg",
@@ -1062,6 +1097,7 @@
      "Oslo",
      "Osnabr\u00fcck",
      "Oulu",
+     "Oviedo",
      "Palermo",
      "Palma",
      "Paris",
@@ -1081,6 +1117,7 @@
      "P\u00e9cs",
      "Rabat",
      "Regensburg",
+     "Rennes",
      "Riga",
      "Rimini",
      "Rome",
@@ -1125,6 +1162,7 @@
      "Torino",
      "Toru\u0144",
      "Toulouse",
+     "Tours",
      "Travem\u00fcnde",
      "Trieste",
      "Trondheim",
@@ -1151,6 +1189,7 @@
      "Warsaw",
      "Wroclaw",
      "W\u00fcrzburg",
+     "York",
      "Zagreb",
      "Zaragoza",
      "Z\u00fcrich",
@@ -1168,7 +1207,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 18477,
+   "departures": 20733,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -1189,10 +1228,10 @@
     }
    },
    "places_reached": {
-    "2026-12-15": 247,
-    "2026-12-18": 247,
-    "2026-12-19": 247,
-    "2026-12-20": 247
+    "2026-12-15": 260,
+    "2026-12-18": 260,
+    "2026-12-19": 260,
+    "2026-12-20": 260
    },
    "reached": {
     "capitals": [
@@ -1297,6 +1336,7 @@
     ],
     "places": [
      "Aarhus",
+     "Aberdeen",
      "Abrantes",
      "Aix en Provence",
      "Algeciras",
@@ -1341,6 +1381,8 @@
      "Bucharest",
      "Budapest",
      "Burgas",
+     "Burgos",
+     "Caen",
      "Cagliari",
      "Cairnryan",
      "Cardiff",
@@ -1351,7 +1393,9 @@
      "Cluj-Napoca",
      "Copenhagen",
      "C\u00e1diz",
+     "C\u00f3rdoba",
      "Daugavpils",
+     "Dijon",
      "Donostia",
      "Dortmund",
      "Dresden",
@@ -1363,6 +1407,7 @@
      "Eger",
      "Entroncamento",
      "Essen",
+     "Exeter",
      "Faro",
      "Florence",
      "Foggia",
@@ -1373,6 +1418,7 @@
      "Geneve",
      "Genoa",
      "Glasgow",
+     "Gorna Oryahovitsa",
      "Granada",
      "Graz",
      "G\u00f6teborg",
@@ -1387,6 +1433,7 @@
      "Iasi",
      "Innsbruck",
      "Interlaken",
+     "Inverness",
      "Irun",
      "Istanbul",
      "Ivalo",
@@ -1439,6 +1486,7 @@
      "Naples",
      "Narva",
      "Narvik",
+     "Newcastle",
      "Nice",
      "Novi Sad",
      "Nuremberg",
@@ -1449,6 +1497,7 @@
      "Oslo",
      "Osnabr\u00fcck",
      "Oulu",
+     "Oviedo",
      "Palermo",
      "Palma",
      "Paris",
@@ -1468,6 +1517,7 @@
      "P\u00e9cs",
      "Rabat",
      "Regensburg",
+     "Rennes",
      "Riga",
      "Rimini",
      "Rome",
@@ -1512,6 +1562,7 @@
      "Torino",
      "Toru\u0144",
      "Toulouse",
+     "Tours",
      "Travem\u00fcnde",
      "Trieste",
      "Trondheim",
@@ -1538,6 +1589,7 @@
      "Warsaw",
      "Wroclaw",
      "W\u00fcrzburg",
+     "York",
      "Zagreb",
      "Zaragoza",
      "Z\u00fcrich",
@@ -1555,7 +1607,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 18477,
+   "departures": 20733,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -1576,10 +1628,10 @@
     }
    },
    "places_reached": {
-    "2026-12-15": 247,
-    "2026-12-18": 247,
-    "2026-12-19": 247,
-    "2026-12-20": 247
+    "2026-12-15": 260,
+    "2026-12-18": 260,
+    "2026-12-19": 260,
+    "2026-12-20": 260
    },
    "reached": {
     "capitals": [
@@ -1684,6 +1736,7 @@
     ],
     "places": [
      "Aarhus",
+     "Aberdeen",
      "Abrantes",
      "Aix en Provence",
      "Algeciras",
@@ -1727,6 +1780,8 @@
      "Bucharest",
      "Budapest",
      "Burgas",
+     "Burgos",
+     "Caen",
      "Cagliari",
      "Cairnryan",
      "Cardiff",
@@ -1737,7 +1792,9 @@
      "Cluj-Napoca",
      "Copenhagen",
      "C\u00e1diz",
+     "C\u00f3rdoba",
      "Daugavpils",
+     "Dijon",
      "Donostia",
      "Dortmund",
      "Dresden",
@@ -1749,6 +1806,7 @@
      "Eger",
      "Entroncamento",
      "Essen",
+     "Exeter",
      "Faro",
      "Florence",
      "Foggia",
@@ -1759,6 +1817,7 @@
      "Geneve",
      "Genoa",
      "Glasgow",
+     "Gorna Oryahovitsa",
      "Granada",
      "Graz",
      "G\u00f6teborg",
@@ -1773,6 +1832,7 @@
      "Iasi",
      "Innsbruck",
      "Interlaken",
+     "Inverness",
      "Irun",
      "Istanbul",
      "Ivalo",
@@ -1826,6 +1886,7 @@
      "Naples",
      "Narva",
      "Narvik",
+     "Newcastle",
      "Nice",
      "Novi Sad",
      "Nuremberg",
@@ -1836,6 +1897,7 @@
      "Oslo",
      "Osnabr\u00fcck",
      "Oulu",
+     "Oviedo",
      "Palermo",
      "Palma",
      "Paris",
@@ -1855,6 +1917,7 @@
      "P\u00e9cs",
      "Rabat",
      "Regensburg",
+     "Rennes",
      "Riga",
      "Rimini",
      "Rome",
@@ -1899,6 +1962,7 @@
      "Torino",
      "Toru\u0144",
      "Toulouse",
+     "Tours",
      "Travem\u00fcnde",
      "Trieste",
      "Trondheim",
@@ -1925,6 +1989,7 @@
      "Warsaw",
      "Wroclaw",
      "W\u00fcrzburg",
+     "York",
      "Zagreb",
      "Zaragoza",
      "Z\u00fcrich",
@@ -1942,7 +2007,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 18477,
+   "departures": 20733,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -1963,10 +2028,10 @@
     }
    },
    "places_reached": {
-    "2026-12-15": 247,
-    "2026-12-18": 247,
-    "2026-12-19": 247,
-    "2026-12-20": 247
+    "2026-12-15": 260,
+    "2026-12-18": 260,
+    "2026-12-19": 260,
+    "2026-12-20": 260
    },
    "reached": {
     "capitals": [
@@ -2071,6 +2136,7 @@
     ],
     "places": [
      "Aarhus",
+     "Aberdeen",
      "Abrantes",
      "Aix en Provence",
      "Algeciras",
@@ -2115,6 +2181,8 @@
      "Bucharest",
      "Budapest",
      "Burgas",
+     "Burgos",
+     "Caen",
      "Cagliari",
      "Cairnryan",
      "Cardiff",
@@ -2125,7 +2193,9 @@
      "Cluj-Napoca",
      "Copenhagen",
      "C\u00e1diz",
+     "C\u00f3rdoba",
      "Daugavpils",
+     "Dijon",
      "Donostia",
      "Dortmund",
      "Dresden",
@@ -2137,6 +2207,7 @@
      "Eger",
      "Entroncamento",
      "Essen",
+     "Exeter",
      "Faro",
      "Florence",
      "Foggia",
@@ -2147,6 +2218,7 @@
      "Geneve",
      "Genoa",
      "Glasgow",
+     "Gorna Oryahovitsa",
      "Granada",
      "Graz",
      "G\u00f6teborg",
@@ -2161,6 +2233,7 @@
      "Iasi",
      "Innsbruck",
      "Interlaken",
+     "Inverness",
      "Irun",
      "Istanbul",
      "Ivalo",
@@ -2214,6 +2287,7 @@
      "Naples",
      "Narva",
      "Narvik",
+     "Newcastle",
      "Nice",
      "Novi Sad",
      "Nuremberg",
@@ -2224,6 +2298,7 @@
      "Oslo",
      "Osnabr\u00fcck",
      "Oulu",
+     "Oviedo",
      "Palermo",
      "Palma",
      "Patras",
@@ -2242,6 +2317,7 @@
      "P\u00e9cs",
      "Rabat",
      "Regensburg",
+     "Rennes",
      "Riga",
      "Rimini",
      "Rome",
@@ -2286,6 +2362,7 @@
      "Torino",
      "Toru\u0144",
      "Toulouse",
+     "Tours",
      "Travem\u00fcnde",
      "Trieste",
      "Trondheim",
@@ -2312,6 +2389,7 @@
      "Warsaw",
      "Wroclaw",
      "W\u00fcrzburg",
+     "York",
      "Zagreb",
      "Zaragoza",
      "Z\u00fcrich",
@@ -2329,7 +2407,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 18477,
+   "departures": 20733,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -2350,10 +2428,10 @@
     }
    },
    "places_reached": {
-    "2026-12-15": 247,
-    "2026-12-18": 247,
-    "2026-12-19": 247,
-    "2026-12-20": 247
+    "2026-12-15": 260,
+    "2026-12-18": 260,
+    "2026-12-19": 260,
+    "2026-12-20": 260
    },
    "reached": {
     "capitals": [
@@ -2458,6 +2536,7 @@
     ],
     "places": [
      "Aarhus",
+     "Aberdeen",
      "Abrantes",
      "Aix en Provence",
      "Algeciras",
@@ -2502,6 +2581,8 @@
      "Bucharest",
      "Budapest",
      "Burgas",
+     "Burgos",
+     "Caen",
      "Cagliari",
      "Cairnryan",
      "Cardiff",
@@ -2512,7 +2593,9 @@
      "Cluj-Napoca",
      "Copenhagen",
      "C\u00e1diz",
+     "C\u00f3rdoba",
      "Daugavpils",
+     "Dijon",
      "Donostia",
      "Dortmund",
      "Dresden",
@@ -2524,6 +2607,7 @@
      "Eger",
      "Entroncamento",
      "Essen",
+     "Exeter",
      "Faro",
      "Florence",
      "Foggia",
@@ -2534,6 +2618,7 @@
      "Geneve",
      "Genoa",
      "Glasgow",
+     "Gorna Oryahovitsa",
      "Granada",
      "Graz",
      "G\u00f6teborg",
@@ -2548,6 +2633,7 @@
      "Iasi",
      "Innsbruck",
      "Interlaken",
+     "Inverness",
      "Irun",
      "Istanbul",
      "Ivalo",
@@ -2601,6 +2687,7 @@
      "Naples",
      "Narva",
      "Narvik",
+     "Newcastle",
      "Nice",
      "Novi Sad",
      "Nuremberg",
@@ -2611,6 +2698,7 @@
      "Oslo",
      "Osnabr\u00fcck",
      "Oulu",
+     "Oviedo",
      "Palermo",
      "Palma",
      "Paris",
@@ -2630,6 +2718,7 @@
      "P\u00e9cs",
      "Rabat",
      "Regensburg",
+     "Rennes",
      "Riga",
      "Rimini",
      "Rostock",
@@ -2673,6 +2762,7 @@
      "Torino",
      "Toru\u0144",
      "Toulouse",
+     "Tours",
      "Travem\u00fcnde",
      "Trieste",
      "Trondheim",
@@ -2699,6 +2789,7 @@
      "Warsaw",
      "Wroclaw",
      "W\u00fcrzburg",
+     "York",
      "Zagreb",
      "Zaragoza",
      "Z\u00fcrich",
@@ -2716,7 +2807,7 @@
     "2026-12-20"
    ],
    "draft": false,
-   "departures": 18477,
+   "departures": 20733,
    "warnings": 0,
    "capitals": {
     "2026-12-15": {
@@ -2737,10 +2828,10 @@
     }
    },
    "places_reached": {
-    "2026-12-15": 247,
-    "2026-12-18": 247,
-    "2026-12-19": 247,
-    "2026-12-20": 247
+    "2026-12-15": 260,
+    "2026-12-18": 260,
+    "2026-12-19": 260,
+    "2026-12-20": 260
    },
    "reached": {
     "capitals": [
@@ -2847,6 +2938,7 @@
     ],
     "places": [
      "Aarhus",
+     "Aberdeen",
      "Abrantes",
      "Aix en Provence",
      "Algeciras",
@@ -2891,6 +2983,8 @@
      "Bucharest",
      "Budapest",
      "Burgas",
+     "Burgos",
+     "Caen",
      "Cagliari",
      "Cairnryan",
      "Cardiff",
@@ -2901,7 +2995,9 @@
      "Cluj-Napoca",
      "Copenhagen",
      "C\u00e1diz",
+     "C\u00f3rdoba",
      "Daugavpils",
+     "Dijon",
      "Donostia",
      "Dortmund",
      "Dresden",
@@ -2913,6 +3009,7 @@
      "Eger",
      "Entroncamento",
      "Essen",
+     "Exeter",
      "Faro",
      "Florence",
      "Foggia",
@@ -2923,6 +3020,7 @@
      "Geneve",
      "Genoa",
      "Glasgow",
+     "Gorna Oryahovitsa",
      "Granada",
      "Graz",
      "G\u00f6teborg",
@@ -2936,6 +3034,7 @@
      "Iasi",
      "Innsbruck",
      "Interlaken",
+     "Inverness",
      "Irun",
      "Istanbul",
      "Ivalo",
@@ -2989,6 +3088,7 @@
      "Naples",
      "Narva",
      "Narvik",
+     "Newcastle",
      "Nice",
      "Novi Sad",
      "Nuremberg",
@@ -2999,6 +3099,7 @@
      "Oslo",
      "Osnabr\u00fcck",
      "Oulu",
+     "Oviedo",
      "Palermo",
      "Palma",
      "Paris",
@@ -3018,6 +3119,7 @@
      "P\u00e9cs",
      "Rabat",
      "Regensburg",
+     "Rennes",
      "Riga",
      "Rimini",
      "Rome",
@@ -3062,6 +3164,7 @@
      "Torino",
      "Toru\u0144",
      "Toulouse",
+     "Tours",
      "Travem\u00fcnde",
      "Trieste",
      "Trondheim",
@@ -3088,6 +3191,7 @@
      "Warsaw",
      "Wroclaw",
      "W\u00fcrzburg",
+     "York",
      "Zagreb",
      "Zaragoza",
      "Z\u00fcrich",

@@ -12,6 +12,17 @@ Aarhus:
     stagioni, il carattere di Aarhus cambia di conseguenza.
   title: Aarhus
   url: https://it.wikivoyage.org/wiki/Aarhus
+Aberdeen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 912209
+  section: Da sapere
+  source: wikivoyage
+  text: Aberdeen (in scozzese Aiberdeen e in gaelico Obar Dheathain) è la terza città più popolosa della Scozia,
+    nel Regno Unito. Aberdeen ha una storia di almeno 8000 anni, ovvero quando vennero edificati dei villaggi preistorici
+    alla foce dei due fiumi Dee e Don, da cui ha origine il nome.
+  title: Aberdeen
+  url: https://it.wikivoyage.org/wiki/Aberdeen
 Abrantes:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -512,6 +523,29 @@ Burgas:
     La Neftochim è la più grande raffineria dei Balcani e appartiene alla LUKOIL, gigante russo del petrolio.
   title: Burgas
   url: https://it.wikivoyage.org/wiki/Burgas
+Burgos:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 923953
+  section: Da sapere
+  source: wikivoyage
+  text: Burgos è una città della comunità autonoma di Castiglia e León, capoluogo della provincia omonima. Burgos
+    è conosciuta per la sua cattedrale, che fa parte della sua designazione di patrimonio mondiale dell'UNESCO e
+    per costituire una tappa sulla diramazione francese del Cammino di Santiago. È più comunemente associata all'eroe
+    medievale El Cid, nato vicino a Burgos e sepolto nella cattedrale.
+  title: Burgos
+  url: https://it.wikivoyage.org/wiki/Burgos
+Caen:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 923760
+  section: Da sapere
+  source: wikivoyage
+  text: Caen è una città della Bassa Normandia, capoluogo del dipartimento di Calvados. Caen è una città universitaria
+    e quindi molto attiva. È una città moderna; quattro quinti furono demoliti nel 1944 e ricostruiti negli anni
+    Cinquanta e Sessanta. Rimangono tuttavia alcuni edifici antichi, soprattutto chiese.
+  title: Caen
+  url: https://it.wikivoyage.org/wiki/Caen
 Cagliari:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -614,6 +648,18 @@ Cádiz:
     di balli tradizionali molto sentiti quali il flamenco e dal patrimonio artistico del centro storico.
   title: Cadice
   url: https://it.wikivoyage.org/wiki/Cadice
+Córdoba:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 153672195
+  source: wikipedia
+  text: Cordova è un comune spagnolo di 319 515 abitanti situato nella comunità autonoma dell'Andalusia, sulla riva
+    del Guadalquivir e ai piedi della Sierra Morena. Fu la capitale di al-Andalus e, durante l'epoca d'oro islamica,
+    fu trasformata in un centro mondiale d'istruzione ed apprendimento, dando i natali ad importanti filosofi e
+    scienziati come Averroè, Ibn Hazm e Abu al-Qasim al-Zahrawi e diventando la città più grande d'Europa, superando
+    Costantinopoli.
+  title: Cordova
+  url: https://it.wikipedia.org/wiki/Cordova
 Daugavpils:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -625,6 +671,18 @@ Daugavpils:
     i natali all''artista Mark Rothko.'
   title: Daugavpils
   url: https://it.wikipedia.org/wiki/Daugavpils
+Dijon:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 923237
+  section: Da sapere
+  source: wikivoyage
+  text: Digione è il capoluogo della Borgogna. Digione è la città più grande della Borgogna. È conosciuta soprattutto
+    per la sua senape (dal nome della città), che non viene più prodotta nella sua area metropolitana, ma è ancora
+    una delle città più belle della Francia, e i suoi edifici storici e le sue strade secondarie non sono state
+    gravemente danneggiati dai bombardamenti nel Seconda guerra mondiale e sono in gran parte intatti.
+  title: Digione
+  url: https://it.wikivoyage.org/wiki/Digione
 Donostia:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -749,6 +807,17 @@ Essen:
     nome alle acciaierie della famiglia Krupp, che le gestirono per circa un secolo e 1/2, dal 1811 al 1960.
   title: Essen
   url: https://it.wikivoyage.org/wiki/Essen
+Exeter:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 153302420
+  source: wikipedia
+  text: Exeter è una città del Regno Unito, capoluogo della contea inglese del Devon. Anticamente compresa nella
+    Isca Dumnoniorum, è chiamata in cornico Karesk e in gallese Caerwysg. Semidistrutta dai bombardamenti nazisti
+    durante la seconda guerra mondiale, conserva numerose testimonianze di tutta la storia inglese. Il principale
+    monumento che ospita è la sua cattedrale, che le conferisce di diritto il titolo di città.
+  title: Exeter
+  url: https://it.wikipedia.org/wiki/Exeter
 Faro:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1030,6 +1099,17 @@ Interlaken:
     di Interlaken-Oberhasli, del quale è il capoluogo).
   title: Interlaken
   url: https://it.wikipedia.org/wiki/Interlaken
+Inverness:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 939115
+  section: Da sapere
+  source: wikivoyage
+  text: Inverness è il capoluogo delle Highlands scozzesi. Città industriale, sede di numerose industrie tradizionali
+    e anche high-tech, Inverness è una città dinamica in rapido sviluppo. Grazie al suo aeroporto dove operano le
+    linee aeree Easy Jet e Flybe, la città è considerata la principale porta d'accesso alle Highlands scozzesi.
+  title: Inverness
+  url: https://it.wikivoyage.org/wiki/Inverness
 Irun:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1747,6 +1827,15 @@ Oulu:
     salmone e il catrame di legno e per la sua produzione.
   title: Oulu
   url: https://it.wikivoyage.org/wiki/Oulu
+Oviedo:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 153534078
+  source: wikipedia
+  text: Oviedo (in spagnolo) o Uviéu (in asturiano) è una città di 220 020 abitanti della Spagna nord-occidentale,
+    capoluogo del Principato delle Asturie (l'antica Ovetum). È punto di arrivo del cammino di San Salvador.
+  title: Oviedo
+  url: https://it.wikipedia.org/wiki/Oviedo
 Palermo:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1969,6 +2058,18 @@ Reggio di Calabria:
     ed è, insieme a Atene, Cordova, San Francisco, Seul e Smirne, tagliato dal 38° parallelo.
   title: Reggio Calabria
   url: https://it.wikivoyage.org/wiki/Reggio_Calabria
+Rennes:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 941968
+  section: Da sapere
+  source: wikivoyage
+  text: Rennes è una città della Bretagna. Rennes non è spesso citata nelle guide turistiche, ma questa città di
+    medie dimensioni merita sicuramente una visita. La città è capitale della regione della Bretagna, regione unica
+    per il suo passato celtico e la sua cultura. Degli oltre 200 mila abitanti della città, circa 60 mila sono studenti.
+    Questo fatto fa sì che la città abbia una vibrante vita notturna.
+  title: Rennes
+  url: https://it.wikivoyage.org/wiki/Rennes
 Riga:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2484,6 +2585,17 @@ Toulouse:
     Alta Garonna nella regione Midi-Pirenei.
   title: Tolosa
   url: https://it.wikivoyage.org/wiki/Tolosa
+Tours:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 923133
+  section: Da sapere
+  source: wikivoyage
+  text: Tours è una città nella regione francese del Centro. Per quanti rifuggono i luoghi solitari, Tours rappresenta
+    un'ottima base per una visita ai vicini Castelli della Loira, che spesso giacciono in posizione isolata. Tours
+    ha infatti un aspetto vivace grazie alla presenza di numerosi studenti che frequentano i corsi della sua Università.
+  title: Tours
+  url: https://it.wikivoyage.org/wiki/Tours
 Travemünde:
   checked: '2026-12-12'
   fetched: '2026-12-12'
@@ -2783,6 +2895,17 @@ Würzburg:
     Germania, costruita nell'VIII secolo sul sito di un antico santuario pagano.
   title: Würzburg
   url: https://it.wikivoyage.org/wiki/W%C3%BCrzburg
+York:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 944192
+  section: Da sapere
+  source: wikivoyage
+  text: York è una città dell'Inghilterra situata nello Yorkshire e Humber, nella contea del North Yorkshire. York
+    è spesso classificata, insieme a Manchester, come la seconda città più visitata in Inghilterra dopo Londra ed
+    è, ovviamente, famosa per aver dato il nome alla città e allo Stato di New York negli Stati Uniti d'America.
+  title: York
+  url: https://it.wikivoyage.org/wiki/York
 Zagreb:
   checked: '2026-12-11'
   fetched: '2026-12-11'
