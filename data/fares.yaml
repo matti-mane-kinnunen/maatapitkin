@@ -68,12 +68,12 @@ passes:
 rules:
   # Morocco: not in Interrail (Matti, 12.12.2026) - trains there are "not included", priced as separate tickets
   - {countries: [MA, MA], cover: none}
-  # Eurostar (compulsory)
-  - {service: "^(EST|ES ?\\d|EUR ?\\d|EUROSTAR)", countries: [GB, "*"], fee: 35}
-  - {service: "^(EST|ES ?\\d|EUR ?\\d|EUROSTAR)", countries: [BE, FR], fee: 27}
-  - {service: "^(EST|ES ?\\d|EUR ?\\d|EUROSTAR)", countries: [BE, NL], fee: 22}
-  - {service: "^(EST|ES ?\\d|EUR ?\\d|EUROSTAR)", countries: [BE, DE], fee: 27}
-  - {service: "^(EST|ES ?\\d|EUR ?\\d|EUROSTAR)", fee: 32}                      # Paris - Amsterdam / Cologne
+  # Eurostar (compulsory). Eurostars are "EST ..." in our data; "ES 4xx" is European Sleeper (13.12.2026)
+  - {service: "^(EST\\b|EUROSTAR)", countries: [GB, "*"], fee: 35}
+  - {service: "^(EST\\b|EUROSTAR)", countries: [BE, FR], fee: 27}
+  - {service: "^(EST\\b|EUROSTAR)", countries: [BE, NL], fee: 22}
+  - {service: "^(EST\\b|EUROSTAR)", countries: [BE, DE], fee: 27}
+  - {service: "^(EST\\b|EUROSTAR)", fee: 32}                      # Paris - Amsterdam / Cologne
   # TGV and other French high-speed trains (compulsory)
   - {service: "^TGV", countries: [FR, IT], fee: 31}
   - {service: "^(TGV|ICE)", countries: [FR, DE], fee: 19}
@@ -90,6 +90,11 @@ rules:
   # Night trains: a berth to book (placeholder: the separate.night_berth value; the real fees
   # vary by train and berth, see interrail.com night-train reservation fees)
   - {service: "^(NJ|EN|ICN|RegioJet|Snälltåget|SJ|TCDD|94|93|Lov|402|493|Kyiv)", night: true, fee: night_berth}
+  # ... and the night trains the names above missed (13.12.2026): Nightjet, European Sleeper (also "ES 4xx"),
+  # Ankara Ekspresi, Kyiv - Budapest (D 40...), Chisinau - Bucharest (INT 401), Ukrainian UZ, the Sicily
+  # "LP... / ICN ...", Chopin (Warsaw - Vienna / Munich), Istanbul - Sofia 12503, Norway's F4/F5/F6 night trains.
+  # Only with the night flag, so day runs of the same names stay free.
+  - {service: "Nightjet|European Sleeper|^ES ?4\\d\\d|Ankara Ekspres|^D ?40\\d|^INT ?401|^UZ|/ ?ICN|Chopin|^12503|^F[456]$", night: true, fee: night_berth}
   # Not covered by Interrail
   - {service: "^(Flix|Lux|Kamil|Ecolines|Coach)", cover: none}
   # Swedish SJ long-distance trains: reservation with a pass (Claude, from memory - unverified), fee not collected
