@@ -190,6 +190,7 @@ places:
   Boden: {lat: 65.829, lon: 21.708, country: "SE", aliases: [Boden Centralstation, Boden C], db: 7400043}  # corrected by hand 31.10.2026
   Oulu: {lat: 65.012, lon: 25.486, country: "FI", morning_departure: "05:00", db: 1000069}  # IC 401 to Haparanda leaves 05:08, the only morning train to Sweden
   Haparanda: {lat: 65.834, lon: 24.130, country: SE, aliases: [Haaparanta]}  # station, set by hand; Finnish IC trains from Oulu via Tornio end here
+  Cherbourg: {lat: 49.634, lon: -1.621, country: FR, aliases: ["Cherbourg-en-Cotentin"]}  # station, set by hand 13.12.2026 (route to Ireland, Matti); not the Cherbourg in Australia
   Rotterdam: {lat: 51.925, lon: 4.469, country: NL, db: 8400530}  # main station, set by hand 17.11.2026 (100 largest cities)
   "The Hague": {lat: 52.081, lon: 4.324, country: NL, aliases: ["Den Haag", "'s-Gravenhage", "Den Haag Centraal"], db: 8496001}  # main station, set by hand 17.11.2026 (100 largest cities)
   Utrecht: {lat: 52.089, lon: 5.110, country: NL, aliases: ["Utrecht Centraal"], db: 8400621}  # main station, set by hand 17.11.2026 (100 largest cities)

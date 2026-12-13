@@ -1307,6 +1307,9 @@ Hendaye -> Paris : *
 Luxembourg -> Paris : *
 Lille -> Paris : *
 Paris -> Lille : *
+# -- Ireland via Cherbourg (Matti 13.12.2026)
+Paris -> Cherbourg : *
+Cherbourg -> Paris : *
 Bern -> Geneve : *
 Geneve -> Bern : *
 # Liechtenstein: train Zürich <-> Sargans, LIEmobil bus Sargans <-> Vaduz (Matti, 12.12.2026); hourly, entered as daily
