@@ -1373,3 +1373,7 @@ Lyon -> Strasbourg : *
 Lyon -> Brussels : *
 Wroclaw -> Warsaw : *
 Kolding -> Hamburg : *
+
+# -- Missing connections (Matti, 13.12.2026) --
+Rovaniemi -> Oulu : *
+Seinäjoki -> Vaasa : *
