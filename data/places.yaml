@@ -221,7 +221,7 @@ places:
   Tours: {lat: 47.390, lon: 0.694, country: FR}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
   Caen: {lat: 49.177, lon: -0.348, country: FR}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
   Córdoba: {lat: 37.889, lon: -4.789, country: ES, aliases: ["Cordoba"]}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
-  Burgos: {lat: 42.370, lon: -3.669, country: ES, aliases: ["Burgos Rosa Manzano"]}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti); Rosa Manzano station, outside the centre
+  Burgos: {lat: 42.370, lon: -3.669, country: ES, aliases: ["Burgos Rosa de Lima", "Rosa de Lima"]}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti); Burgos Rosa de Lima station, outside the centre
   Oviedo: {lat: 43.367, lon: -5.856, country: ES, aliases: ["Uviéu"]}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
   York: {lat: 53.958, lon: -1.093, country: GB}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
   Newcastle: {lat: 54.968, lon: -1.617, country: GB, aliases: ["Newcastle upon Tyne"]}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)

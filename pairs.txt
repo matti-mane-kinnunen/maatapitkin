@@ -1543,8 +1543,18 @@ Sevilla -> Córdoba : *
 Córdoba -> Sevilla : *
 Malaga -> Córdoba : *
 Córdoba -> Malaga : *
-Madrid -> Burgos : *
-Burgos -> Madrid : *
+#Madrid -> Burgos : *   # found nothing (13.12.2026); own times below
+Madrid -> Burgos : A 4087 07:20-09:13   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Madrid -> Burgos : IC 4687 08:40-10:25   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Madrid -> Burgos : AVE 5763 09:25-11:04   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Madrid -> Burgos : IC 4257 14:46-16:27   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Madrid -> Burgos : A 4167 17:37-19:29   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+#Burgos -> Madrid : *   # found nothing (13.12.2026); own times below
+Burgos -> Madrid : AVE 5080 06:40-08:13   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Burgos -> Madrid : IC 4056 09:16-11:04   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Burgos -> Madrid : A 4186 09:34-11:28   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Burgos -> Madrid : A 4086 11:57-13:51   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Burgos -> Madrid : AVE 5792 17:21-19:00   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
 Burgos -> Vitoria-Gasteiz : *
 Vitoria-Gasteiz -> Burgos : *
 Leon -> Oviedo : *

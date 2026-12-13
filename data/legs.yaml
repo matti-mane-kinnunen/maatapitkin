@@ -6049,3 +6049,13 @@ legs:
   - {from: Rosslare, to: Pembroke, dep: "20:45", arr: "00:46", service: "Irish Ferries 20:45", mode: ferry, checked: 2026-12-13, source: manual}
   - {from: Pembroke, to: Rosslare, dep: "14:45", arr: "18:46", service: "Irish Ferries 14:45", mode: ferry, checked: 2026-12-13, source: manual}
   - {from: Rosslare, to: Pembroke, dep: "08:45", arr: "12:46", service: "Irish Ferries 08:45", mode: ferry, checked: 2026-12-13, source: manual}
+  - {from: Madrid, to: Burgos, dep: "07:20", arr: "09:13", service: "A 4087", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Madrid, to: Burgos, dep: "08:40", arr: "10:25", service: "IC 4687", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Madrid, to: Burgos, dep: "09:25", arr: "11:04", service: "AVE 5763", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Madrid, to: Burgos, dep: "14:46", arr: "16:27", service: "IC 4257", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Madrid, to: Burgos, dep: "17:37", arr: "19:29", service: "A 4167", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Burgos, to: Madrid, dep: "06:40", arr: "08:13", service: "AVE 5080", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Burgos, to: Madrid, dep: "09:16", arr: "11:04", service: "IC 4056", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Burgos, to: Madrid, dep: "09:34", arr: "11:28", service: "A 4186", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Burgos, to: Madrid, dep: "11:57", arr: "13:51", service: "A 4086", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Burgos, to: Madrid, dep: "17:21", arr: "19:00", service: "AVE 5792", mode: train, checked: 2026-12-13, source: manual}
