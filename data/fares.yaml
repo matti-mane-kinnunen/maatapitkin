@@ -86,7 +86,7 @@ rules:
   - {service: "^(FR|FA)\\b|^FR ?\\d|^Frecciarossa", fee: 13}
   - {service: "^FB\\b|^FB ?\\d|^Frecciabianca", fee: 10}
   - {service: "(^|/ ?)AVE\\b", fee: 10}                                          # AVE 10, also France - Spain "AVE INT" (Matti 13.12.2026)
-  - {service: "^(EUROMED|Alvia|ALVIA|Avant|AVANT|AVLO)", countries: [ES, ES], fee: 10}  # assumed as AVE (not checked)
+  - {service: "^(EUROMED|Alvia|ALVIA|Avant|AVANT|AVLO?\\b)", countries: [ES, ES], fee: 10}  # assumed as AVE (not checked); "AVL 4121" (Avlo) as bahn.de writes it
   # Spain, Portugal, Italy, France, Sweden, Croatia: compulsory seat reservations (Matti 13.12.2026)
   - {service: "^(Intercity|IC\\b|A ?\\d|Renfe|IR\\b)", countries: [ES, ES], fee: 5}     # Renfe Intercity, Media Distancia ...
   - {service: "^(AP|IC)\\b", countries: [PT, "*"], fee: 5}                                  # Alfa Pendular, Intercidades (also to Vigo / Santiago)

@@ -6059,3 +6059,13 @@ legs:
   - {from: Burgos, to: Madrid, dep: "09:34", arr: "11:28", service: "A 4186", mode: train, checked: 2026-12-13, source: manual}
   - {from: Burgos, to: Madrid, dep: "11:57", arr: "13:51", service: "A 4086", mode: train, checked: 2026-12-13, source: manual}
   - {from: Burgos, to: Madrid, dep: "17:21", arr: "19:00", service: "AVE 5792", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Madrid, to: Oviedo, dep: "07:04", arr: "10:33", service: "A 4261", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Madrid, to: Oviedo, dep: "09:15", arr: "12:44", service: "A 4091", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Madrid, to: Oviedo, dep: "11:23", arr: "14:51", service: "AVL 4121", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Madrid, to: Oviedo, dep: "14:59", arr: "18:13", service: "AVE 4151", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Madrid, to: Oviedo, dep: "16:37", arr: "19:48", service: "AVE 4161", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Oviedo, to: Madrid, dep: "06:29", arr: "09:37", service: "AVE 4060", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Oviedo, to: Madrid, dep: "09:20", arr: "12:52", service: "A 4080", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Oviedo, to: Madrid, dep: "11:40", arr: "15:00", service: "AVE 4110", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Oviedo, to: Madrid, dep: "15:57", arr: "19:24", service: "A 4140", mode: train, checked: 2026-12-13, source: manual}
+  - {from: Oviedo, to: Madrid, dep: "17:40", arr: "21:12", service: "A 4170", mode: train, checked: 2026-12-13, source: manual}

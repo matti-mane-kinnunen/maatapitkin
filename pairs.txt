@@ -1559,8 +1559,18 @@ Burgos -> Vitoria-Gasteiz : *
 Vitoria-Gasteiz -> Burgos : *
 Leon -> Oviedo : *
 Oviedo -> Leon : *
-Madrid -> Oviedo : *
-Oviedo -> Madrid : *
+#Madrid -> Oviedo : *   # found nothing (13.12.2026); own times below
+Madrid -> Oviedo : A 4261 07:04-10:33   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Madrid -> Oviedo : A 4091 09:15-12:44   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Madrid -> Oviedo : AVL 4121 11:23-14:51   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Madrid -> Oviedo : AVE 4151 14:59-18:13   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Madrid -> Oviedo : AVE 4161 16:37-19:48   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+#Oviedo -> Madrid : *   # found nothing (13.12.2026); own times below
+Oviedo -> Madrid : AVE 4060 06:29-09:37   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Oviedo -> Madrid : A 4080 09:20-12:52   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Oviedo -> Madrid : AVE 4110 11:40-15:00   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Oviedo -> Madrid : A 4140 15:57-19:24   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
+Oviedo -> Madrid : A 4170 17:40-21:12   # Matti, bahn.de 13.12.2026 (Madrid-Chamartín); Transitious found none; every day assumed
 London -> York : *
 York -> London : *
 Leeds -> York : *
