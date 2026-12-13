@@ -249,7 +249,7 @@ places:
   Kristiansand: {lat: 58.145, lon: 7.989, country: NO}  # set by hand 13.12.2026 (Nordic countries, Matti)
   Odense: {lat: 55.402, lon: 10.386, country: DK}  # set by hand 13.12.2026 (Nordic countries, Matti)
   Aalborg: {lat: 57.043, lon: 9.917, country: DK, aliases: ["Ålborg"]}  # set by hand 13.12.2026 (Nordic countries, Matti)
-  Hirtshals: {lat: 57.591, lon: 9.963, country: DK}  # set by hand 13.12.2026 (Nordic countries, Matti); station by the ferry port; ferries to Norway to come (Matti)
+  Hirtshals: {lat: 57.591, lon: 9.963, country: DK}  # set by hand 13.12.2026 (Nordic countries, Matti); station by the ferry port (Fjord Line to Bergen)
   Frederikshavn: {lat: 57.441, lon: 10.535, country: DK}  # set by hand 13.12.2026 (Nordic countries, Matti); station by the ferry port; ferries to Norway / Sweden to come (Matti)
   Klaipėda: {lat: 55.723, lon: 21.134, country: LT, aliases: ["Klaipeda", "Memel"], ferry_checkin: 75}  # set by hand 13.12.2026 (Nordic countries, Matti); station; the DFDS ferries leave from the port south of the centre: taxi/bus + check-in, ferry_checkin 75 (Claude's estimate, 13.12.2026)
   Kiel: {lat: 54.315, lon: 10.132, country: DE, ferry_checkin: 75}  # Kiel Hbf, set by hand 13.12.2026 (Matti); the Klaipeda ferry leaves from Ostuferhafen across the fjord: bus + check-in, ferry_checkin 75 (Claude's estimate)

@@ -1687,3 +1687,7 @@ Hamburg -> Kiel : *
 Kiel -> Hamburg : *
 Kiel -> Klaipėda : DFDS 21:30 ferry night 21:30-19:00   # arrives the next evening (Matti 13.12.2026; DFDS, every day assumed)
 Klaipėda -> Kiel : DFDS 22:30 ferry night 22:30-18:00   # arrives the next evening (Matti 13.12.2026; DFDS, every day assumed)
+
+# -- Denmark - Norway: Fjord Line Hirtshals - Bergen (via Stavanger) (Matti 13.12.2026)
+Hirtshals -> Bergen : Fjord Line 19:15 ferry night 19:15-13:00   # arrives the next day (Matti, 13.12.2026; every day assumed)
+Bergen -> Hirtshals : Fjord Line 14:00 ferry night 14:00-08:00   # arrives the next day (Matti, 13.12.2026; every day assumed)
