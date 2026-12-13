@@ -1,5 +1,16 @@
 # City texts in 'fi' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
+Aalborg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23456638
+  source: wikipedia
+  text: Aalborg (myös muodossa Ålborg) on Tanskassa Pohjois-Jyllannin alueella sijaitsevan Aalborgin kunnan keskustaajama.
+    Vuoden 2017 alussa taajamassa oli 113 417 asukasta. Aalborgin kaupunki sijaitsee Jyllannin niemimaalla Limvuonon
+    etelärannalla. Aalborg on Tanskan neljänneksi suurin kaupunkitaajama Kööpenhaminan, Aarhusin ja Odensen jälkeen
+    ja Pohjois-Jyllannin suurin kaupunki.
+  title: Aalborg
+  url: https://fi.wikipedia.org/wiki/Aalborg
 Aarhus:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -809,6 +820,17 @@ Frankfurt:
     ja siellä onkin Euroopan keskuspankin että useiden muiden suurten saksalaisten finanssialan toimijoiden päämajat.
   title: Frankfurt
   url: https://fi.wikivoyage.org/wiki/Frankfurt
+Frederikshavn:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23230805
+  source: wikipedia
+  text: Frederikshavn on Tanskassa Pohjois-Jyllannin alueella sijaitsevan Frederikshavnin kunnan keskustaajama.
+    Vuoden 2012 alussa taajamassa oli 23 295 asukasta. Frederikshavn on merkittävä satamakaupunki Vendsyssel-Thyn
+    saarella Pohjois-Jyllannissa. Koko Fredrikshavnin kunnan alueella oli 62 741 asukasta vuonna 2007 ja varsinaisessa
+    Fredrikshavnin kaupungissa 23 636 asukasta vuonna 2006.
+  title: Frederikshavn
+  url: https://fi.wikipedia.org/wiki/Frederikshavn
 Freiburg:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1089,6 +1111,26 @@ Izmir:
     suurin satama. Asukkaita kaupungissa oli 2,9 miljoonaa vuonna 2022.
   title: İzmir
   url: https://fi.wikipedia.org/wiki/%C4%B0zmir
+Joensuu:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24394568
+  source: wikipedia
+  text: Joensuu on Suomen kaupunki ja Pohjois-Karjalan maakuntakeskus. Se sijaitsee Saimaan Pyhäselän pohjoisrannalla
+    Pielisjoen suulla Pohjois-Karjalan maakunnassa. Joensuun kaupungissa asuu noin 79 000 ja laajemmin koko seudulla
+    noin 127 000 henkeä. Asukasluvultaan Joensuu on Suomen 11:nneksi suurin kunta ja lähikuntineen yhdeksänneksi
+    suurin kaupunkialue.
+  title: Joensuu
+  url: https://fi.wikipedia.org/wiki/Joensuu
+Jyväskylä:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 56581
+  source: wikivoyage
+  text: Jyväskylä on yli 145 000 asukkaan opiskelijakaupunki Keski-Suomessa. Kaupungissa sijaitsee sekä yliopisto
+    että ammattikorkeakoulu, jotka vetävät paikkakunnalle opiskelijoita muista kaupungeista ja maista.
+  title: Jyväskylä
+  url: https://fi.wikivoyage.org/wiki/Jyv%C3%A4skyl%C3%A4
 Kaisiadorys:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1098,6 +1140,17 @@ Kaisiadorys:
     hallinnollisena keskuksena. Vuonna 2010 kaupungin väkiluku oli 9 642 asukasta.
   title: Kaišiadorys
   url: https://fi.wikipedia.org/wiki/Kai%C5%A1iadorys
+Karlstad:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23827361
+  source: wikipedia
+  text: Karlstad on taajama Keski-Ruotsin Värmlannissa Vänernin pohjoisrannalla. Karlstad on Karlstadin kunnan keskustaajama,
+    Värmlannin läänin pääkaupunki ja Karlstadin hiippakunnan keskuskaupunki. Vuodesta 1999 Karlstadissa on ollut
+    myös yliopisto. Karlstad on Ruotsin 17. suurin taajama. Karlstadin nimi oli aiemmin Tingvalla, ja se on ollut
+    tärkeä kauppapaikka jo viikinkiajalta lähtien.
+  title: Karlstad
+  url: https://fi.wikipedia.org/wiki/Karlstad
 Kaunas:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1109,6 +1162,26 @@ Kaunas:
     Tätä kaupunkia on joskus vaikea ymmärtää.
   title: Kaunas
   url: https://fi.wikivoyage.org/wiki/Kaunas
+Kemijärvi:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24234979
+  source: wikipedia
+  text: Kemijärvi on kaupunki Lapin maakunnan kaakkoisosassa. Kaupungissa asuu 6 833 ihmistä ja sen pinta-ala on
+    3 931,17 km2, josta 427,22 km2 on vesistöjä. Väestötiheys on 1,95 asukasta/km2. Kemijärven keskusalueella asuu
+    noin 5 300 ihmistä, josta noin 4 300 keskustaajamassa ja noin 1 000 Kallaanvaara-Isokylä-alueella.
+  title: Kemijärvi
+  url: https://fi.wikipedia.org/wiki/Kemij%C3%A4rvi
+Kiel:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23734498
+  source: wikipedia
+  text: Kiel ( (ohje)) on satamakaupunki Itämeren rannalla Pohjois-Saksassa. Se on Schleswig-Holsteinin osavaltion
+    pääkaupunki. Vuoden 2022 väestölaskennassa kaupungin asukasluku oli 249 132, joten se on asukasluvultaan Schleswig-Holsteinin
+    suurin kaupunki. Kielin pinta-ala on 118,65 km².
+  title: Kiel
+  url: https://fi.wikipedia.org/wiki/Kiel
 Kiruna:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1119,6 +1192,17 @@ Kiruna:
     lopussa taajamassa oli 18 148 asukasta.
   title: Kiiruna (taajama)
   url: https://fi.wikipedia.org/wiki/Kiiruna_%28taajama%29
+Klaipėda:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23906317
+  source: wikipedia
+  text: Klaipėda (saks. Memel, puol. Kłajpeda) on Liettuan kolmanneksi suurin kaupunki ja samalla maan suurin rannikkokaupunki.
+    Se on myös maan ainoa satama Itämerellä. Kaupungissa oli 160 361 asukasta vuonna 2012. Klaipėdan väkiluku on
+    ollut laskussa vuoden 1989 lukemasta 204 248. Kaupungin satama leviää noin kymmenen kilometriä pitkälle rantakaistaleelle
+    ja on yksi Baltian maiden suurimpia.
+  title: Klaipėda
+  url: https://fi.wikipedia.org/wiki/Klaip%C4%97da
 Koblenz:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1129,6 +1213,17 @@ Koblenz:
     on myös Saksan viini­teollisuuden keskus. Vuoden 2013 väestönlaskennassa Koblenzissa oli 110 643 asukasta..
   title: Koblenz
   url: https://fi.wikipedia.org/wiki/Koblenz
+Kolari:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24229792
+  source: wikipedia
+  text: Kolari on Suomen kunta, joka sijaitsee Länsi-Lapissa, Ruotsin rajalla, Tornionjoen ja Muonionjoen varrella,
+    Lapin maakunnan länsiosassa. Kunnassa asuu 4 014 ihmistä ja sen pinta-ala on 2 617,74 km², josta 58,35 km² on
+    vesistöjä. Väestötiheys on 1,57 asukasta/km². Kolari oli aiemmin tunnettu kaivoksistaan, nykyisin tärkein elinkeino
+    on matkailu, etenkin Ylläksen hiihtokeskus.
+  title: Kolari
+  url: https://fi.wikipedia.org/wiki/Kolari
 Kolding:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1393,6 +1488,17 @@ Lugano:
     on useita museoita sekä muita nähtävyyksiä.
   title: Lugano
   url: https://fi.wikipedia.org/wiki/Lugano
+Luleå:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 24393261
+  source: wikipedia
+  text: Luulaja (ruots. Luleå, luulajansaameksi Luleju) on Ruotsin kaupunki ja Luulajan kunnan keskustaajama. Luulaja
+    sijaitsee Norrbottenin läänissä ja Norrbottenin maakunnassa, ja se on Norrbottenin läänin pääkaupunki. Luonnonmaantieteellisesti
+    ilmaistuna kaupunki sijaitsee Luulajanjoen suulla Perämeren länsirannalla Pohjois-Ruotsissa. Vuonna 2023 Luulajan
+    taajamassa oli 49 646 asukasta.
+  title: Luulaja
+  url: https://fi.wikipedia.org/wiki/Luulaja
 Luxembourg:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1571,6 +1677,17 @@ Montpellier:
     2006 oli 251 634 ja lähialueet mukaan luettuna noin 460 000.
   title: Montpellier
   url: https://fi.wikipedia.org/wiki/Montpellier
+Moskenes:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 22176030
+  source: wikipedia
+  text: Moskenes on kunta Nordlandin läänissä Norjassa. Kunnan keskustaajama on Reine. Kunta muodostettiin 1916
+    erottamalla se Flakstadin kunnasta, johon se kuitenkin vuonna 1964 jälleen yhdistettiin. Moskenes erotettiin
+    uudelleen 1976 omaksi kunnakseen. Vuoden 2023 alussa Moskenesissa oli 979 asukasta. Moskenesin kunta sijoittuu
+    Lofoottien saariston pitkälle Atlanttiin työntyvään kärkeen.
+  title: Moskenes
+  url: https://fi.wikipedia.org/wiki/Moskenes
 Munich:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1685,6 +1802,17 @@ Nynäshamn:
     länsirannalla. Vuoden 2010 lopussa taajamassa oli 13 510 asukasta.
   title: Nynäshamn
   url: https://fi.wikipedia.org/wiki/Nyn%C3%A4shamn
+Odense:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 22720007
+  source: wikipedia
+  text: Odense on Tanskassa Etelä-Tanskan alueella sijaitsevan Odensen kunnan keskustaajama. Vuoden 2018 alussa
+    koko kunnassa oli 202 348 asukasta. Odense on Tanskan kolmanneksi suurin kaupunkitaajama Kööpenhaminan ja Aarhusin
+    jälkeen. Se sijaitsee Fynin saarella, ja on Etelä-Tanskan alueen suurin taajama. Kaupunki sijaitsee Odensejoen
+    (Odense Å) rannalla, 147 km Kööpenhaminasta länteen.
+  title: Odense
+  url: https://fi.wikipedia.org/wiki/Odense
 Odesa:
   checked: '2026-11-16'
   fetched: '2026-11-16'
@@ -2675,6 +2803,17 @@ Vilnius:
     sekoitus keskiaikaista vanhaa kaupunkia, neuvostoaikojen betonikammotuksia ja bisneskeskustan pilvenpiirtäjiä.
   title: Vilna
   url: https://fi.wikivoyage.org/wiki/Vilna
+Visby:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 23985871
+  source: wikipedia
+  text: Visby on Gotlannin saaren Gotlannin kunnan keskustaajama. Visbyn taajaman asukasluku oli 22 593 asukasta
+    vuoden 2010 lopussa, mikä vastasi 39,5 prosenttia Gotlannin kunnan, maakunnan ja läänin asukasluvusta. Taajaman
+    maapinta-ala oli 12,44 neliökilometriä, joten väestötiheys taajamassa oli 1 816,2 asukasta maaneliökilometriä
+    kohti. Vuoteen 1970 oli olemassa Visbyn kunta, joka oli kaupunki.
+  title: Visby
+  url: https://fi.wikipedia.org/wiki/Visby
 Vitoria-Gasteiz:
   checked: '2026-12-11'
   fetched: '2026-11-13'

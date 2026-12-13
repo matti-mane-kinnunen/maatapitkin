@@ -1,5 +1,16 @@
 # City texts in 'da' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
+Aalborg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12418137
+  source: wikipedia
+  text: Aalborg eller Ålborg er en by i Region Nordjylland med 122.550 indbyggere (2026) i selve byen og 147.381
+    indbyggere (2026) i hele byområdet inklusive Nørresundby, hvilket gør Aalborg til Danmarks fjerdestørste by
+    efter København, Aarhus og Odense. Aalborg er centrum i Byregion Aalborg, som i praksis er helt sammenfaldende
+    med Aalborg Kommune.
+  title: Aalborg
+  url: https://da.wikipedia.org/wiki/Aalborg
 Aarhus:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -772,6 +783,17 @@ Frankfurt:
     der i perioder fungerede som en slags hovedstad for Tyskland.
   title: Frankfurt am Main
   url: https://da.wikipedia.org/wiki/Frankfurt_am_Main
+Frederikshavn:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12367312
+  source: wikipedia
+  text: Denne artikel handler om selve byen Frederikshavn. Ordet Frederikshavn bruges ofte også som en kort betegnelse
+    for Frederikshavn Kommune. Frederikshavn, der tidligere hed Fladstrand (på latin "Ora Plana"), er den største
+    by i Frederikshavn Kommune og Vendsyssels tredjestørste by med 22.496 indbyggere (2026). Byen er beliggende
+    i Region Nordjylland ud til Kattegat på østkysten af den Nørrejyske Ø.
+  title: Frederikshavn
+  url: https://da.wikipedia.org/wiki/Frederikshavn
 Freiburg:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -929,6 +951,17 @@ Helsinki:
     vest for Sankt Petersborg (Rusland).
   title: Helsinki
   url: https://da.wikipedia.org/wiki/Helsinki
+Hirtshals:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 10875881
+  source: wikipedia
+  text: Hirtshals Sogn er et sogn i Hjørring Nordre Provsti (Aalborg Stift). Hirtshals Kirke blev indviet i 1908.
+    I 1963 blev Hirtshals Sogn udskilt fra Horne Sogn, som hørte til Vennebjerg Herred i Hjørring Amt. Horne-Asdal
+    sognekommune skiftede i starten af 1960'erne navn til Hirtshals. Den blev ved kommunalreformen i 1970 kernen
+    i storkommunen Hirtshals Kommune, som ved strukturreformen i 2007 indgik i Hjørring Kommune.
+  title: Hirtshals Sogn
+  url: https://da.wikipedia.org/wiki/Hirtshals_Sogn
 Holyhead:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1032,6 +1065,38 @@ Izmir:
     byen findes også en kommandocentral for NATO. Byen blev grundlagt af æoliske grækere i antikken som Μύῥρα (Mýrrha).
   title: Izmir
   url: https://da.wikipedia.org/wiki/Izmir
+Joensuu:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 11305853
+  source: wikipedia
+  text: Joensuu er hovedbyen i Nordkarelen i det østlige Finland og har, efter sammenlægningen med et par små nabokommuner,
+    79.129 (2025) indbyggere. Den blev grundlagt i 1848 af Tsar Nikolaj 1. Byen ligger i landskabet Norra Karelen.
+    Kommunen og landskabet hører administrativt under Østfinlands regionsforvaltning. I byen ligger bygningen Areene,
+    der til daglig fungerer som sportshal. Det er den største træbygning i Finland.
+  title: Joensuu
+  url: https://da.wikipedia.org/wiki/Joensuu
+Jyväskylä:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12345264
+  source: wikipedia
+  text: Jyväskylä er en by i det centrale Finland, med et indbyggertal på godt 145.000 mennesker (pr. 2022). Byen
+    ligger i Centralfinlands len, og er venskabsby med den danske by Esbjerg. Jyväskylä blev grundlagt i 1837 af
+    Zar Nikolaj 1. af Rusland. Den berømte arkitekt Alvar Aalto stammer fra byen.
+  title: Jyväskylä
+  url: https://da.wikipedia.org/wiki/Jyv%C3%A4skyl%C3%A4
+Karlstad:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12007738
+  source: wikipedia
+  text: Karlstad er en by i Sverige med 69.615 indbyggere (2023). Den er hovedby i Karlstads kommune med omkring
+    98.000 indbyggere (2024). Byen er residensby for Värmlands län og stiftsby for Karlstads Stift. Karlstad ligger
+    på den nordlige side af Vänern på et deltaområde, hvor Klarälven deler sig i mange grene, inden den munder ud
+    i Vänern. Byen blev grundlagt i år 1584 af Karl 9.; da fandtes der kun 45 husstande.
+  title: Karlstad
+  url: https://da.wikipedia.org/wiki/Karlstad
 Kaunas:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1042,6 +1107,17 @@ Kaunas:
     hovedstad fra 1919 til 1940. Byen er kendt for sin historiske bymidte.
   title: Kaunas
   url: https://da.wikipedia.org/wiki/Kaunas
+Kiel:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12245342
+  source: wikipedia
+  text: Kiel er en by i Nordtyskland, der er hovedstaden og den største by i delstaten Slesvig-Holsten med 251.842(2025)
+    indbyggere. Kiel er en havneby, der ligger ved Kielerfjorden, en del af Østersøen ud for Langeland og Ærø. De
+    nærmeste større byer i området er Hamborg ca. 85 km mod syd og Lübeck 60 km mod sydøst. Den danske grænse ligger
+    ca. 80 km nord for byen. Floden Ejderen har sit udspring i nærheden af Kiel.
+  title: Kiel
+  url: https://da.wikipedia.org/wiki/Kiel
 Kiruna:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1051,6 +1127,17 @@ Kiruna:
     i Norrbottens län, Sverige.
   title: Kiruna
   url: https://da.wikipedia.org/wiki/Kiruna
+Klaipėda:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12247680
+  source: wikipedia
+  text: Klaipėda er en by i det nordvestlige Litauen. Klaipėda ligger ved udsejlingen fra den Kuriske Bugt til Østersøen.
+    Som Litauens eneste havn, er der færgeterminal med forbindelser til Danmark, Sverige og Tyskland. Nogle af de
+    ældre bygninger er maleriske bindingsværkhuse, der ligner dem, der findes i Tyskland, Frankrig, England, Danmark
+    og Sydsverige.
+  title: Klaipėda
+  url: https://da.wikipedia.org/wiki/Klaip%C4%97da
 Koblenz:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1310,6 +1397,17 @@ Lugano:
     til Italien. Lugano ligger ved Luganosøen og er i dag praktisk taget vokset sammen med nabobyen Paradiso.
   title: Lugano
   url: https://da.wikipedia.org/wiki/Lugano
+Luleå:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 11928628
+  source: wikipedia
+  text: Luleå er den største by i Norrbottens län i landsdelen Norrland i Sverige. Den er administrationscenter
+    for både Luleå kommune og Norrbottens län. I 2017 havde byområdet Luleå ca. 44.000 indbyggere, mens kommunen
+    i 2017 havde ca. 77.300 indbyggere. I byen ligger Luleå tekniske universitet. Byens sygehus har siden 1999 ligget
+    ved Sunderbyn, ca. 15 km nord for byen. Gammelstad kirkeby er UNESCO-verdensarv og ligger ca.
+  title: Luleå
+  url: https://da.wikipedia.org/wiki/Lule%C3%A5
 Luxembourg:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1479,6 +1577,15 @@ Montpellier:
     8. største by målt på indbyggertal.
   title: Montpellier
   url: https://da.wikipedia.org/wiki/Montpellier
+Moskenes:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 11797974
+  source: wikipedia
+  text: Moskenes er en kommune i Lofoten i Nordland fylke i Norge. Den ligger på den sydlige del af øen Moskenesøya.
+    I kommunen ligger flere fiskerihavne som Hamnøy, Sakrisøy, Reine, Moskenes, Sørvågen, Tind og Å.
+  title: Moskenes
+  url: https://da.wikipedia.org/wiki/Moskenes
 Munich:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1594,6 +1701,16 @@ Nynäshamn:
     på et område som tidligere tilhørte Nynäs gods. Nynäshamn fik bystatus i 1946. I 2010 havde stedet 13.510 indbyggere.
   title: Nynäshamn
   url: https://da.wikipedia.org/wiki/Nyn%C3%A4shamn
+Odense:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12407462
+  source: wikipedia
+  text: Odense er Danmarks tredjestørste by (efter København og Aarhus) og Fyns største by med 187.558 indbyggere
+    (2026). Den er hovedby i Odense Kommune, der d. 1. juli 2022 havde en befolkning på 213.168 og dermed er Danmarks
+    fjerdestørste kommune efter København, Aarhus og Aalborg kommuner.
+  title: Odense
+  url: https://da.wikipedia.org/wiki/Odense
 Odesa:
   checked: '2026-11-16'
   fetched: '2026-11-16'
@@ -2568,6 +2685,16 @@ Vilnius:
     Byen er hovedsæde for Vilnius apskritis og Vilnius distriktskommune.
   title: Vilnius
   url: https://da.wikipedia.org/wiki/Vilnius
+Visby:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 12087221
+  source: wikipedia
+  text: Visby er hovedby i Gotlands kommune, residensby i Gotlands län, stiftsby i Visby Stift, og ligger på Gotland
+    i Sverige. I Visby afholdes hvert år en middelalderuge. Hansestaden Visby har siden 1995 været på UNESCOs Verdensarvsliste.
+    Den velbevarede middelalderlige bymur er blandt byens store attraktioner.
+  title: Visby
+  url: https://da.wikipedia.org/wiki/Visby
 Vitoria-Gasteiz:
   checked: '2026-12-11'
   fetched: '2026-11-13'

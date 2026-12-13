@@ -169,12 +169,16 @@ _Night trains and night buses left out; night ferries still used._
 | Turku | Tue 15.12. 20:03 | 2 h 28 min | 0 | 0 |
 | Seinäjoki | Tue 15.12. 20:05 | 2 h 45 min | 0 | 0 |
 | Vaasa | Tue 15.12. 21:02 | 3 h 42 min | 0 | 0 |
+| Jyväskylä | Tue 15.12. 21:37 | 3 h 37 min | 0 | 0 |
+| Joensuu | Tue 15.12. 23:21 | 4 h 51 min | 0 | 0 |
 | Kuopio | Tue 15.12. 23:23 | 4 h 09 min | 0 | 0 |
 | Oulu | Wed 16.12. 00:16 | 5 h 56 min | 0 | 0 |
 | Umeå | Wed 16.12. 06:00 | 13 h 40 min | 1 | 0 |
 | Rovaniemi | Wed 16.12. 07:20 | 11 h 51 min | 0 | 0 |
 | Nynäshamn | Wed 16.12. 07:58 | 15 h 23 min | 2 | 0 |
 | Sundsvall | Wed 16.12. 09:48 | 17 h 28 min | 2 | 0 |
+| Kolari | Wed 16.12. 10:55 | 14 h 31 min | 0 | 0 |
+| Karlstad | Wed 16.12. 10:19 | 17 h 44 min | 2 | 0 |
 | Ivalo | Wed 16.12. 12:00 | 16 h 31 min | 1 | 0 |
 | Narva | Wed 16.12. 12:21 | 4 h 51 min | 1 | 0 |
 | Boden | Wed 16.12. 11:35 | 19 h 15 min | 2 | 0 |
@@ -183,13 +187,21 @@ _Night trains and night buses left out; night ferries still used._
 | Haparanda | Wed 16.12. 12:23 | 8 h 20 min | 0 | 0 |
 | Östersund | Wed 16.12. 12:37 | 20 h 17 min | 3 | 0 |
 | Valga | Wed 16.12. 14:02 | 6 h 32 min | 1 | 0 |
+| Luleå | Wed 16.12. 13:42 | 21 h 22 min | 3 | 0 |
+| Odense | Wed 16.12. 14:59 | 22 h 24 min | 4 | 0 |
+| Visby | Wed 16.12. 15:00 | 22 h 25 min | 3 | 0 |
+| Kolding | Wed 16.12. 16:11 | 23 h 36 min | 5 | 0 |
 | Aarhus | Wed 16.12. 16:38 | 24 h 03 min | 4 | 0 |
 | Storlien | Wed 16.12. 18:27 | 26 h 07 min | 3 | 0 |
-| Kolding | Wed 16.12. 18:52 | 26 h 17 min | 5 | 0 |
+| Aalborg | Wed 16.12. 18:31 | 25 h 56 min | 5 | 0 |
 | Hamburg | Wed 16.12. 19:03 | 26 h 28 min | 4 | 0 |
+| Frederikshavn | Wed 16.12. 19:20 | 26 h 45 min | 3 | 0 |
+| Kristiansand | Wed 16.12. 19:51 | 27 h 16 min | 3 | 0 |
+| Hirtshals | Wed 16.12. 19:57 | 27 h 22 min | 6 | 0 |
 | Lübeck | Wed 16.12. 20:24 | 27 h 49 min | 5 | 0 |
 | Travemünde | Wed 16.12. 20:24 | 27 h 49 min | 5 | 0 |
 | Kiruna | Wed 16.12. 20:39 | 28 h 19 min | 3 | 0 |
+| Kiel | Wed 16.12. 20:41 | 28 h 06 min | 5 | 0 |
 | Bremen | Wed 16.12. 20:41 | 28 h 06 min | 5 | 0 |
 | Trondheim | Wed 16.12. 20:47 | 28 h 12 min | 4 | 0 |
 | Osnabrück | Wed 16.12. 21:34 | 28 h 59 min | 5 | 0 |
@@ -215,6 +227,7 @@ _Night trains and night buses left out; night ferries still used._
 | Nuremberg | Thu 17.12. 07:27 | 38 h 52 min | 8 | 0 |
 | Freiburg | Thu 17.12. 07:34 | 38 h 59 min | 7 | 0 |
 | Liège | Thu 17.12. 07:46 | 39 h 11 min | 7 | 0 |
+| Kemijärvi | Thu 17.12. 08:50 | 37 h 21 min | 1 | 1 |
 | Zürich | Thu 17.12. 07:52 | 39 h 17 min | 7 | 0 |
 | Salzburg | Thu 17.12. 07:58 | 39 h 23 min | 8 | 0 |
 | Lucerne | Thu 17.12. 08:05 | 39 h 30 min | 7 | 0 |
@@ -226,6 +239,7 @@ _Night trains and night buses left out; night ferries still used._
 | Łódź | Thu 17.12. 08:32 | 39 h 57 min | 8 | 0 |
 | The Hague | Thu 17.12. 08:39 | 40 h 04 min | 7 | 0 |
 | Bamberg | Thu 17.12. 08:40 | 40 h 05 min | 5 | 0 |
+| Maastricht | Thu 17.12. 08:45 | 40 h 10 min | 8 | 0 |
 | Daugavpils | Thu 17.12. 09:47 | 26 h 17 min | 3 | 1 |
 | Innsbruck | Thu 17.12. 08:49 | 40 h 14 min | 4 | 0 |
 | Krakow | Thu 17.12. 09:02 | 40 h 27 min | 8 | 0 |
@@ -234,6 +248,7 @@ _Night trains and night buses left out; night ferries still used._
 | Interlaken | Thu 17.12. 09:28 | 40 h 53 min | 8 | 0 |
 | Linz | Thu 17.12. 09:34 | 40 h 59 min | 9 | 0 |
 | Lublin | Thu 17.12. 09:36 | 41 h 01 min | 8 | 0 |
+| Groningen | Thu 17.12. 09:43 | 41 h 08 min | 6 | 1 |
 | Antwerp | Thu 17.12. 09:53 | 41 h 18 min | 8 | 0 |
 | Lugano | Thu 17.12. 09:58 | 41 h 23 min | 7 | 0 |
 | Gdansk | Thu 17.12. 10:05 | 41 h 30 min | 8 | 0 |
@@ -242,6 +257,7 @@ _Night trains and night buses left out; night ferries still used._
 | Lille | Thu 17.12. 10:44 | 42 h 09 min | 8 | 0 |
 | Plzeň | Thu 17.12. 10:48 | 42 h 13 min | 4 | 0 |
 | Wroclaw | Thu 17.12. 11:24 | 42 h 49 min | 8 | 0 |
+| Bolzano | Thu 17.12. 11:27 | 42 h 52 min | 5 | 0 |
 | Milan | Thu 17.12. 11:51 | 43 h 16 min | 8 | 0 |
 | Graz | Thu 17.12. 12:19 | 43 h 44 min | 6 | 0 |
 | Rennes | Thu 17.12. 12:25 | 43 h 50 min | 8 | 0 |
@@ -288,14 +304,19 @@ _Night trains and night buses left out; night ferries still used._
 | Leeds | Thu 17.12. 15:21 | 47 h 46 min | 9 | 0 |
 | Szeged | Thu 17.12. 16:23 | 47 h 48 min | 7 | 0 |
 | Liverpool | Thu 17.12. 15:23 | 47 h 48 min | 9 | 0 |
+| Pisa | Thu 17.12. 16:28 | 47 h 53 min | 10 | 0 |
 | Donostia | Thu 17.12. 16:42 | 48 h 07 min | 9 | 0 |
 | Pécs | Thu 17.12. 16:47 | 48 h 12 min | 7 | 0 |
 | Košice | Thu 17.12. 16:53 | 48 h 18 min | 7 | 0 |
 | Bradford | Thu 17.12. 16:01 | 48 h 26 min | 10 | 0 |
+| Klaipėda | Thu 17.12. 18:03 | 34 h 33 min | 4 | 1 |
 | Newcastle | Thu 17.12. 16:09 | 48 h 34 min | 10 | 0 |
+| Swansea | Thu 17.12. 16:29 | 48 h 54 min | 9 | 0 |
 | Nice | Thu 17.12. 17:40 | 49 h 05 min | 9 | 0 |
+| Bodø | Thu 17.12. 17:42 | 49 h 07 min | 4 | 1 |
 | Naples | Thu 17.12. 18:08 | 49 h 33 min | 10 | 0 |
 | Udine | Thu 17.12. 18:16 | 49 h 41 min | 5 | 0 |
+| Carmarthen | Thu 17.12. 17:21 | 49 h 46 min | 10 | 0 |
 | Trieste | Thu 17.12. 18:37 | 50 h 02 min | 10 | 0 |
 | Livorno | Thu 17.12. 18:42 | 50 h 07 min | 10 | 0 |
 | Przemyśl | Thu 17.12. 18:48 | 50 h 13 min | 5 | 0 |
@@ -305,6 +326,7 @@ _Night trains and night buses left out; night ferries still used._
 | Barcelona | Thu 17.12. 19:23 | 50 h 48 min | 8 | 0 |
 | Subotica | Thu 17.12. 19:24 | 50 h 49 min | 8 | 0 |
 | Bari | Thu 17.12. 19:27 | 50 h 52 min | 9 | 0 |
+| Pembroke | Thu 17.12. 18:45 | 51 h 10 min | 10 | 0 |
 | Holyhead | Thu 17.12. 18:54 | 51 h 19 min | 7 | 0 |
 | Bilbao | Thu 17.12. 20:17 | 51 h 42 min | 10 | 0 |
 | Ayr | Thu 17.12. 19:23 | 51 h 48 min | 10 | 0 |
@@ -321,9 +343,11 @@ _Night trains and night buses left out; night ferries still used._
 | Inverness | Thu 17.12. 22:42 | 55 h 07 min | 10 | 0 |
 | Stranraer | Thu 17.12. 23:00 | 55 h 25 min | 11 | 0 |
 | Lecce | Fri 18.12. 00:55 | 56 h 20 min | 7 | 0 |
+| Moskenes | Fri 18.12. 05:15 | 60 h 40 min | 5 | 1 |
 | Palma | Fri 18.12. 05:30 | 60 h 55 min | 6 | 0 |
 | Brașov | Fri 18.12. 07:48 | 62 h 13 min | 5 | 0 |
 | Porto Torres | Fri 18.12. 07:30 | 62 h 55 min | 7 | 0 |
+| Rosslare | Fri 18.12. 06:46 | 63 h 11 min | 9 | 0 |
 | Durrës | Fri 18.12. 08:00 | 63 h 25 min | 9 | 0 |
 | Taormina | Fri 18.12. 08:12 | 63 h 37 min | 12 | 1 |
 | Cairnryan | Fri 18.12. 07:38 | 64 h 03 min | 12 | 1 |
@@ -332,14 +356,15 @@ _Night trains and night buses left out; night ferries still used._
 | Palermo | Fri 18.12. 09:13 | 64 h 38 min | 6 | 0 |
 | Leon | Fri 18.12. 09:25 | 64 h 50 min | 10 | 1 |
 | Sevilla | Fri 18.12. 09:35 | 65 h 00 min | 10 | 1 |
+| Cork | Fri 18.12. 08:35 | 65 h 00 min | 7 | 0 |
 | Galway | Fri 18.12. 08:36 | 65 h 01 min | 7 | 0 |
 | Sibiu | Fri 18.12. 11:11 | 65 h 36 min | 6 | 0 |
+| Oviedo | Fri 18.12. 10:33 | 65 h 58 min | 10 | 1 |
 | Malaga | Fri 18.12. 10:35 | 66 h 00 min | 10 | 1 |
 | Santiago de Compostela | Fri 18.12. 11:32 | 66 h 57 min | 10 | 1 |
 | Cádiz | Fri 18.12. 11:45 | 67 h 10 min | 11 | 1 |
 | Granada | Fri 18.12. 12:35 | 68 h 00 min | 11 | 1 |
 | Ruse | Fri 18.12. 13:40 | 68 h 05 min | 6 | 0 |
-| Oviedo | Fri 18.12. 12:44 | 68 h 09 min | 11 | 1 |
 | Alicante | Fri 18.12. 13:31 | 68 h 56 min | 6 | 1 |
 | Badajoz | Fri 18.12. 13:38 | 69 h 03 min | 10 | 1 |
 | Odesa | Fri 18.12. 14:50 | 69 h 15 min | 7 | 0 |
@@ -353,6 +378,7 @@ _Night trains and night buses left out; night ferries still used._
 | Tarifa | Fri 18.12. 16:00 | 71 h 25 min | 11 | 1 |
 | Abrantes | Fri 18.12. 15:22 | 71 h 47 min | 11 | 1 |
 | Cagliari | Fri 18.12. 16:29 | 71 h 54 min | 8 | 0 |
+| Limerick | Fri 18.12. 15:42 | 72 h 07 min | 8 | 0 |
 | Entroncamento | Fri 18.12. 15:55 | 72 h 20 min | 11 | 1 |
 | Iasi | Fri 18.12. 18:08 | 72 h 33 min | 6 | 0 |
 | Tanger Med | Fri 18.12. 16:30 | 72 h 55 min | 11 | 1 |

@@ -1,5 +1,16 @@
 # City texts in 'sv' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
+Aalborg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 57694317
+  source: wikipedia
+  text: Ålborg är en tätort och stad som utgör centralort i Ålborgs kommun i Region Nordjylland i norra Danmark.
+    Staden ligger på den norra delen av halvön Jylland, där Limfjorden är som smalast, och är Danmarks fjärde största
+    stad med 142 937 invånare 2021. Kommunen som blev landets tredje största efter den nationellt genomförda kommunreformen
+    2007 hade 219 487 invånare 2021.
+  title: Ålborg
+  url: https://sv.wikipedia.org/wiki/%C3%85lborg
 Aarhus:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -325,6 +336,17 @@ Boden:
     historia.
   title: Boden
   url: https://sv.wikivoyage.org/wiki/Boden
+Bodø:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59875187
+  source: wikipedia
+  text: Bodø är en stad i norra Norge, centralort i Bodø kommun, residensstad i Nordland fylke och biskopssäte för
+    Sør-Hålogalands stift. Staden har 42 662 invånare (per 1 januari 2022). Staden kan även skrivas som Bodö på
+    svenska. Bodø ligger cirka nio mil norr om polcirkeln och har midnattssol från 4 juni till 8 juli. Genomsnittstemperaturen
+    på sommaren är 11,2 och om vintern -1,8 °C.
+  title: Bodø
+  url: https://sv.wikipedia.org/wiki/Bod%C3%B8
 Bologna:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -810,6 +832,15 @@ Frankfurt:
     några mils avstånd bor det ändå bortåt 4 miljoner invånare.
   title: Frankfurt am Main
   url: https://sv.wikivoyage.org/wiki/Frankfurt_am_Main
+Frederikshavn:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59029165
+  source: wikipedia
+  text: Frederikshavn (på svenska även Fredrikshamn, inte att förväxla med Fredrikshamn i Finland) är en hamnstad,
+    som ligger i norra Jylland i Danmark. Staden utgör centralort i Frederikshavns kommun.
+  title: Frederikshavn
+  url: https://sv.wikipedia.org/wiki/Frederikshavn
 Freiburg:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1096,6 +1127,28 @@ Izmir:
     näringarna är hamnen, som är en av landets viktigaste, samt industrier och oljeraffinaderi.
   title: Izmir
   url: https://sv.wikipedia.org/wiki/Izmir
+Joensuu:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59539373
+  source: wikipedia
+  text: Joensuu är en stad (kommun) och residensstad i landskapet Norra Karelen i Finland. Joensuu har &&&&&&&&&&077261.&&&&&077
+    261 invånare och en total yta på &&&&&&&&&&&02751.&700002 751,07 kvadratkilometer. Grannkommuner är Bräkylä,
+    Ilomants, Kontiolax, Lieksa, Libelits och Tohmajärvi. Joensuu stads språkliga status är enspråkigt finsk. Stadens
+    namn betyder Älvmynningen.
+  title: Joensuu
+  url: https://sv.wikipedia.org/wiki/Joensuu
+Jyväskylä:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59835770
+  source: wikipedia
+  text: För asteroiden, se 1500 Jyväskylä. Jyväskylä är en stad och kommun i landskapet Mellersta Finland i Finland.
+    Jyväskylä ligger i norra ändan av sjön Päijänne och gränsar mot kommunerna Petäjävesi i väster, Uurainen och
+    Laukas i norr, Toivakka och Muurame i öster samt Joutsa, Luhanka och Jämsä i söder. Kommunen har &&&&&&&&&0144473.&&&&&0144
+    473 invånare (2020).
+  title: Jyväskylä
+  url: https://sv.wikipedia.org/wiki/Jyv%C3%A4skyl%C3%A4
 Kaisiadorys:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1104,6 +1157,17 @@ Kaisiadorys:
   text: Kaišiadorys är en stad som ligger mellan Vilnius och Kaunas i centrala Litauen.
   title: Kaišiadorys
   url: https://sv.wikipedia.org/wiki/Kai%C5%A1iadorys
+Karlstad:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59353501
+  source: wikipedia
+  text: Karlstad, i äldre tid stavat Carlstad, är en tätort i Värmland, belägen vid Vänerns norra strand. Karlstad
+    är centralort för Karlstads kommun, residensstad för Värmlands län och stiftsstad för Karlstads stift samt sedan
+    1999 universitetsstad. Karlstad är Sveriges 20:e största tätort med 69 615 invånare (2023) i tätorten. Karlstad,
+    eller Tingvalla som det hette då, har varit en viktig handelsplats sedan vikingatiden.
+  title: Karlstad
+  url: https://sv.wikipedia.org/wiki/Karlstad
 Kaunas:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1115,6 +1179,29 @@ Kaunas:
     Warszawa till Riga och Tallinn. Avståndet till Vilnius är cirka 90 kilometer.
   title: Kaunas
   url: https://sv.wikipedia.org/wiki/Kaunas
+Kemijärvi:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59543466
+  source: wikipedia
+  text: Kemijärvi är en stad vid sjön Kemi träsk i Lappland i Finland. Kemijärvi har 7 105 invånare (2021) och en
+    yta på 3 930,91 km². Centralort i kommunen är tätorten Kemijärvi centraltätort väster om Kemi träsk med 4 283
+    invånare enligt Statistikcentralens definition. I kommunen finns även tätorten Isokylä-Kallanvaara öster om
+    Kemi träsk med 1 030 invånare och kommunen har en tätortsgrad av 69,9 %.
+  title: Kemijärvi
+  url: https://sv.wikipedia.org/wiki/Kemij%C3%A4rvi
+Kiel:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 96452
+  section: Fakta om Kiel
+  source: wikivoyage
+  text: Kiel är huvudstad i den tyska staten Schleswig-Holstein. Den är belägen vid Östersjön i "Kieler Förde",
+    Kielfjorden. Kiel grundades av greve Adolf IV av Schauenberg cirka 1233, fick lybska stadsrättigheter 1242 och
+    blev medlem av Hansan 1284. 1773 blev Kiel en del av det danska länet Holstein. 1814 slöts Kielfreden, då Sverige
+    fick Norge och Danmark fick Svenska Pommern.
+  title: Kiel
+  url: https://sv.wikivoyage.org/wiki/Kiel
 Kiruna:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1124,6 +1211,17 @@ Kiruna:
     den största i Sverige, sett till ytan. Själva staden är helt präglad av gruvindustrin och gruvföretaget LKAB.
   title: Kiruna
   url: https://sv.wikivoyage.org/wiki/Kiruna
+Klaipėda:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 92247
+  section: Fakta om Klaipėda
+  source: wikivoyage
+  text: Klaipėda är Litauens tredje största stad. Den är belägen i landets nordvästra hörn, vid Östersjökusten.
+    Staden och dess slott började byggas av Tyska orden 1252 och fick namnet Memel, efter floden som ligger cirka
+    40 kilometer söderut. Många slag har utkämpats i och omkring staden mellan Tyska orden och olika litauiska stammar.
+  title: Klaipėda
+  url: https://sv.wikivoyage.org/wiki/Klaip%C4%97da
 Koblenz:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1135,6 +1233,16 @@ Koblenz:
     400 000 invånare.
   title: Koblenz
   url: https://sv.wikipedia.org/wiki/Koblenz
+Kolari:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 59545135
+  source: wikipedia
+  text: Kolari är en kommun i landskapet Lappland i Finland. Kommunen, som gränsar till Sverige (Norrbotten), har
+    3 989 invånare (2021) och en yta på 2 617,77 km². Kolari är en enspråkigt finsk kommun. Kolari kyrkoby är centralorten
+    i kommunen. I Kolari kommun ligger bland annat skidorten Ylläs.
+  title: Kolari kommun
+  url: https://sv.wikipedia.org/wiki/Kolari_kommun
 Kolding:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1164,6 +1272,17 @@ Krakow:
     (2007). Räknar man med ytterområdena bor där cirka 1,4 miljoner personer.
   title: Kraków
   url: https://sv.wikivoyage.org/wiki/Krak%C3%B3w
+Kristiansand:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 56776283
+  source: wikipedia
+  text: Kristiansand är en tätort och stad i södra Norge. Kristiansand är centralort i Kristiansands kommun, residensstad
+    i Agder fylke samt stiftsstad för Agder och Telemarks stift, med 65 506 invånare (1 januari 2022). Staden är
+    en av de snabbast växande i Norge. Kristiansands nuvarande domkyrka invigdes 1885. Universitetet i Agder, som
+    fick universitetsstatus 2007, ligger i Kristiansand.
+  title: Kristiansand
+  url: https://sv.wikipedia.org/wiki/Kristiansand
 Kuopio:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1391,6 +1510,18 @@ Lugano:
     i Schweiz. Kommunen har 63 629 invånare (2024).
   title: Lugano
   url: https://sv.wikipedia.org/wiki/Lugano
+Luleå:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 97034
+  section: Fakta om Luleå
+  source: wikivoyage
+  text: Luleå är en stad i Norrbotten och centralort i Luleå kommun. Med 49 646 invånare (2023) är Luleå Sveriges
+    22:a största tätort. Innerstaden ligger vackert beläget på en landtunga mellan Luleälvens mynning och Bottenviken.
+    Luleå fick stadsrättigheter utfärdade av den dåvarande kungen Gustav II Adolf 1621, då staden låg vid medeltidskyrkan
+    i nuvarande Gammelstad.
+  title: Luleå
+  url: https://sv.wikivoyage.org/wiki/Lule%C3%A5
 Luxembourg:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1561,6 +1692,17 @@ Montpellier:
     turistcentrum.
   title: Montpellier
   url: https://sv.wikipedia.org/wiki/Montpellier
+Moskenes:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 56668138
+  source: wikipedia
+  text: Moskenes kommun är en kommun i Lofoten i Nordland fylke i norra Norge. Kommunen ligger på den sydliga delen
+    av ön Moskenesøya och känd för sin vackra och storslagna natur. Centralort är tätorten Reine. I byn Å, i den
+    södra delen av kommunen, slutar Europaväg 10. I Refsvika i Kollhellaren finns 3.000 år gamla grottmålningar.
+    Fjället Hermannsdalstind (1.029 m ö.h.) är högst i västra Lofoten.
+  title: Moskenes kommun
+  url: https://sv.wikipedia.org/wiki/Moskenes_kommun
 Munich:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1674,6 +1816,18 @@ Nynäshamn:
     Nynäs gods.
   title: Nynäshamn
   url: https://sv.wikipedia.org/wiki/Nyn%C3%A4shamn
+Odense:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 96788
+  section: Fakta om Odense
+  source: wikivoyage
+  text: Odense är den största stad på ön Fyn i Danmark. Som Danmarks tredje största stad erbjuder den turisten en
+    blandning av spännande sjudande nattliv, vacker gatbild, bra shoppingmöjligheter och ett rikt kulturarv. Första
+    gången (efter vad man känner till) Odense nämns är år 988 i ett brev från den tyske kejsaren Otto III. Nyligen
+    gjorda arkeologiska fynd visar att bosättningar har funnits på platsen sedan vikingatiden.
+  title: Odense
+  url: https://sv.wikivoyage.org/wiki/Odense
 Odesa:
   checked: '2026-11-16'
   fetched: '2026-11-16'
@@ -2743,6 +2897,16 @@ Vilnius:
     Kriget (1700–1721).
   title: Vilnius
   url: https://sv.wikivoyage.org/wiki/Vilnius
+Visby:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 89207
+  source: wikivoyage
+  text: Visby, Rosornas stad, är en stad på Gotland och är en av Sveriges äldsta städer samt centralort i Gotlands
+    kommun. Den del av Visby som är belägen innanför den medeltida ringmuren präglas av bebyggelse från 1600-talet
+    och framåt. De små gränderna vindlar sig pittoreskt genom staden.
+  title: Visby
+  url: https://sv.wikivoyage.org/wiki/Visby
 Vitoria-Gasteiz:
   checked: '2026-12-11'
   fetched: '2026-11-13'

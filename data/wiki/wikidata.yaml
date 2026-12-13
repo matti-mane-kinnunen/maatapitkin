@@ -1,5 +1,11 @@
 # Wikidata items for places.yaml, found by fetch_wiki.py by name and distance (IDEA-22).
 # A wrong one: put the right wd: on the place in places.yaml - that always wins.
+Aalborg:
+  checked: '2026-12-13'
+  description: city in Denmark
+  km: 0.8
+  label: Aalborg
+  wd: Q25410
 Aarhus:
   checked: '2026-11-13'
   description: city in Central Denmark Region
@@ -188,6 +194,12 @@ Boden:
   km: 1.2
   label: Boden
   wd: Q586179
+Bodø:
+  checked: '2026-12-13'
+  description: settlement in Bodø Municipality, Norway
+  km: 1.1
+  label: Bodø
+  wd: Q39383
 Bologna:
   checked: '2026-11-13'
   description: city and commune in Emilia-Romagna, Italy
@@ -482,6 +494,12 @@ Frankfurt:
   km: 1.4
   label: Frankfurt
   wd: Q1794
+Frederikshavn:
+  checked: '2026-12-13'
+  description: town in northeast Jutland, Denmark
+  km: 0.8
+  label: Frederikshavn
+  wd: Q27452
 Freiburg:
   checked: '2026-12-13'
   description: large city in Baden-Württemberg, Germany
@@ -584,6 +602,12 @@ Hendaye:
   km: 0.9
   label: Hendaye
   wd: Q191754
+Hirtshals:
+  checked: '2026-12-13'
+  description: subdivision of the Diocese of Aalborg
+  km: 0.1
+  label: Hirtshals parish
+  wd: Q2417916
 Holyhead:
   checked: '2026-11-13'
   description: town in the county of Anglesey in Wales, UK
@@ -644,30 +668,72 @@ Izmir:
   km: 6.9
   label: İzmir
   wd: Q35997
+Joensuu:
+  checked: '2026-12-13'
+  description: city in the region of North Karelia in Finland
+  km: 0.7
+  label: Joensuu
+  wd: Q186237
+Jyväskylä:
+  checked: '2026-12-13'
+  description: city in the region of Central Finland
+  km: 0.6
+  label: Jyväskylä
+  wd: Q134620
 Kaisiadorys:
   checked: '2026-11-13'
   description: city in Lithuania
   km: 1.6
   label: Kaišiadorys
   wd: Q614855
+Karlstad:
+  checked: '2026-12-13'
+  description: urban area in Karlstad Municipality, Sweden
+  km: 1.2
+  label: Karlstad
+  wd: Q25457
 Kaunas:
   checked: '2026-11-13'
   description: city and administrative center of Kaunas County in Lithuania
   km: 1.2
   label: Kaunas
   wd: Q4115712
+Kemijärvi:
+  checked: '2026-12-13'
+  description: town in the region of Lapland in Finland
+  km: 0.2
+  label: Kemijärvi
+  wd: Q744704
+Kiel:
+  checked: '2026-12-13'
+  description: German city, capital of Schleswig-Holstein
+  km: 1.0
+  label: Kiel
+  wd: Q1707
 Kiruna:
   checked: '2026-12-13'
   description: urban area in Kiruna Municipality, Sweden
   km: 4.5
   label: Kiruna
   wd: Q83232
+Klaipėda:
+  checked: '2026-12-13'
+  description: port city in Lithuania
+  km: 1.2
+  label: Klaipėda
+  wd: Q776965
 Koblenz:
   checked: '2026-11-13'
   description: German city on the banks of the Rhine and of the Moselle
   km: 1.3
   label: Koblenz
   wd: Q3104
+Kolari:
+  checked: '2026-12-13'
+  description: municipality in the region of Lapland in Finland
+  km: 0.2
+  label: Kolari
+  wd: Q543882
 Kolding:
   checked: '2026-11-13'
   description: city in Denmark
@@ -686,6 +752,12 @@ Krakow:
   km: 1.0
   label: Kraków
   wd: Q31487
+Kristiansand:
+  checked: '2026-12-13'
+  description: city in Kristiansand Municipality, Norway
+  km: 0.4
+  label: Kristiansand
+  wd: Q26772254
 Kuopio:
   checked: '2026-11-13'
   description: city in the region of Northern Savonia in Finland
@@ -812,6 +884,12 @@ Lugano:
   km: 1.3
   label: Lugano
   wd: Q7024
+Luleå:
+  checked: '2026-12-13'
+  description: urban area in Luleå Municipality, Sweden
+  km: 1.3
+  label: Luleå
+  wd: Q26268
 Luxembourg:
   checked: '2026-11-13'
   description: capital and largest city of Luxembourg
@@ -914,6 +992,12 @@ Montpellier:
   km: 0.7
   label: Montpellier
   wd: Q6441
+Moskenes:
+  checked: '2026-12-13'
+  description: municipality in Nordland, Norway
+  km: 4.8
+  label: Moskenes
+  wd: Q487636
 Munich:
   checked: '2026-11-13'
   description: capital and most populous city of Bavaria, Germany
@@ -980,6 +1064,12 @@ Nynäshamn:
   km: 0.5
   label: Nynäshamn
   wd: Q738338
+Odense:
+  checked: '2026-12-13'
+  description: main city of the island of Funen, Denmark
+  km: 0.3
+  label: Odense
+  wd: Q25331
 Odesa:
   checked: '2026-11-16'
   description: city in southwestern Ukraine, administrative center of Odesa Oblast and Odesa Raion
@@ -1580,6 +1670,12 @@ Vilnius:
   km: 1.9
   label: Vilnius
   wd: Q216
+Visby:
+  checked: '2026-12-13'
+  description: urban area in Gotland Municipality, Sweden
+  km: 1.7
+  label: Visby
+  wd: Q54757
 Vitoria-Gasteiz:
   checked: '2026-11-13'
   description: municipality of Álava, autonomous community of the Basque Country, Spain

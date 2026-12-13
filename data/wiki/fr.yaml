@@ -1,5 +1,16 @@
 # City texts in 'fr' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
+Aalborg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241849570
+  source: wikipedia
+  text: Aalborg ou Ålborg est une ville du Danemark située dans le Jutland. En janvier 2014, la ville compte 139
+    016 habitants (en incluant Nørresundby) et est la quatrième ville la plus peuplée du pays. Elle est le chef-lieu
+    de la commune homonyme, de la région du Jutland du Nord. Avec 215 312 habitants, la commune d'Aalborg est la
+    troisième plus grande aire urbaine du Danemark, après celles de Copenhague et Aarhus.
+  title: Aalborg
+  url: https://fr.wikipedia.org/wiki/Aalborg
 Aarhus:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -849,6 +860,15 @@ Frankfurt:
     par sa population et la plus grande du Land de Hesse.
   title: Francfort-sur-le-Main
   url: https://fr.wikipedia.org/wiki/Francfort-sur-le-Main
+Frederikshavn:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241448804
+  source: wikipedia
+  text: Frederikshavn est une ville portuaire du Danemark, chef-lieu de la commune homonyme dans la région du Jutland
+    du Nord.
+  title: Frederikshavn
+  url: https://fr.wikipedia.org/wiki/Frederikshavn
 Freiburg:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1134,6 +1154,25 @@ Izmir:
     d’habitants (4 425 789 habitants en 2021). Ses habitants sont les Smyrniotes (İzmirli en turc).
   title: Izmir
   url: https://fr.wikipedia.org/wiki/Izmir
+Joensuu:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241101421
+  source: wikipedia
+  text: Joensuu est une ville située dans l'Est de la Finlande, dans la province de la Finlande orientale (Itä-Suomen
+    lääni, en finnois) chef-lieu de la région de Carélie du Nord. La ville est fondée en 1848 et compte environ
+    75 000 habitants, 115 000 dans la région économique.
+  title: Joensuu (Finlande)
+  url: https://fr.wikipedia.org/wiki/Joensuu_%28Finlande%29
+Jyväskylä:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 240515403
+  source: wikipedia
+  text: Jyväskylä est une ville du Sud de la Finlande, capitale de la région de Finlande-Centrale, située à 235
+    km au nord d'Helsinki. Elle compte 149 194 habitants au 31 décembre 2024. C'est la cinquième agglomération finlandaise.
+  title: Jyväskylä
+  url: https://fr.wikipedia.org/wiki/Jyv%C3%A4skyl%C3%A4
 Kaisiadorys:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1143,6 +1182,17 @@ Kaisiadorys:
     en Lituanie.
   title: Kaišiadorys
   url: https://fr.wikipedia.org/wiki/Kai%C5%A1iadorys
+Karlstad:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241971475
+  source: wikipedia
+  text: Karlstad (Carlstadt en français) est une ville située dans l'ouest de la Suède, sur la rive nord du grand
+    lac Vänern, sur le delta du fleuve Klarälven. Elle possède une position relativement centrale dans le pays,
+    approximativement à égale distance de Stockholm, Göteborg et Oslo. Elle est le chef-lieu de la commune de Karlstad
+    et du comté de Värmland. Avec 61 685 habitants, c'est la 17e plus grande ville de Suède.
+  title: Karlstad
+  url: https://fr.wikipedia.org/wiki/Karlstad
 Kaunas:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1153,6 +1203,28 @@ Kaunas:
     à 1940. Sa population s'élevait à 298 753 habitants en 2021.
   title: Kaunas
   url: https://fr.wikipedia.org/wiki/Kaunas
+Kemijärvi:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 240516733
+  source: wikipedia
+  text: Kemijärvi est une des villes les plus septentrionales de la Finlande, en Laponie. C'est une des rares villes
+    du pays dont le bourg soit au nord du cercle polaire arctique. Les premiers colons sont arrivés en 1580 sur
+    une terre pratiquement vide, inoccupée par les Saamis. Elle a connu ensuite un développement assez lent en raison
+    d'un climat hostile.
+  title: Kemijärvi
+  url: https://fr.wikipedia.org/wiki/Kemij%C3%A4rvi
+Kiel:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 240877119
+  source: wikipedia
+  text: Kiel est une ville du Nord de l'Allemagne, capitale de l'État fédéré (Land) de Schleswig-Holstein. Avec
+    ses 247 755 habitants, elle est la ville la plus peuplée et l'une des quatre villes autonomes du Schleswig-Holstein
+    (avec Flensbourg, Lübeck et Neumünster). Kiel est une des 30 plus grandes villes d'Allemagne. Elle se situe
+    en bordure de la mer Baltique, à l'entrée est du canal de Kiel.
+  title: Kiel
+  url: https://fr.wikipedia.org/wiki/Kiel
 Kiruna:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1164,6 +1236,16 @@ Kiruna:
     de la Suisse.
   title: Kiruna
   url: https://fr.wikivoyage.org/wiki/Kiruna
+Klaipėda:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 242049278
+  source: wikipedia
+  text: Klaipėda est une ville de 187 316 habitants et un port de mer, le principal de Lituanie. Klaipėda est la
+    troisième ville du pays, après Vilnius et Kaunas. Ancienne ville hanséatique, connue sous le nom allemand de
+    Memel, la ville a été longtemps disputée entre le grand-duché de Lituanie et les chevaliers Teutoniques.
+  title: Klaipėda
+  url: https://fr.wikipedia.org/wiki/Klaip%C4%97da
 Koblenz:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1174,6 +1256,14 @@ Koblenz:
     ville servit de quartier général aux « émigrés » pendant la Révolution française.
   title: Coblence
   url: https://fr.wikipedia.org/wiki/Coblence
+Kolari:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 239846245
+  source: wikipedia
+  text: Kolari est une municipalité du Nord-Ouest de la Finlande, en Laponie.
+  title: Kolari
+  url: https://fr.wikipedia.org/wiki/Kolari
 Kolding:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1441,6 +1531,16 @@ Lugano:
     et d’autres continents.
   title: Lugano
   url: https://fr.wikivoyage.org/wiki/Lugano
+Luleå:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241430805
+  source: wikipedia
+  text: Luleå est une ville suédoise située dans le nord de la Suède dans la région du Norrbotten. Sa population
+    est de 45 467 habitants et la commune de Luleå dont elle est le chef-lieu en comprend près de 75 000 habitants,
+    qui constitue un pôle important de la région.
+  title: Luleå
+  url: https://fr.wikipedia.org/wiki/Lule%C3%A5
 Luxembourg:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1616,6 +1716,18 @@ Montpellier:
     le cœur économique, culturel, médical et universitaire du Bas-Languedoc.
   title: Montpellier
   url: https://fr.wikivoyage.org/wiki/Montpellier
+Moskenes:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 654302
+  section: Comprendre
+  source: wikivoyage
+  text: Moskenes est un village de l'île Moskenesøya dans l'archipel des Lofoten. Moskenes est le point d'arrivée
+    vers les Lofoten le plus au Sud. Le village de Moskenes se situe à une courte distance du village de Sørvagen.
+    Quelques ferrys par jour relient Moskenes à Bodø. Le nombre de ferry est moindre hors-été et les horaires sont
+    parfois peu pratique. Possibilité de rejoindre aussi les île de Væeroy et Røst.
+  title: Moskenes
+  url: https://fr.wikivoyage.org/wiki/Moskenes
 Munich:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1735,6 +1847,15 @@ Nynäshamn:
   text: Nynäshamn est une ville et un port de Suède, chef-lieu de la commune de Nynäshamn dans le comté de Stockholm.
   title: Nynäshamn
   url: https://fr.wikipedia.org/wiki/Nyn%C3%A4shamn
+Odense:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241448599
+  source: wikipedia
+  text: Odense, parfois francisée en Odensée, est une commune de la région du Danemark du Sud dont elle est la capitale.
+    Elle comptait environ 205 970 habitants en 2022, et est la quatrième municipalité du Danemark par la population.
+  title: Odense
+  url: https://fr.wikipedia.org/wiki/Odense
 Odesa:
   checked: '2026-11-16'
   fetched: '2026-11-16'
@@ -2806,6 +2927,17 @@ Vilnius:
     largement sculptées.
   title: Vilnius
   url: https://fr.wikivoyage.org/wiki/Vilnius
+Visby:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 241431523
+  source: wikipedia
+  text: Visby est la seule ville située sur l'île suédoise de Gotland, au milieu de la mer Baltique, à 90 km des
+    côtes suédoises. Avec 24 951 habitants, elle constitue plus du tiers de la population totale de l'île (61 173).
+    C'est le chef-lieu de l'entité région Gotland, issu de la fusion de l'administration du comté de Gotland et
+    de son unique commune.
+  title: Visby
+  url: https://fr.wikipedia.org/wiki/Visby
 Vitoria-Gasteiz:
   checked: '2026-12-11'
   fetched: '2026-12-11'

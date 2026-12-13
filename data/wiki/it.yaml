@@ -1,5 +1,16 @@
 # City texts in 'it' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
+Aalborg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 861716
+  section: Da sapere
+  source: wikivoyage
+  text: Aalborg (o Ålborg) è una città nello Jutland settentrionale. I primi insediamenti nella zona in cui sorge
+    oggi la città risalgono attorno al Settecento e il suo posizionamento sul Limfjord permisero ad Aalborg di diventare,
+    nel corso del Medioevo un importante porto e, più tardi, un centro industriale e manifatturiero.
+  title: Aalborg
+  url: https://it.wikivoyage.org/wiki/Aalborg
 Aarhus:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -888,6 +899,17 @@ Frankfurt:
     Monaco e Colonia.
   title: Francoforte sul Meno
   url: https://it.wikivoyage.org/wiki/Francoforte_sul_Meno
+Frederikshavn:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 153421854
+  source: wikipedia
+  text: Frederikshavn è una città di 22 838 abitanti della Danimarca, situata nella regione dello Jutland Settentrionale
+    e capoluogo dell'omonimo comune. Importante porto di collegamento tra Danimarca e Svezia, la città è anche nota
+    nel settore della pesca. Originariamente denominata Fladstrand, assunse l'attuale denominazione in onore del
+    re Federico VI di Danimarca.
+  title: Frederikshavn
+  url: https://it.wikipedia.org/wiki/Frederikshavn
 Freiburg:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1189,6 +1211,38 @@ Izmir:
     golfo, nel mar Egeo.
   title: Smirne
   url: https://it.wikivoyage.org/wiki/Smirne
+Joensuu:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 944057
+  section: Da sapere
+  source: wikivoyage
+  text: Joensuu, è una città della Finlandia, capoluogo della Carelia settentrionale. Joensuu ("foce del fiume"
+    in finlandese) si trova vicino al punto in cui il fiume Pielisjoki sfocia nel lago Pyhäselkä. È uno dei centri
+    in relativamente rapida crescita della Finlandia orientale. L'Università della Finlandia Orientale fornisce
+    un flusso costante di freschi studenti da tutto il paese e studenti in scambio dall'estero.
+  title: Joensuu
+  url: https://it.wikivoyage.org/wiki/Joensuu
+Jyväskylä:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 944019
+  section: Da sapere
+  source: wikivoyage
+  text: Jyväskylä è una città della Finlandia centrale, nella regione dei laghi. Jyväskylä è una vivace città universitaria
+    e capoluogo della Finlandia centrale. Circa un terzo dei 148.000 abitanti della città (2023) sono studenti.
+  title: Jyväskylä
+  url: https://it.wikivoyage.org/wiki/Jyv%C3%A4skyl%C3%A4
+Karlstad:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 137537497
+  source: wikipedia
+  text: Karlstad è una città svedese di 61 492 abitanti. È la località principale, nonché sede delle istituzioni
+    comunali, del comune omonimo (89 945 abitanti). La città, nota nel mondo anche per l'Uddeholm Swedish Rally
+    (gara del Campionato mondiale rally) è inoltre capoluogo della contea di Värmland.
+  title: Karlstad (Svezia)
+  url: https://it.wikipedia.org/wiki/Karlstad_%28Svezia%29
 Kaunas:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1201,6 +1255,29 @@ Kaunas:
     europea della cultura nel 2022.
   title: Kaunas
   url: https://it.wikivoyage.org/wiki/Kaunas
+Kemijärvi:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 943943
+  section: Da sapere
+  source: wikivoyage
+  text: Kemijärvi è una città della Lapponia finlandese. È il capolinea settentrionale delle ferrovie finlandesi.
+    Kemijärvi può vantarsi di essere la città più settentrionale della Finlandia. Alla fine del XIX secolo, Kemijärvi
+    era una regione scarsamente popolata, con solo pochi piccoli villaggi sparsi intorno al lago omonimo.
+  title: Kemijärvi
+  url: https://it.wikivoyage.org/wiki/Kemij%C3%A4rvi
+Kiel:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 911538
+  section: Da sapere
+  source: wikivoyage
+  text: Kiel è la capitale di Schleswig-Holstein, stato federato nel Germania settentrionale della Germania. Kiel
+    è un porto donde ci si imbarca per diverse destinazioni sia nei paesi scandinavi che baltici. I moli donde partono
+    i mega-traghetti risultano, d'estate, estremamente affollati. La città ha comunque un'aria piacevole. Kiel si
+    fregia del titolo "Città della Vela".
+  title: Kiel
+  url: https://it.wikivoyage.org/wiki/Kiel
 Kiruna:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1213,6 +1290,15 @@ Kiruna:
     area selvaggia. Kiruna è stata selezionata come Capitale europea della cultura 2029.
   title: Kiruna
   url: https://it.wikivoyage.org/wiki/Kiruna
+Klaipėda:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 151534453
+  source: wikipedia
+  text: Klaipėda è una città della Lituania nei pressi della foce del fiume Nemunas. La città è nota anche con gli
+    esonimi tedeschi di Memel o Memelburg, con l'esonimo polacco di Kłajpeda.
+  title: Klaipėda
+  url: https://it.wikipedia.org/wiki/Klaip%C4%97da
 Koblenz:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1224,6 +1310,14 @@ Koblenz:
     sorgono su una piccola piana.
   title: Coblenza
   url: https://it.wikivoyage.org/wiki/Coblenza
+Kolari:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 143090362
+  source: wikipedia
+  text: Kolari è un comune finlandese di 3999 abitanti, situato nella regione della Lapponia.
+  title: Kolari
+  url: https://it.wikipedia.org/wiki/Kolari
 Kolding:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1512,6 +1606,17 @@ Lugano:
     in Svizzera dopo Zurigo e Ginevra.
   title: Lugano
   url: https://it.wikivoyage.org/wiki/Lugano
+Luleå:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 943699
+  section: Da sapere
+  source: wikivoyage
+  text: Luleå, (o anche Lule), è una città della Svezia, capoluogo della Contea di Norrbotten. Luleå sorge sulla
+    foce del fiume Lule, nell’angolo nord-occidentale del Golfo di Botnia. Et sede di una università tecnica. Quando
+    Luleå fu menzionata per la prima volta nei documenti nel 1327, si trovava sul sito dell’attuale Gammelstad.
+  title: Luleå
+  url: https://it.wikivoyage.org/wiki/Lule%C3%A5
 Luxembourg:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1695,6 +1800,17 @@ Montpellier:
     si deve seguire Toponymie de Montpellier — Wikipédia per une lettura in francese.
   title: Montpellier
   url: https://it.wikipedia.org/wiki/Montpellier
+Moskenes:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 915450
+  section: Da sapere
+  source: wikivoyage
+  text: Moskenes è un villaggio della Norvegia, sull'isola Moskenesøya nell'arcipelago delle Lofoten. Moskenes è
+    il punto di arrivo più meridionale delle Lofoten. Il villaggio di Moskenes si trova a breve distanza dal villaggio
+    di Sørvagen. All'interno del comune sono presenti i piccoli villaggi di Sørvågen e Å.
+  title: Moskenes
+  url: https://it.wikivoyage.org/wiki/Moskenes
 Munich:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1818,6 +1934,17 @@ Nynäshamn:
     amministrativo della municipalità omonima.
   title: Nynäshamn
   url: https://it.wikipedia.org/wiki/Nyn%C3%A4shamn
+Odense:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 911688
+  section: Da sapere
+  source: wikivoyage
+  text: Odense è una città danese nell'isola di Fionia. Odense è famosa per aver dato i natali ad Hans Christian
+    Andersen. Il celebre scrittore, ricordato soprattutto per le sue fiabe, nacque in un quartiere povero di Odense
+    il 2 aprile del 1805 e vi rimase fino all'età di 14 anni dopo di che prese la decisione di trasferirsi a Copenaghen.
+  title: Odense
+  url: https://it.wikivoyage.org/wiki/Odense
 Odesa:
   checked: '2026-11-16'
   fetched: '2026-11-16'
@@ -2950,6 +3077,18 @@ Vilnius:
     che non nella regione marittima.
   title: Vilnius
   url: https://it.wikivoyage.org/wiki/Vilnius
+Visby:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 943779
+  section: Da sapere
+  source: wikivoyage
+  text: Visby è una città della Svezia, situata sull'isola Gotland Visby è una delle città più turistiche dei paesi
+    scandinavi. Si trova sulla costa occidentale dell'isola più grande della Svezia, Gotland, nel Mar Baltico. Visby
+    è considerata la città medievale meglio conservata della Svezia per la sua cinta muraria, la sua cattedrale
+    e le sue numerose rovine ecclesiastiche.
+  title: Visby
+  url: https://it.wikivoyage.org/wiki/Visby
 Vitoria-Gasteiz:
   checked: '2026-12-11'
   fetched: '2026-11-13'

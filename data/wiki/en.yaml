@@ -1,5 +1,17 @@
 # City texts in 'en' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
+Aalborg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5436624
+  section: Understand
+  source: wikivoyage
+  text: Aalborg is the largest city in North Jutland, Denmark. Aalborg is an old town with many preserved buildings
+    and important prehistoric relics, but also thriving cultural life with several institutions of national importance.
+    Aalborg is the capital and largest city in the region of North Jutland. A university town and a regional centre
+    for education.
+  title: Aalborg
+  url: https://en.wikivoyage.org/wiki/Aalborg
 Aarhus:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -336,6 +348,17 @@ Boden:
     Boden as part of their mandatory military training.
   title: Boden
   url: https://en.wikivoyage.org/wiki/Boden
+Bodø:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1384758277
+  source: wikipedia
+  text: Bodø is a town in Bodø Municipality in Nordland county, Norway. The town is the administrative centre of
+    both the Bodø Municipality and Nordland county. It is located on the Bodø peninsula between Vestfjorden and
+    Saltfjorden. Bodø is located just north of the Arctic Circle. It is the largest urban area and town in Nordland
+    county and the second-largest town in Northern Norway.
+  title: Bodø (town)
+  url: https://en.wikipedia.org/wiki/Bod%C3%B8_%28town%29
 Bologna:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -838,6 +861,17 @@ Frankfurt:
     Börse stock exchange and numerous German financial services companies.
   title: Frankfurt
   url: https://en.wikivoyage.org/wiki/Frankfurt
+Frederikshavn:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5435420
+  source: wikivoyage
+  text: Frederikshavn is a port city on the Kattegat in North Jutland, Denmark. It is popular with vacationers,
+    especially for its clean beaches with gentle surf. The city offers many leisure activities. There are a variety
+    of excursion destinations in the area, such as the Grenen headland. Through the ferry port, trips to Gothenburg
+    and Oslo are possible. It had a population of 60,000 (in 2017).
+  title: Frederikshavn
+  url: https://en.wikivoyage.org/wiki/Frederikshavn
 Freiburg:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1127,6 +1161,28 @@ Izmir:
     a fertile hinterland and good inland trade routes.
   title: Izmir
   url: https://en.wikivoyage.org/wiki/Izmir
+Joensuu:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5436195
+  source: wikivoyage
+  text: Joensuu, the second largest city in Eastern Finland and the capital of North Karelia, and at the outfall
+    of the river Pielisjoki. The city centre is on the right bank of the river around the main square, and this
+    is the place to find sights, restaurants, hotels and shops. Joensuu has square town plan. From the main square
+    a bridge leads across the island Ilosaari to the train station.
+  title: Joensuu
+  url: https://en.wikivoyage.org/wiki/Joensuu
+Jyväskylä:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5419753
+  source: wikivoyage
+  text: Jyväskylä is a lively university city and the capital of Central Finland. About a third of the city's 148,000
+    inhabitants (2023) are students. Beautifully set between lakes and ridges, many motorsports fans are familiar
+    with the city as the Neste Oil Rally of the World Rally Championships series takes place around the city each
+    July.
+  title: Jyväskylä
+  url: https://en.wikivoyage.org/wiki/Jyv%C3%A4skyl%C3%A4
 Kaisiadorys:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1137,6 +1193,17 @@ Kaisiadorys:
     The Lithuanian Veterinary Institute is located there.
   title: Kaišiadorys
   url: https://en.wikipedia.org/wiki/Kai%C5%A1iadorys
+Karlstad:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5444818
+  source: wikivoyage
+  text: Karlstad is the largest city of Värmland in Sweden. It was founded by King Karl IX in 1584, and is located
+    where Klarälven river flows into Lake Vänern, the largest lake in Europe outside Russia. If it isn't raining,
+    it is a cute little town. Karlstad has a university, and is also known for the expression Sola i Karlstad (The
+    Sun in Karlstad).
+  title: Karlstad
+  url: https://en.wikivoyage.org/wiki/Karlstad
 Kaunas:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1147,6 +1214,30 @@ Kaunas:
     It was the country's capital between the two world wars.
   title: Kaunas
   url: https://en.wikivoyage.org/wiki/Kaunas
+Kemijärvi:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5424544
+  section: Understand
+  source: wikivoyage
+  text: Kemijärvi is in Finnish Lapland. It is the north-eastern railhead for passenger traffic. Kemijärvi can pride
+    itself on being the northernmost city in Finland, and the only one with the city centre north of the Arctic
+    Circle. In the late 19th century, Kemijärvi was a sparsely populated region, with only a few small villages
+    scattered around the lake of the same name.
+  title: Kemijärvi
+  url: https://en.wikivoyage.org/wiki/Kemij%C3%A4rvi
+Kiel:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5452578
+  section: Understand
+  source: wikivoyage
+  text: Kiel is the capital city of the German state of Schleswig-Holstein and a major maritime hub on the Baltic
+    Sea, one of Germany's main passenger ports and as the Baltic endpoint of the Kiel Canal, The city has a population
+    of roughly 250,000 (2026). As a major passenger port (along with Travemünde and Rostock) and as the Baltic endpoint
+    of the Kiel Canal, Kiel plays an important role in shipping.
+  title: Kiel
+  url: https://en.wikivoyage.org/wiki/Kiel
 Kiruna:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1157,6 +1248,16 @@ Kiruna:
     around a large wilderness area. Kiruna has been selected for the EU capital of culture 2029.
   title: Kiruna
   url: https://en.wikivoyage.org/wiki/Kiruna
+Klaipėda:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5436343
+  source: wikivoyage
+  text: Klaipėda is a city in Lithuania Minor, the narrow northwest coastal region of Lithuania. It's the country's
+    third-largest city. The city has historic sights but isn't pretty-pretty like Vilnius Old Town, and draws mostly
+    local tourism. The big attraction is the Curonian Spit, a remarkable 99 km peninsula of sand dunes.
+  title: Klaipėda
+  url: https://en.wikivoyage.org/wiki/Klaip%C4%97da
 Koblenz:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1167,6 +1268,18 @@ Koblenz:
     On geography, it is located in the Middle Rhine Valley.
   title: Koblenz
   url: https://en.wikivoyage.org/wiki/Koblenz
+Kolari:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5407495
+  section: Understand
+  source: wikivoyage
+  text: Kolari is a municipality in Finnish Lapland, best known as the northernmost railhead in Finland, with overnight
+    trains from southern Finland. Most tourists continue from the town itself to Ylläs or other resorts. 1 Yllästunturi
+    (Ylläs fell) by Pallas-Yllästunturi National Park, 35 km away from the railway station and the administrative
+    centre, is by far the most important destination in the municipality.
+  title: Kolari
+  url: https://en.wikivoyage.org/wiki/Kolari
 Kolding:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1199,6 +1312,17 @@ Krakow:
     stretches way beyond, including the communist-era "new town" of Nowa Huta.
   title: Kraków
   url: https://en.wikivoyage.org/wiki/Krak%C3%B3w
+Kristiansand:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1388722647
+  source: wikipedia
+  text: Kristiansand is a city located within Kristiansand Municipality in Agder county, Norway. The city is the
+    administrative centre of both Kristiansand Municipality and Agder county. The city sits along the southern coast
+    of Norway, along the Skagerrak. The 24.37-square-kilometre (6,020-acre) city has a population (2025) of 67,920
+    and a population density of 2,787 inhabitants per square kilometre.
+  title: Kristiansand
+  url: https://en.wikipedia.org/wiki/Kristiansand
 Kuopio:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1433,6 +1557,18 @@ Lugano:
     and indoor activities.
   title: Lugano
   url: https://en.wikivoyage.org/wiki/Lugano
+Luleå:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5436548
+  section: Understand
+  source: wikivoyage
+  text: Luleå, also called Lule, is the seat of Norrbotten County in northern Sweden. The city lies at the mouth
+    of the Lule River, in the north-west corner of the Gulf of Bothnia. It has about 70,000 inhabitants, a technical
+    university, and a steel mill. When Luleå was mentioned in documents for the first time in 1327, it was located
+    on the site of today's Gammelstad.
+  title: Luleå
+  url: https://en.wikivoyage.org/wiki/Lule%C3%A5
 Luxembourg:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1615,6 +1751,16 @@ Montpellier:
     that are in stark contrast to the old winding roads of the city centre.
   title: Montpellier
   url: https://en.wikivoyage.org/wiki/Montpellier
+Moskenes:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5426687
+  source: wikivoyage
+  text: Lofoten is a group of islands in the northern part of Norway. With its postcard-looking small fishing villages
+    nestled in fjords dotting a very rugged coast with abrupt peaks rising directly from the ocean, the archipelago
+    is often described as one of the most scenic parts of Norway.
+  title: Lofoten
+  url: https://en.wikivoyage.org/wiki/Lofoten
 Munich:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1729,6 +1875,16 @@ Nynäshamn:
     with the opening of the railway station to Stockholm in 1901 that Nynäshamn started to develop.
   title: Nynäshamn
   url: https://en.wikipedia.org/wiki/Nyn%C3%A4shamn
+Odense:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5445917
+  source: wikivoyage
+  text: Odense is the largest city on the island of Funen ("Fyn" in Danish) in Denmark. As Denmark's third-largest
+    city, it offers the traveller a mixture of an exciting vibrant night-life, beautiful street-scapes, great shopping
+    opportunities & a rich cultural heritage.
+  title: Odense
+  url: https://en.wikivoyage.org/wiki/Odense
 Odesa:
   checked: '2026-11-16'
   fetched: '2026-11-16'
@@ -2791,6 +2947,16 @@ Vilnius:
     southeast pocket of the country, the Dzūkija region, and in 2023 had a population of 629,000.
   title: Vilnius
   url: https://en.wikivoyage.org/wiki/Vilnius
+Visby:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 5450300
+  source: wikivoyage
+  text: Visby is one of the most remarkable towns in the Nordic countries, with 24,000 inhabitants. It is on the
+    west coast of Sweden's largest island Gotland in the Baltic Sea. Visby is known for its city wall, its cathedral
+    and many church ruins. In 1995, the old city was declared a UNESCO World Heritage Site.
+  title: Visby
+  url: https://en.wikivoyage.org/wiki/Visby
 Vitoria-Gasteiz:
   checked: '2026-12-11'
   fetched: '2026-12-11'

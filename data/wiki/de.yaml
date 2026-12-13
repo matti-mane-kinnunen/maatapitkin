@@ -1,5 +1,17 @@
 # City texts in 'de' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
+Aalborg:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1799330
+  section: Hintergrund
+  source: wikivoyage
+  text: Aalborg ist die größte Stadt in Nordjütland, viertgrößte Stadt von Dänemark und die Hauptstadt der Amtskommune
+    Nordjyllands Amt. Sie liegt am Limfjord und hat ca. 112.200 Einwohner. Der berühmte Aalborg Akvavit (snaps)
+    kam, wie der Name sagt, aus Aalborg und kann auf eine lange Tradition zurückblicken. Derzeit gibt es 17 verschiedene
+    Sorten des Aalborg Akvavit. Die ehemalige Destillerie kann besichtigt werden.
+  title: Aalborg
+  url: https://de.wikivoyage.org/wiki/Aalborg
 Aarhus:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -332,6 +344,16 @@ Boden:
     von Luleå am Lule älv.
   title: Boden (Stadt in Schweden)
   url: https://de.wikipedia.org/wiki/Boden_%28Stadt_in_Schweden%29
+Bodø:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 270150473
+  source: wikipedia
+  text: Bodø (lulesamisch Bådåddjo) ist eine Stadt in der gleichnamigen norwegischen Kommune Bodø in der Provinz
+    (Fylke) Nordland. Die Stadt stellt das Verwaltungszentrum des Fylkes Nordland sowie der Kommune Bodø dar und
+    hat 43.446 Einwohner. Damit ist Bodø der einwohnerreichste Tettsted in Nordland.
+  title: Bodø (Tettsted)
+  url: https://de.wikipedia.org/wiki/Bod%C3%B8_%28Tettsted%29
 Bologna:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -850,6 +872,17 @@ Frankfurt:
     und Eisenbahnknotenpunkt ist sie bestens erreichbar.
   title: Frankfurt am Main
   url: https://de.wikivoyage.org/wiki/Frankfurt_am_Main
+Frederikshavn:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1797562
+  source: wikivoyage
+  text: Frederikshavn ist eine am Kattegatt gelegene Hafenstadt in Nordjütland. Sie ist bei Urlaubern insbesondere
+    wegen der sauberen Strände mit schwacher Brandung beliebt. Die Zahl der Übernachtungen in der Frederikshavn
+    Kommune, zu der auch die Orte Skagen und Sæby gehören, liegt bei über einer Million jährlich. Viele nutzen die
+    zahlreichen Ferienhäuser und Campingplätze.
+  title: Frederikshavn
+  url: https://de.wikivoyage.org/wiki/Frederikshavn
 Freiburg:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1146,6 +1179,29 @@ Izmir:
     genannte Stadt einen hohen Anteil griechischer Bevölkerung.
   title: Izmir
   url: https://de.wikivoyage.org/wiki/Izmir
+Joensuu:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 269805631
+  source: wikipedia
+  text: Joensuu ist eine Gemeinde und Universitätsstadt im Osten Finnlands mit 79.129 Einwohnern (Stand 31. Dezember
+    2025). Sie ist Verwaltungssitz und mit Abstand größte Stadt der Landschaft Nordkarelien. Neben dem Stadtzentrum
+    gehört zum 2381,8 km² (nur Landfläche) großen Stadtgebiet von Joensuu ein ausgestrecktes ländliches Hinterland
+    bis hin zur russischen Grenze. Joensuu ist die dreizehntgrößte Stadt Finnlands.
+  title: Joensuu
+  url: https://de.wikipedia.org/wiki/Joensuu
+Jyväskylä:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1774681
+  section: Hintergrund
+  source: wikivoyage
+  text: 'Jyväskylä ist eine Universitätsstadt in Westfinnland am Nordufer des Päijänne-Sees. Sie ist Aufwuchsstadt
+    und Wirkungsstätte des berühmtesten Architekten Finnlands: Alvar Aalto. Jyväskylä liegt am Ufer des Päijänne-Sees,
+    dem längsten See in Finnland. Dieser erstreckt sich von Jyväskylä im Norden mit zahlreichen Ausläufern über
+    120 km bis nach Asikkala im Süden.'
+  title: Jyväskylä
+  url: https://de.wikivoyage.org/wiki/Jyv%C3%A4skyl%C3%A4
 Kaisiadorys:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1157,6 +1213,18 @@ Kaisiadorys:
     und mehrere kleinere Unternehmen.
   title: Kaišiadorys
   url: https://de.wikipedia.org/wiki/Kai%C5%A1iadorys
+Karlstad:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1809309
+  section: Hintergrund
+  source: wikivoyage
+  text: Karlstad ist eine Kleinstadt in der Region Värmland. Sie liegt am Nordufer des Vänern-See Gegründet durch
+    König Karl IX im Jahr 1584, an der Mündung des Klarälven - Flusses in den Vänern. Karlstad besitzt eine Universität.
+    Sola i Karlstad (die Sonne in Karlstad) bezieht sich ursprünglich auf eine Kellnerin des lokalen Gasthauses
+    zurück, deren Statue heute die Stadt ziert.
+  title: Karlstad
+  url: https://de.wikivoyage.org/wiki/Karlstad
 Kaunas:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1169,6 +1237,28 @@ Kaunas:
     erhalten.
   title: Kaunas
   url: https://de.wikivoyage.org/wiki/Kaunas
+Kemijärvi:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 269366549
+  source: wikipedia
+  text: Kemijärvi ist eine Kleinstadt in der finnischen Provinz Lappland (finn. Lapin lääni). Sie liegt etwa 86
+    Kilometer nordöstlich von Rovaniemi. Die Stadt, am gleichnamigen See Kemijärvi (finn. järvi heißt „See“) und
+    am Fluss Kemijoki (finn. joki heißt „Fluss“) gelegen, ist die nördlichste Stadt Finnlands. Sie erstreckt sich
+    über 3929,7 km², wovon 427,56 km² Wasser sind. Sie hat 6919 Einwohner (Stand 31.
+  title: Kemijärvi
+  url: https://de.wikipedia.org/wiki/Kemij%C3%A4rvi
+Kiel:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1800440
+  section: Hintergrund
+  source: wikivoyage
+  text: Kiel ist die Landeshauptstadt von Schleswig-Holstein und eine traditionsreiche Universitätsstadt mit fast
+    250.000 Einwohnern. Weltweit bekannt ist die Stadt für die Kieler Woche und den Nord-Ostsee-Kanal, der hier
+    in die Kieler Förde mündet.
+  title: Kiel
+  url: https://de.wikivoyage.org/wiki/Kiel
 Kiruna:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1181,6 +1271,18 @@ Kiruna:
     Bergbauunternehmen LKAB dominiert.
   title: Kiruna
   url: https://de.wikivoyage.org/wiki/Kiruna
+Klaipėda:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1799967
+  section: Hintergrund
+  source: wikivoyage
+  text: Klaipėda, bis 1923 und zwischen 1939 und 1944 Memel, ist eine Hafenstadt in Litauen in der Nähe der Kurischen
+    Nehrung. Es ist die größte Stadt der historischen Region Mažoji Lietuva. Memel wurde in der Zeit des Deutschen
+    Ordens von Dortmunder Kaufleuten im Jahr 1253 gegründet und war damit die älteste Stadt Ostpreußens noch vor
+    Königsberg.
+  title: Klaipėda
+  url: https://de.wikivoyage.org/wiki/Klaip%C4%97da
 Koblenz:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1192,6 +1294,15 @@ Koblenz:
     unterem Mittelrhein. Nur wenige Kilometer südlich befindet sich außerdem die Mündung der Lahn.
   title: Koblenz
   url: https://de.wikivoyage.org/wiki/Koblenz
+Kolari:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 268611561
+  source: wikipedia
+  text: Kolari ist eine finnische Gemeinde in der Landschaft Lappland. Sie liegt am Zusammenfluss von Muonionjoki
+    und Tornionjoki an der Grenze zu Schweden. Kolari ist bekannt für die beiden Skigebiete am Fjell Yllästunturi.
+  title: Kolari
+  url: https://de.wikipedia.org/wiki/Kolari
 Kolding:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1469,6 +1580,16 @@ Lugano:
     die Kantonsregierung ihren Sitz in Bellinzona hat.
   title: Lugano
   url: https://de.wikivoyage.org/wiki/Lugano
+Luleå:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 270167253
+  source: wikipedia
+  text: Luleå ist eine Stadt in der nordschwedischen Provinz Norrbottens län und der historischen Provinz Norrbotten.
+    Sie liegt an der Mündung des Lule älv in den Bottnischen Meerbusen und dient als Residenzstadt der Provinz und
+    Hauptort der gleichnamigen Gemeinde.
+  title: Luleå
+  url: https://de.wikipedia.org/wiki/Lule%C3%A5
 Luxembourg:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1652,6 +1773,16 @@ Montpellier:
     Die erste urkundliche Erwähnung ist 986 verzeichnet.
   title: Montpellier
   url: https://de.wikivoyage.org/wiki/Montpellier
+Moskenes:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 264995017
+  source: wikipedia
+  text: Moskenes ist eine Kommune im norwegischen Fylke Nordland. Die Kommune liegt im Südwesten der Inselgruppe
+    Lofoten und hat 976 Einwohner. Verwaltungssitz ist die Ortschaft Reine. Es gibt Pläne, dass Moskenes im Jahr
+    2028 mit Vestvågøy fusioniert wird.
+  title: Moskenes
+  url: https://de.wikipedia.org/wiki/Moskenes
 Munich:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1773,6 +1904,17 @@ Nynäshamn:
     entwickelte sich um den guten Seehafen. Der Ort wurde 1911 Minderstadt (köping) und erhielt 1946 die Stadtrechte.
   title: Nynäshamn
   url: https://de.wikipedia.org/wiki/Nyn%C3%A4shamn
+Odense:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 1796989
+  section: Hintergrund
+  source: wikivoyage
+  text: Odense ist die drittgrößte dänische Stadt, sie liegt auf der Insel Fünen. 988 wurde der Ort erstmals in
+    einer Urkunde Ottos. III. erwähnt. Der Name leitet sich wohl vom Gott Odin der Wikinger ab. Seit 1060 ist der
+    Ort Bischofssitz der Insel Fünen. Seit 1355 besitzt die Stadt die Rechte einer Handelsstadt.
+  title: Odense
+  url: https://de.wikivoyage.org/wiki/Odense
 Odesa:
   checked: '2026-11-16'
   fetched: '2026-11-16'
@@ -2869,6 +3011,16 @@ Vilnius:
     zwischen historischen Gebäuden und urbanen Bars.
   title: Vilnius
   url: https://de.wikivoyage.org/wiki/Vilnius
+Visby:
+  checked: '2026-12-13'
+  fetched: '2026-12-13'
+  revid: 272356673
+  source: wikipedia
+  text: Visby ist eine Stadt an der Westküste der schwedischen Ostseeinsel Gotland. Visby ist die Hauptstadt der
+    Provinz Gotlands län in der historischen Provinz Gotland und Hauptort der Gemeinde Region Gotland sowie Bischofssitz
+    des gleichnamigen Bistums. Das Stadtwappen zeigt das Lamm Gottes.
+  title: Visby
+  url: https://de.wikipedia.org/wiki/Visby
 Vitoria-Gasteiz:
   checked: '2026-12-11'
   fetched: '2026-11-13'
