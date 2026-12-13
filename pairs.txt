@@ -1310,6 +1310,10 @@ Paris -> Lille : *
 # -- Ireland via Cherbourg (Matti 13.12.2026)
 Paris -> Cherbourg : *
 Cherbourg -> Paris : *
+Cherbourg -> Dublin : Irish Ferries 19:30 ferry night 19:30-14:30 tue,thu,sat   # arrives the next day (Matti, 13.12.2026)
+Cherbourg -> Dublin : Irish Ferries 16:30 ferry night 16:30-11:30 wed,fri,sun   # arrives the next day (Matti, 13.12.2026)
+Dublin -> Cherbourg : Irish Ferries 18:30 ferry night 18:30-15:30 mon,wed,fri   # arrives the next day (Matti, 13.12.2026)
+Dublin -> Cherbourg : Irish Ferries 16:30 ferry night 16:30-12:30 tue,thu,sat   # arrives the next day (Matti, 13.12.2026)
 Bern -> Geneve : *
 Geneve -> Bern : *
 # Liechtenstein: train Zürich <-> Sargans, LIEmobil bus Sargans <-> Vaduz (Matti, 12.12.2026); hourly, entered as daily

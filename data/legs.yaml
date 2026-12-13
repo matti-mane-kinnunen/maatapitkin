@@ -4823,3 +4823,7 @@ legs:
   - {from: Seinäjoki, to: Vaasa, service: "S", mode: train, runs: "mon-fri,sat", times: ["10:11-11:07"], query: "*", checked: 2026-12-13, source: transitous}
   - {from: Seinäjoki, to: Vaasa, service: "S", mode: train, runs: "mon-fri,sun", times: ["19:36-20:25"], query: "*", checked: 2026-12-13, source: transitous}
   - {from: Seinäjoki, to: Vaasa, service: "S", mode: train, runs: "sun", times: ["09:29-10:18"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Cherbourg, to: Dublin, dep: "19:30", arr: "14:30", service: "Irish Ferries 19:30", mode: ferry, night: true, runs: "tue,thu,sat", checked: 2026-12-13, source: manual}
+  - {from: Cherbourg, to: Dublin, dep: "16:30", arr: "11:30", service: "Irish Ferries 16:30", mode: ferry, night: true, runs: "wed,fri,sun", checked: 2026-12-13, source: manual}
+  - {from: Dublin, to: Cherbourg, dep: "18:30", arr: "15:30", service: "Irish Ferries 18:30", mode: ferry, night: true, runs: "mon,wed,fri", checked: 2026-12-13, source: manual}
+  - {from: Dublin, to: Cherbourg, dep: "16:30", arr: "12:30", service: "Irish Ferries 16:30", mode: ferry, night: true, runs: "tue,thu,sat", checked: 2026-12-13, source: manual}
