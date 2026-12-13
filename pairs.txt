@@ -1573,3 +1573,31 @@ London -> Exeter : *
 Exeter -> London : *
 Exeter -> Penzance : *
 Penzance -> Exeter : *
+
+# -- Italy, Netherlands, Ireland cities (Matti 13.12.2026); Groningen - Bremen changes at Leer; Rosslare: ferries to come
+Innsbruck -> Bolzano : *
+Bolzano -> Innsbruck : *
+Bolzano -> Verona : *
+Verona -> Bolzano : *
+Florence -> Pisa : *
+Pisa -> Florence : *
+Genoa -> Pisa : *
+Pisa -> Genoa : *
+Rome -> Pisa : *
+Pisa -> Rome : *
+Amsterdam -> Groningen : *
+Groningen -> Amsterdam : *
+Groningen -> Bremen : *
+Bremen -> Groningen : *
+Liège -> Maastricht : *
+Maastricht -> Liège : *
+Amsterdam -> Maastricht : *
+Maastricht -> Amsterdam : *
+Dublin -> Cork : *
+Cork -> Dublin : *
+Dublin -> Limerick : *
+Limerick -> Dublin : *
+Limerick -> Galway : *
+Galway -> Limerick : *
+Dublin -> Rosslare : *
+Rosslare -> Dublin : *

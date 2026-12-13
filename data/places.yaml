@@ -228,6 +228,13 @@ places:
   Inverness: {lat: 57.480, lon: -4.223, country: GB}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
   Aberdeen: {lat: 57.144, lon: -2.099, country: GB}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti)
   Exeter: {lat: 50.729, lon: -3.544, country: GB, aliases: ["Exeter St Davids"]}  # main station, set by hand 13.12.2026 (France, Spain, UK, Matti); Exeter St Davids
+  Bolzano: {lat: 46.496, lon: 11.358, country: IT, aliases: ["Bozen"]}  # main station, set by hand 13.12.2026 (Italy, Netherlands, Ireland, Matti); the Dolomites
+  Pisa: {lat: 43.708, lon: 10.398, country: IT, aliases: ["Pisa Centrale"]}  # main station, set by hand 13.12.2026 (Italy, Netherlands, Ireland, Matti)
+  Groningen: {lat: 53.211, lon: 6.564, country: NL}  # main station, set by hand 13.12.2026 (Italy, Netherlands, Ireland, Matti)
+  Maastricht: {lat: 50.850, lon: 5.706, country: NL}  # main station, set by hand 13.12.2026 (Italy, Netherlands, Ireland, Matti)
+  Cork: {lat: 51.902, lon: -8.458, country: IE, aliases: ["Corcaigh", "Cork Kent"]}  # main station, set by hand 13.12.2026 (Italy, Netherlands, Ireland, Matti)
+  Limerick: {lat: 52.659, lon: -8.624, country: IE, aliases: ["Luimneach", "Limerick Colbert"]}  # main station, set by hand 13.12.2026 (Italy, Netherlands, Ireland, Matti)
+  Rosslare: {lat: 52.252, lon: -6.338, country: IE, aliases: ["Rosslare Europort", "Ros Láir"]}  # main station, set by hand 13.12.2026 (Italy, Netherlands, Ireland, Matti); the ferry port (Rosslare Europort station)
   Rotterdam: {lat: 51.925, lon: 4.469, country: NL, db: 8400530}  # main station, set by hand 17.11.2026 (100 largest cities)
   "The Hague": {lat: 52.081, lon: 4.324, country: NL, aliases: ["Den Haag", "'s-Gravenhage", "Den Haag Centraal"], db: 8496001}  # main station, set by hand 17.11.2026 (100 largest cities)
   Utrecht: {lat: 52.089, lon: 5.110, country: NL, aliases: ["Utrecht Centraal"], db: 8400621}  # main station, set by hand 17.11.2026 (100 largest cities)

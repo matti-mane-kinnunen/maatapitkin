@@ -13,9 +13,10 @@
 # operator once a year (DATA-12), like the other own times. Names in other languages: names.yaml.
 
 Florence:
-  - {name: Pisa, by: train, time: "1:00", every: 30}
   - {name: Siena, by: bus, time: "1:15", every: 30}
   - {name: Lucca, by: train, time: "1:20", every: 30}
+  - {name: Perugia, by: train, time: "2:00", every: 120}
+  - {name: Assisi, by: train, time: "2:20", every: 120}
 Genoa:
   - {name: Cinque Terre, by: train, time: "1:30", every: 60, aliases: [Monterosso, Vernazza, Riomaggiore]}
 Venice:
@@ -30,8 +31,10 @@ Milan:
 Brussels:
   - {name: Bruges, by: train, time: "1:00", every: 30, aliases: [Brugge]}
   - {name: Ghent, by: train, time: "0:35", every: 30, aliases: [Gent, Gand]}
+  - {name: Leuven, by: train, time: "0:25", every: 15, aliases: [Louvain]}
 Amsterdam:
   - {name: Haarlem, by: train, time: "0:15", every: 15}
+  - {name: Leiden, by: train, time: "0:35", every: 15}
 Paris:
   - {name: Versailles, by: train, time: "0:40", every: 15}
 London:
@@ -108,3 +111,20 @@ Geneve:
   - {name: Annecy, by: train, time: "1:20", every: 60}
 Bilbao:
   - {name: Santander, by: bus, time: "1:15", every: 60}
+# added 13.12.2026 (Matti: Italy, Netherlands, Belgium, Ireland); times approximate (Claude, general knowledge) - to check
+Bologna:
+  - {name: Ravenna, by: train, time: "1:10", every: 60}
+Verona:
+  - {name: Lake Garda, by: train, time: "0:15", every: 30, aliases: [Peschiera del Garda, Lago di Garda, Garda]}
+Bari:
+  - {name: Matera, by: train, time: "1:30", every: 60}
+Salerno:
+  - {name: Amalfi, by: ferry, time: "0:40", daily: 6, aliases: [Amalfi Coast, Costiera Amalfitana, Positano]}
+"The Hague":
+  - {name: Delft, by: train, time: "0:15", every: 15}
+Cork:
+  - {name: Killarney, by: train, time: "1:30", every: 120}
+Galway:
+  - {name: Cliffs of Moher, by: bus, time: "1:30", daily: 4}
+Dublin:
+  - {name: Kilkenny, by: train, time: "1:30", every: 120}
