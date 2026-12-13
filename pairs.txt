@@ -1675,3 +1675,9 @@ Aalborg -> Frederikshavn : *
 Frederikshavn -> Aalborg : *
 Vilnius -> Klaipėda : *
 Klaipėda -> Vilnius : *
+
+# -- Gotland: Destination Gotland Nynäshamn - Visby (Matti 13.12.2026)
+Nynäshamn -> Visby : Destination Gotland 11:25 ferry 11:25-15:00   # freight sailing, max 200 passengers (Matti, Destination Gotland 13.12.2026; every day assumed)
+Nynäshamn -> Visby : Destination Gotland 20:45 ferry 20:45-00:00   # (Matti, Destination Gotland 13.12.2026; every day assumed)
+Visby -> Nynäshamn : Destination Gotland 07:15 ferry 07:15-10:30   # (Matti, Destination Gotland 13.12.2026; every day assumed)
+Visby -> Nynäshamn : Destination Gotland 16:30 ferry 16:30-19:45   # (Matti, Destination Gotland 13.12.2026; every day assumed)

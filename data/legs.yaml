@@ -6264,3 +6264,7 @@ legs:
   - {from: Pembroke, to: Swansea, service: "TfW Rail", mode: train, runs: "sun", times: ["11:39-13:46", "16:22-18:33", "19:10-21:35"], query: "*", checked: 2026-12-13, source: transitous}
   - {from: Groningen, to: Bremen, service: "RS4 / RE6 / RE IC56", mode: train, every: 120, first: "07:17", last: "19:17", duration: "2:49", checked: 2026-12-13, source: manual}
   - {from: Bremen, to: Groningen, service: "RE1 / RE6 / RS4", mode: train, every: 120, first: "06:53", last: "18:53", duration: "2:50", checked: 2026-12-13, source: manual}
+  - {from: Nynäshamn, to: Visby, dep: "11:25", arr: "15:00", service: "Destination Gotland 11:25", mode: ferry, checked: 2026-12-13, source: manual}
+  - {from: Nynäshamn, to: Visby, dep: "20:45", arr: "00:00", service: "Destination Gotland 20:45", mode: ferry, checked: 2026-12-13, source: manual}
+  - {from: Visby, to: Nynäshamn, dep: "07:15", arr: "10:30", service: "Destination Gotland 07:15", mode: ferry, checked: 2026-12-13, source: manual}
+  - {from: Visby, to: Nynäshamn, dep: "16:30", arr: "19:45", service: "Destination Gotland 16:30", mode: ferry, checked: 2026-12-13, source: manual}

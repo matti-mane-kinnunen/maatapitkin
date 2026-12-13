@@ -244,7 +244,7 @@ places:
   Joensuu: {lat: 62.598, lon: 29.776, country: FI}  # set by hand 13.12.2026 (Nordic countries, Matti)
   Luleå: {lat: 65.585, lon: 22.164, country: SE, aliases: ["Lulea"]}  # set by hand 13.12.2026 (Nordic countries, Matti)
   Karlstad: {lat: 59.378, lon: 13.499, country: SE}  # set by hand 13.12.2026 (Nordic countries, Matti)
-  Visby: {lat: 57.640, lon: 18.288, country: SE, aliases: ["Gotland"]}  # set by hand 13.12.2026 (Nordic countries, Matti); the ferry terminal; ferries from Nynäshamn to come (Matti)
+  Visby: {lat: 57.640, lon: 18.288, country: SE, aliases: ["Gotland"]}  # set by hand 13.12.2026 (Nordic countries, Matti); the ferry terminal (Destination Gotland from Nynäshamn)
   Bodø: {lat: 67.288, lon: 14.397, country: NO, aliases: ["Bodo", "Bodoe"]}  # set by hand 13.12.2026 (Nordic countries, Matti)
   Kristiansand: {lat: 58.145, lon: 7.989, country: NO}  # set by hand 13.12.2026 (Nordic countries, Matti)
   Odense: {lat: 55.402, lon: 10.386, country: DK}  # set by hand 13.12.2026 (Nordic countries, Matti)
