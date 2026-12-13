@@ -1693,3 +1693,11 @@ Hirtshals -> Bergen : Fjord Line 19:15 ferry night 19:15-13:00   # arrives the n
 Bergen -> Hirtshals : Fjord Line 14:00 ferry night 14:00-08:00   # arrives the next day (Matti, 13.12.2026; every day assumed)
 Hirtshals -> Stavanger : Fjord Line 19:15 ferry night 19:15-07:00   # arrives the next morning (Matti, 13.12.2026; the Bergen ship; every day assumed)
 Stavanger -> Hirtshals : Fjord Line 20:30 ferry night 20:30-08:00   # arrives the next morning (Matti, 13.12.2026; the Bergen ship; every day assumed)
+
+# -- Denmark - Sweden: Stena Line Frederikshavn - Göteborg (Matti 13.12.2026)
+Frederikshavn -> Göteborg : Stena Line 13:45 ferry 13:45-17:30   # Stena Danica (Matti, stenaline 14.12.2026; every day assumed)
+Frederikshavn -> Göteborg : Stena Line 20:20 ferry 20:20-00:05   # Stena Jutlandica (Matti, stenaline 14.12.2026; every day assumed)
+Frederikshavn -> Göteborg : Stena Line 23:05 ferry 23:05-03:05   # Stena Danica (Matti, stenaline 14.12.2026; every day assumed)
+Göteborg -> Frederikshavn : Stena Line 09:00 ferry 09:00-12:35   # Stena Danica (Matti, stenaline 14.12.2026; every day assumed)
+Göteborg -> Frederikshavn : Stena Line 15:45 ferry 15:45-19:20   # Stena Jutlandica (Matti, stenaline 14.12.2026; every day assumed)
+Göteborg -> Frederikshavn : Stena Line 18:30 ferry 18:30-22:05   # Stena Danica (Matti, stenaline 14.12.2026; every day assumed)

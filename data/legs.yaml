@@ -6274,3 +6274,9 @@ legs:
   - {from: Bergen, to: Hirtshals, dep: "14:00", arr: "08:00", service: "Fjord Line 14:00", mode: ferry, night: true, checked: 2026-12-13, source: manual}
   - {from: Hirtshals, to: Stavanger, dep: "19:15", arr: "07:00", service: "Fjord Line 19:15", mode: ferry, night: true, checked: 2026-12-13, source: manual}
   - {from: Stavanger, to: Hirtshals, dep: "20:30", arr: "08:00", service: "Fjord Line 20:30", mode: ferry, night: true, checked: 2026-12-13, source: manual}
+  - {from: Frederikshavn, to: Göteborg, dep: "13:45", arr: "17:30", service: "Stena Line 13:45", mode: ferry, checked: 2026-12-13, source: manual}
+  - {from: Frederikshavn, to: Göteborg, dep: "20:20", arr: "00:05", service: "Stena Line 20:20", mode: ferry, checked: 2026-12-13, source: manual}
+  - {from: Frederikshavn, to: Göteborg, dep: "23:05", arr: "03:05", service: "Stena Line 23:05", mode: ferry, checked: 2026-12-13, source: manual}
+  - {from: Göteborg, to: Frederikshavn, dep: "09:00", arr: "12:35", service: "Stena Line 09:00", mode: ferry, checked: 2026-12-13, source: manual}
+  - {from: Göteborg, to: Frederikshavn, dep: "15:45", arr: "19:20", service: "Stena Line 15:45", mode: ferry, checked: 2026-12-13, source: manual}
+  - {from: Göteborg, to: Frederikshavn, dep: "18:30", arr: "22:05", service: "Stena Line 18:30", mode: ferry, checked: 2026-12-13, source: manual}
