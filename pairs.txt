@@ -179,7 +179,10 @@ London -> Cardiff : *          # GWR, about two an hour (Facebook feedback: all 
 Stockholm -> Östersund : *
 Östersund -> Storlien : *
 Storlien -> Trondheim : *
-Boden -> Kiruna : *        # Kiruna, the mine town (Matti 13.12.2026): the Boden - Narvik trains call there
+Boden -> Kiruna : SJ 94 06:06-09:13   # Kiruna, the mine town; Matti, SJ, 13.12.2026 (new timetable), days not checked; SJ sleeper train 94, a morning ride (seats), so not flagged night
+Boden -> Kiruna : Norrtåg 7152 09:26-12:52
+Boden -> Kiruna : Norrtåg 7154 11:41-15:03
+Boden -> Kiruna : Norrtåg 7158 17:16-20:39
 Boden -> Narvik : *
 Boden -> Narvik : IC 98 06:07-12:37 fri,sat,sun   # daily per bahn.de (Nov 2026); Transitous has it Mon-Thu only
 Stockholm -> Boden : *
@@ -230,7 +233,7 @@ Pozzallo -> Valletta : Virtu 18:00 Sun ferry 18:00-19:45 sun   # (Matti, virtufe
 Pozzallo -> Valletta : Virtu 20:30 Sun ferry 20:30-22:15 sun   # (Matti, virtuferries.com 11.12.2026: Tue 15.12. and Sun 20.12.; other days as Tuesday)
 Bucharest -> Ruse : 1095 10:46-13:40
 Ruse -> Bucharest : 1094 14:15-16:53   # daily, to Bucuresti Nord (Matti, bahn.de 11.12.2026); the way back (IDEA-29)
-Ruse -> Sofia : IC463 14:25-20:41
+#Ruse -> Sofia : IC463 14:25-20:41   # old timetable; from 13.12.2026 IC 463 runs Ruse 14:30 - Gorna Oryahovitsa 16:30, 16:45 - Sofia 20:37 (lines under Gorna Oryahovitsa)
 Sofia -> Ruse : E 201 / IC 462 06:45-13:31   # daily; change at Gorna Oryahovitsa 10:17-11:35 (Matti, bahn.de 11.12.2026); the way back (IDEA-29)
 Sofia -> Ruse : IC 4610 15:27-21:55   # daily; R 20241 to Sofia Sever 15:32, IC 4610 from there 15:40 (Matti, bahn.de 11.12.2026)
 Holyhead -> Dublin : Irish Ferries 01:30 ferry night 01:30-05:00   # daily cruise ferry; leaves inside the quiet hours, so marked night (Matti, irishferries.com 11.12.2026); replaces the single 07:30 line
@@ -392,7 +395,7 @@ Lisbon -> Abrantes : IC 545 19:15-20:48   # daily, from Santa Apolónia (Matti, 
 Dublin -> Belfast : *
 Dublin -> Galway : *
 Budapest -> Bucharest : *
-Sofia -> Istanbul : 493 / 12504 night 18:40-06:34   # 2023 times - Transitous has no trains here; check by hand
+Sofia -> Istanbul : 493 / 12504 night 17:50-07:21   # daily?; arrives the next morning (Matti, 13.12.2026; was 18:40-06:34, 2023 times)
 Sofia -> Istanbul : Kamil Koç 11:00 bus 11:00-20:30          # Matti, Nov 2026 (bus booking site): daily, direct, to Esenler bus station; local times (Istanbul +1 h)
 Sofia -> Istanbul : Kamil Koç 23:00 bus night 23:00-08:00    # Matti, Nov 2026: direct night bus, arrives 08:00 next day
 Istanbul -> Sofia : 12503 night 23:13-10:28   # daily?; night train (Matti, 11.12.2026); the way back (IDEA-29)
@@ -1093,7 +1096,11 @@ Thessaloniki -> Athens : * train   # Hellenic Train IC; Transitous labels them F
 Valencia -> Barcelona : *
 Rostock -> Berlin : *
 Narvik -> Boden : *
-Kiruna -> Boden : *
+Kiruna -> Boden : Norrtåg 7153 05:50-09:15   # Matti, SJ, 13.12.2026 (new timetable); days not checked
+Kiruna -> Boden : Norrtåg 7155 10:06-13:12
+Kiruna -> Boden : Norrtåg 7157 13:32-17:11
+Kiruna -> Boden : Norrtåg 7159 16:08-19:25
+Kiruna -> Boden : SJ 93 18:32-21:49   # SJ sleeper train 93; this stretch is an evening ride (seats), so not flagged night
 Aarhus -> Copenhagen : *
 Galway -> Dublin : *
 Rostock -> Hamburg : *
@@ -1477,18 +1484,41 @@ Bucharest -> Timișoara : *
 Timișoara -> Bucharest : *
 Sofia -> Plovdiv : *
 Plovdiv -> Sofia : *
-Plovdiv -> Istanbul : *
-Istanbul -> Plovdiv : *
+Plovdiv -> Istanbul : 493 / 12504 night 20:57-07:21   # daily?; the Sofia - Istanbul night train, arrives the next morning (Matti, 13.12.2026)
+Istanbul -> Plovdiv : 492 / 12503 night 23:13-05:50   # daily?; the Istanbul - Sofia night train, arrives the next morning (Matti, TCDD, 13.12.2026)
 Sofia -> Burgas : *
 Burgas -> Sofia : *
 Plovdiv -> Burgas : *
 Burgas -> Plovdiv : *
-Sofia -> Gorna Oryahovitsa : *
-Gorna Oryahovitsa -> Sofia : *
-Ruse -> Gorna Oryahovitsa : *
-Gorna Oryahovitsa -> Ruse : *
-Varna -> Gorna Oryahovitsa : *
-Gorna Oryahovitsa -> Varna : *
+Sofia -> Gorna Oryahovitsa : E 201 06:45-10:17   # Matti, bahn.de, 13.12.2026; days not checked
+Sofia -> Gorna Oryahovitsa : IC 2631 09:00-12:38
+Sofia -> Gorna Oryahovitsa : E 203 15:10-18:38
+Sofia -> Gorna Oryahovitsa : IC 9647 20:10-00:19
+Sofia -> Gorna Oryahovitsa : IC 2627 23:00-02:56
+Gorna Oryahovitsa -> Sofia : E 202 09:43-13:15   # Matti, bahn.de, 13.12.2026; days not checked
+Gorna Oryahovitsa -> Sofia : IC 2632 13:10-16:43
+Gorna Oryahovitsa -> Sofia : IC 463 16:45-20:37
+Gorna Oryahovitsa -> Sofia : IC 2616 17:30-21:27
+Gorna Oryahovitsa -> Sofia : E 204 18:42-22:10
+Ruse -> Gorna Oryahovitsa : IC 4611 06:11-08:14   # Matti, bahn.de, 13.12.2026; days not checked
+Ruse -> Gorna Oryahovitsa : IC 463 14:30-16:30
+Ruse -> Gorna Oryahovitsa : IC 9646 23:18-01:26
+Gorna Oryahovitsa -> Ruse : IC 9647 00:24-02:19   # Matti, bahn.de, 13.12.2026; days not checked
+Gorna Oryahovitsa -> Ruse : IC 462 11:35-13:31
+Gorna Oryahovitsa -> Ruse : IC 4610 19:48-21:55
+Varna -> Gorna Oryahovitsa : E 202 06:30-09:37   # Matti, bahn.de, 13.12.2026; days not checked
+Varna -> Gorna Oryahovitsa : IC 2612 07:50-11:13
+Varna -> Gorna Oryahovitsa : IC 2614 10:45-14:08
+Varna -> Gorna Oryahovitsa : IC 2616 13:55-17:18
+Varna -> Gorna Oryahovitsa : E 204 15:30-18:35
+Varna -> Gorna Oryahovitsa : IC 2654 16:35-20:07
+Varna -> Gorna Oryahovitsa : IC 2626 22:05-01:32
+Gorna Oryahovitsa -> Varna : IC 2655 08:25-11:58   # Matti, bahn.de, 13.12.2026; days not checked
+Gorna Oryahovitsa -> Varna : E 201 10:22-13:30
+Gorna Oryahovitsa -> Varna : IC 2611 11:21-14:50
+Gorna Oryahovitsa -> Varna : IC 2613 14:18-17:47
+Gorna Oryahovitsa -> Varna : IC 2615 17:23-20:55
+Gorna Oryahovitsa -> Varna : E 203 18:43-21:48
 
 # -- France, Spain, UK cities (Matti 13.12.2026); London - Inverness / Aberdeen: the Caledonian Sleeper, if Transitious has it
 Paris -> Rennes : *
