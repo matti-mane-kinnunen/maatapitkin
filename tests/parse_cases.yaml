@@ -72,10 +72,10 @@
   stops: [[Riga, 1], [Vilnius, 1], [Warsaw, 2], [Krakow, 1]]
 
 - name: a nearby town of the start city is not a second stop there
-  text: "From Munich to Salzburg, Venice and Zurich"
+  text: "From Munich to Füssen, Venice and Zurich"   # Salzburg until 13.12.2026, now a place of its own
   start: Munich
   stops: [[Venice, 1], [Zürich, 1]]
-  notes: ["Salzburg isn't a stop"]
+  notes: ["Füssen isn't a stop"]
 
 # --- "From X to Y via A, B, C [and back]" (Matti, 11.12.2026): via cities get a night
 

@@ -191,6 +191,16 @@ places:
   Oulu: {lat: 65.012, lon: 25.486, country: "FI", morning_departure: "05:00", db: 1000069}  # IC 401 to Haparanda leaves 05:08, the only morning train to Sweden
   Haparanda: {lat: 65.834, lon: 24.130, country: SE, aliases: [Haaparanta]}  # station, set by hand; Finnish IC trains from Oulu via Tornio end here
   Cherbourg: {lat: 49.634, lon: -1.621, country: FR, aliases: ["Cherbourg-en-Cotentin"]}  # station, set by hand 13.12.2026 (route to Ireland, Matti); not the Cherbourg in Australia
+  Salzburg: {lat: 47.813, lon: 13.046, country: AT}  # main station, set by hand 13.12.2026 (German-speaking cities, Matti)
+  Linz: {lat: 48.290, lon: 14.291, country: AT}  # main station, set by hand 13.12.2026 (German-speaking cities, Matti)
+  Graz: {lat: 47.072, lon: 15.417, country: AT}  # main station, set by hand 13.12.2026 (German-speaking cities, Matti)
+  Lucerne: {lat: 47.050, lon: 8.310, country: CH, aliases: [Luzern, Lucerna]}  # main station, set by hand 13.12.2026 (German-speaking cities, Matti)
+  Interlaken: {lat: 46.690, lon: 7.869, country: CH, aliases: ["Interlaken Ost"]}  # main station, set by hand 13.12.2026 (German-speaking cities, Matti); Interlaken Ost
+  Heidelberg: {lat: 49.404, lon: 8.676, country: DE}  # main station, set by hand 13.12.2026 (German-speaking cities, Matti)
+  Freiburg: {lat: 47.998, lon: 7.841, country: DE, aliases: ["Freiburg im Breisgau"]}  # main station, set by hand 13.12.2026 (German-speaking cities, Matti); not Fribourg (CH)
+  Würzburg: {lat: 49.802, lon: 9.936, country: DE, aliases: [Wuerzburg]}  # main station, set by hand 13.12.2026 (German-speaking cities, Matti)
+  Regensburg: {lat: 49.012, lon: 12.100, country: DE}  # main station, set by hand 13.12.2026 (German-speaking cities, Matti)
+  Bamberg: {lat: 49.900, lon: 10.900, country: DE}  # main station, set by hand 13.12.2026 (German-speaking cities, Matti)
   Rotterdam: {lat: 51.925, lon: 4.469, country: NL, db: 8400530}  # main station, set by hand 17.11.2026 (100 largest cities)
   "The Hague": {lat: 52.081, lon: 4.324, country: NL, aliases: ["Den Haag", "'s-Gravenhage", "Den Haag Centraal"], db: 8496001}  # main station, set by hand 17.11.2026 (100 largest cities)
   Utrecht: {lat: 52.089, lon: 5.110, country: NL, aliases: ["Utrecht Centraal"], db: 8400621}  # main station, set by hand 17.11.2026 (100 largest cities)

@@ -42,10 +42,7 @@ Bristol:
 Leeds:
   - {name: York, by: train, time: "0:25", every: 30}
 Munich:
-  - {name: Salzburg, by: train, time: "1:30", every: 60}
   - {name: Füssen, by: train, time: "2:00", every: 120, aliases: [Neuschwanstein, Fuessen]}
-Frankfurt:
-  - {name: Heidelberg, by: train, time: "0:55", every: 60}
 Berlin:
   - {name: Potsdam, by: train, time: "0:25", every: 10}
 Dresden:
@@ -98,10 +95,6 @@ Nice:
 Marseille:
   - {name: Cassis, by: train, time: "0:25", every: 60}
 # added 13.12.2026 (Matti: the most visited places still missing); times approximate (Claude, general knowledge) - to check
-Zürich:
-  - {name: Lucerne, by: train, time: "0:45", every: 30, aliases: [Luzern, Lucerna]}
-Bern:
-  - {name: Interlaken, by: train, time: "0:55", every: 30, aliases: [Interlaken Ost]}
 Tallinn:
   - {name: Tartu, by: train, time: "2:10", daily: 10, aliases: [Dorpat]}
 Trieste:

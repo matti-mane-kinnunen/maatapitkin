@@ -1386,3 +1386,47 @@ Kolding -> Hamburg : *
 # -- Missing connections (Matti, 13.12.2026) --
 Rovaniemi -> Oulu : *
 Seinäjoki -> Vaasa : *
+
+# -- German-speaking cities (Matti 13.12.2026)
+Munich -> Salzburg : *
+Salzburg -> Munich : *
+Salzburg -> Linz : *
+Linz -> Salzburg : *
+Linz -> Vienna : *
+Vienna -> Linz : *
+Salzburg -> Innsbruck : *
+Innsbruck -> Salzburg : *
+Vienna -> Graz : *
+Graz -> Vienna : *
+Graz -> Ljubljana : *
+Ljubljana -> Graz : *
+Zürich -> Lucerne : *
+Lucerne -> Zürich : *
+Basel -> Lucerne : *
+Lucerne -> Basel : *
+Bern -> Lucerne : *
+Lucerne -> Bern : *
+Bern -> Interlaken : *
+Interlaken -> Bern : *
+Lucerne -> Interlaken : *
+Interlaken -> Lucerne : *
+Frankfurt -> Heidelberg : *
+Heidelberg -> Frankfurt : *
+Heidelberg -> Stuttgart : *
+Stuttgart -> Heidelberg : *
+Frankfurt -> Freiburg : *
+Freiburg -> Frankfurt : *
+Freiburg -> Basel : *
+Basel -> Freiburg : *
+Frankfurt -> Würzburg : *
+Würzburg -> Frankfurt : *
+Würzburg -> Nuremberg : *
+Nuremberg -> Würzburg : *
+Nuremberg -> Regensburg : *
+Regensburg -> Nuremberg : *
+Regensburg -> Munich : *
+Munich -> Regensburg : *
+Nuremberg -> Bamberg : *
+Bamberg -> Nuremberg : *
+Bamberg -> Leipzig : *
+Leipzig -> Bamberg : *
