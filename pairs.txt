@@ -1430,3 +1430,61 @@ Nuremberg -> Bamberg : *
 Bamberg -> Nuremberg : *
 Bamberg -> Leipzig : *
 Leipzig -> Bamberg : *
+
+# -- Central and Eastern European cities (Matti 13.12.2026); Gorna Oryahovitsa = the station for Veliko Tarnovo
+Warsaw -> Toruń : *
+Toruń -> Warsaw : *
+Gdansk -> Toruń : *
+Toruń -> Gdansk : *
+Warsaw -> Lublin : *
+Lublin -> Warsaw : *
+Krakow -> Lublin : *
+Lublin -> Krakow : *
+Budapest -> Eger : *
+Eger -> Budapest : *
+Budapest -> Pécs : *
+Pécs -> Budapest : *
+Prague -> Plzeň : *
+Plzeň -> Prague : *
+Plzeň -> Munich : *
+Munich -> Plzeň : *
+Prague -> Olomouc : *
+Olomouc -> Prague : *
+Olomouc -> Krakow : *
+Krakow -> Olomouc : *
+Graz -> Maribor : *
+Maribor -> Graz : *
+Maribor -> Ljubljana : *
+Ljubljana -> Maribor : *
+Bratislava -> Košice : *
+Košice -> Bratislava : *
+Budapest -> Košice : *
+Košice -> Budapest : *
+Bucharest -> Brașov : *
+Brașov -> Bucharest : *
+Brașov -> Budapest : *
+Budapest -> Brașov : *
+Bucharest -> Sibiu : *
+Sibiu -> Bucharest : *
+Brașov -> Sibiu : *
+Sibiu -> Brașov : *
+Budapest -> Cluj-Napoca : *
+Cluj-Napoca -> Budapest : *
+Cluj-Napoca -> Brașov : *
+Brașov -> Cluj-Napoca : *
+Bucharest -> Timișoara : *
+Timișoara -> Bucharest : *
+Sofia -> Plovdiv : *
+Plovdiv -> Sofia : *
+Plovdiv -> Istanbul : *
+Istanbul -> Plovdiv : *
+Sofia -> Burgas : *
+Burgas -> Sofia : *
+Plovdiv -> Burgas : *
+Burgas -> Plovdiv : *
+Sofia -> Gorna Oryahovitsa : *
+Gorna Oryahovitsa -> Sofia : *
+Ruse -> Gorna Oryahovitsa : *
+Gorna Oryahovitsa -> Ruse : *
+Varna -> Gorna Oryahovitsa : *
+Gorna Oryahovitsa -> Varna : *
