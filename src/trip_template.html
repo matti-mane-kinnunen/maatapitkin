@@ -93,6 +93,9 @@ table.t tr.best td { font-weight: 600; }
 .note.hint button { margin-left: 4px; }
 details { margin: 10px 0; max-width: 760px; }
 summary { cursor: pointer; color: var(--muted); }
+.howto { margin: 4px 0 12px; font-size: 14.5px; }
+.howto ol { margin: 8px 0 4px; padding-left: 22px; }
+.howto li { margin: 3px 0; }
 h2 { font-size: 18px; margin: 22px 0 8px; }
 .day h3 { font-size: 15px; margin: 14px 0 4px; display: flex; gap: 8px; align-items: baseline; }
 .day h3 .pd { font-size: 12px; font-weight: 500; color: var(--ok); border: 1px solid var(--ok); border-radius: 10px; padding: 0 6px; }
@@ -109,6 +112,20 @@ footer { color: var(--muted); font-size: 13px; padding-bottom: 30px; }
 <header>
   <h1>Overland train, ferry and bus trip planner without AI</h1>
   <p class="sub">Say where you'd like to go – get a train trip across Europe, and a rough answer to "<a href="https://interrail.eu" target="_blank" rel="noopener">Interrail pass</a> or separate tickets?". A sketch: check and book with the train, ferry and bus companies. <a href="index.html">See also train holiday maps</a></p>
+  <details class="howto">
+    <summary>How to use</summary>
+    <ol>
+      <li><b>Describe your trip</b> in the box, for example "From Stockholm to London via Amsterdam and Paris and back". The planner reads it and lists your cities on the right. Open <b>Examples</b> for more ideas.</li>
+      <li><b>Or click the map.</b> Your first click sets the start and end city, and each further click adds a stop on the way.</li>
+      <li><b>Adjust the list on the right</b> if the planner got something wrong. You can add, remove or reorder cities.</li>
+      <li><b>Choose the nights</b> in each city with <b>+</b> and <b>–</b>. Zero nights means you only pass through, changing trains without staying.</li>
+      <li><b>Set when you leave each city.</b> A later departure sometimes brings up a night train.</li>
+      <li><b>Choose how to travel:</b> whether <b>night trains</b> are allowed, whether to avoid ferries with <b>No ferries</b> (for example to reach the Balkans over land instead of via Ancona or Bari), and whether <b>faster buses</b> may replace trains where the bus is quicker.</li>
+      <li><b>Tell us where you live</b> (<b>I live in</b>) for the Interrail prices. Under 28 or 60 and over? Choose <b>Youth</b> or <b>Senior</b> under <b>Traveller</b>.</li>
+      <li><b>Click "Plan the trip".</b> You get the route on the map, a day-by-day timetable, and an estimate of which Interrail pass is cheapest, or whether separate tickets are cheaper.</li>
+    </ol>
+    <p class="muted">The planner gives you a sketch, not a booking: check the trains and buy tickets from the train, ferry and bus companies.</p>
+  </details>
   <div class="qwrap">
     <textarea id="q" rows="2" placeholder="e.g. From Stockholm to London via Amsterdam, Lyon and Paris and back"></textarea>
     <div class="exw" id="exw">
