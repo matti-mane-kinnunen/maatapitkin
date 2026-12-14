@@ -14,15 +14,15 @@ _leave Helsinki Tue 22.12.2026 from 17:00 · generated 14.12.2026. Change 20 min
 | Amsterdam | Tue 22.12. 17:35 | Thu 24.12. 07:28 | 38 h 53 min | 6 | 2 | 0 | fewest changes: 44 h 54 min, 3 ch., 0 hotel |
 | Bern | Tue 22.12. 17:35 | Thu 24.12. 07:56 | 39 h 21 min | 7 | 2 | 0 | fewest changes: 46 h 21 min, 4 ch., 0 hotel |
 | Brussels | Tue 22.12. 17:35 | Thu 24.12. 08:35 | 40 h 00 min | 7 | 2 | 0 | fewest changes: 45 h 00 min, 4 ch., 0 hotel |
-| Vienna | Tue 22.12. 17:35 | Thu 24.12. 09:18 | 40 h 43 min | 5 | 2 | 0 | fewest changes: 42 h 57 min, 4 ch., 0 hotel |
 | Paris | Tue 22.12. 17:35 | Thu 24.12. 09:34 | 40 h 59 min | 7 | 2 | 0 | fewest changes: 43 h 31 min, 4 ch., 0 hotel |
+| Vienna | Tue 22.12. 17:35 | Thu 24.12. 10:09 | 41 h 34 min | 5 | 2 | 0 | fewest changes: 42 h 57 min, 4 ch., 0 hotel |
 | Prague | Tue 22.12. 17:35 | Thu 24.12. 10:21 | 41 h 46 min | 6 | 1 | 1 (Berlin) | fewest changes: 44 h 50 min, 3 ch., 0 hotel; fewest hotel nights: 44 h 46 min, 5 ch., 0 hotel |
 | Vaduz | Tue 22.12. 17:35 | Thu 24.12. 10:27 | 41 h 52 min | 9 | 2 | 0 | fewest changes: 44 h 52 min, 6 ch., 0 hotel |
-| Bratislava | Tue 22.12. 17:35 | Thu 24.12. 10:44 | 42 h 09 min | 6 | 2 | 0 | fewest changes: 51 h 27 min, 4 ch., 0 hotel |
 | Vilnius | Wed 23.12. 07:30 | Thu 24.12. 12:23 | 28 h 53 min | 3 | 0 | 1 (Riga) | fewest hotel nights: 47 h 50 min, 9 ch., 0 hotel |
-| Budapest | Tue 22.12. 17:35 | Thu 24.12. 12:35 | 44 h 00 min | 6 | 2 | 0 | fewest changes: 46 h 00 min, 4 ch., 0 hotel |
+| Bratislava | Tue 22.12. 17:35 | Thu 24.12. 11:44 | 43 h 09 min | 6 | 2 | 0 | fewest changes: 51 h 27 min, 4 ch., 0 hotel |
 | Luxembourg | Tue 22.12. 17:35 | Thu 24.12. 12:49 | 44 h 14 min | 8 | 2 | 0 | fewest changes: 47 h 16 min, 5 ch., 0 hotel |
 | London | Tue 22.12. 17:35 | Thu 24.12. 11:57 | 44 h 22 min | 8 | 2 | 0 | fewest changes: 50 h 12 min, 4 ch., 0 hotel |
+| Budapest | Tue 22.12. 17:35 | Thu 24.12. 13:02 | 44 h 27 min | 6 | 2 | 0 | fewest changes: 46 h 00 min, 4 ch., 0 hotel |
 | Rome | Tue 22.12. 17:35 | Thu 24.12. 16:14 | 47 h 39 min | 9 | 2 | 0 | fewest changes: 50 h 09 min, 5 ch., 0 hotel |
 | Ljubljana | Tue 22.12. 17:35 | Thu 24.12. 16:31 | 47 h 56 min | 4 | 2 | 0 |  |
 | Cardiff | Tue 22.12. 17:35 | Thu 24.12. 15:36 | 48 h 01 min | 9 | 2 | 0 | fewest changes: 53 h 02 min, 5 ch., 0 hotel |
@@ -36,7 +36,7 @@ _leave Helsinki Tue 22.12.2026 from 17:00 · generated 14.12.2026. Change 20 min
 | Dublin | Tue 22.12. 17:35 | Fri 25.12. 05:00 | 61 h 25 min | 6 | 3 | 0 |  |
 | Bucharest | Tue 22.12. 17:35 | Fri 25.12. 07:32 | 61 h 57 min | 5 | 3 | 0 |  |
 | Sarajevo | Tue 22.12. 17:35 | Fri 25.12. 06:35 | 62 h 00 min | 10 | 3 | 0 |  |
-| Kyiv | Tue 22.12. 17:35 | Fri 25.12. 08:05 | 62 h 30 min | 6 | 3 | 0 | fewest changes: 65 h 10 min, 5 ch., 0 hotel |
+| Kyiv | Tue 22.12. 17:35 | Fri 25.12. 08:05 | 62 h 30 min | 7 | 2 | 1 (Berlin) | fewest changes: 65 h 10 min, 5 ch., 0 hotel; fewest hotel nights: 62 h 30 min, 8 ch., 0 hotel |
 | Andorra la Vella | Tue 22.12. 17:35 | Fri 25.12. 10:15 | 65 h 40 min | 6 | 2 | 1 (Barcelona) | fewest hotel nights: 66 h 55 min, 6 ch., 0 hotel |
 | Tirana | Tue 22.12. 17:35 | Fri 25.12. 12:40 | 68 h 05 min | 10 | 3 | 0 |  |
 | Pristina | Tue 22.12. 17:35 | Fri 25.12. 17:30 | 72 h 55 min | 8 | 2 | 1 (Subotica) | fewest changes: 83 h 25 min, 6 ch., 1 hotel; fewest hotel nights: 83 h 25 min, 7 ch., 0 hotel |
@@ -73,12 +73,12 @@ _Night trains and night buses left out; night ferries still used._
 | Paris | Thu 24.12. 12:05 | 43 h 30 min | 6 | 1 (Köln) | +2 h 31 min |
 | Bern | Thu 24.12. 12:26 | 43 h 51 min | 7 | 1 (Frankfurt) | +4 h 30 min |
 | Luxembourg | Thu 24.12. 13:49 | 45 h 14 min | 7 | 1 (Köln) | +1 h 00 min |
-| Vienna | Thu 24.12. 14:54 | 46 h 19 min | 6 | 1 (Berlin) | +5 h 36 min |
+| Vienna | Thu 24.12. 14:54 | 46 h 19 min | 6 | 1 (Berlin) | +4 h 45 min |
 | London | Thu 24.12. 13:57 | 46 h 22 min | 7 | 1 (Köln) | +2 h 00 min |
 | Vaduz | Thu 24.12. 15:27 | 46 h 52 min | 9 | 1 (Frankfurt) | +5 h 00 min |
-| Bratislava | Thu 24.12. 16:13 | 47 h 38 min | 7 | 1 (Berlin) | +5 h 29 min |
+| Bratislava | Thu 24.12. 16:13 | 47 h 38 min | 7 | 1 (Berlin) | +4 h 29 min |
 | Cardiff | Thu 24.12. 17:09 | 49 h 34 min | 8 | 1 (Köln) | +1 h 33 min |
-| Budapest | Thu 24.12. 18:28 | 49 h 53 min | 7 | 1 (Berlin) | +5 h 53 min |
+| Budapest | Thu 24.12. 18:28 | 49 h 53 min | 7 | 1 (Berlin) | +5 h 26 min |
 | Edinburgh | Thu 24.12. 19:33 | 51 h 58 min | 8 | 1 (Köln) | +2 h 01 min |
 | Rome | Thu 24.12. 20:40 | 52 h 05 min | 9 | 1 (Frankfurt) | +4 h 26 min |
 | Vatican | Thu 24.12. 21:20 | 52 h 45 min | 10 | 1 (Frankfurt) | +4 h 26 min |
@@ -88,9 +88,9 @@ _Night trains and night buses left out; night ferries still used._
 | Dublin | Fri 25.12. 05:00 | 61 h 25 min | 6 | 1 (Hamburg) | same |
 | San Marino | Fri 25.12. 09:00 | 64 h 25 min | 6 | 2 (Hamburg, Rimini) | +16 h 00 min |
 | Andorra la Vella | Fri 25.12. 10:15 | 65 h 40 min | 8 | 2 (Köln, Barcelona) | same |
-| Madrid | Fri 25.12. 11:00 | 66 h 25 min | 9 | 2 (Köln, Barcelona) | +12 h 18 min |
+| Madrid | Fri 25.12. 12:17 | 67 h 42 min | 8 | 2 (Köln, Barcelona) | +13 h 35 min |
 | Belgrade | Fri 25.12. 13:15 | 68 h 40 min | 7 | 2 (Hamburg, Szeged) | +16 h 00 min |
-| Kyiv | Fri 25.12. 15:58 | 70 h 23 min | 8 | 2 (Berlin, Lviv) | +7 h 53 min |
+| Kyiv | Fri 25.12. 17:35 | 72 h 00 min | 7 | 2 (Berlin, Przemyśl) | +9 h 30 min |
 | Bucharest | Fri 25.12. 21:12 | 75 h 37 min | 5 | 2 (Hamburg, Budapest) | +13 h 40 min |
 | Sarajevo | Fri 25.12. 20:55 | 76 h 20 min | 8 | 2 (Berlin, Zagreb) | +14 h 20 min |
 | Sofia | Fri 25.12. 22:00 | 76 h 25 min | 8 | 2 (Hamburg, Szeged) | +0 h 33 min |
@@ -119,18 +119,18 @@ _Night trains and night buses left out; night ferries still used._
 | Riga | Tue 22.12. 07:30 | Tue 22.12. 16:46 | 9 h 16 min | arrives 24 h 00 min earlier |
 | Berlin | Tue 22.12. 05:26 | Wed 23.12. 17:22 | 36 h 56 min | arrives 3 h 59 min earlier |
 | Warsaw | Tue 22.12. 05:26 | Wed 23.12. 23:02 | 42 h 36 min | arrives 7 h 22 min earlier |
-| Amsterdam | Tue 22.12. 05:26 | Wed 23.12. 23:32 | 43 h 06 min | arrives 7 h 56 min earlier |
+| Amsterdam | Tue 22.12. 05:26 | Wed 23.12. 23:29 | 43 h 03 min | arrives 7 h 59 min earlier |
 | Bern | – | – | – | no gain: take the 17:00 journey |
 | Brussels | Tue 22.12. 05:26 | Wed 23.12. 23:36 | 43 h 10 min | arrives 8 h 59 min earlier |
-| Vienna | Tue 22.12. 05:26 | Thu 24.12. 06:03 | 49 h 37 min | arrives 3 h 15 min earlier |
 | Paris | – | – | – | no gain: take the 17:00 journey |
+| Vienna | Tue 22.12. 05:26 | Thu 24.12. 06:03 | 49 h 37 min | arrives 4 h 06 min earlier |
 | Prague | Tue 22.12. 05:26 | Wed 23.12. 23:37 | 43 h 11 min | arrives 10 h 44 min earlier |
 | Vaduz | – | – | – | no gain: take the 17:00 journey |
-| Bratislava | Tue 22.12. 05:26 | Thu 24.12. 06:02 | 49 h 36 min | arrives 4 h 42 min earlier |
 | Vilnius | Tue 22.12. 07:30 | Wed 23.12. 12:23 | 28 h 53 min | arrives 24 h 00 min earlier |
-| Budapest | Tue 22.12. 05:26 | Thu 24.12. 08:29 | 52 h 03 min | arrives 4 h 06 min earlier |
+| Bratislava | Tue 22.12. 05:26 | Thu 24.12. 06:02 | 49 h 36 min | arrives 5 h 42 min earlier |
 | Luxembourg | Tue 22.12. 05:26 | Thu 24.12. 10:49 | 54 h 23 min | arrives 2 h 00 min earlier |
 | London | Tue 22.12. 05:26 | Thu 24.12. 08:57 | 53 h 31 min | arrives 3 h 00 min earlier |
+| Budapest | Tue 22.12. 05:26 | Thu 24.12. 08:29 | 52 h 03 min | arrives 4 h 33 min earlier |
 | Rome | – | – | – | no gain: take the 17:00 journey |
 | Ljubljana | Tue 22.12. 05:26 | Thu 24.12. 13:54 | 57 h 28 min | arrives 2 h 37 min earlier |
 | Cardiff | Tue 22.12. 05:26 | Thu 24.12. 12:10 | 56 h 44 min | arrives 3 h 26 min earlier |
@@ -210,7 +210,8 @@ _Night trains and night buses left out; night ferries still used._
 | Frankfurt | Wed 23.12. 23:14 | 30 h 39 min | 5 | 0 |
 | Stavanger | Wed 23.12. 23:14 | 30 h 39 min | 3 | 0 |
 | Köln | Wed 23.12. 23:49 | 31 h 14 min | 5 | 0 |
-| Leipzig | Thu 24.12. 00:01 | 31 h 26 min | 6 | 0 |
+| Leipzig | Wed 23.12. 23:54 | 31 h 19 min | 6 | 0 |
+| Dresden | Thu 24.12. 00:17 | 31 h 42 min | 6 | 0 |
 | Düsseldorf | Thu 24.12. 00:20 | 31 h 45 min | 5 | 0 |
 | Duisburg | Thu 24.12. 00:36 | 32 h 01 min | 5 | 0 |
 | Essen | Thu 24.12. 00:50 | 32 h 15 min | 5 | 0 |
@@ -221,53 +222,52 @@ _Night trains and night buses left out; night ferries still used._
 | Wroclaw | Thu 24.12. 02:53 | 34 h 18 min | 6 | 0 |
 | Bonn | Thu 24.12. 04:11 | 35 h 36 min | 3 | 0 |
 | Offenburg | Thu 24.12. 05:46 | 37 h 11 min | 5 | 0 |
-| Munich | Thu 24.12. 05:57 | 37 h 22 min | 7 | 0 |
+| Munich | Thu 24.12. 06:03 | 37 h 28 min | 5 | 0 |
 | Krakow | Thu 24.12. 06:03 | 37 h 28 min | 6 | 0 |
 | Basel | Thu 24.12. 06:21 | 37 h 46 min | 6 | 0 |
 | Strasbourg | Thu 24.12. 07:04 | 38 h 29 min | 6 | 0 |
 | Heidelberg | Thu 24.12. 07:07 | 38 h 32 min | 7 | 0 |
-| Nuremberg | Thu 24.12. 07:27 | 38 h 52 min | 8 | 0 |
+| Nuremberg | Thu 24.12. 07:33 | 38 h 58 min | 4 | 0 |
 | Freiburg | Thu 24.12. 07:34 | 38 h 59 min | 7 | 0 |
 | Liège | Thu 24.12. 07:45 | 39 h 10 min | 7 | 0 |
 | Kemijärvi | Thu 24.12. 08:50 | 37 h 21 min | 1 | 1 |
 | Zürich | Thu 24.12. 07:52 | 39 h 17 min | 7 | 0 |
-| Salzburg | Thu 24.12. 07:58 | 39 h 23 min | 8 | 0 |
 | Lucerne | Thu 24.12. 08:05 | 39 h 30 min | 7 | 0 |
 | Würzburg | Thu 24.12. 08:06 | 39 h 31 min | 7 | 0 |
 | Regensburg | Thu 24.12. 08:07 | 39 h 32 min | 4 | 0 |
-| Dresden | Thu 24.12. 08:08 | 39 h 33 min | 6 | 1 |
-| Utrecht | Thu 24.12. 08:11 | 39 h 36 min | 7 | 0 |
 | Stuttgart | Thu 24.12. 08:11 | 39 h 36 min | 8 | 0 |
+| Utrecht | Thu 24.12. 08:21 | 39 h 46 min | 7 | 0 |
+| The Hague | Thu 24.12. 08:29 | 39 h 54 min | 7 | 0 |
 | Łódź | Thu 24.12. 08:32 | 39 h 57 min | 8 | 0 |
-| The Hague | Thu 24.12. 08:39 | 40 h 04 min | 7 | 0 |
+| Rotterdam | Thu 24.12. 08:36 | 40 h 01 min | 7 | 0 |
 | Bamberg | Thu 24.12. 08:40 | 40 h 05 min | 5 | 0 |
 | Maastricht | Thu 24.12. 08:45 | 40 h 10 min | 8 | 0 |
+| Salzburg | Thu 24.12. 08:46 | 40 h 11 min | 4 | 0 |
 | Daugavpils | Thu 24.12. 09:47 | 26 h 17 min | 3 | 1 |
-| Rotterdam | Thu 24.12. 09:04 | 40 h 29 min | 7 | 0 |
 | Zwolle | Thu 24.12. 09:11 | 40 h 36 min | 7 | 0 |
 | Innsbruck | Thu 24.12. 09:14 | 40 h 39 min | 4 | 0 |
 | Sargans | Thu 24.12. 09:27 | 40 h 52 min | 8 | 0 |
 | Interlaken | Thu 24.12. 09:28 | 40 h 53 min | 8 | 0 |
+| Antwerp | Thu 24.12. 09:30 | 40 h 55 min | 8 | 0 |
 | Lille | Thu 24.12. 09:31 | 40 h 56 min | 8 | 0 |
-| Linz | Thu 24.12. 09:34 | 40 h 59 min | 9 | 0 |
 | Lublin | Thu 24.12. 09:36 | 41 h 01 min | 8 | 0 |
 | Groningen | Thu 24.12. 09:43 | 41 h 08 min | 6 | 1 |
-| Antwerp | Thu 24.12. 09:53 | 41 h 18 min | 8 | 0 |
 | Lugano | Thu 24.12. 09:58 | 41 h 23 min | 7 | 0 |
 | Gdansk | Thu 24.12. 10:05 | 41 h 30 min | 8 | 0 |
+| Linz | Thu 24.12. 10:14 | 41 h 39 min | 5 | 0 |
 | Geneve | Thu 24.12. 10:37 | 42 h 02 min | 8 | 0 |
 | Toruń | Thu 24.12. 10:44 | 42 h 09 min | 8 | 0 |
 | Plzeň | Thu 24.12. 10:48 | 42 h 13 min | 4 | 0 |
 | Olomouc | Thu 24.12. 11:22 | 42 h 47 min | 7 | 0 |
 | Milan | Thu 24.12. 11:51 | 43 h 16 min | 8 | 0 |
 | Bordeaux | Thu 24.12. 12:14 | 43 h 39 min | 7 | 0 |
-| Graz | Thu 24.12. 12:19 | 43 h 44 min | 6 | 0 |
 | Rennes | Thu 24.12. 12:25 | 43 h 50 min | 8 | 0 |
 | Brno | Thu 24.12. 12:41 | 44 h 06 min | 6 | 0 |
 | Narvik | Thu 24.12. 12:43 | 44 h 08 min | 3 | 0 |
 | Nantes | Thu 24.12. 12:54 | 44 h 19 min | 8 | 0 |
 | Lyon | Thu 24.12. 12:56 | 44 h 21 min | 8 | 0 |
 | Dijon | Thu 24.12. 12:56 | 44 h 21 min | 8 | 0 |
+| Graz | Thu 24.12. 13:19 | 44 h 44 min | 6 | 0 |
 | Brescia | Thu 24.12. 13:21 | 44 h 46 min | 9 | 0 |
 | Bologna | Thu 24.12. 13:42 | 45 h 07 min | 9 | 0 |
 | Tours | Thu 24.12. 13:42 | 45 h 07 min | 8 | 0 |
@@ -275,6 +275,7 @@ _Night trains and night buses left out; night ferries still used._
 | Torino | Thu 24.12. 13:54 | 45 h 19 min | 9 | 0 |
 | Marseille | Thu 24.12. 13:56 | 45 h 21 min | 8 | 0 |
 | Verona | Thu 24.12. 13:58 | 45 h 23 min | 9 | 0 |
+| Cherbourg | Thu 24.12. 14:05 | 45 h 30 min | 8 | 0 |
 | Montpellier | Thu 24.12. 14:09 | 45 h 34 min | 8 | 0 |
 | Avignon | Thu 24.12. 14:09 | 45 h 34 min | 9 | 0 |
 | Genoa | Thu 24.12. 14:18 | 45 h 43 min | 9 | 0 |
@@ -297,8 +298,8 @@ _Night trains and night buses left out; night ferries still used._
 | York | Thu 24.12. 14:49 | 47 h 14 min | 9 | 0 |
 | Eger | Thu 24.12. 15:52 | 47 h 17 min | 7 | 0 |
 | Sheffield | Thu 24.12. 15:04 | 47 h 29 min | 9 | 0 |
-| Cherbourg | Thu 24.12. 16:07 | 47 h 32 min | 7 | 0 |
 | Kaisiadorys | Thu 24.12. 17:10 | 47 h 35 min | 10 | 0 |
+| Livorno | Thu 24.12. 16:11 | 47 h 36 min | 11 | 0 |
 | Exeter | Thu 24.12. 15:13 | 47 h 38 min | 9 | 0 |
 | Manchester | Thu 24.12. 15:19 | 47 h 44 min | 9 | 0 |
 | Leeds | Thu 24.12. 15:21 | 47 h 46 min | 9 | 0 |
@@ -308,20 +309,19 @@ _Night trains and night buses left out; night ferries still used._
 | Bolzano | Thu 24.12. 16:31 | 47 h 56 min | 8 | 0 |
 | Donostia | Thu 24.12. 16:42 | 48 h 07 min | 9 | 0 |
 | Pécs | Thu 24.12. 16:47 | 48 h 12 min | 7 | 0 |
-| Košice | Thu 24.12. 16:53 | 48 h 18 min | 7 | 0 |
 | Bradford | Thu 24.12. 16:01 | 48 h 26 min | 10 | 0 |
 | Klaipėda | Thu 24.12. 18:03 | 34 h 33 min | 4 | 1 |
 | Newcastle | Thu 24.12. 16:09 | 48 h 34 min | 10 | 0 |
-| Livorno | Thu 24.12. 17:20 | 48 h 45 min | 10 | 0 |
 | Swansea | Thu 24.12. 16:29 | 48 h 54 min | 9 | 0 |
 | Nice | Thu 24.12. 17:40 | 49 h 05 min | 9 | 0 |
 | Bodø | Thu 24.12. 17:42 | 49 h 07 min | 4 | 1 |
+| Trieste | Thu 24.12. 17:49 | 49 h 14 min | 10 | 0 |
+| Udine | Thu 24.12. 17:51 | 49 h 16 min | 10 | 0 |
+| Košice | Thu 24.12. 17:53 | 49 h 18 min | 7 | 0 |
+| Ventimiglia | Thu 24.12. 18:02 | 49 h 27 min | 10 | 0 |
 | Naples | Thu 24.12. 18:08 | 49 h 33 min | 10 | 0 |
-| Udine | Thu 24.12. 18:16 | 49 h 41 min | 5 | 0 |
-| Trieste | Thu 24.12. 18:38 | 50 h 03 min | 10 | 0 |
-| Przemyśl | Thu 24.12. 18:48 | 50 h 13 min | 5 | 0 |
+| Przemyśl | Thu 24.12. 18:48 | 50 h 13 min | 6 | 1 |
 | Carmarthen | Thu 24.12. 17:51 | 50 h 16 min | 10 | 0 |
-| Ventimiglia | Thu 24.12. 18:59 | 50 h 24 min | 9 | 0 |
 | Glasgow | Thu 24.12. 18:01 | 50 h 26 min | 9 | 0 |
 | Foggia | Thu 24.12. 19:19 | 50 h 44 min | 10 | 0 |
 | Subotica | Thu 24.12. 19:20 | 50 h 45 min | 8 | 0 |
@@ -337,7 +337,7 @@ _Night trains and night buses left out; night ferries still used._
 | Aberdeen | Thu 24.12. 20:44 | 53 h 09 min | 10 | 0 |
 | Zaragoza | Thu 24.12. 21:46 | 53 h 11 min | 9 | 0 |
 | Villa San Giovanni | Thu 24.12. 21:55 | 53 h 20 min | 10 | 0 |
-| Lviv | Thu 24.12. 22:56 | 53 h 21 min | 6 | 0 |
+| Lviv | Thu 24.12. 22:56 | 53 h 21 min | 7 | 1 |
 | Vitoria-Gasteiz | Thu 24.12. 22:32 | 53 h 57 min | 10 | 0 |
 | Messina | Thu 24.12. 23:00 | 54 h 25 min | 11 | 0 |
 | Valencia | Thu 24.12. 23:34 | 54 h 59 min | 9 | 0 |
@@ -361,11 +361,11 @@ _Night trains and night buses left out; night ferries still used._
 | Sevilla | Fri 25.12. 10:39 | 66 h 04 min | 11 | 1 |
 | Malaga | Fri 25.12. 11:24 | 66 h 49 min | 10 | 1 |
 | Santiago de Compostela | Fri 25.12. 11:32 | 66 h 57 min | 10 | 1 |
-| Cádiz | Fri 25.12. 11:58 | 67 h 23 min | 10 | 1 |
 | Ruse | Fri 25.12. 13:40 | 68 h 05 min | 6 | 0 |
+| Cádiz | Fri 25.12. 12:49 | 68 h 14 min | 12 | 1 |
 | Alicante | Fri 25.12. 13:31 | 68 h 56 min | 10 | 1 |
 | Badajoz | Fri 25.12. 13:38 | 69 h 03 min | 10 | 1 |
-| Odesa | Fri 25.12. 14:50 | 69 h 15 min | 7 | 0 |
+| Odesa | Fri 25.12. 14:50 | 69 h 15 min | 8 | 1 |
 | Algeciras | Fri 25.12. 13:59 | 69 h 24 min | 10 | 1 |
 | Huelva | Fri 25.12. 14:17 | 69 h 42 min | 12 | 1 |
 | Split | Fri 25.12. 14:18 | 69 h 43 min | 5 | 1 |
@@ -382,7 +382,7 @@ _Night trains and night buses left out; night ferries still used._
 | Tanger Med | Fri 25.12. 16:30 | 72 h 55 min | 11 | 1 |
 | Tanger | Fri 25.12. 17:00 | 73 h 25 min | 12 | 1 |
 | Limerick | Fri 25.12. 17:43 | 74 h 08 min | 7 | 0 |
-| Bastia | Fri 25.12. 18:45 | 74 h 10 min | 7 | 1 |
+| Bastia | Fri 25.12. 18:45 | 74 h 10 min | 7 | 0 |
 | Timișoara | Fri 25.12. 19:51 | 74 h 16 min | 6 | 0 |
 | Varna | Fri 25.12. 20:55 | 75 h 20 min | 8 | 0 |
 | Porto | Fri 25.12. 19:35 | 76 h 00 min | 11 | 1 |
@@ -549,26 +549,6 @@ _Fewest changes: 45 h 00 min, arrive Thu 24.12. 13:35, 4 changes, 0 hotel nights
 - Thu 24.12. 06:45 → Thu 24.12. 10:49  **Hamburg → Köln**  ICE
 - Thu 24.12. 11:43 → Thu 24.12. 13:35  **Köln → Brussels**  ICE
 
-### Vienna
-_Fastest: 40 h 43 min, arrive Thu 24.12. 09:18, 5 changes, 0 hotel nights_
-
-- Tue 22.12. 17:35 → Tue 22.12. 20:03  **Helsinki → Turku**  IC
-- Tue 22.12. 20:55 → Wed 23.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
-- Wed 23.12. 07:22 → Wed 23.12. 11:53  **Stockholm → Malmö**  X2 523
-- Wed 23.12. 12:20 → Wed 23.12. 12:58  **Malmö → Copenhagen**  6802
-- Wed 23.12. 14:13 → Wed 23.12. 19:03  **Copenhagen → Hamburg**  ECE
-- Wed 23.12. 20:28 → Thu 24.12. 09:18  **Hamburg → Vienna**  ICE  (night)
-
-### Vienna — fewest changes
-_Fewest changes: 42 h 57 min, arrive Thu 24.12. 11:32, 4 changes, 0 hotel nights_
-
-- Tue 22.12. 17:35 → Tue 22.12. 20:03  **Helsinki → Turku**  IC
-- Tue 22.12. 20:55 → Wed 23.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
-- Wait 4 h 15 min in Stockholm
-- Wed 23.12. 10:45 → Wed 23.12. 21:55  **Stockholm → Hamburg**  IC
-- Wed 23.12. 22:29 → Thu 24.12. 06:05  **Hamburg → Munich**  ICE  (night)
-- Thu 24.12. 07:22 → Thu 24.12. 11:32  **Munich → Vienna**  IC
-
 ### Paris
 _Fastest: 40 h 59 min, arrive Thu 24.12. 09:34, 7 changes, 0 hotel nights_
 
@@ -591,6 +571,26 @@ _Fewest changes: 43 h 31 min, arrive Thu 24.12. 12:06, 4 changes, 0 hotel nights
 - Wed 23.12. 10:45 → Wed 23.12. 21:55  **Stockholm → Hamburg**  IC
 - Wed 23.12. 22:29 → Thu 24.12. 06:05  **Hamburg → Munich**  ICE  (night)
 - Thu 24.12. 06:51 → Thu 24.12. 12:06  **Munich → Paris**  ICE
+
+### Vienna
+_Fastest: 41 h 34 min, arrive Thu 24.12. 10:09, 5 changes, 0 hotel nights_
+
+- Tue 22.12. 17:35 → Tue 22.12. 20:03  **Helsinki → Turku**  IC
+- Tue 22.12. 20:55 → Wed 23.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
+- Wed 23.12. 07:22 → Wed 23.12. 11:53  **Stockholm → Malmö**  X2 523
+- Wed 23.12. 12:20 → Wed 23.12. 12:58  **Malmö → Copenhagen**  6802
+- Wed 23.12. 14:13 → Wed 23.12. 19:03  **Copenhagen → Hamburg**  ECE
+- Wed 23.12. 20:28 → Thu 24.12. 10:09  **Hamburg → Vienna**  ICE  (night)
+
+### Vienna — fewest changes
+_Fewest changes: 42 h 57 min, arrive Thu 24.12. 11:32, 4 changes, 0 hotel nights_
+
+- Tue 22.12. 17:35 → Tue 22.12. 20:03  **Helsinki → Turku**  IC
+- Tue 22.12. 20:55 → Wed 23.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
+- Wait 4 h 15 min in Stockholm
+- Wed 23.12. 10:45 → Wed 23.12. 21:55  **Stockholm → Hamburg**  IC
+- Wed 23.12. 22:29 → Thu 24.12. 06:05  **Hamburg → Munich**  ICE  (night)
+- Thu 24.12. 07:22 → Thu 24.12. 11:32  **Munich → Vienna**  IC
 
 ### Prague
 _Fastest: 41 h 46 min, arrive Thu 24.12. 10:21, 6 changes, 1 hotel nights_
@@ -651,28 +651,6 @@ _Fewest changes: 44 h 52 min, arrive Thu 24.12. 13:27, 6 changes, 0 hotel nights
 - Thu 24.12. 11:12 → Thu 24.12. 12:27  **Zürich → Sargans**  SBB
 - Thu 24.12. 13:02 → Thu 24.12. 13:27  **Sargans → Vaduz**  LIEmobil
 
-### Bratislava
-_Fastest: 42 h 09 min, arrive Thu 24.12. 10:44, 6 changes, 0 hotel nights_
-
-- Tue 22.12. 17:35 → Tue 22.12. 20:03  **Helsinki → Turku**  IC
-- Tue 22.12. 20:55 → Wed 23.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
-- Wed 23.12. 07:22 → Wed 23.12. 11:53  **Stockholm → Malmö**  X2 523
-- Wed 23.12. 12:20 → Wed 23.12. 12:58  **Malmö → Copenhagen**  6802
-- Wed 23.12. 14:13 → Wed 23.12. 19:03  **Copenhagen → Hamburg**  ECE
-- Wed 23.12. 20:28 → Thu 24.12. 09:18  **Hamburg → Vienna**  ICE  (night)
-- Thu 24.12. 09:45 → Thu 24.12. 10:44  **Vienna → Bratislava**  REX
-
-### Bratislava — fewest changes
-_Fewest changes: 51 h 27 min, arrive Thu 24.12. 20:02, 4 changes, 0 hotel nights_
-
-- Tue 22.12. 17:35 → Tue 22.12. 20:03  **Helsinki → Turku**  IC
-- Tue 22.12. 20:55 → Wed 23.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
-- Wait 10 h 04 min in Stockholm
-- Wed 23.12. 16:34 → Thu 24.12. 06:06  **Stockholm → Hamburg**  IC  (night)
-- Thu 24.12. 06:34 → Thu 24.12. 08:21  **Hamburg → Berlin**  ICE
-- Wait 3 h 07 min in Berlin
-- Thu 24.12. 11:28 → Thu 24.12. 20:02  **Berlin → Bratislava**  ICE
-
 ### Vilnius
 _Fastest: 28 h 53 min, arrive Thu 24.12. 12:23, 3 changes, 1 hotel nights_
 
@@ -697,26 +675,27 @@ _Fewest hotel nights: 47 h 50 min, arrive Thu 24.12. 17:25, 9 changes, 0 hotel n
 - Thu 24.12. 08:46 → Thu 24.12. 14:43  **Warsaw → Mockava**  IC Hańcza
 - Thu 24.12. 15:07 → Thu 24.12. 17:25  **Mockava → Vilnius**  32
 
-### Budapest
-_Fastest: 44 h 00 min, arrive Thu 24.12. 12:35, 6 changes, 0 hotel nights_
+### Bratislava
+_Fastest: 43 h 09 min, arrive Thu 24.12. 11:44, 6 changes, 0 hotel nights_
 
 - Tue 22.12. 17:35 → Tue 22.12. 20:03  **Helsinki → Turku**  IC
 - Tue 22.12. 20:55 → Wed 23.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
 - Wed 23.12. 07:22 → Wed 23.12. 11:53  **Stockholm → Malmö**  X2 523
 - Wed 23.12. 12:20 → Wed 23.12. 12:58  **Malmö → Copenhagen**  6802
 - Wed 23.12. 14:13 → Wed 23.12. 19:03  **Copenhagen → Hamburg**  ECE
-- Wed 23.12. 20:28 → Thu 24.12. 09:18  **Hamburg → Vienna**  ICE  (night)
-- Thu 24.12. 09:40 → Thu 24.12. 12:35  **Vienna → Budapest**  xpress
+- Wed 23.12. 20:28 → Thu 24.12. 10:09  **Hamburg → Vienna**  ICE  (night)
+- Thu 24.12. 10:45 → Thu 24.12. 11:44  **Vienna → Bratislava**  REX
 
-### Budapest — fewest changes
-_Fewest changes: 46 h 00 min, arrive Thu 24.12. 14:35, 4 changes, 0 hotel nights_
+### Bratislava — fewest changes
+_Fewest changes: 51 h 27 min, arrive Thu 24.12. 20:02, 4 changes, 0 hotel nights_
 
 - Tue 22.12. 17:35 → Tue 22.12. 20:03  **Helsinki → Turku**  IC
 - Tue 22.12. 20:55 → Wed 23.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
-- Wait 4 h 15 min in Stockholm
-- Wed 23.12. 10:45 → Wed 23.12. 21:55  **Stockholm → Hamburg**  IC
-- Wed 23.12. 22:29 → Thu 24.12. 06:05  **Hamburg → Munich**  ICE  (night)
-- Thu 24.12. 07:22 → Thu 24.12. 14:35  **Munich → Budapest**  xpress
+- Wait 10 h 04 min in Stockholm
+- Wed 23.12. 16:34 → Thu 24.12. 06:06  **Stockholm → Hamburg**  IC  (night)
+- Thu 24.12. 06:34 → Thu 24.12. 08:21  **Hamburg → Berlin**  ICE
+- Wait 3 h 07 min in Berlin
+- Thu 24.12. 11:28 → Thu 24.12. 20:02  **Berlin → Bratislava**  ICE
 
 ### Luxembourg
 _Fastest: 44 h 14 min, arrive Thu 24.12. 12:49, 8 changes, 0 hotel nights_
@@ -768,6 +747,27 @@ _Fewest changes: 50 h 12 min, arrive Thu 24.12. 17:47, 4 changes, 0 hotel nights
 - Thu 24.12. 06:45 → Thu 24.12. 10:49  **Hamburg → Köln**  ICE
 - Thu 24.12. 10:49 → Thu 24.12. 13:29  **Köln → Amsterdam**  ICE
 - Thu 24.12. 14:40 → Thu 24.12. 17:47  **Amsterdam → London**  EST Eurostar
+
+### Budapest
+_Fastest: 44 h 27 min, arrive Thu 24.12. 13:02, 6 changes, 0 hotel nights_
+
+- Tue 22.12. 17:35 → Tue 22.12. 20:03  **Helsinki → Turku**  IC
+- Tue 22.12. 20:55 → Wed 23.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
+- Wed 23.12. 07:22 → Wed 23.12. 11:53  **Stockholm → Malmö**  X2 523
+- Wed 23.12. 12:20 → Wed 23.12. 12:58  **Malmö → Copenhagen**  6802
+- Wed 23.12. 14:13 → Wed 23.12. 19:03  **Copenhagen → Hamburg**  ECE
+- Wed 23.12. 20:28 → Thu 24.12. 10:09  **Hamburg → Vienna**  ICE  (night)
+- Thu 24.12. 10:42 → Thu 24.12. 13:02  **Vienna → Budapest**  xpress
+
+### Budapest — fewest changes
+_Fewest changes: 46 h 00 min, arrive Thu 24.12. 14:35, 4 changes, 0 hotel nights_
+
+- Tue 22.12. 17:35 → Tue 22.12. 20:03  **Helsinki → Turku**  IC
+- Tue 22.12. 20:55 → Wed 23.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
+- Wait 4 h 15 min in Stockholm
+- Wed 23.12. 10:45 → Wed 23.12. 21:55  **Stockholm → Hamburg**  IC
+- Wed 23.12. 22:29 → Thu 24.12. 06:05  **Hamburg → Munich**  ICE  (night)
+- Thu 24.12. 07:22 → Thu 24.12. 14:35  **Munich → Budapest**  xpress
 
 ### Rome
 _Fastest: 47 h 39 min, arrive Thu 24.12. 16:14, 9 changes, 0 hotel nights_
@@ -971,8 +971,8 @@ _Fastest: 52 h 40 min, arrive Thu 24.12. 21:15, 9 changes, 0 hotel nights_
 - Wed 23.12. 07:22 → Wed 23.12. 11:53  **Stockholm → Malmö**  X2 523
 - Wed 23.12. 12:20 → Wed 23.12. 12:58  **Malmö → Copenhagen**  6802
 - Wed 23.12. 14:13 → Wed 23.12. 19:03  **Copenhagen → Hamburg**  ECE
-- Wed 23.12. 20:28 → Thu 24.12. 09:18  **Hamburg → Vienna**  ICE  (night)
-- Thu 24.12. 09:40 → Thu 24.12. 12:35  **Vienna → Budapest**  xpress
+- Wed 23.12. 20:28 → Thu 24.12. 10:09  **Hamburg → Vienna**  ICE  (night)
+- Thu 24.12. 10:42 → Thu 24.12. 13:02  **Vienna → Budapest**  xpress
 - Thu 24.12. 13:56 → Thu 24.12. 16:23  **Budapest → Szeged**  InterCity
 - Wait 1 h 41 min in Szeged
 - Thu 24.12. 18:04 → Thu 24.12. 19:20  **Szeged → Subotica**  SZ
@@ -1043,8 +1043,8 @@ _Fastest: 62 h 00 min, arrive Fri 25.12. 06:35, 10 changes, 0 hotel nights_
 - Wed 23.12. 07:22 → Wed 23.12. 11:53  **Stockholm → Malmö**  X2 523
 - Wed 23.12. 12:20 → Wed 23.12. 12:58  **Malmö → Copenhagen**  6802
 - Wed 23.12. 14:13 → Wed 23.12. 19:03  **Copenhagen → Hamburg**  ECE
-- Wed 23.12. 20:28 → Thu 24.12. 09:18  **Hamburg → Vienna**  ICE  (night)
-- Thu 24.12. 09:40 → Thu 24.12. 12:35  **Vienna → Budapest**  xpress
+- Wed 23.12. 20:28 → Thu 24.12. 10:09  **Hamburg → Vienna**  ICE  (night)
+- Thu 24.12. 10:42 → Thu 24.12. 13:02  **Vienna → Budapest**  xpress
 - Thu 24.12. 13:56 → Thu 24.12. 16:23  **Budapest → Szeged**  InterCity
 - Wait 1 h 41 min in Szeged
 - Thu 24.12. 18:04 → Thu 24.12. 19:20  **Szeged → Subotica**  SZ
@@ -1052,14 +1052,15 @@ _Fastest: 62 h 00 min, arrive Fri 25.12. 06:35, 10 changes, 0 hotel nights_
 - Thu 24.12. 22:00 → Fri 25.12. 06:35  **Belgrade → Sarajevo**  Globtour 22:00  (night)
 
 ### Kyiv
-_Fastest: 62 h 30 min, arrive Fri 25.12. 08:05, 6 changes, 0 hotel nights_
+_Fastest: 62 h 30 min, arrive Fri 25.12. 08:05, 7 changes, 1 hotel nights_
 
 - Tue 22.12. 17:35 → Tue 22.12. 20:03  **Helsinki → Turku**  IC
 - Tue 22.12. 20:55 → Wed 23.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
 - Wed 23.12. 07:22 → Wed 23.12. 11:53  **Stockholm → Malmö**  X2 523
 - Wed 23.12. 12:20 → Wed 23.12. 12:58  **Malmö → Copenhagen**  6802
-- Wait 9 h 39 min in Copenhagen
-- Wed 23.12. 22:37 → Thu 24.12. 07:51  **Copenhagen → Berlin**  27 000383  (night)
+- Wed 23.12. 14:13 → Wed 23.12. 19:03  **Copenhagen → Hamburg**  ECE
+- Wed 23.12. 19:34 → Wed 23.12. 21:21  **Hamburg → Berlin**  ICE
+- 🛏 Overnight in Berlin (Wed 23.12. 21:21 → Thu 24.12. 08:31)
 - Thu 24.12. 08:31 → Thu 24.12. 18:48  **Berlin → Przemyśl**  EC 59
 - Thu 24.12. 19:16 → Fri 25.12. 08:05  **Przemyśl → Kyiv**  UZ 19:16  (night)
 
@@ -1074,6 +1075,19 @@ _Fewest changes: 65 h 10 min, arrive Fri 25.12. 10:45, 5 changes, 0 hotel nights
 - Thu 24.12. 09:50 → Thu 24.12. 15:02  **Berlin → Warsaw**  IC
 - Wait 2 h 26 min in Warsaw
 - Thu 24.12. 17:28 → Fri 25.12. 10:45  **Warsaw → Kyiv**  UZ 068  (night)
+
+### Kyiv — fewest hotel nights
+_Fewest hotel nights: 62 h 30 min, arrive Fri 25.12. 08:05, 8 changes, 0 hotel nights_
+
+- Tue 22.12. 17:35 → Tue 22.12. 20:03  **Helsinki → Turku**  IC
+- Tue 22.12. 20:55 → Wed 23.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
+- Wed 23.12. 07:22 → Wed 23.12. 11:53  **Stockholm → Malmö**  X2 523
+- Wed 23.12. 12:20 → Wed 23.12. 12:58  **Malmö → Copenhagen**  6802
+- Wed 23.12. 14:13 → Wed 23.12. 19:03  **Copenhagen → Hamburg**  ECE
+- Wed 23.12. 19:29 → Wed 23.12. 23:14  **Hamburg → Frankfurt**  ICE
+- Thu 24.12. 00:19 → Thu 24.12. 07:19  **Frankfurt → Berlin**  ICE  (night)
+- Thu 24.12. 08:31 → Thu 24.12. 18:48  **Berlin → Przemyśl**  EC 59
+- Thu 24.12. 19:16 → Fri 25.12. 08:05  **Przemyśl → Kyiv**  UZ 19:16  (night)
 
 ### Andorra la Vella
 _Fastest: 65 h 40 min, arrive Fri 25.12. 10:15, 6 changes, 1 hotel nights_
