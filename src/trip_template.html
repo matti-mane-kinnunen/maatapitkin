@@ -73,6 +73,7 @@ li.bahn a:hover { color: var(--fg); }
 #tip { position: absolute; pointer-events: none; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 6px;
   padding: 2px 7px; font-size: 13px; font-weight: 600; white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.12); transform: translate(10px, -130%); }
 #tip span { font-weight: 400; color: var(--muted); }
+#tip .near { font-weight: 400; color: var(--muted); }
 #map .stop circle { fill: var(--stop); stroke: var(--bg); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
 #map .stop text { fill: #fff; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
 #map .lab { fill: var(--fg); paint-order: stroke; stroke: var(--bg); stroke-width: 3px; stroke-linejoin: round; font-weight: 600; }
@@ -429,6 +430,9 @@ let drag = null;
 // Hover a dot: its name; click it (without dragging): it goes into "+ add a city", as if typed there
 // (Matti, 12.12.2026: click the route on the map). The nearest dot within a few pixels counts.
 const tip = $("tip"), hov = map.querySelector(".hov");
+// the nearby towns of a place (nearby.yaml, via the vocabulary), shown under its name as on the maps (Matti, 14.12.2026)
+const NEAR = {};
+for (const [name, place, near] of D.vocab) if (near && name === near.town) (NEAR[place] = NEAR[place] || []).push(name);
 function nearest(e) {
   // the SVG's own screen transform: the drawing can be letterboxed inside the element (max-height)
   const m = map.getScreenCTM(); if (!m) return null;
@@ -444,6 +448,7 @@ function hover(k, e) {
   const p = D.places[k], box = $("mapbox").getBoundingClientRect();
   hov.setAttribute("cx", p.x); hov.setAttribute("cy", p.y); hov.setAttribute("r", 6 * vb[2] / W);
   tip.replaceChildren(LN(k), el("span", {}, S.start ? T("tip_add") : T("tip_start")));
+  if (NEAR[k]) tip.append(el("div", { class: "near" }, T("tip_near") + " " + NEAR[k].map(LN).join(", ")));
   tip.style.left = (e.clientX - box.left) + "px"; tip.style.top = (e.clientY - box.top) + "px"; tip.hidden = false;
 }
 map.addEventListener("pointerdown", e => { drag = [e.clientX, e.clientY, vb[0], vb[1], false]; map.setPointerCapture(e.pointerId); });

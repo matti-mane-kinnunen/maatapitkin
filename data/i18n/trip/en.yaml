@@ -81,6 +81,7 @@ not_found: "Not found: {names} – add the nearest city on the list."
 # the map
 tip_add: " · click to add"
 tip_start: " · click to start here"
+tip_near: "Nearby:"
 
 # the plan
 working: "Working it out…"
