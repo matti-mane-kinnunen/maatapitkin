@@ -966,7 +966,7 @@ Hannover:
   title: Hannover
   url: https://fi.wikivoyage.org/wiki/Hannover
 Haparanda:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 23939838
   source: wikipedia
@@ -1092,7 +1092,7 @@ Istanbul:
   title: Istanbul
   url: https://fi.wikivoyage.org/wiki/Istanbul
 Ivalo:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 51936
   source: wikivoyage
@@ -1511,7 +1511,7 @@ Luxembourg:
   title: Luxemburg (kaupunki)
   url: https://fi.wikipedia.org/wiki/Luxemburg_%28kaupunki%29
 Lviv:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 56647
   source: wikivoyage
@@ -1732,14 +1732,14 @@ Naples:
   title: Napoli
   url: https://fi.wikivoyage.org/wiki/Napoli
 Narva:
-  checked: '2026-11-16'
-  fetched: '2026-11-16'
-  revid: 24357790
+  checked: '2026-12-14'
+  fetched: '2026-12-14'
+  revid: 24393193
   source: wikipedia
-  text: Narva on kaupunki Koillis-Virossa Itä-Virumaan maakunnassa Venäjän vastaisella rajalla Narvanjoen länsirannalla.
-    Vuoden 2026 alussa kaupungissa on 51 411 asukasta. Narva on väestöltään Tallinnan ja Tarton jälkeen Viron kolmanneksi
-    suurin tilastollinen kaupunki sekä maan neljänneksi suurin hallinnollinen kaupunkikunta maaseudultaan ja hallintoalueeltaan
-    laajan Pärnun kaupungin jälkeen.
+  text: Narva (ven. Нарва, historiallisesti Rugodiv on kaupunki Koillis-Virossa Itä-Virumaan maakunnassa Venäjän
+    vastaisella rajalla Narvanjoen länsirannalla. Vuoden 2026 alussa kaupungissa on 51 411 asukasta. Narva on väestöltään
+    Tallinnan ja Tarton jälkeen Viron kolmanneksi suurin tilastollinen kaupunki sekä maan neljänneksi suurin hallinnollinen
+    kaupunkikunta maaseudultaan ja hallintoalueeltaan laajan Pärnun kaupungin jälkeen.
   title: Narva
   url: https://fi.wikipedia.org/wiki/Narva
 Narvik:
@@ -1814,7 +1814,7 @@ Odense:
   title: Odense
   url: https://fi.wikipedia.org/wiki/Odense
 Odesa:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 52143
   section: Ymmärrä
@@ -2887,6 +2887,16 @@ Zaragoza:
     Espanjan aragoniaa puhuvasta väestöstä. Metropolialueen väkiluku on noin 850 000 (2012).
   title: Zaragoza
   url: https://fi.wikipedia.org/wiki/Zaragoza
+Zwolle:
+  checked: '2026-12-14'
+  fetched: '2026-12-14'
+  revid: 23811858
+  source: wikipedia
+  text: Zwolle on kaupunki Alankomaissa, noin 70 km Amsterdamista koilliseen. Vuonna 2011 siellä oli 120 311 asukasta.
+    Kaupunki on perustettu noin vuoden 800 paikkeilla, kaupunkioikeudet se sai 31. elokuuta 1230. Se kuului aikoinaan
+    Hansaliittoon. Kaupunkiin pääsee kolmea jokea, kolmea kanavaa ja useita tärkeitä maanteitä pitkin.
+  title: Zwolle
+  url: https://fi.wikipedia.org/wiki/Zwolle
 Zürich:
   checked: '2026-12-11'
   fetched: '2026-11-13'

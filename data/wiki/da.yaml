@@ -922,7 +922,7 @@ Hannover:
   title: Hannover
   url: https://da.wikipedia.org/wiki/Hannover
 Haparanda:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 12048247
   source: wikipedia
@@ -1045,7 +1045,7 @@ Istanbul:
   title: Istanbul
   url: https://da.wikipedia.org/wiki/Istanbul
 Ivalo:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 11204813
   source: wikipedia
@@ -1420,7 +1420,7 @@ Luxembourg:
   title: Luxembourg (by)
   url: https://da.wikipedia.org/wiki/Luxembourg_%28by%29
 Lviv:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 12380766
   source: wikipedia
@@ -1630,7 +1630,7 @@ Naples:
   title: Napoli
   url: https://da.wikipedia.org/wiki/Napoli
 Narva:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 12086644
   source: wikipedia
@@ -1712,9 +1712,9 @@ Odense:
   title: Odense
   url: https://da.wikipedia.org/wiki/Odense
 Odesa:
-  checked: '2026-11-16'
-  fetched: '2026-11-16'
-  revid: 12384095
+  checked: '2026-12-14'
+  fetched: '2026-12-14'
+  revid: 12423058
   source: wikipedia
   text: Odesa eller Odessa er en storby i den sydvestlige del af Ukraine. Byen er det administrative center i Odessa
     oblast og har 1.010.537 (2022) indbyggere. Det gør den til den tredjestørste by i Ukraine efter Kyiv og Kharkiv.
@@ -2770,6 +2770,17 @@ Zaragoza:
     fra Barcelona til Madrid går gennem byen.
   title: Zaragoza
   url: https://da.wikipedia.org/wiki/Zaragoza
+Zwolle:
+  checked: '2026-12-14'
+  fetched: '2026-12-14'
+  revid: 12302642
+  source: wikipedia
+  text: Zwolle ( er en by i Nederlandene. Byen ligger i provinsen Overijssel og er dens hovedstad siden begyndelsen
+    af det 19. århundrede. Zwolle har 129.840(2021)indbyggere og er et vigtigt regionalt centrum. For eksempel tæller
+    byen henholdsvis Zwolle kommune 80.000 arbejdspladser. De fleste findes inden for sundhedsvæsenet, social omsorg,
+    offentlig administration og de private serviceerhverv.
+  title: Zwolle
+  url: https://da.wikipedia.org/wiki/Zwolle
 Zürich:
   checked: '2026-12-11'
   fetched: '2026-11-13'

@@ -1009,14 +1009,12 @@ Hannover:
   title: Hanovre
   url: https://fr.wikipedia.org/wiki/Hanovre
 Haparanda:
-  checked: '2026-11-16'
-  fetched: '2026-11-16'
-  revid: 229350214
+  checked: '2026-12-14'
+  fetched: '2026-12-14'
+  revid: 241430374
   source: wikipedia
   text: Haparanda (Haaparanta en finnois) est une ville de Suède, chef-lieu de la commune de Haparanda dans le comté
-    de Norrbotten. 10 300 personnes y vivent. La ville se trouve à l'extrême nord du golfe de Botnie, sur la rive
-    droite du fleuve Torne dont le cours inférieur marque la frontière entre la Finlande et la Suède. Son territoire
-    jouxte donc, à l'est, ladite frontière.
+    de Norrbotten. 10 300 personnes y vivent.
   title: Haparanda
   url: https://fr.wikipedia.org/wiki/Haparanda
 Heidelberg:
@@ -1136,7 +1134,7 @@ Istanbul:
   title: Istanbul
   url: https://fr.wikivoyage.org/wiki/Istanbul
 Ivalo:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 239312248
   source: wikipedia
@@ -1554,7 +1552,7 @@ Luxembourg:
   title: Luxembourg (ville)
   url: https://fr.wikivoyage.org/wiki/Luxembourg_%28ville%29
 Lviv:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 669601
   section: Comprendre
@@ -1773,7 +1771,7 @@ Naples:
   title: Naples
   url: https://fr.wikivoyage.org/wiki/Naples
 Narva:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 650762
   section: Comprendre
@@ -1857,7 +1855,7 @@ Odense:
   title: Odense
   url: https://fr.wikipedia.org/wiki/Odense
 Odesa:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 650854
   section: Comprendre
@@ -3014,6 +3012,17 @@ Zaragoza:
     de la ville.
   title: Saragosse
   url: https://fr.wikivoyage.org/wiki/Saragosse
+Zwolle:
+  checked: '2026-12-14'
+  fetched: '2026-12-14'
+  revid: 242086273
+  source: wikipedia
+  text: Zwolle ou est une commune néerlandaise et le chef-lieu de la province d'Overijssel. Située à 80 kilomètres
+    au nord-est de la capitale Amsterdam, elle a fait partie de la Ligue hanséatique. Zwolle est l'une des villes
+    les plus importantes du nord des Pays-Bas. En 2024, elle compte 133 810 habitants. La ville se situe sur la
+    rivière Zwarte Water et également au bord du fleuve IJssel à la suite de récentes expansions.
+  title: Zwolle
+  url: https://fr.wikipedia.org/wiki/Zwolle
 Zürich:
   checked: '2026-12-11'
   fetched: '2026-12-11'

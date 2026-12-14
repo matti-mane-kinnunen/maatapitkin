@@ -980,7 +980,7 @@ Hannover:
   title: Hannover
   url: https://sv.wikipedia.org/wiki/Hannover
 Haparanda:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 97747
   source: wikivoyage
@@ -1107,7 +1107,7 @@ Istanbul:
   title: Istanbul
   url: https://sv.wikivoyage.org/wiki/Istanbul
 Ivalo:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 55422182
   source: wikipedia
@@ -1534,7 +1534,7 @@ Luxembourg:
   title: Luxemburg (stad)
   url: https://sv.wikipedia.org/wiki/Luxemburg_%28stad%29
 Lviv:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 59796116
   source: wikipedia
@@ -1746,7 +1746,7 @@ Naples:
   title: Neapel
   url: https://sv.wikipedia.org/wiki/Neapel
 Narva:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 59574918
   source: wikipedia
@@ -1829,7 +1829,7 @@ Odense:
   title: Odense
   url: https://sv.wikivoyage.org/wiki/Odense
 Odesa:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 59719573
   source: wikipedia
@@ -2982,6 +2982,17 @@ Zaragoza:
     en yta av 974,00 km². Zaragoza är Spaniens femte folkrikaste stad.
   title: Zaragoza
   url: https://sv.wikipedia.org/wiki/Zaragoza
+Zwolle:
+  checked: '2026-12-14'
+  fetched: '2026-12-14'
+  revid: 57343990
+  source: wikipedia
+  text: Zwolle är en stad, kommun och provinshuvudstad i Overijssel i Nederländerna. Zwolle har 129 840 invånare
+    (2021) och är en av de största städerna i östra Nederländerna. Det har ett stort och gammalt centrum med många
+    historiska byggnader och kyrkor. Från staden kommer bland andra 1800-tals-politikern och -författningsreformatören
+    Johan Rudolph Thorbecke.
+  title: Zwolle
+  url: https://sv.wikipedia.org/wiki/Zwolle
 Zürich:
   checked: '2026-12-11'
   fetched: '2026-11-13'

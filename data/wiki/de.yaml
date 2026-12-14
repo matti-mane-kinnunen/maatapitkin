@@ -1025,7 +1025,7 @@ Hannover:
   title: Hannover
   url: https://de.wikivoyage.org/wiki/Hannover
 Haparanda:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 1777023
   section: Hintergrund
@@ -1158,7 +1158,7 @@ Istanbul:
   title: Istanbul
   url: https://de.wikivoyage.org/wiki/Istanbul
 Ivalo:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 241043672
   source: wikipedia
@@ -1601,7 +1601,7 @@ Luxembourg:
   title: Luxemburg Stadt
   url: https://de.wikivoyage.org/wiki/Luxemburg_Stadt
 Lviv:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 1792383
   source: wikivoyage
@@ -1825,9 +1825,9 @@ Naples:
   title: Neapel
   url: https://de.wikivoyage.org/wiki/Neapel
 Narva:
-  checked: '2026-11-16'
-  fetched: '2026-11-16'
-  revid: 1774166
+  checked: '2026-12-14'
+  fetched: '2026-12-14'
+  revid: 1819363
   section: Hintergrund
   source: wikivoyage
   text: Narva ist eine Stadt in Estland, heute Grenzstadt zu Russland. Der umliegende Landkreis heißt Ida-Viru.
@@ -1916,9 +1916,9 @@ Odense:
   title: Odense
   url: https://de.wikivoyage.org/wiki/Odense
 Odesa:
-  checked: '2026-11-16'
-  fetched: '2026-11-16'
-  revid: 270488414
+  checked: '2026-12-14'
+  fetched: '2026-12-14'
+  revid: 272218514
   source: wikipedia
   text: Odessa ist eine Millionenstadt am Schwarzen Meer und das administrative Zentrum der Oblast Odessa in der
     Ukraine. Die Stadt mit knapp über einer Million Einwohnern (Stand 2022) ist die bedeutendste Hafenstadt des
@@ -3091,6 +3091,16 @@ Zaragoza:
     und nachhaltige Entwicklung in Saragossa statt.
   title: Saragossa
   url: https://de.wikivoyage.org/wiki/Saragossa
+Zwolle:
+  checked: '2026-12-14'
+  fetched: '2026-12-14'
+  revid: 1810416
+  source: wikivoyage
+  text: Zwolle ist eine Großstadt in und die Provinzhauptstadt von Overijssel. Zwolle liegt an der IJssel, dem Zwarte
+    Water und an der Overijsselse Vecht. Die Stadt befindet sich am Rande der Region Salland und ist die größte
+    Stadt dieser Region.
+  title: Zwolle
+  url: https://de.wikivoyage.org/wiki/Zwolle
 Zürich:
   checked: '2026-12-11'
   fetched: '2026-11-13'

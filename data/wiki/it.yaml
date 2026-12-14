@@ -1057,7 +1057,7 @@ Hannover:
   title: Hannover
   url: https://it.wikipedia.org/wiki/Hannover
 Haparanda:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 151780166
   source: wikipedia
@@ -1189,7 +1189,7 @@ Istanbul:
   title: Istanbul
   url: https://it.wikivoyage.org/wiki/Istanbul
 Ivalo:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 863467
   section: Da sapere
@@ -1628,7 +1628,7 @@ Luxembourg:
   title: Lussemburgo (città)
   url: https://it.wikipedia.org/wiki/Lussemburgo_%28citt%C3%A0%29
 Lviv:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 923045
   section: Da sapere
@@ -1857,7 +1857,7 @@ Naples:
   title: Napoli
   url: https://it.wikivoyage.org/wiki/Napoli
 Narva:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 912838
   section: Da sapere
@@ -1946,7 +1946,7 @@ Odense:
   title: Odense
   url: https://it.wikivoyage.org/wiki/Odense
 Odesa:
-  checked: '2026-11-16'
+  checked: '2026-12-14'
   fetched: '2026-11-16'
   revid: 915525
   source: wikivoyage
@@ -3170,6 +3170,17 @@ Zaragoza:
     di ricchezza e importanza.
   title: Saragozza
   url: https://it.wikivoyage.org/wiki/Saragozza
+Zwolle:
+  checked: '2026-12-14'
+  fetched: '2026-12-14'
+  revid: 913788
+  section: Da sapere
+  source: wikivoyage
+  text: Zwolle è una città dei Paesi Bassi, capoluogo della provincia di Overijssel. Zwolle sorse nel medioevo sulle
+    dune che limitavano il corso del fiume IJssel. Le rive del fiume costituivano l'unico luogo adatto ad un insediamento
+    umano in una regione allora dominata da estese paludi.
+  title: Zwolle
+  url: https://it.wikivoyage.org/wiki/Zwolle
 Zürich:
   checked: '2026-12-11'
   fetched: '2026-11-13'

@@ -1718,6 +1718,12 @@ Zaragoza:
   km: 2.5
   label: Zaragoza
   wd: Q10305
+Zwolle:
+  checked: '2026-12-14'
+  description: municipality in Overijssel, the Netherlands
+  km: 1.4
+  label: Zwolle
+  wd: Q793
 Zürich:
   checked: '2026-11-13'
   description: most populous city in Switzerland and capital of the canton of Zurich

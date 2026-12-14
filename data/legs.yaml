@@ -6503,3 +6503,37 @@ legs:
   - {from: Kiel, to: Hamburg, service: "RE7", mode: train, runs: "sat", times: ["00:05-01:30", "01:05-02:30"], query: "*", checked: 2026-12-13, source: transitous}
   - {from: Kiel, to: Hamburg, service: "RE7", mode: train, runs: "sat,sun", times: ["02:05-03:23", "20:04-21:21"], query: "*", checked: 2026-12-13, source: transitous}
   - {from: Kiel, to: Hamburg, service: "RE7", mode: train, runs: "sun", times: ["01:05-02:23"], query: "*", checked: 2026-12-13, source: transitous}
+  - {from: Amsterdam, to: Zwolle, service: "IC8", mode: train, runs: "fri,sat,sun", times: ["07:41-08:44", "08:41-09:44"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Amsterdam, to: Zwolle, service: "IC8", mode: train, runs: "sat", times: ["05:07-06:10"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Zwolle, to: Amsterdam, service: "IC8", mode: train, runs: "fri,sat,sun", times: ["07:16-08:18"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Zwolle, to: Amsterdam, service: "IC8", mode: train, runs: "mon-thu", times: ["11:16-12:18"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Zwolle, to: Amsterdam, service: "IC8", mode: train, runs: "sat", times: ["02:38-03:38"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Zwolle, to: Groningen, service: "S61", mode: train, times: ["07:53-08:58", "08:46-09:42", "08:53-09:58", "09:16-10:12", "09:46-10:42", "09:53-10:58",
+      "10:16-11:12", "10:23-11:28", "10:46-11:42", "10:53-11:58", "11:16-12:12", "11:23-12:28",
+      "11:46-12:42", "11:53-12:58", "12:16-13:12", "12:23-13:28", "12:46-13:42", "12:53-13:58",
+      "13:16-14:12", "13:23-14:28", "13:46-14:42", "13:53-14:58", "14:16-15:12", "14:23-15:28",
+      "14:46-15:42", "14:53-15:58", "15:16-16:12", "15:23-16:28", "15:46-16:42", "15:53-16:58",
+      "16:16-17:12", "16:23-17:28", "16:46-17:42", "16:53-17:58", "17:16-18:12", "17:23-18:28",
+      "17:46-18:42", "17:53-18:58", "18:16-19:12", "18:23-19:28", "18:46-19:42", "18:53-19:58",
+      "19:16-20:12", "19:23-20:28", "19:46-20:42", "19:53-20:58", "20:16-21:12", "20:23-21:28",
+      "20:46-21:42", "20:53-21:58", "21:16-22:12", "21:23-22:28", "21:46-22:42", "21:53-22:58",
+      "22:16-23:12", "22:23-23:28", "22:46-23:42", "22:53-23:58", "23:16-00:12", "23:46-00:42",
+      "23:53-00:58"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Zwolle, to: Groningen, service: "S61", mode: train, runs: "mon-fri", times: ["00:16-01:13", "00:46-01:42", "00:53-01:58"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Zwolle, to: Groningen, service: "S61", mode: train, runs: "mon-thu", times: ["05:53-06:58", "06:16-07:12", "06:23-07:28", "06:46-07:42", "06:53-07:58", "07:16-08:12",
+      "07:23-08:28", "07:46-08:42", "08:16-09:12", "08:23-09:28", "09:23-10:28"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Zwolle, to: Groningen, service: "S61", mode: train, runs: "sat", times: ["06:15-07:07"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Zwolle, to: Groningen, service: "S61", mode: train, runs: "sat,sun", times: ["00:16-01:12", "00:23-01:28"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Groningen, to: Zwolle, service: "IC17", mode: train, times: ["07:18-08:14", "07:32-08:37", "07:48-08:44", "08:18-09:14", "08:32-09:37", "08:48-09:44",
+      "09:18-10:14", "09:32-10:37", "09:48-10:44", "10:18-11:14", "10:32-11:37", "10:48-11:44",
+      "11:18-12:14", "11:32-12:37", "11:48-12:44", "12:18-13:14", "12:32-13:37", "12:48-13:44",
+      "13:18-14:14", "13:32-14:37", "13:48-14:44", "14:18-15:14", "14:32-15:37", "14:48-15:44",
+      "15:18-16:14", "15:32-16:37", "15:48-16:44", "16:18-17:14", "16:32-17:37", "16:48-17:44",
+      "17:18-18:14", "17:32-18:37", "17:48-18:44", "18:18-19:14", "18:32-19:37", "18:48-19:44",
+      "19:18-20:14", "19:32-20:37", "19:48-20:44", "20:18-21:14", "20:32-21:37", "20:48-21:44",
+      "21:18-22:14", "21:32-22:37", "21:48-22:44", "22:18-23:14", "22:32-23:37", "22:48-23:44",
+      "23:18-00:14", "23:32-00:37", "23:48-00:44"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Groningen, to: Zwolle, service: "IC17", mode: train, runs: "fri,sat,sun", times: ["06:36-07:44"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Groningen, to: Zwolle, service: "IC17", mode: train, runs: "mon-thu", times: ["05:18-06:14", "05:32-06:37", "05:48-06:44", "06:18-07:14", "06:32-07:37", "06:48-07:44",
+      "10:02-11:07"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Groningen, to: Zwolle, service: "IC17", mode: train, runs: "sat", times: ["01:43-02:37"], query: "*", checked: 2026-12-14, source: transitous}
