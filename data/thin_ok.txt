@@ -1,0 +1,4 @@
+# Directions check_thin.py should not report: thin in reality, or covered another way (Matti, 14.12.2026).
+# One "A -> B" per line; say why after #.
+Amsterdam -> Groningen   # most trains change at Zwolle: Amsterdam -> Zwolle by hand + Zwolle -> Groningen
+Groningen -> Amsterdam   # most trains change at Zwolle: Groningen -> Zwolle + Zwolle -> Amsterdam by hand

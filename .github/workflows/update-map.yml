@@ -412,6 +412,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 lookup_report.py lookup.log tidy.log > attention.md
+          # thin connections: '*' lines that found few or no direct trains (check_thin.py, Matti 14.12.2026)
+          python3 check_thin.py > thin.md 2> thin.err || { rm -f thin.md; echo "_Thin connections: the check failed – $(tail -1 thin.err)_" > attention-thin.md; }
+          if [ -s thin.md ]; then { echo; echo "## Thin connections"; echo; cat thin.md; } >> attention.md; fi
+          if [ -s attention-thin.md ]; then { echo; cat attention-thin.md; } >> attention.md; fi
           if [ -s attention.md ]; then
             {
               echo "Timetable lookup for the week of ${{ needs.lookup.outputs.tue }}. Map published: ${{ steps.check.outputs.ok == 'true' && 'yes' || 'no (see the held-back issue)' }}."
