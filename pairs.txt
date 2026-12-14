@@ -1709,3 +1709,9 @@ Bodø -> Moskenes : Bodø-Moskenes 17:45 ferry 17:45-21:00   # A-route (Matti, 1
 Moskenes -> Bodø : Moskenes-Bodø 09:00 ferry 09:00-12:15   # A-route (Matti, 13.12.2026; every day assumed)
 Moskenes -> Bodø : Moskenes-Bodø 13:15 ferry 13:15-16:30   # B-route (Matti, 13.12.2026; every day assumed)
 Moskenes -> Bodø : Moskenes-Bodø 21:30 ferry 21:30-00:45   # A-route, arrives after midnight (Matti, 13.12.2026; every day assumed)
+
+# -- Zwolle (Matti 14.12.2026): Amsterdam - Groningen mostly changes there; '*' finds only direct trains
+Amsterdam -> Zwolle : *
+Zwolle -> Amsterdam : *
+Zwolle -> Groningen : *
+Groningen -> Zwolle : *

@@ -231,6 +231,7 @@ places:
   Bolzano: {lat: 46.496, lon: 11.358, country: IT, aliases: ["Bozen"]}  # main station, set by hand 13.12.2026 (Italy, Netherlands, Ireland, Matti); the Dolomites
   Pisa: {lat: 43.708, lon: 10.398, country: IT, aliases: ["Pisa Centrale"]}  # main station, set by hand 13.12.2026 (Italy, Netherlands, Ireland, Matti)
   Groningen: {lat: 53.211, lon: 6.564, country: NL}  # main station, set by hand 13.12.2026 (Italy, Netherlands, Ireland, Matti)
+  Zwolle: {lat: 52.505, lon: 6.091, country: NL}  # main station, set by hand 14.12.2026 (Matti): the change for Amsterdam - Groningen
   Maastricht: {lat: 50.850, lon: 5.706, country: NL}  # main station, set by hand 13.12.2026 (Italy, Netherlands, Ireland, Matti)
   Cork: {lat: 51.902, lon: -8.458, country: IE, aliases: ["Corcaigh", "Cork Kent"]}  # main station, set by hand 13.12.2026 (Italy, Netherlands, Ireland, Matti)
   Limerick: {lat: 52.659, lon: -8.624, country: IE, aliases: ["Luimneach", "Limerick Colbert"]}  # main station, set by hand 13.12.2026 (Italy, Netherlands, Ireland, Matti)
