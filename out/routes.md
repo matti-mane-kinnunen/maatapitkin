@@ -244,6 +244,7 @@ _Night trains and night buses left out; night ferries still used._
 | Innsbruck | Thu 24.12. 08:49 | 40 h 14 min | 4 | 0 |
 | Krakow | Thu 24.12. 09:02 | 40 h 27 min | 8 | 0 |
 | Rotterdam | Thu 24.12. 09:04 | 40 h 29 min | 7 | 0 |
+| Zwolle | Thu 24.12. 09:11 | 40 h 36 min | 7 | 0 |
 | Sargans | Thu 24.12. 09:27 | 40 h 52 min | 8 | 0 |
 | Interlaken | Thu 24.12. 09:28 | 40 h 53 min | 8 | 0 |
 | Linz | Thu 24.12. 09:34 | 40 h 59 min | 9 | 0 |
@@ -256,7 +257,6 @@ _Night trains and night buses left out; night ferries still used._
 | Toruń | Thu 24.12. 10:44 | 42 h 09 min | 8 | 0 |
 | Lille | Thu 24.12. 10:44 | 42 h 09 min | 8 | 0 |
 | Plzeň | Thu 24.12. 10:48 | 42 h 13 min | 4 | 0 |
-| Zwolle | Thu 24.12. 11:14 | 42 h 39 min | 7 | 1 |
 | Wroclaw | Thu 24.12. 11:24 | 42 h 49 min | 8 | 0 |
 | Bolzano | Thu 24.12. 11:27 | 42 h 52 min | 5 | 0 |
 | Milan | Thu 24.12. 11:51 | 43 h 16 min | 8 | 0 |

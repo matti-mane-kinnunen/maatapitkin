@@ -6539,3 +6539,11 @@ legs:
   - {from: Groningen, to: Zwolle, service: "IC17", mode: train, runs: "sat", times: ["01:43-02:37"], query: "*", checked: 2026-12-14, source: transitous}
   - {from: Amsterdam, to: Zwolle, service: "ICE / IC", mode: train, every: 60, first: "08:00", last: "23:00", duration: "1:11", checked: 2026-12-14, source: manual}
   - {from: Zwolle, to: Amsterdam, service: "IC / IC", mode: train, every: 60, first: "06:19", last: "23:19", duration: "1:09", checked: 2026-12-14, source: manual}
+  - {from: Trieste, to: Vienna, service: "RJX", mode: train, runs: "fri,sat", times: ["14:22-21:07"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Trieste, to: Vienna, service: "RJX", mode: train, runs: "mon-thu", times: ["15:52-23:36"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Trieste, to: Vienna, service: "RJX", mode: train, runs: "sun", times: ["14:37-21:07"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Barcelona, to: Lyon, service: "AVE", mode: train, times: ["08:14-13:20"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Boden, to: Stockholm, service: "3992", mode: train, night: true, times: ["22:18-10:13"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Malmö, to: Hamburg, service: "IC", mode: train, runs: "fri", times: ["14:40-21:32"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Malmö, to: Hamburg, service: "IC", mode: train, runs: "mon-thu,sun", times: ["15:55-21:55"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Malmö, to: Hamburg, service: "IC", mode: train, runs: "sun", times: ["21:55-05:05"], query: "*", checked: 2026-12-14, source: transitous}
