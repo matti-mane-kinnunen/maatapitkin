@@ -32,37 +32,76 @@ Brussels:
   - {name: Bruges, by: train, time: "1:00", every: 30, aliases: [Brugge]}
   - {name: Ghent, by: train, time: "0:35", every: 30, aliases: [Gent, Gand]}
   - {name: Leuven, by: train, time: "0:25", every: 15, aliases: [Louvain]}
+  - {name: Charleroi, by: train, time: "0:50", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Mechelen, by: train, time: "0:20", every: 15, aliases: [Malines]}   # Claude 14.12.2026, estimate
+  - {name: Geraardsbergen, by: train, time: "1:00", every: 60, aliases: [Grammont]}   # Claude 14.12.2026, estimate
 Amsterdam:
   - {name: Haarlem, by: train, time: "0:15", every: 15}
   - {name: Leiden, by: train, time: "0:35", every: 15}
+  - {name: Almere, by: train, time: "0:25", every: 10}   # Claude 14.12.2026, estimate
+  - {name: Zoetermeer, by: train, time: "0:55", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Hilversum, by: train, time: "0:30", every: 15}   # Claude 14.12.2026, estimate
+  - {name: Katwijk, by: bus, time: "1:00", every: 30}   # Claude 14.12.2026, estimate
 Paris:
   - {name: Versailles, by: train, time: "0:40", every: 15}
+  - {name: Disneyland Paris, by: train, time: "0:40", every: 10, aliases: [Disneyland, Marne-la-Vallée]}   # Claude 14.12.2026, estimate
 London:
   - {name: Oxford, by: train, time: "1:00", every: 30}
   - {name: Cambridge, by: train, time: "0:50", every: 30}
   - {name: Canterbury, by: train, time: "1:00", every: 30}
   - {name: Brighton, by: train, time: "1:00", every: 30}
+  - {name: Luton, by: train, time: "0:35", every: 15}   # Claude 14.12.2026, estimate
+  - {name: Chelmsford, by: train, time: "0:40", every: 15}   # Claude 14.12.2026, estimate
+  - {name: Slough, by: train, time: "0:20", every: 10}   # Claude 14.12.2026, estimate
+  - {name: Watford, by: train, time: "0:20", every: 15}   # Claude 14.12.2026, estimate
+  - {name: St Albans, by: train, time: "0:20", every: 15}   # Claude 14.12.2026, estimate
+  - {name: Guildford, by: train, time: "0:40", every: 15}   # Claude 14.12.2026, estimate
+  - {name: Rochester, by: train, time: "0:40", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Basildon, by: train, time: "0:40", every: 15}   # Claude 14.12.2026, estimate
 Bristol:
   - {name: Bath, by: train, time: "0:15", every: 15}
 Munich:
   - {name: Neuschwanstein Castle, by: train, time: "2:00", every: 120, aliases: [Neuschwanstein, Schloss Neuschwanstein, Füssen, Fuessen]}   # train to Füssen, then a short bus (Matti 14.12.2026: named for the castle)
 Berlin:
   - {name: Potsdam, by: train, time: "0:25", every: 10}
+  - {name: Oranienburg, by: train, time: "0:30", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Eberswalde, by: train, time: "0:35", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Falkensee, by: train, time: "0:20", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Werder (Havel), by: train, time: "0:35", every: 30, aliases: [Werder]}   # Claude 14.12.2026, estimate
+  - {name: Ludwigsfelde, by: train, time: "0:25", every: 30}   # Claude 14.12.2026, estimate
 Dresden:
   - {name: Bad Schandau, by: train, time: "0:30", every: 30, aliases: [Saxon Switzerland, Sächsische Schweiz]}
 Prague:
   - {name: Kutná Hora, by: train, time: "1:00", every: 60}
   - {name: Český Krumlov, by: bus, time: "3:00", every: 120, aliases: [Cesky Krumlov, Krumau]}
+  - {name: Kladno, by: bus, time: "0:45", every: 15}   # Claude 14.12.2026, estimate
+  - {name: Mladá Boleslav, by: bus, time: "1:00", every: 30, aliases: [Mlada Boleslav]}   # Claude 14.12.2026, estimate
+  - {name: Mělník, by: bus, time: "0:45", every: 30, aliases: [Melnik]}   # Claude 14.12.2026, estimate
+  - {name: Benešov, by: train, time: "0:45", every: 30, aliases: [Benesov]}   # Claude 14.12.2026, estimate
+  - {name: Beroun, by: train, time: "0:35", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Nymburk, by: train, time: "0:45", every: 30}   # Claude 14.12.2026, estimate
 Krakow:
   - {name: Wieliczka, by: train, time: "0:25", every: 30}
   - {name: Zakopane, by: bus, time: "2:00", every: 30}
   - {name: Oświęcim, by: bus, time: "1:30", every: 60, aliases: [Auschwitz, Auschwitz-Birkenau, Oswiecim]}
 Budapest:
   - {name: Szentendre, by: train, time: "0:40", every: 20}
+  - {name: Esztergom, by: train, time: "1:15", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Érd, by: train, time: "0:25", every: 30, aliases: [Erd]}   # Claude 14.12.2026, estimate
+  - {name: Vác, by: train, time: "0:35", every: 30, aliases: [Vac]}   # Claude 14.12.2026, estimate
+  - {name: Gödöllő, by: train, time: "0:45", every: 30, aliases: [Godollo]}   # Claude 14.12.2026, estimate
+  - {name: Ráckeve, by: train, time: "1:25", every: 60, aliases: [Rackeve]}   # Claude 14.12.2026, estimate
 Ljubljana:
   - {name: Bled, by: bus, time: "1:15", every: 60, aliases: [Lake Bled]}
+  - {name: Kranj, by: bus, time: "0:30", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Škofja Loka, by: train, time: "0:20", every: 60, aliases: [Skofja Loka]}   # Claude 14.12.2026, estimate
+  - {name: Postojna, by: train, time: "1:00", every: 60, aliases: [Postojna Cave]}   # Claude 14.12.2026, estimate
 Zagreb:
   - {name: Plitvice, by: bus, time: "2:15", every: 120, aliases: [Plitvice Lakes, Plitvička jezera]}
+  - {name: Karlovac, by: train, time: "0:45", every: 60}   # Claude 14.12.2026, estimate
+  - {name: Sisak, by: train, time: "1:00", every: 60}   # Claude 14.12.2026, estimate
+  - {name: Krapina, by: bus, time: "1:00", every: 60}   # Claude 14.12.2026, estimate
+  - {name: Samobor, by: bus, time: "0:35", every: 20}   # Claude 14.12.2026, estimate
 Split:
   - {name: Trogir, by: bus, time: "0:30", every: 30}
   - {name: Hvar, by: ferry, time: "1:00", daily: 6}
@@ -70,29 +109,55 @@ Split:
   - {name: Zadar, by: bus, time: "2:30", every: 60}
 Podgorica:
   - {name: Kotor, by: bus, time: "2:00", every: 60}
+  - {name: Shkodër, by: bus, time: "1:30", daily: 4, aliases: [Shkodra, Skadar]}   # Claude 14.12.2026, estimate
+  - {name: Cetinje, by: bus, time: "0:45", every: 30}   # Claude 14.12.2026, estimate
 Sarajevo:
   - {name: Mostar, by: train, time: "1:50", daily: 2}
+  - {name: Konjic, by: bus, time: "1:00", every: 60}   # Claude 14.12.2026, estimate
+  - {name: Vareš, by: bus, time: "1:15", every: 120, aliases: [Vares]}   # Claude 14.12.2026, estimate
+  - {name: Kiseljak, by: bus, time: "0:45", every: 30}   # Claude 14.12.2026, estimate
 Madrid:
   - {name: Toledo, by: train, time: "0:35", every: 60}
   - {name: Segovia, by: train, time: "0:30", every: 60}
   - {name: Salamanca, by: train, time: "1:40", daily: 8}
+  - {name: Aranjuez, by: train, time: "0:45", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Móstoles, by: train, time: "0:30", every: 15, aliases: [Mostoles]}   # Claude 14.12.2026, estimate
 Barcelona:
   - {name: Montserrat, by: train, time: "1:30", every: 60}
   - {name: Girona, by: train, time: "0:40", every: 60}
 Lisbon:
   - {name: Sintra, by: train, time: "0:40", every: 20}
+  - {name: Setúbal, by: train, time: "1:00", every: 30, aliases: [Setubal]}   # Claude 14.12.2026, estimate
+  - {name: Cascais, by: train, time: "0:40", every: 20}   # Claude 14.12.2026, estimate
 Athens:
   - {name: Aegina, by: ferry, time: "0:45", every: 60, aliases: [Egina]}
+  - {name: Thebes, by: train, time: "1:10", every: 120, aliases: [Thiva]}   # Claude 14.12.2026, estimate
+  - {name: Elefsina, by: train, time: "0:40", every: 60, aliases: [Eleusis]}   # Claude 14.12.2026, estimate
+  - {name: Marathon, by: bus, time: "1:10", every: 60}   # Claude 14.12.2026, estimate
+  - {name: Eretria, by: bus, time: "1:45", every: 60}   # Claude 14.12.2026, estimate
+  - {name: Lavrio, by: bus, time: "1:30", every: 60, aliases: [Lavrion]}   # Claude 14.12.2026, estimate
 Copenhagen:
   - {name: Helsingør, by: train, time: "0:45", every: 20, aliases: [Helsingor, Elsinore, Kronborg]}
   - {name: Roskilde, by: train, time: "0:25", every: 15}
+  - {name: Helsingborg, by: ferry, time: "1:15", every: 20}   # Claude 14.12.2026, estimate
+  - {name: Landskrona, by: train, time: "0:55", every: 20}   # Claude 14.12.2026, estimate
 Stockholm:
   - {name: Uppsala, by: train, time: "0:40", every: 15}
+  - {name: Södertälje, by: train, time: "0:30", every: 15, aliases: [Sodertalje]}   # Claude 14.12.2026, estimate
+  - {name: Sigtuna, by: bus, time: "0:50", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Mariefred, by: train, time: "0:55", every: 60}   # Claude 14.12.2026, estimate
 Helsinki:
   - {name: Porvoo, by: bus, time: "1:00", every: 30, aliases: [Borgå]}
   - {name: Lahti, by: train, time: "0:50", every: 30}
+  - {name: Lohja, by: bus, time: "1:00", every: 30, aliases: [Lojo]}   # Claude 14.12.2026, estimate
+  - {name: Kerava, by: train, time: "0:20", every: 10, aliases: [Kervo]}   # Claude 14.12.2026, estimate
+  - {name: Kirkkonummi, by: train, time: "0:35", every: 15, aliases: [Kyrkslätt]}   # Claude 14.12.2026, estimate
+  - {name: Tuusula, by: bus, time: "0:40", every: 30, aliases: [Tusby]}   # Claude 14.12.2026, estimate
+  - {name: Sipoo, by: bus, time: "0:35", every: 30, aliases: [Sibbo]}   # Claude 14.12.2026, estimate
+  - {name: Nuuksio National Park, by: bus, time: "0:50", every: 60, aliases: [Nuuksio, Nuuksion kansallispuisto]}   # Claude 14.12.2026, estimate
 Riga:
   - {name: Jūrmala, by: train, time: "0:30", every: 30, aliases: [Jurmala]}
+  - {name: Jelgava, by: train, time: "0:50", every: 60}   # Claude 14.12.2026, estimate
 Nice:
   - {name: Cannes, by: train, time: "0:30", every: 30}
 Marseille:
@@ -100,10 +165,16 @@ Marseille:
 # added 13.12.2026 (Matti: the most visited places still missing); times approximate (Claude, general knowledge) - to check
 Tallinn:
   - {name: Tartu, by: train, time: "2:10", daily: 10, aliases: [Dorpat]}
+  - {name: Paldiski, by: train, time: "1:10", every: 60}   # Claude 14.12.2026, estimate
+  - {name: Maardu, by: bus, time: "0:30", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Rapla, by: train, time: "1:00", every: 120}   # Claude 14.12.2026, estimate
 Trieste:
   - {name: Pula, by: bus, time: "2:45", daily: 3, aliases: [Pola]}
 Skopje:
   - {name: Ohrid, by: bus, time: "3:00", every: 120, aliases: [Охрид]}
+  - {name: Tetovo, by: bus, time: "0:50", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Kumanovo, by: bus, time: "0:40", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Gostivar, by: bus, time: "1:10", every: 30}   # Claude 14.12.2026, estimate
 # added 13.12.2026 (Matti: France, Spain, UK); times approximate (Claude, general knowledge) - to check
 Toulouse:
   - {name: Carcassonne, by: train, time: "1:00", every: 60}
@@ -130,6 +201,10 @@ Galway:
   - {name: Cliffs of Moher, by: bus, time: "1:30", daily: 4}
 Dublin:
   - {name: Kilkenny, by: train, time: "1:30", every: 120}
+  - {name: Drogheda, by: train, time: "0:45", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Bray, by: train, time: "0:40", every: 15}   # Claude 14.12.2026, estimate
+  - {name: Wicklow, by: train, time: "1:05", every: 60}   # Claude 14.12.2026, estimate
+  - {name: Naas, by: bus, time: "0:50", every: 30}   # Claude 14.12.2026, estimate
 # added 13.12.2026 (Matti: Nordic countries); times approximate (Claude, general knowledge) - to check
 Kolari:
   - {name: Levi, by: bus, time: "0:20", daily: 4, aliases: [Sirkka]}
@@ -150,3 +225,67 @@ Gdansk:
   - {name: Sopot, by: train, time: "0:20", every: 10}
   - {name: Gdynia, by: train, time: "0:30", every: 10}
   - {name: Malbork Castle, by: train, time: "0:40", every: 30, aliases: [Malbork, Marienburg, Zamek w Malborku]}
+# added 14.12.2026 (Matti's picks from the Wikidata candidate sheet); times Claude's estimates - to check
+Oslo:
+  - {name: Drammen, by: train, time: "0:35", every: 15}   # Claude 14.12.2026, estimate
+Luxembourg:
+  - {name: Trier, by: train, time: "0:50", every: 60, aliases: [Trèves]}   # Claude 14.12.2026, estimate
+  - {name: Schengen, by: bus, time: "0:50", every: 60}   # Claude 14.12.2026, estimate
+Edinburgh:
+  - {name: Stirling, by: train, time: "0:50", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Dunfermline, by: train, time: "0:35", every: 30}   # Claude 14.12.2026, estimate
+  - {name: St Andrews, by: train, time: "1:30", every: 60}   # Claude 14.12.2026, estimate
+  - {name: Kirkcaldy, by: train, time: "0:35", every: 30}   # Claude 14.12.2026, estimate
+Cardiff:
+  - {name: Newport, by: train, time: "0:15", every: 15}   # Claude 14.12.2026, estimate
+  - {name: Wells, by: bus, time: "2:00", every: 60}   # Claude 14.12.2026, estimate
+  - {name: Monmouth, by: bus, time: "1:30", every: 120}   # Claude 14.12.2026, estimate
+  - {name: Glastonbury, by: bus, time: "2:15", every: 60}   # Claude 14.12.2026, estimate
+  - {name: Weston-super-Mare, by: train, time: "0:50", every: 60}   # Claude 14.12.2026, estimate
+Belfast:
+  - {name: Bangor, by: train, time: "0:30", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Ballymena, by: train, time: "0:35", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Larne, by: train, time: "0:50", every: 60}   # Claude 14.12.2026, estimate
+  - {name: Antrim, by: train, time: "0:25", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Downpatrick, by: bus, time: "0:55", every: 60}   # Claude 14.12.2026, estimate
+Vienna:
+  - {name: Eisenstadt, by: bus, time: "1:10", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Baden, by: train, time: "0:30", every: 15, aliases: [Baden bei Wien]}   # Claude 14.12.2026, estimate
+  - {name: Lake Neusiedl, by: train, time: "0:45", every: 30, aliases: [Neusiedler See, Neusiedl am See]}   # Claude 14.12.2026, estimate
+Bern:
+  - {name: Fribourg, by: train, time: "0:20", every: 15, aliases: [Freiburg im Üechtland]}   # Claude 14.12.2026, estimate
+  - {name: Biel/Bienne, by: train, time: "0:25", every: 15, aliases: [Biel, Bienne]}   # Claude 14.12.2026, estimate
+  - {name: Neuchâtel, by: train, time: "0:35", every: 30, aliases: [Neuchatel, Neuenburg]}   # Claude 14.12.2026, estimate
+  - {name: Solothurn, by: train, time: "0:35", every: 30, aliases: [Soleure]}   # Claude 14.12.2026, estimate
+  - {name: Thun, by: train, time: "0:20", every: 15, aliases: [Thoune]}   # Claude 14.12.2026, estimate
+  - {name: La Chaux-de-Fonds, by: train, time: "1:05", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Delémont, by: train, time: "1:00", every: 30, aliases: [Delemont, Delsberg]}   # Claude 14.12.2026, estimate
+Valletta:
+  - {name: Gozo, by: ferry, time: "0:45", every: 90, aliases: [Għawdex]}   # Claude 14.12.2026, estimate
+  - {name: Comino, by: ferry, time: "1:40", every: 60, aliases: [Kemmuna]}   # Claude 14.12.2026, estimate
+  - {name: Mdina, by: bus, time: "0:30", every: 15, aliases: [Rabat (Malta)]}   # Claude 14.12.2026, estimate
+  - {name: Megalithic Temples of Malta, by: bus, time: "0:45", every: 60, aliases: [Ħaġar Qim, Hagar Qim, Mnajdra]}   # Claude 14.12.2026, estimate
+Chisinau:
+  - {name: Orhei, by: bus, time: "1:00", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Anenii Noi, by: bus, time: "0:40", every: 30}   # Claude 14.12.2026, estimate
+Sofia:
+  - {name: Pernik, by: bus, time: "0:40", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Samokov, by: bus, time: "1:10", every: 60}   # Claude 14.12.2026, estimate
+Vilnius:
+  - {name: Trakai, by: bus, time: "0:40", every: 30}   # Claude 14.12.2026, estimate
+Monaco:
+  - {name: Sanremo, by: train, time: "1:10", every: 60, aliases: [San Remo]}   # Claude 14.12.2026, estimate
+  - {name: Antibes, by: train, time: "0:45", every: 30}   # Claude 14.12.2026, estimate
+Belgrade:
+  - {name: Pančevo, by: bus, time: "0:40", every: 20, aliases: [Pancevo]}   # Claude 14.12.2026, estimate
+  - {name: Titel, by: bus, time: "1:30", every: 120}   # Claude 14.12.2026, estimate
+Algiers:
+  - {name: Blida, by: train, time: "1:00", every: 60}   # Claude 14.12.2026, estimate
+Tirana:
+  - {name: Elbasan, by: bus, time: "1:00", every: 30}   # Claude 14.12.2026, estimate
+  - {name: Krujë, by: bus, time: "0:50", every: 60, aliases: [Kruja]}   # Claude 14.12.2026, estimate
+  - {name: Lushnjë, by: bus, time: "1:30", every: 60, aliases: [Lushnja]}   # Claude 14.12.2026, estimate
+San Marino:
+  - {name: Cesena, by: bus, time: "1:20", every: 60}   # Claude 14.12.2026, estimate
+  - {name: Forlì, by: bus, time: "1:30", every: 60, aliases: [Forli]}   # Claude 14.12.2026, estimate
+  - {name: Urbino, by: bus, time: "2:00", every: 120}   # Claude 14.12.2026, estimate
