@@ -6503,6 +6503,7 @@ legs:
   - {from: Kiel, to: Hamburg, service: "RE7", mode: train, runs: "sat", times: ["00:05-01:30", "01:05-02:30"], query: "*", checked: 2026-12-13, source: transitous}
   - {from: Kiel, to: Hamburg, service: "RE7", mode: train, runs: "sat,sun", times: ["02:05-03:23", "20:04-21:21"], query: "*", checked: 2026-12-13, source: transitous}
   - {from: Kiel, to: Hamburg, service: "RE7", mode: train, runs: "sun", times: ["01:05-02:23"], query: "*", checked: 2026-12-13, source: transitous}
+<<<<<<< HEAD
   - {from: Amsterdam, to: Zwolle, service: "IC8", mode: train, runs: "fri,sat,sun", times: ["07:41-08:44", "08:41-09:44"], query: "*", checked: 2026-12-14, source: transitous}
   - {from: Amsterdam, to: Zwolle, service: "IC8", mode: train, runs: "sat", times: ["05:07-06:10"], query: "*", checked: 2026-12-14, source: transitous}
   - {from: Zwolle, to: Amsterdam, service: "IC8", mode: train, runs: "fri,sat,sun", times: ["07:16-08:18"], query: "*", checked: 2026-12-14, source: transitous}
@@ -6537,3 +6538,6 @@ legs:
   - {from: Groningen, to: Zwolle, service: "IC17", mode: train, runs: "mon-thu", times: ["05:18-06:14", "05:32-06:37", "05:48-06:44", "06:18-07:14", "06:32-07:37", "06:48-07:44",
       "10:02-11:07"], query: "*", checked: 2026-12-14, source: transitous}
   - {from: Groningen, to: Zwolle, service: "IC17", mode: train, runs: "sat", times: ["01:43-02:37"], query: "*", checked: 2026-12-14, source: transitous}
+=======
+  - {from: Amsterdam, to: Zwolle, service: "ICE / IC", mode: train, every: 60, first: "08:00", last: "23:00", duration: "1:11", checked: 2026-12-14, source: manual}
+>>>>>>> 28b9671 (Amsterdam -> Zwolle by hand (Matti, bahn.de 14.12.2026): hourly 08:00-23:00, 1:11, change at Amersfoort; Transitous found only 3 direct trains)
