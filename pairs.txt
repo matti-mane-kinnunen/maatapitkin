@@ -1714,5 +1714,6 @@ Moskenes -> Bodø : Moskenes-Bodø 21:30 ferry 21:30-00:45   # A-route, arrives 
 Amsterdam -> Zwolle : *
 Amsterdam -> Zwolle : ICE / IC every 60 08:00-23:00 1:11   # Matti, bahn.de 14.12.2026: e.g. ICE 143 08:00 -> Amersfoort 08:33, IC 28525 08:35 -> Zwolle 09:11; '*' finds only 3 direct trains
 Zwolle -> Amsterdam : *
+Zwolle -> Amsterdam : IC / IC every 60 06:19-23:19 1:09   # Matti, bahn.de 14.12.2026: e.g. IC 28516 06:19 -> Amersfoort 06:54, IC 1918 06:56 -> Amsterdam C 07:28; '*' finds only 3 direct trains
 Zwolle -> Groningen : *
 Groningen -> Zwolle : *

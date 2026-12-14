@@ -6540,4 +6540,8 @@ legs:
   - {from: Groningen, to: Zwolle, service: "IC17", mode: train, runs: "sat", times: ["01:43-02:37"], query: "*", checked: 2026-12-14, source: transitous}
 =======
   - {from: Amsterdam, to: Zwolle, service: "ICE / IC", mode: train, every: 60, first: "08:00", last: "23:00", duration: "1:11", checked: 2026-12-14, source: manual}
+<<<<<<< HEAD
 >>>>>>> 28b9671 (Amsterdam -> Zwolle by hand (Matti, bahn.de 14.12.2026): hourly 08:00-23:00, 1:11, change at Amersfoort; Transitous found only 3 direct trains)
+=======
+  - {from: Zwolle, to: Amsterdam, service: "IC / IC", mode: train, every: 60, first: "06:19", last: "23:19", duration: "1:09", checked: 2026-12-14, source: manual}
+>>>>>>> 008392b (Zwolle -> Amsterdam by hand (Matti, bahn.de 14.12.2026): hourly 06:19-23:19, 1:09, change at Amersfoort; Transitous found only 3 direct trains)
