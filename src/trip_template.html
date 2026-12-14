@@ -110,6 +110,7 @@ h2 { font-size: 18px; margin: 22px 0 8px; }
 .day li.wikislot p { margin: 4px 0 0; }
 .day li.wikislot .src { display: block; margin-top: 2px; font-size: 11px; color: var(--muted); }
 .day li.wikislot a { color: inherit; }
+.day li.wikislot .nearby { color: var(--muted); margin-top: 2px; }
 .t1 { font-variant-numeric: tabular-nums; display: inline-block; min-width: 46px; }
 footer { color: var(--muted); font-size: 13px; padding-bottom: 30px; }
 header { position: relative; }
@@ -689,7 +690,12 @@ function planNow() {
 // with the credit (CC BY-SA). wiki-<lang>.json is loaded once per language, only when a trip is shown; if it
 // is missing (a page opened from disk), the slots just stay empty. Third-party text: textContent only.
 const wikiCache = {};
-const wikiSlot = place => { const li = el("li", { class: "wikislot" }); li.dataset.place = place; li.hidden = true; return li; };
+// the place's nearby towns go below the text ("Nearby: Potsdam", as the tooltip; Matti, 14.12.2026)
+const wikiSlot = place => {
+  const li = el("li", { class: "wikislot" }); li.dataset.place = place; li.hidden = !NEAR[place];
+  if (NEAR[place]) li.append(el("div", { class: "nearby" }, T("tip_near") + " " + NEAR[place].map(LN).join(", ")));
+  return li;
+};
 function fillWiki(box) {
   const lang = LANG;
   (wikiCache[lang] = wikiCache[lang] || fetch(`wiki-${lang}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({})))
@@ -701,7 +707,7 @@ function fillWiki(box) {
         const a = el("a", { href: e.url, target: "_blank", rel: "noopener" }, e.source === "wikipedia" ? "Wikipedia" : "Wikivoyage");
         src.append(T("wiki_credit_pre"), a, T("wiki_credit_post"));
         d.append(el("summary", {}, T("wiki_about", { place: LN(li.dataset.place) })), p, src);
-        li.append(d); li.hidden = false;
+        li.prepend(d); li.hidden = false;
       }
     });
 }
