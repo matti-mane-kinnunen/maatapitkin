@@ -44,6 +44,7 @@ build.py              builds every map, route table and summary in out/ (class J
                       routes_markdown, network_json, summary_of: the outputs; build_origin joins them, FIX-16)
 add_leg.py            looks pairs.txt lines up in Transitous and writes legs.yaml (new places get a DB station number)
 fetch_wiki.py         city texts: Wikidata item per place, article intro per language -> data/wiki/ (runs on GitHub only)
+nearby_candidates.py  candidate nearby towns per capital from Wikidata, for review (runs on GitHub only)
 fill_db_ids.py        adds missing DB station numbers to places.yaml (one-off; add_leg.py does new places)
 tidy_legs.py          legs.yaml entries that no pairs.txt line looks after any more; --apply removes them
 lookup_report.py      from the lookup log, only what needs a person (the weekly issue)
@@ -73,6 +74,7 @@ src/db_stations.py    DB station numbers from Trainline's open station list (for
 .githooks/pre-commit  refuses broken YAML, malformed pairs.txt lines and failing routing tests (git config core.hooksPath .githooks)
 .github/workflows/update-map.yml  the weekly update (below)
 .github/workflows/fetch-wiki.yml  city texts by hand (Actions → Fetch city texts), e.g. for one place
+.github/workflows/nearby-candidates.yml  the candidate lists by hand (Actions → Nearby candidates)
 ```
 
 ## Use

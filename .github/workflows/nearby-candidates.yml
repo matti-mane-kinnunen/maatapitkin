@@ -1,0 +1,69 @@
+# Candidate nearby towns and sights per capital from Wikidata (nearby_candidates.py), by hand:
+# Actions → Nearby candidates → Run workflow. The list shows in the run summary and as the artifact
+# "nearby-candidates" (.md and .json). Commits nothing: what is kept goes into data/nearby.yaml by hand.
+name: Nearby candidates
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Places, comma-separated (English names in places.yaml), or all (= every capital)"
+        type: string
+        default: "all"
+      radius:
+        description: "km around each place"
+        type: string
+        default: "200"
+      min_sitelinks:
+        description: "at least this many sitelinks"
+        type: string
+        default: "20"
+
+permissions:
+  contents: read           # reads the repo; writes nothing
+
+concurrency:
+  group: nearby-candidates
+  cancel-in-progress: false
+
+jobs:
+  candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30          # 49 capitals x 2 queries, 1 s apart
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - run: pip install pyyaml
+
+      - name: Test the list handling
+        run: python3 -m unittest discover -s tests -p "test_nearby_candidates.py" -v
+
+      # inputs go in through environment variables, never pasted into the command (D-47);
+      # the script checks them (numbers, names in places.yaml)
+      - name: Query Wikidata
+        env:
+          ONLY: ${{ inputs.only }}
+          RADIUS: ${{ inputs.radius }}
+          MIN_LINKS: ${{ inputs.min_sitelinks }}
+        run: |
+          if [ "$ONLY" = "all" ]; then ONLY=""; fi
+          python3 nearby_candidates.py --only "$ONLY" --radius "$RADIUS" --min-sitelinks "$MIN_LINKS" | tee nearby.log
+
+      - name: Summary
+        if: always()
+        run: |
+          if [ -f out/nearby-candidates.md ]; then cat out/nearby-candidates.md >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: nearby-candidates
+          path: |
+            out/nearby-candidates.md
+            out/nearby-candidates.json
+            nearby.log
+          if-no-files-found: ignore
