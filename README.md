@@ -11,6 +11,10 @@ French, Italian (D-53) – links to the others at the
 top, has a short user guide at the end, and under each stretch of trains a *Check on bahn.de* link
 that opens Deutsche Bahn's planner at that departure (D-55).
 
+**Trip planner.** https://matti-mane-kinnunen.github.io/maatapitkin/trip.html – a whole trip with stops,
+on the same network as the maps, and what it costs with an Interrail pass or separate tickets (IDEA-28,
+D-75 – D-79). See *Trip planner* below.
+
 **Purpose.** To help people wondering how to plan an Interrail trip get over the first fear
 that train travel is difficult and slow: a map that shows it can be done, how long it takes,
 and a sensible way to do it. It is not a journey planner – for booking, use the operators,
@@ -26,6 +30,10 @@ pairs.txt             the connections ("A -> B : *" or own times) – the main i
 data/legs.yaml        every leg: from, to, dep+arr (or times: [...] or every: N), service, mode, night, runs
 data/places.yaml      coordinates, capitals, DB station numbers (db:), change times per station, the maps (origins), routing and CO2 settings
 data/names.yaml       place names in each map's language (Tukholma, Köpenhamn, København …), D-50
+data/nearby.yaml      towns a short hop from a place on the map (Versailles, Pisa …): shown, searched, not routed (IDEA-24, D-64)
+data/fares.yaml       the trip planner's prices: Interrail passes, reservation-fee rules, separate tickets, hotel night (D-75 – D-78)
+data/fares_rates.yaml separate-ticket prices per km by country, from Greenpeace's 2025 fare survey (fares_from_greenpeace.py, D-76)
+data/i18n/trip/       the trip planner's texts per language (D-79)
 data/wiki/            city texts per language from Wikivoyage / Wikipedia (CC BY-SA, written by fetch_wiki.py), Wikidata items, overrides.yaml
 data/i18n/<lang>.yaml page texts per language (en master; fi, sv, da, de, fr, it), D-53 – check_i18n.py lists gaps
 src/guide/<lang>.html the user guide per language
@@ -47,7 +55,13 @@ coverage_check.py     which European countries, links and ferries Transitous has
 src/journeys.py       loading, validation and the journey router
 src/router.js         the same router in JavaScript, for the map's own settings (IDEA-21, D-62)
 src/router_data.py    the network as the browser reads it (out/site/router-data.js)
-tests/                routing tests (python3 -m unittest discover -s tests; router_cases.yaml runs through both routers),
+src/make_trip.py      the trip planner page (out/site/trip.html, wiki-<lang>.json) from src/trip_template.html; build.py runs it
+src/trip_parse.js     the trip planner's sentence reader ("From Stockholm to Vienna, Trieste and Rome and back")
+src/fares.js          the trip planner's prices: pass or separate tickets, travel days, the cheapest route
+trip.py               the trip planner from the command line (python3 trip.py Stockholm Paris:2 Milan Stockholm --cheapest)
+fares_from_greenpeace.py  per-km rates from the Greenpeace sheet -> data/fares_rates.yaml (only averages are committed)
+tests/                routing tests (python3 -m unittest discover -s tests; router_cases.yaml runs through both routers;
+                      trip_cases.yaml and parse_cases.yaml test the trip planner),
                       the browser check of the built pages (check_pages.py) and the router parity check (check_router.mjs)
 src/make_map.py       the map pages (out/site/) from src/map_template.html (the page: HTML, CSS and JavaScript)
 src/i18n.py           page texts in the map's language (data/i18n/), with English as the fallback
@@ -290,6 +304,42 @@ downloaded to `.cache/` when needed. Places it does not cover were looked up by 
 station search. Places with no `db:` (ferry ports, islands, North Africa, Albania, Sarajevo, Andorra,
 San Marino) get no bahn.de link; `db: 0` keeps a place without one.
 
+## Trip planner
+
+`trip.html` plans a whole trip – a start, stops with a number of nights, an end – on the same network
+and router as the maps (`Router.trip` in src/router.js), entirely in the visitor's browser: nothing they
+type leaves it. It is one page in seven languages (English, Finnish, Swedish, Danish, German, French,
+Italian; D-79), with a short *How to use* section.
+
+**Entering a trip.** Type one sentence – *From Stockholm to Vienna, Trieste and Rome and back*, also with
+nights, *via*, a date and *without night trains* (*From Helsinki: 2 nights in Berlin, Prague 3, Vienna and
+back on 3 May*) – or add cities one by one, or click dots on the map (hovering a dot
+shows its name and its nearby towns). A nearby town (Versailles, Pisa …) is replaced by its place on the
+map, and the page says so. Each stop can have its own number of nights and leaving time. Options: travel
+date and start time, night trains, no ferries, faster buses (D-68), country of residence and traveller
+(adult, youth, senior; D-77). The address bar keeps the whole trip, so a trip can be shared as a link.
+
+**The result.** A day-by-day list: each train, ferry and bus with its times, hotel nights on the way,
+waits, a *Check on bahn.de* link per stretch of trains (as the maps), and under each stop and the
+destination a folded *About …* with the city's text (see *City texts*; the page loads `wiki-<lang>.json`
+only when it shows a trip, so the page itself stays small). Above it, the price:
+
+- **Interrail pass or separate tickets.** Interrail Global Pass list prices (2nd class) and which pass and
+  travel days the trip needs, plus the reservation fees a pass holder pays (data/fares.yaml `rules`, checked by hand 13.12.2026: the first
+  matching rule by train name and countries wins – Eurostar, TGV, AVE, night-train berths …). Separate
+  tickets are average prices per km by country from Greenpeace's 2025 Europe-wide fare survey (D-76),
+  buses at 0.6 × the train price, a night on a ferry €60 per night on board. Trains outside Interrail
+  (Morocco, private buses) are priced as separate tickets in both. Rough by design: the page says so.
+- **The cheapest route** (D-78): the trip is also worked out without trains that need a paid reservation
+  (TGV, Frecciarossa, Eurostar, AVE …), with the fewest hotel nights, and both; a way at most a day slower
+  than the fastest is suggested when it saves at least €20, counting €60 for each hotel night it adds.
+
+**Data and build.** `src/make_trip.py` (run by `build.py`, so the weekly update publishes it with the maps)
+puts the page together from `src/trip_template.html`, `router.js`, `fares.js` and `trip_parse.js`, the
+place names (places.yaml aliases, names.yaml, nearby.yaml), data/fares.yaml with data/fares_rates.yaml and
+the texts in data/i18n/trip/; the network itself comes from `router-data.js`, shared with the maps.
+`trip.py` runs the same planner from the command line, for testing before a change reaches the page.
+
 ## City texts
 
 Under each destination, and behind *About …* at a hotel night, the map shows two or three sentences
@@ -302,7 +352,8 @@ when the intro is a one-line teaser – or from Wikipedia where Wikivoyage has l
 name, accepted only within 25 km of our coordinates (`data/wiki/wikidata.yaml`, with label, description and
 distance to review) – and through it the article in each language. The weekly run refreshes texts not
 checked for four weeks (about a quarter each week); a failure keeps last week's texts and never stops
-the update. The build only reads `data/wiki/`; visitors' browsers never contact the wikis. Wikimedia's
+the update. The build only reads `data/wiki/`; visitors' browsers never contact the wikis. The trip planner shows the
+same texts under its stops, from `wiki-<lang>.json` beside trip.html. Wikimedia's
 servers are not reachable from Claude's shells, so fetching runs only on GitHub
 (Actions → *Fetch city texts* does one place by hand).
 
