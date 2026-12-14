@@ -144,3 +144,7 @@ visit: "{place} · {nights} – ankomst {arr}, vidare {date} {time}"
 visit_nights: {one: "{n} natt", other: "{n} nätter"}
 night_added: " (en natt tillagd: sen ankomst)"
 times_local: "Tiderna är lokala. Tiderna kommer från en typisk vecka; kontrollera exakta tåg och köp biljetter hos operatörerna (t.ex. bahn.de för de flesta tåg)."
+# city texts in the day-by-day list, as the maps (Matti, 14.12.2026)
+wiki_about: "Om {place}"
+wiki_credit_pre: "Text: "
+wiki_credit_post: " – skribenter, CC BY-SA"

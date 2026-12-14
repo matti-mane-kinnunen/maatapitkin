@@ -167,3 +167,7 @@ visit: "{place} · {nights} – arrive {arr}, go on {date} {time}"
 visit_nights: {one: "{n} night", other: "{n} nights"}
 night_added: " (a night added: late arrival)"
 times_local: "Times are local. Times come from a typical week; check the exact trains and buy tickets with the operators (e.g. bahn.de for most trains)."
+# city texts in the day-by-day list, as the maps (Matti, 14.12.2026)
+wiki_about: "About {place}"
+wiki_credit_pre: "Text: "
+wiki_credit_post: " contributors, CC BY-SA"

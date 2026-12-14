@@ -144,3 +144,7 @@ visit: "{place} · {nights} – Ankunft {arr}, weiter {date} {time}"
 visit_nights: {one: "{n} Nacht", other: "{n} Nächte"}
 night_added: " (eine Nacht ergänzt: späte Ankunft)"
 times_local: "Die Zeiten sind Ortszeiten. Sie stammen aus einer typischen Woche; prüfe die genauen Züge und kaufe Tickets bei den Anbietern (z. B. bahn.de für die meisten Züge)."
+# city texts in the day-by-day list, as the maps (Matti, 14.12.2026)
+wiki_about: "Über {place}"
+wiki_credit_pre: "Text: "
+wiki_credit_post: " – Autorinnen und Autoren, CC BY-SA"

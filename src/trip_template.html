@@ -105,6 +105,11 @@ h2 { font-size: 18px; margin: 22px 0 8px; }
 .day li.leg { border-color: var(--route); }
 .day li.stay { color: var(--muted); }
 .day li.visit { font-weight: 600; border-color: var(--stop); background: var(--soft); }
+.day li.wikislot { font-size: 13px; line-height: 1.45; border-left: 2px solid var(--line); padding-left: 10px; }
+.day li.wikislot summary { cursor: pointer; color: var(--muted); }
+.day li.wikislot p { margin: 4px 0 0; }
+.day li.wikislot .src { display: block; margin-top: 2px; font-size: 11px; color: var(--muted); }
+.day li.wikislot a { color: inherit; }
 .t1 { font-variant-numeric: tabular-nums; display: inline-block; min-width: 46px; }
 footer { color: var(--muted); font-size: 13px; padding-bottom: 30px; }
 header { position: relative; }
@@ -672,9 +677,33 @@ function planNow() {
       ul.append(el("li", { class: "visit" }, s.asked === 0 ? T("change_in", { place: LN(s.place) })
         : T("visit", { place: LN(s.place), nights: T("visit_nights", { n: s.nights }), arr: clk(s.from), date: dateOf(router, s.to), time: clk(s.to) }) +
           (s.added ? T("night_added") : "")));
+      if (s.asked !== 0) ul.append(wikiSlot(s.place));
     }
   }
+  if (S.end && S.end !== S.start && legs.length) { head(legs[legs.length - 1].arr); ul.append(wikiSlot(S.end)); }   // the destination too
   box.append(el("p", { class: "muted" }, T("times_local")));
+  fillWiki(box);
+}
+
+// City texts (as the maps, IDEA-22; Matti, 14.12.2026): under each visited stop and the destination, folded,
+// with the credit (CC BY-SA). wiki-<lang>.json is loaded once per language, only when a trip is shown; if it
+// is missing (a page opened from disk), the slots just stay empty. Third-party text: textContent only.
+const wikiCache = {};
+const wikiSlot = place => { const li = el("li", { class: "wikislot" }); li.dataset.place = place; li.hidden = true; return li; };
+function fillWiki(box) {
+  const lang = LANG;
+  (wikiCache[lang] = wikiCache[lang] || fetch(`wiki-${lang}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({})))
+    .then(w => {
+      if (lang !== LANG) return;
+      for (const li of box.querySelectorAll("li.wikislot")) {
+        const e = w[li.dataset.place]; if (!e) continue;
+        const d = el("details"), p = el("p", {}, e.text), src = el("span", { class: "src" });
+        const a = el("a", { href: e.url, target: "_blank", rel: "noopener" }, e.source === "wikipedia" ? "Wikipedia" : "Wikivoyage");
+        src.append(T("wiki_credit_pre"), a, T("wiki_credit_post"));
+        d.append(el("summary", {}, T("wiki_about", { place: LN(li.dataset.place) })), p, src);
+        li.append(d); li.hidden = false;
+      }
+    });
 }
 
 // "Check on bahn.de" (as the maps, IDEA-14, D-54): one link per rail stretch - the trains between two

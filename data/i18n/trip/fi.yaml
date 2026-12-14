@@ -144,3 +144,7 @@ visit: "{place} · {nights} – saavut {arr}, jatkat {date} {time}"
 visit_nights: {one: "{n} yö", other: "{n} yötä"}
 night_added: " (yö lisätty: myöhäinen saapuminen)"
 times_local: "Ajat ovat paikallista aikaa. Ajat ovat tyypilliseltä viikolta; tarkista tarkat junat ja osta liput liikennöitsijöiltä (esim. useimmat junat bahn.de:stä)."
+# city texts in the day-by-day list, as the maps (Matti, 14.12.2026)
+wiki_about: "Tietoa: {place}"
+wiki_credit_pre: "Teksti: "
+wiki_credit_post: " – kirjoittajat, CC BY-SA"

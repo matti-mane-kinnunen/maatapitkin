@@ -101,6 +101,30 @@ def display_names(data: Path) -> dict:
     return out
 
 
+def wiki_files(data: Path, places: dict, site: Path) -> list[Path]:
+    """City texts for the trip page's day-by-day list (Matti, 14.12.2026): one small file per language,
+    wiki-<lang>.json, which the page loads only when it shows a trip, in the visitor's language - so the
+    page itself does not grow. Same texts and rules as the maps (build.wiki_texts, IDEA-22):
+    data/wiki/<lang>.yaml with data/wiki/overrides.yaml on top, only https urls, plain fields."""
+    d, out = data / "wiki", []
+    o = d / "overrides.yaml"
+    over_all = (yaml.safe_load(o.read_text()) or {}) if o.exists() else {}
+    for f in sorted(d.glob("*.yaml")):
+        lang = f.stem
+        if lang in ("overrides", "wikidata"):
+            continue
+        texts, over = yaml.safe_load(f.read_text()) or {}, over_all.get(lang) or {}
+        w = {}
+        for key in places:
+            e = {**(texts.get(key) or {}), **(over.get(key) or {})}
+            if e.get("text") and str(e.get("url", "")).startswith("https://"):
+                w[key] = {"text": str(e["text"]), "source": str(e.get("source", "")), "url": str(e["url"])}
+        path = site / f"wiki-{lang}.json"
+        path.write_text(json.dumps(w, ensure_ascii=False, separators=(",", ":")))
+        out.append(path)
+    return out
+
+
 def fares(data: Path) -> dict:
     """data/fares.yaml with the separate-ticket rates (data/fares_rates.yaml, fares_from_greenpeace.py) as "rates"."""
     f = yaml.safe_load((data / "fares.yaml").read_text())
@@ -138,6 +162,7 @@ def build(root: Path, site: Path, data: Path | None = None) -> Path:
     site.mkdir(parents=True, exist_ok=True)
     path = site / "trip.html"
     path.write_text(page)
+    wiki_files(data, places, site)
     return path
 
 
