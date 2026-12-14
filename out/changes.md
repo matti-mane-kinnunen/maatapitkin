@@ -34,12 +34,15 @@ _Door-to-door times to capitals for Tue 24.11.2026, compared with Tue 17.11.2026
 
 ### Paris
 
-- from 06:00, **faster:** Zagreb −14 h 59 (33 h 34 → 18 h 35); Sarajevo −12 h 25 (41 h 25 → 29 h 00); Ljubljana −9 h 35 (25 h 29 → 15 h 54); Belgrade −3 h 14 (35 h 13 → 31 h 59); Belfast −1 h 00 (33 h 49 → 32 h 49)
-- without night trains, **faster:** Riga −8 h 39 (75 h 18 → 66 h 39); Belfast −1 h 00 (33 h 49 → 32 h 49); Vilnius −36 min (51 h 19 → 50 h 43)
-- without night trains, **slower:** Warsaw +32 min (29 h 44 → 30 h 16)
-- without night trains, **now reachable:** Kyiv (59 h 54)
-- from 17:00, **faster:** Sarajevo −22 h 03 (51 h 03 → 29 h 00)
-- from 17:00, **slower:** Kyiv +10 h 20 (38 h 57 → 49 h 17); Warsaw +9 h 07 (19 h 08 → 28 h 15); Vilnius +5 h 49 (40 h 43 → 46 h 32); Vienna +1 h 14 (17 h 40 → 18 h 54); Budapest +59 min (21 h 43 → 22 h 42); Bratislava +59 min (19 h 18 → 20 h 17)
+- from 06:00, **faster:** Tirana −25 h 00 (54 h 10 → 29 h 10); Ankara −23 h 58 (99 h 54 → 75 h 56); Skopje −22 h 13 (62 h 23 → 40 h 10); Sarajevo −10 h 30 (41 h 25 → 30 h 55); Warsaw −8 h 31 (24 h 17 → 15 h 46); Belfast −8 h 03 (33 h 49 → 25 h 46); Budapest −8 h 00 (25 h 13 → 17 h 13); Algiers −6 h 26 (34 h 48 → 28 h 22); Zagreb −6 h 24 (33 h 34 → 27 h 10); Dublin −6 h 03 (28 h 51 → 22 h 48); Belgrade −3 h 53 (35 h 13 → 31 h 20); Kyiv −2 h 35 (35 h 54 → 33 h 19); Oslo −2 h 23 (32 h 52 → 30 h 29); Berlin −1 h 11 (9 h 57 → 8 h 46); Athens −1 h 00 (58 h 00 → 57 h 00); Ljubljana −1 h 00 (25 h 29 → 24 h 29); Tunis −1 h 00 (112 h 00 → 111 h 00); Bucharest −49 min (48 h 01 → 47 h 12); Bratislava −33 min (15 h 21 → 14 h 48); Vienna −31 min (13 h 41 → 13 h 10)
+- from 06:00, **slower:** Valletta +21 h 00 (40 h 45 → 61 h 45); Sofia +48 min (60 h 19 → 61 h 07); Madrid +46 min (10 h 35 → 11 h 21); Lisbon +46 min (34 h 18 → 35 h 04); Andorra la Vella +46 min (10 h 33 → 11 h 19); Tallinn +40 min (57 h 24 → 58 h 04); Vilnius +35 min (32 h 34 → 33 h 09); Riga +35 min (50 h 43 → 51 h 18)
+- from 06:00, **now reachable:** Vaduz (7 h 07)
+- without night trains, **faster:** Tirana −25 h 00 (54 h 10 → 29 h 10); Riga −24 h 00 (75 h 18 → 51 h 18); Vilnius −18 h 10 (51 h 19 → 33 h 09); Ankara −17 h 19 (115 h 21 → 98 h 02); Sofia −15 h 14 (75 h 46 → 60 h 32); Tallinn −15 h 10 (73 h 14 → 58 h 04); Warsaw −13 h 58 (29 h 44 → 15 h 46); Skopje −13 h 40 (53 h 50 → 40 h 10); Sarajevo −10 h 30 (41 h 25 → 30 h 55); Chisinau −10 h 00 (72 h 05 → 62 h 05); Budapest −8 h 25 (25 h 38 → 17 h 13); Belfast −8 h 03 (33 h 49 → 25 h 46); Oslo −7 h 29 (37 h 58 → 30 h 29); Algiers −6 h 26 (34 h 48 → 28 h 22); Dublin −6 h 03 (28 h 51 → 22 h 48); Bucharest −5 h 21 (53 h 42 → 48 h 21); Belgrade −3 h 24 (34 h 44 → 31 h 20); Berlin −1 h 11 (9 h 57 → 8 h 46); Athens −1 h 00 (58 h 00 → 57 h 00); Ljubljana −1 h 00 (25 h 29 → 24 h 29); Tunis −1 h 00 (112 h 00 → 111 h 00); Bratislava −33 min (15 h 21 → 14 h 48); Vienna −31 min (13 h 41 → 13 h 10)
+- without night trains, **slower:** Madrid +46 min (10 h 35 → 11 h 21); Lisbon +46 min (34 h 18 → 35 h 04); Andorra la Vella +46 min (10 h 33 → 11 h 19)
+- without night trains, **now reachable:** Kyiv (55 h 42); Podgorica (49 h 40); Vaduz (7 h 07); Valletta (61 h 45)
+- from 17:00, **faster:** Ankara −35 h 00 (99 h 54 → 64 h 54); Riga −24 h 03 (64 h 42 → 40 h 39); Dublin −16 h 03 (28 h 51 → 12 h 48); Tallinn −15 h 13 (62 h 38 → 47 h 25); Belfast −14 h 12 (29 h 58 → 15 h 46); Sarajevo −13 h 28 (51 h 03 → 37 h 35); Tirana −13 h 08 (42 h 18 → 29 h 10); Vilnius −12 h 21 (40 h 43 → 28 h 22); Sofia −9 h 47 (60 h 19 → 50 h 32); Algiers −6 h 26 (34 h 48 → 28 h 22); Andorra la Vella −5 h 47 (19 h 03 → 13 h 16); Bucharest −3 h 08 (39 h 45 → 36 h 37); Kyiv −1 h 47 (38 h 57 → 37 h 10); Copenhagen −1 h 11 (21 h 03 → 19 h 52); Budapest −1 h 03 (21 h 43 → 20 h 40); Tunis −1 h 00 (88 h 00 → 87 h 00); Zagreb −36 min (26 h 06 → 25 h 30)
+- from 17:00, **slower:** Valletta +21 h 00 (40 h 45 → 61 h 45); Madrid +2 h 04 (19 h 32 → 21 h 36); Amsterdam +1 h 13 (3 h 29 → 4 h 42); San Marino +1 h 00 (19 h 38 → 20 h 38); Lisbon +46 min (34 h 18 → 35 h 04)
+- from 17:00, **now reachable:** Vaduz (16 h 05)
 
 ### Rome
 
