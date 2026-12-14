@@ -681,7 +681,7 @@ function planNow() {
       if (s.asked !== 0) ul.append(wikiSlot(s.place));
     }
   }
-  if (S.end && S.end !== S.start && legs.length) { head(legs[legs.length - 1].arr); ul.append(wikiSlot(S.end)); }   // the destination too
+  if (S.end && legs.length) { head(legs[legs.length - 1].arr); ul.append(wikiSlot(S.end)); }   // the end too, a round trip's as well (Matti, 14.12.2026)
   box.append(el("p", { class: "muted" }, T("times_local")));
   fillWiki(box);
 }
