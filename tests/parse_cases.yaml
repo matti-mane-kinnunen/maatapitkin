@@ -75,7 +75,7 @@
   text: "From Munich to Füssen, Venice and Zurich"   # Salzburg until 13.12.2026, now a place of its own
   start: Munich
   stops: [[Venice, 1], [Zürich, 1]]
-  notes: ["Füssen isn't a stop"]
+  notes: ["Neuschwanstein Castle isn't a stop"]   # Füssen is an alias of it (14.12.2026)
 
 # --- "From X to Y via A, B, C [and back]" (Matti, 11.12.2026): via cities get a night
 

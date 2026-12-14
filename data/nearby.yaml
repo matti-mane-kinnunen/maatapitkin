@@ -45,7 +45,7 @@ London:
 Bristol:
   - {name: Bath, by: train, time: "0:15", every: 15}
 Munich:
-  - {name: Füssen, by: train, time: "2:00", every: 120, aliases: [Neuschwanstein, Fuessen]}
+  - {name: Neuschwanstein Castle, by: train, time: "2:00", every: 120, aliases: [Neuschwanstein, Schloss Neuschwanstein, Füssen, Fuessen]}   # train to Füssen, then a short bus (Matti 14.12.2026: named for the castle)
 Berlin:
   - {name: Potsdam, by: train, time: "0:25", every: 10}
 Dresden:
@@ -145,3 +145,8 @@ Bergen:
   - {name: Flåm, by: train, time: "2:45", daily: 4, aliases: [Flam, Myrdal]}
 Kolding:
   - {name: Legoland, by: bus, time: "1:00", every: 60, aliases: [Billund]}
+# added 14.12.2026 (Matti); times approximate (Claude, general knowledge) - to check
+Gdansk:
+  - {name: Sopot, by: train, time: "0:20", every: 10}
+  - {name: Gdynia, by: train, time: "0:30", every: 10}
+  - {name: Malbork Castle, by: train, time: "0:40", every: 30, aliases: [Malbork, Marienburg, Zamek w Malborku]}
