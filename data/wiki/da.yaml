@@ -70,7 +70,7 @@ Algiers:
   title: Algier
   url: https://da.wikipedia.org/wiki/Algier
 Alicante:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 11970596
   source: wikipedia
@@ -123,7 +123,7 @@ Ankara:
   title: Ankara
   url: https://da.wikipedia.org/wiki/Ankara
 Antwerp:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 12054572
   source: wikipedia
@@ -296,7 +296,7 @@ Bilbao:
   title: Bilbao
   url: https://da.wikipedia.org/wiki/Bilbao
 Birmingham:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 12408777
   source: wikipedia
@@ -307,7 +307,7 @@ Birmingham:
   title: Birmingham
   url: https://da.wikipedia.org/wiki/Birmingham
 Bochum:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 12172365
   source: wikipedia
@@ -369,7 +369,7 @@ Bordeaux:
   title: Bordeaux
   url: https://da.wikipedia.org/wiki/Bordeaux
 Bradford:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 11461041
   source: wikipedia
@@ -401,7 +401,7 @@ Brașov:
   title: Brașov
   url: https://da.wikipedia.org/wiki/Bra%C8%99ov
 Bremen:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 12209409
   source: wikipedia
@@ -431,9 +431,9 @@ Brest:
   title: Brest
   url: https://da.wikipedia.org/wiki/Brest
 Bristol:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 11942233
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 12429284
   source: wikipedia
   text: Bristol er en by i det sydvestlige England, tæt på grænsen til Wales. I 2017 havde byen 456.000 indbyggere,
     hvilket gjorde den til landets tiendestørste. Floden Avon løber gennem Bristol, som ligger ud til den tragtformede
@@ -442,7 +442,7 @@ Bristol:
   title: Bristol
   url: https://da.wikipedia.org/wiki/Bristol
 Brno:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 11773544
   source: wikipedia
@@ -595,7 +595,7 @@ Cork:
   title: Cork
   url: https://da.wikipedia.org/wiki/Cork
 Cádiz:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 11907484
   source: wikipedia
@@ -642,7 +642,7 @@ Donostia:
   title: San Sebastián
   url: https://da.wikipedia.org/wiki/San_Sebasti%C3%A1n
 Dortmund:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 12317549
   source: wikipedia
@@ -652,7 +652,7 @@ Dortmund:
   title: Dortmund
   url: https://da.wikipedia.org/wiki/Dortmund
 Dresden:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 12405744
   source: wikipedia
@@ -674,7 +674,7 @@ Dublin:
   title: Dublin
   url: https://da.wikipedia.org/wiki/Dublin
 Duisburg:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 12054625
   source: wikipedia
@@ -694,7 +694,7 @@ Durrës:
   title: Durrës
   url: https://da.wikipedia.org/wiki/Durr%C3%ABs
 Düsseldorf:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 11792231
   source: wikipedia
@@ -723,7 +723,7 @@ Eger:
   title: Eger (Ungarn)
   url: https://da.wikipedia.org/wiki/Eger_%28Ungarn%29
 Essen:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 12054680
   source: wikipedia
@@ -1212,7 +1212,7 @@ Köln:
   title: Köln
   url: https://da.wikipedia.org/wiki/K%C3%B6ln
 Las Palmas:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 11969038
   source: wikipedia
@@ -1234,7 +1234,7 @@ Lecce:
   title: Lecce
   url: https://da.wikipedia.org/wiki/Lecce
 Leeds:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 12275172
   source: wikipedia
@@ -1243,7 +1243,7 @@ Leeds:
   title: Leeds
   url: https://da.wikipedia.org/wiki/Leeds
 Leicester:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 11951133
   source: wikipedia
@@ -1253,9 +1253,9 @@ Leicester:
   title: Leicester
   url: https://da.wikipedia.org/wiki/Leicester
 Leipzig:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 12409272
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 12426845
   source: wikipedia
   text: Leipzig er den folkerigeste by i den tyske delstat Sachsen. Byen havde 633.592 indbyggere pr. 31. december
     2025. Den er Tysklands ottendestørste by og indgår i storbyregionen Midttyskland. Leipzig ligger omkring 150
@@ -1316,7 +1316,7 @@ Lisbon:
   title: Lissabon
   url: https://da.wikipedia.org/wiki/Lissabon
 Liverpool:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 12206074
   source: wikipedia
@@ -1597,12 +1597,12 @@ Munich:
   title: München
   url: https://da.wikipedia.org/wiki/M%C3%BCnchen
 Murcia:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
   revid: 11916993
   source: wikipedia
-  text: Murcia er en by og kommune i det sydøstlige Spanien i Murcia-regionen. Den har et indbyggertal på 479.405
-    (2025) indbyggere, hvilket gør den til landets syvendestørste by. Byen ligger ved bredden af floden Segura,
+  text: Murcia er en by og kommune i det sydøstlige Spanien i Murcia-regionen. Den har et indbyggertal på 486.453
+    (2026) indbyggere, hvilket gør den til landets syvendestørste by. Byen ligger ved bredden af floden Segura,
     tæt ved kysten til Middelhavet. Murcia blev grundlagt af maurerne i år 825. Blandt byens seværdigheder kan nævnes
     katedralen, der blev bygget i årene mellem 1394 og 1465.
   title: Murcia
@@ -1673,7 +1673,7 @@ Nice:
   title: Nice
   url: https://da.wikipedia.org/wiki/Nice
 Novi Sad:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 11974629
   source: wikipedia
@@ -1682,7 +1682,7 @@ Novi Sad:
   title: Novi Sad
   url: https://da.wikipedia.org/wiki/Novi_Sad
 Nuremberg:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 12384035
   source: wikipedia
@@ -1918,7 +1918,7 @@ Portsmouth:
   title: Portsmouth
   url: https://da.wikipedia.org/wiki/Portsmouth
 Poznań:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 11839133
   source: wikipedia
@@ -2056,7 +2056,7 @@ Rostock:
   title: Rostock
   url: https://da.wikipedia.org/wiki/Rostock
 Rotterdam:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 11299405
   source: wikipedia
@@ -2117,7 +2117,7 @@ San Marino:
   title: San Marino
   url: https://da.wikipedia.org/wiki/San_Marino
 Santa Cruz de Tenerife:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 11916307
   source: wikipedia
@@ -2170,9 +2170,9 @@ Sevilla:
   title: Sevilla
   url: https://da.wikipedia.org/wiki/Sevilla
 Sheffield:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 12102073
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 12434457
   source: wikipedia
   text: Sheffield er Englands fjerdestørste by med 518.090(2011) indbyggere. Den er beliggende i det engelske county
     Yorkshire. Bystyret er organiseret som metropolitan borough ("storbykommune"). Byen er den største i området
@@ -2391,7 +2391,7 @@ Tarifa:
   title: Tarifa
   url: https://da.wikipedia.org/wiki/Tarifa
 The Hague:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 11412779
   source: wikipedia
@@ -2549,7 +2549,7 @@ Umeå:
   title: Umeå
   url: https://da.wikipedia.org/wiki/Ume%C3%A5
 Utrecht:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 12195833
   source: wikipedia
@@ -2760,12 +2760,12 @@ Zagreb:
   title: Zagreb
   url: https://da.wikipedia.org/wiki/Zagreb
 Zaragoza:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
   revid: 12102150
   source: wikipedia
   text: Zaragoza er hovedstad i den autonome spanske region og det tidligere kongerige Aragón og provinsen Zaragoza.
-    Byen har 693.091(2025) indbyggere. Zaragoza er vokset op hvor floden Ebro samler de to bifloder Huerva og Gállego.
+    Byen har 702.435(2026) indbyggere. Zaragoza er vokset op hvor floden Ebro samler de to bifloder Huerva og Gállego.
     Den er et trafikknudepunkt omkring 300 km. fra de fire storbyer Madrid, Barcelona, Valencia og Bilbao. AVE-hurtigtoget
     fra Barcelona til Madrid går gennem byen.
   title: Zaragoza
@@ -2803,9 +2803,9 @@ Zürich:
   title: Östersund
   url: https://da.wikipedia.org/wiki/%C3%96stersund
 Łódź:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 12237395
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 12412909
   source: wikipedia
   text: Łódź er med 648.711(2024) indbyggere befolkningsmæssigt Polens tredjestørste by og hovedstaden i Województwo
     łódzkie midt i landet. Byen er hovedcentret for tekstil- og filmindustrien samt elektronik- og underholdningsbranchen

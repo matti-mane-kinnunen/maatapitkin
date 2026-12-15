@@ -75,7 +75,7 @@ Algiers:
   title: Algier
   url: https://de.wikivoyage.org/wiki/Algier
 Alicante:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1768154
   section: Hintergrund
@@ -130,9 +130,9 @@ Ankara:
   title: Ankara
   url: https://de.wikivoyage.org/wiki/Ankara
 Antwerp:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 1780111
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 1819492
   source: wikivoyage
   text: Antwerpen liegt im Norden Belgiens an der niederländischen Grenze und gehört zu Flandern. Antwerpen beeindruckt
     mit seinem historischen Stadtzentrum, dem majestätischen Bahnhof, der Liebfrauenkathedrale, dem Diamantenviertel,
@@ -312,7 +312,7 @@ Bilbao:
   title: Bilbao
   url: https://de.wikivoyage.org/wiki/Bilbao
 Birmingham:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1799166
   source: wikivoyage
@@ -323,7 +323,7 @@ Birmingham:
   title: Birmingham
   url: https://de.wikivoyage.org/wiki/Birmingham
 Bochum:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1813654
   section: Hintergrund
@@ -401,7 +401,7 @@ Bordeaux:
   title: Bordeaux
   url: https://de.wikivoyage.org/wiki/Bordeaux
 Bradford:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1747125
   section: Hintergrund
@@ -433,9 +433,9 @@ Brașov:
   title: Brașov
   url: https://de.wikivoyage.org/wiki/Bra%C8%99ov
 Bremen:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 1813542
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 1818841
   source: wikivoyage
   text: Die Stadt Bremen liegt im Norden Deutschlands am Übergang der Großregionen Küstenniederung der Nordsee zum
     Norddeutschen Tiefland und ist komplett vom Bundesland Niedersachsen umgeben. Die Stadt Bremen bildet zusammen
@@ -464,7 +464,7 @@ Brest:
   title: Brest (Frankreich)
   url: https://de.wikivoyage.org/wiki/Brest_%28Frankreich%29
 Bristol:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1755693
   section: Hintergrund
@@ -476,7 +476,7 @@ Bristol:
   title: Bristol
   url: https://de.wikivoyage.org/wiki/Bristol
 Brno:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1775915
   source: wikivoyage
@@ -652,7 +652,7 @@ Cork:
   title: Cork
   url: https://de.wikivoyage.org/wiki/Cork
 Cádiz:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1807488
   section: Hintergrund
@@ -708,7 +708,7 @@ Donostia:
   title: Donostia-San Sebastián
   url: https://de.wikivoyage.org/wiki/Donostia-San_Sebasti%C3%A1n
 Dortmund:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1799788
   source: wikivoyage
@@ -719,9 +719,9 @@ Dortmund:
   title: Dortmund
   url: https://de.wikivoyage.org/wiki/Dortmund
 Dresden:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 1799789
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 1816989
   source: wikivoyage
   text: Dresden ist die Landeshauptstadt Sachsens. Die viel besuchte Stadt liegt an der Elbe, die sich zuvor durch
     die Sächsische Schweiz ihren Weg gebahnt hat. Weltbekannt ist die Stadt für ihre wunderschöne Barockarchitektur
@@ -741,7 +741,7 @@ Dublin:
   title: Dublin
   url: https://de.wikivoyage.org/wiki/Dublin
 Duisburg:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1805484
   section: Hintergrund
@@ -762,9 +762,9 @@ Durrës:
   title: Durrës
   url: https://de.wikipedia.org/wiki/Durr%C3%ABs
 Düsseldorf:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 272160924
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 272627226
   source: wikipedia
   text: Düsseldorf ist die Landeshauptstadt Nordrhein-Westfalens und der Behördensitz des Regierungsbezirks Düsseldorf.
     Die kreisfreie Großstadt am Rhein ist mit 619.444 Einwohnern am 31. Dezember 2025 die zweitgrößte Stadt des
@@ -805,7 +805,7 @@ Entroncamento:
   title: Entroncamento
   url: https://de.wikipedia.org/wiki/Entroncamento
 Essen:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1803299
   source: wikivoyage
@@ -1381,7 +1381,7 @@ L'Hospitalet:
   title: L’Hospitalet-près-l’Andorre
   url: https://de.wikipedia.org/wiki/L%E2%80%99Hospitalet-pr%C3%A8s-l%E2%80%99Andorre
 Las Palmas:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1741770
   source: wikivoyage
@@ -1404,7 +1404,7 @@ Lecce:
   title: Lecce
   url: https://de.wikivoyage.org/wiki/Lecce
 Leeds:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1799271
   section: Hintergrund
@@ -1416,7 +1416,7 @@ Leeds:
   title: Leeds
   url: https://de.wikivoyage.org/wiki/Leeds
 Leicester:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 270401941
   source: wikipedia
@@ -1426,7 +1426,7 @@ Leicester:
   title: Leicester
   url: https://de.wikipedia.org/wiki/Leicester
 Leipzig:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1792670
   source: wikivoyage
@@ -1494,7 +1494,7 @@ Lisbon:
   title: Lissabon
   url: https://de.wikivoyage.org/wiki/Lissabon
 Liverpool:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1745772
   section: Hintergrund
@@ -1795,7 +1795,7 @@ Munich:
   title: München
   url: https://de.wikivoyage.org/wiki/M%C3%BCnchen
 Murcia:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1771998
   source: wikivoyage
@@ -1872,9 +1872,9 @@ Nice:
   title: Nizza
   url: https://de.wikivoyage.org/wiki/Nizza
 Novi Sad:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 1774401
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 1819156
   section: Hintergrund
   source: wikivoyage
   text: Novi Sad ist eine Stadt im Norden Serbiens. Sie ist die Hauptstadt der Provinz Vojvodina. Für das Jahr 2021
@@ -1883,7 +1883,7 @@ Novi Sad:
   title: Novi Sad
   url: https://de.wikivoyage.org/wiki/Novi_Sad
 Nuremberg:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1790683
   section: Hintergrund
@@ -2139,7 +2139,7 @@ Portsmouth:
   title: Portsmouth
   url: https://de.wikipedia.org/wiki/Portsmouth
 Poznań:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1796975
   source: wikivoyage
@@ -2298,7 +2298,7 @@ Rostock:
   title: Rostock
   url: https://de.wikivoyage.org/wiki/Rostock
 Rotterdam:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1807259
   section: Hintergrund
@@ -2365,7 +2365,7 @@ San Marino:
   title: San Marino
   url: https://de.wikivoyage.org/wiki/San_Marino
 Santa Cruz de Tenerife:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1769325
   section: Hintergrund
@@ -2434,7 +2434,7 @@ Sevilla:
   title: Sevilla
   url: https://de.wikivoyage.org/wiki/Sevilla
 Sheffield:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1800173
   section: Hintergrund
@@ -2684,7 +2684,7 @@ Tarifa:
   title: Tarifa
   url: https://de.wikivoyage.org/wiki/Tarifa
 The Hague:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1746360
   source: wikivoyage
@@ -2851,7 +2851,7 @@ Umeå:
   title: Umeå
   url: https://de.wikivoyage.org/wiki/Ume%C3%A5
 Utrecht:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1806059
   section: Hintergrund
@@ -3082,7 +3082,7 @@ Zagreb:
   title: Zagreb
   url: https://de.wikivoyage.org/wiki/Zagreb
 Zaragoza:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1799498
   source: wikivoyage
@@ -3124,7 +3124,7 @@ Zürich:
   title: Östersund
   url: https://de.wikivoyage.org/wiki/%C3%96stersund
 Łódź:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 1728613
   source: wikivoyage

@@ -74,7 +74,7 @@ Algiers:
   title: Alger, Algeriet
   url: https://sv.wikipedia.org/wiki/Alger%2C_Algeriet
 Alicante:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 59591132
   source: wikipedia
@@ -126,7 +126,7 @@ Ankara:
   title: Ankara
   url: https://sv.wikipedia.org/wiki/Ankara
 Antwerp:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 59536904
   source: wikipedia
@@ -307,7 +307,7 @@ Bilbao:
   title: Bilbao
   url: https://sv.wikipedia.org/wiki/Bilbao
 Birmingham:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 92166
   source: wikivoyage
@@ -318,7 +318,7 @@ Birmingham:
   title: Birmingham (Storbritannien)
   url: https://sv.wikivoyage.org/wiki/Birmingham_%28Storbritannien%29
 Bochum:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 55769551
   source: wikipedia
@@ -391,7 +391,7 @@ Bordeaux:
   title: Bordeaux
   url: https://sv.wikipedia.org/wiki/Bordeaux
 Bradford:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 59481291
   source: wikipedia
@@ -423,7 +423,7 @@ Brașov:
   title: Brașov
   url: https://sv.wikipedia.org/wiki/Bra%C8%99ov
 Bremen:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 56066204
   source: wikipedia
@@ -452,7 +452,7 @@ Brest:
   title: Brest, Finistère
   url: https://sv.wikipedia.org/wiki/Brest%2C_Finist%C3%A8re
 Bristol:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 59445163
   source: wikipedia
@@ -462,7 +462,7 @@ Bristol:
   title: Bristol
   url: https://sv.wikipedia.org/wiki/Bristol
 Brno:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 59838394
   source: wikipedia
@@ -632,7 +632,7 @@ Cork:
   title: Cork
   url: https://sv.wikipedia.org/wiki/Cork
 Cádiz:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 57870648
   source: wikipedia
@@ -685,7 +685,7 @@ Donostia:
   title: San Sebastián
   url: https://sv.wikivoyage.org/wiki/San_Sebasti%C3%A1n
 Dortmund:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 58505961
   source: wikipedia
@@ -695,7 +695,7 @@ Dortmund:
   title: Dortmund
   url: https://sv.wikipedia.org/wiki/Dortmund
 Dresden:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 58653233
   source: wikipedia
@@ -717,7 +717,7 @@ Dublin:
   title: Dublin
   url: https://sv.wikipedia.org/wiki/Dublin
 Duisburg:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 59133953
   source: wikipedia
@@ -738,7 +738,7 @@ Durrës:
   title: Durrës
   url: https://sv.wikipedia.org/wiki/Durr%C3%ABs
 Düsseldorf:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 90819
   section: Fakta om Düsseldorf
@@ -769,7 +769,7 @@ Eger:
   title: Eger
   url: https://sv.wikipedia.org/wiki/Eger
 Essen:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 55769555
   source: wikipedia
@@ -1326,7 +1326,7 @@ L'Hospitalet:
   title: L'Hospitalet-près-l'Andorre
   url: https://sv.wikipedia.org/wiki/L%27Hospitalet-pr%C3%A8s-l%27Andorre
 Las Palmas:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 58708315
   source: wikipedia
@@ -1345,17 +1345,17 @@ Lecce:
   title: Lecce
   url: https://sv.wikipedia.org/wiki/Lecce
 Leeds:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 59209343
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 59983087
   source: wikipedia
   text: Leeds är en stad i storstadslänet och ceremoniella grevskapet West Yorkshire som ligger i norra England
-    i Storbritannien. Staden har omkring 535 000 invånare (2021) medan storstadsdistriktet (City of Leeds) har omkring
-    822 000 invånare (2022). Genom staden rinner floden Aire.
+    i Storbritannien. Staden har omkring 572 000 invånare (2025) medan storstadsdistriktet (City of Leeds) har omkring
+    841 000 invånare (2025). Genom staden rinner floden Aire.
   title: Leeds
   url: https://sv.wikipedia.org/wiki/Leeds
 Leicester:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 55058303
   source: wikipedia
@@ -1366,7 +1366,7 @@ Leicester:
   title: Leicester
   url: https://sv.wikipedia.org/wiki/Leicester
 Leipzig:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 58007321
   source: wikipedia
@@ -1432,7 +1432,7 @@ Lisbon:
   title: Lissabon
   url: https://sv.wikivoyage.org/wiki/Lissabon
 Liverpool:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 92572
   source: wikivoyage
@@ -1714,7 +1714,7 @@ Munich:
   title: München
   url: https://sv.wikipedia.org/wiki/M%C3%BCnchen
 Murcia:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 59230082
   source: wikipedia
@@ -1785,7 +1785,7 @@ Nice:
   title: Nice
   url: https://sv.wikivoyage.org/wiki/Nice
 Novi Sad:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 59554001
   source: wikipedia
@@ -1796,9 +1796,9 @@ Novi Sad:
   title: Novi Sad
   url: https://sv.wikipedia.org/wiki/Novi_Sad
 Nuremberg:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 59019433
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 59946499
   source: wikipedia
   text: Nürnberg är en kretsfri stad och den näst största staden i förbundslandet Bayern (efter München) och den
     största i regeringsområdet Mittelfranken, såväl som hela Franken, i Tyskland, med cirka 500 000 invånare i själva
@@ -2040,7 +2040,7 @@ Portsmouth:
   title: Portsmouth
   url: https://sv.wikipedia.org/wiki/Portsmouth
 Poznań:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 91810
   source: wikivoyage
@@ -2199,7 +2199,7 @@ Rostock:
   title: Rostock
   url: https://sv.wikipedia.org/wiki/Rostock
 Rotterdam:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 59098657
   source: wikipedia
@@ -2263,7 +2263,7 @@ San Marino:
   title: San Marino
   url: https://sv.wikivoyage.org/wiki/San_Marino
 Santa Cruz de Tenerife:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 57715381
   source: wikipedia
@@ -2323,9 +2323,9 @@ Sevilla:
   title: Sevilla
   url: https://sv.wikivoyage.org/wiki/Sevilla
 Sheffield:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 59397882
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 59974053
   source: wikipedia
   text: Sheffield är en storstad i distriktet City of Sheffield i South Yorkshire, England. Den har fått sitt namn
     efter floden Sheaf som flyter genom staden. Orten har 518 090 invånare (2011, stad), 552 698 (2011, distrikt).
@@ -2577,7 +2577,7 @@ Tarifa:
   title: Tarifa
   url: https://sv.wikipedia.org/wiki/Tarifa
 The Hague:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 90878
   source: wikivoyage
@@ -2741,7 +2741,7 @@ Umeå:
   title: Umeå
   url: https://sv.wikivoyage.org/wiki/Ume%C3%A5
 Utrecht:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 57645014
   source: wikipedia
@@ -2972,7 +2972,7 @@ Zagreb:
   title: Zagreb
   url: https://sv.wikivoyage.org/wiki/Zagreb
 Zaragoza:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 59600039
   source: wikipedia
@@ -3016,7 +3016,7 @@ Zürich:
   title: Östersund
   url: https://sv.wikipedia.org/wiki/%C3%96stersund
 Łódź:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 58859762
   source: wikipedia

@@ -78,7 +78,7 @@ Algiers:
   title: Alger
   url: https://fr.wikivoyage.org/wiki/Alger
 Alicante:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 649659
   source: wikivoyage
@@ -133,7 +133,7 @@ Ankara:
   title: Ankara
   url: https://fr.wikipedia.org/wiki/Ankara
 Antwerp:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 649691
   source: wikivoyage
@@ -321,7 +321,7 @@ Bilbao:
   title: Bilbao
   url: https://fr.wikivoyage.org/wiki/Bilbao
 Birmingham:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 649810
   source: wikivoyage
@@ -331,7 +331,7 @@ Birmingham:
   title: Birmingham
   url: https://fr.wikivoyage.org/wiki/Birmingham
 Bochum:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 241312200
   source: wikipedia
@@ -395,7 +395,7 @@ Bordeaux:
   title: Bordeaux
   url: https://fr.wikipedia.org/wiki/Bordeaux
 Bradford:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 240123764
   source: wikipedia
@@ -427,9 +427,9 @@ Brașov:
   title: Brașov
   url: https://fr.wikipedia.org/wiki/Bra%C8%99ov
 Bremen:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 241113026
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 242245847
   source: wikipedia
   text: Brême – ou en forme longue Municipalité de Brême (Stadtgemeinde Bremen) – est une ville hanséatique de 563
     000 habitants, située au nord-ouest de l'Allemagne, autrefois membre de la Ligue hanséatique. Brême constitue
@@ -461,9 +461,9 @@ Brest:
   title: Brest (France)
   url: https://fr.wikivoyage.org/wiki/Brest_%28France%29
 Bristol:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 240021358
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 241849657
   source: wikipedia
   text: Bristol est une ville britannique située dans le sud-ouest de l'Angleterre (Royaume-Uni), sur la rivière
     Avon qui marque traditionnellement la frontière entre les comtés de Gloucestershire et le Somerset. Avec une
@@ -472,7 +472,7 @@ Bristol:
   title: Bristol (Royaume-Uni)
   url: https://fr.wikipedia.org/wiki/Bristol_%28Royaume-Uni%29
 Brno:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 652409
   section: Comprendre
@@ -646,7 +646,7 @@ Cork:
   title: Cork
   url: https://fr.wikipedia.org/wiki/Cork
 Cádiz:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 651551
   section: Comprendre
@@ -702,7 +702,7 @@ Donostia:
   title: San Sebastián
   url: https://fr.wikivoyage.org/wiki/San_Sebasti%C3%A1n
 Dortmund:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 650129
   section: Comprendre
@@ -713,7 +713,7 @@ Dortmund:
   title: Dortmund
   url: https://fr.wikivoyage.org/wiki/Dortmund
 Dresden:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 241192697
   source: wikipedia
@@ -734,7 +734,7 @@ Dublin:
   title: Dublin
   url: https://fr.wikipedia.org/wiki/Dublin
 Duisburg:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 237152601
   source: wikipedia
@@ -756,7 +756,7 @@ Durrës:
   title: Durrës
   url: https://fr.wikipedia.org/wiki/Durr%C3%ABs
 Düsseldorf:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 664095
   section: Comprendre
@@ -800,9 +800,9 @@ Entroncamento:
   title: Entroncamento
   url: https://fr.wikipedia.org/wiki/Entroncamento
 Essen:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 239934749
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 241769457
   source: wikipedia
   text: Essen est une ville située dans la partie centrale du bassin de la Ruhr dans le Land de Rhénanie-du-Nord-Westphalie
     en Allemagne. Elle est la neuvième plus grande ville d'Allemagne. Essen fut la capitale européenne de la culture
@@ -1335,9 +1335,9 @@ L'Hospitalet:
   title: L'Hospitalet-près-l'Andorre
   url: https://fr.wikipedia.org/wiki/L%27Hospitalet-pr%C3%A8s-l%27Andorre
 Las Palmas:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 241425814
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 241596468
   source: wikipedia
   text: Las Palmas de Grande Canarie, ou plus couramment Las Palmas, est une commune de la communauté autonome des
     Îles Canaries, située dans le nord-est de l'île de Grande Canarie dans la province de Las Palmas, en Espagne.
@@ -1358,7 +1358,7 @@ Lecce:
   title: Lecce
   url: https://fr.wikipedia.org/wiki/Lecce
 Leeds:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 667595
   section: Comprendre
@@ -1370,9 +1370,9 @@ Leeds:
   title: Leeds
   url: https://fr.wikivoyage.org/wiki/Leeds
 Leicester:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 241234132
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 242112567
   source: wikipedia
   text: Leicester est une ville d'Angleterre située dans la région des Midlands de l'Est au Royaume-Uni. Administrativement,
     elle relève d’une autorité locale unique, dite « autorité unitaire », depuis 1997, mais elle reste partie intégrante
@@ -1380,14 +1380,14 @@ Leicester:
   title: Leicester
   url: https://fr.wikipedia.org/wiki/Leicester
 Leipzig:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 241136571
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 241933180
   source: wikipedia
   text: Leipzig est une ville-arrondissement d'Allemagne centrale, au nord-ouest du land de Saxe. Avec plus de 615
-    000 habitants (les Lipsiens) en 2022, elle est la ville la plus peuplée d'Allemagne de l'Est après Berlin, et
-    la huitième ville du pays. Leipzig est mentionnée pour la première fois en 1015 et sa fondation officielle remonte
-    à 1165.
+    000 habitants (les Lipsiens) en 2022, elle est la deuxième ville la plus peuplée d'Allemagne de l'Est après
+    Berlin, et la huitième ville du pays. Leipzig est mentionnée pour la première fois en 1015 et sa fondation officielle
+    remonte à 1165.
   title: Leipzig
   url: https://fr.wikipedia.org/wiki/Leipzig
 Leon:
@@ -1444,9 +1444,9 @@ Lisbon:
   title: Lisbonne
   url: https://fr.wikivoyage.org/wiki/Lisbonne
 Liverpool:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 241198869
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 241758385
   source: wikipedia
   text: Liverpool est une cité et un district métropolitain du Merseyside dans la région de l'Angleterre du Nord-Ouest
     sur la rive est et nord de l'estuaire du fleuve Mersey. La ville faisait partie du comté du Lancashire jusqu'en
@@ -1739,9 +1739,9 @@ Munich:
   title: Munich
   url: https://fr.wikivoyage.org/wiki/Munich
 Murcia:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 240946409
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 241606863
   source: wikipedia
   text: Murcie est une commune et la capitale de la région homonyme, dans le sud de l'Espagne. Avec une population
     de 459 403 habitants en 2020, c'est la septième ville d'Espagne. Son agglomération compte 664 058 habitants.
@@ -1814,7 +1814,7 @@ Nice:
   title: Nice
   url: https://fr.wikivoyage.org/wiki/Nice
 Novi Sad:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 652255
   section: Comprendre
@@ -1826,7 +1826,7 @@ Novi Sad:
   title: Novi Sad
   url: https://fr.wikivoyage.org/wiki/Novi_Sad
 Nuremberg:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 671444
   section: Comprendre
@@ -2069,9 +2069,9 @@ Portsmouth:
   title: Portsmouth
   url: https://fr.wikipedia.org/wiki/Portsmouth
 Poznań:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 240772894
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 241960893
   source: wikipedia
   text: Poznań, est l'une des plus anciennes et grandes villes polonaises, située dans l'Ouest de la Pologne, sur
     la Warta. Avec Cracovie, c’est l’un des berceaux de l’État polonais moderne, métropole de la région historique
@@ -2230,7 +2230,7 @@ Rostock:
   title: Rostock
   url: https://fr.wikivoyage.org/wiki/Rostock
 Rotterdam:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 651101
   section: Comprendre
@@ -2292,9 +2292,9 @@ San Marino:
   title: Saint-Marin
   url: https://fr.wikivoyage.org/wiki/Saint-Marin
 Santa Cruz de Tenerife:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 241049831
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 241596766
   source: wikipedia
   text: Santa Cruz de Tenerife (litt. « Sainte-Croix de Tenerife ») est une commune de la province de Santa Cruz
     de Tenerife, dont elle est la capitale, dans la communauté autonome des îles Canaries, en Espagne. Elle est
@@ -2355,7 +2355,7 @@ Sevilla:
   title: Séville
   url: https://fr.wikipedia.org/wiki/S%C3%A9ville
 Sheffield:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 241314076
   source: wikipedia
@@ -2602,7 +2602,7 @@ Tarifa:
   title: Tarifa
   url: https://fr.wikivoyage.org/wiki/Tarifa
 The Hague:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 660464
   section: Comprendre
@@ -2769,9 +2769,9 @@ Umeå:
   title: Umeå
   url: https://fr.wikipedia.org/wiki/Ume%C3%A5
 Utrecht:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 241281426
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 242226151
   source: wikipedia
   text: Utrecht est une commune et ville néerlandaise, chef-lieu de la province d'Utrecht au centre des Pays-Bas.
     Avec 376 757 habitants en décembre 2024, elle est la quatrième ville des Pays-Bas par la population. Son agglomération
@@ -3003,7 +3003,7 @@ Zagreb:
   title: Zagreb
   url: https://fr.wikipedia.org/wiki/Zagreb
 Zaragoza:
-  checked: '2026-11-17'
+  checked: '2026-12-15'
   fetched: '2026-11-17'
   revid: 600546
   source: wikivoyage
@@ -3046,9 +3046,9 @@ Zürich:
   title: Östersund
   url: https://fr.wikipedia.org/wiki/%C3%96stersund
 Łódź:
-  checked: '2026-11-17'
-  fetched: '2026-11-17'
-  revid: 240820360
+  checked: '2026-12-15'
+  fetched: '2026-12-15'
+  revid: 242311970
   source: wikipedia
   text: Łódź, souvent orthographiée sans signes diacritiques Lodz en français, est par sa population la quatrième
     ville de Pologne et le chef-lieu du powiat de Łódź-est et de la voïvodie de Łódź. Son histoire est celle d'un
