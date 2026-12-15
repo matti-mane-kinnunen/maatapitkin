@@ -155,3 +155,5 @@ ics_check: "Från reseplaneraren Maata pitkin. Kontrollera tiderna och boka hos 
 # timeline above the day-by-day list (Matti, 15.12.2026)
 tl_head: "Tidslinje"
 tl_stay: "hotell eller vistelse"
+tl_moving: "På resande fot mellan städerna {d}"
+tl_waits: "väntan vid byten"

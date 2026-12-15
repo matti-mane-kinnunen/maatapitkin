@@ -155,3 +155,5 @@ ics_check: "Vom Reiseplaner Maata pitkin. Zeiten vor der Reise prüfen und beim 
 # timeline above the day-by-day list (Matti, 15.12.2026)
 tl_head: "Zeitleiste"
 tl_stay: "Hotel oder Aufenthalt"
+tl_moving: "Unterwegs zwischen den Städten {d}"
+tl_waits: "Warten beim Umsteigen"

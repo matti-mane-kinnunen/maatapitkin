@@ -155,3 +155,5 @@ ics_check: "Maata pitkin -matkasuunnittelijasta. Tarkista ajat ja varaa liikenn�
 # timeline above the day-by-day list (Matti, 15.12.2026)
 tl_head: "Aikajana"
 tl_stay: "hotelli tai oleskelu"
+tl_moving: "Matkalla kaupunkien välillä {d}"
+tl_waits: "odotusta vaihdoissa"

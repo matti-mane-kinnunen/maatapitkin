@@ -124,6 +124,8 @@ h2 { font-size: 18px; margin: 22px 0 8px; }
 .tlleg { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; color: var(--muted); margin-top: 4px; }
 .tlleg span { display: inline-flex; align-items: center; gap: 5px; }
 .tlleg svg { width: 26px; height: 10px; }
+.tlsum { margin: 8px 0 0; font-size: 14px; color: var(--muted); }
+.tlsum b { color: var(--fg); font-weight: 600; }
 .day li.wikislot { font-size: 13px; line-height: 1.45; border-left: 2px solid var(--line); padding-left: 10px; }
 .day li.wikislot summary { cursor: pointer; color: var(--muted); }
 .day li.wikislot p { margin: 4px 0 0; }
@@ -832,8 +834,31 @@ function timeline(res, router, passDays) {
   for (const [c, w] of [["train", T("leg_train")], ["night", T("leg_night")], ["bus", T("mode_bus")], ["ferry", T("mode_ferry")]])
     if (used.has(c)) legend.append(sw(c, w));                  // only what the trip uses
   if (steps.some(s => s.kind === "stay" || (s.kind === "stopover" && s.asked !== 0))) legend.append(st);
-  wrap.append(svg, legend);
+  wrap.append(svg, legend, travelSums(res));
   return wrap;
+}
+// Hours on the move (Matti, 15.12.2026): trains, night trains, buses and ferries, and all the
+// travelling between the city boxes (the legs and the waits at changes). Durations in real time:
+// each end in its own time zone, as the calendar file.
+function travelSums(res) {
+  const n = network(), sd = res.startDay;
+  const abs = (t, place) => { const dn = sd + Math.floor(t / R.DAY), c = ((t % R.DAY) + R.DAY) % R.DAY;
+    return dn * R.DAY + c - R.utcOffset(n, place, dn, c); };
+  const sum = { train: 0, night: 0, bus: 0, ferry: 0 }; let waits = 0;
+  for (const s of res.steps) {
+    if (s.kind === "leg") {
+      const l = s.leg, m = l.mode || "train", k = m === "ferry" || m === "bus" ? m : l.night ? "night" : "train";
+      sum[k] += Math.max(0, abs(s.arr, l.to) - abs(s.dep, l.frm));
+    } else if (s.kind === "change") waits += Math.max(0, s.to - s.from);
+  }
+  const hm = x => { x = Math.round(x); const h = Math.floor(x / 60), m = x % 60; return (h ? `${h} h${m ? " " + m + " min" : ""}` : `${m} min`).replace(/ /g, "\u00a0"); };   // never split "12 h 49 min"
+  const moving = sum.train + sum.night + sum.bus + sum.ferry + waits;
+  const parts = [["train", T("leg_train")], ["night", T("leg_night")], ["bus", T("mode_bus")], ["ferry", T("mode_ferry")]]
+    .filter(([k]) => sum[k] > 0).map(([k, w]) => `${w} ${hm(sum[k])}`);
+  if (waits > 0) parts.push(`${T("tl_waits")} ${hm(waits)}`);
+  const p = el("p", { class: "tlsum" });
+  p.append(el("b", {}, T("tl_moving", { d: hm(moving) })), document.createTextNode(" – " + parts.join(" · ")));
+  return p;
 }
 
 // ---- add to calendar (as the maps, IDEA-18) ---------------------------------------------------

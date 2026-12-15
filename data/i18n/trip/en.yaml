@@ -178,3 +178,5 @@ ics_check: "From the Maata pitkin trip planner. Check the times and book with th
 # timeline above the day-by-day list (Matti, 15.12.2026)
 tl_head: "Timeline"
 tl_stay: "hotel or stay"
+tl_moving: "Travelling between the cities {d}"
+tl_waits: "waiting at changes"
