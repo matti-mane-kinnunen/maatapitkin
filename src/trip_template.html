@@ -112,10 +112,11 @@ h2 { font-size: 18px; margin: 22px 0 8px; }
 .tlsvg .hr { fill: var(--muted); font-size: 12px; }
 .tlsvg .dl { fill: var(--fg); font-size: 12.5px; }
 .tlsvg .dl.pass { fill: var(--ok); font-weight: 600; }
-.tlsvg .stay rect, .tlleg .stayk { fill: var(--bg); stroke: var(--muted); stroke-width: 1; }
+.tlsvg .stay rect, .tlleg .stayk { fill: color-mix(in srgb, var(--muted) 22%, var(--bg)); stroke: var(--muted); stroke-width: 1; }   /* grey, to stand out from the rows (Matti 15.12.2026) */
 .tlsvg .stay text { fill: var(--fg); font-size: 12px; }
 .tlsvg .wait { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 2 3; }
-.tl .leg { stroke-width: 7; stroke-linecap: butt; }
+.tl .leg { stroke-width: 9; stroke-linecap: butt; }
+.tlsvg .hit { stroke: transparent; stroke-width: 22; pointer-events: stroke; cursor: default; }   /* a wider hover area round each leg */
 .tl .leg.train { stroke: var(--route); }
 .tl .leg.night { stroke: var(--night); }
 .tl .leg.bus { stroke: var(--route); stroke-dasharray: 6 3; }
@@ -815,8 +816,10 @@ function timeline(res, router, passDays) {
       const cls = m === "ferry" ? "ferry" : m === "bus" ? "bus" : l.night ? "night" : "train";
       const tip = `${clk(s.dep)} ${LN(l.frm)} → ${LN(l.to)} ${clk(s.arr)} · ${l.service}${m !== "train" ? " (" + T("mode_" + m) + ")" : ""}`;
       for (const [d, a, b] of pieces(s.dep, s.arr)) {
-        const y = row(d) + RH / 2, ln = sv("line", { x1: X(a), x2: Math.max(X(b), X(a) + 2), y1: y, y2: y, class: "leg " + cls });
-        ln.append(sv("title", {}, tip)); svg.append(ln);
+        const y = row(d) + RH / 2, x1 = X(a), x2 = Math.max(X(b), X(a) + 2), g = sv("g");
+        g.append(sv("line", { x1, x2, y1: y, y2: y, class: "leg " + cls }),
+          sv("line", { x1: x1 - 4, x2: x2 + 4, y1: y, y2: y, class: "hit" }), sv("title", {}, tip));   // hover: the whole row height
+        svg.append(g);
       }
     }
   }

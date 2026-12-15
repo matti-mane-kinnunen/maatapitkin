@@ -23,3 +23,6 @@ out/*/site/
 out/*/map.html
 out/*/network*.json
 out/*/parts/
+
+# Files Claude makes for Matti to look at (screenshots, patches) - not part of the project
+/Claude outputs/

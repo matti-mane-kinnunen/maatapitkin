@@ -1721,3 +1721,9 @@ Zwolle -> Amsterdam : *
 Zwolle -> Amsterdam : IC / IC every 60 06:19-23:19 1:09   # Matti, bahn.de 14.12.2026: e.g. IC 28516 06:19 -> Amersfoort 06:54, IC 1918 06:56 -> Amsterdam C 07:28; '*' finds only 3 direct trains
 Zwolle -> Groningen : *
 Groningen -> Zwolle : *
+
+# -- Montpellier - Lyon - Strasbourg (Matti 15.12.2026): Lyon lies on the way, so the direct TGVs and the Lyon stretches both
+Montpellier -> Lyon : *
+Lyon -> Montpellier : *
+Strasbourg -> Montpellier : *
+Montpellier -> Strasbourg : *
