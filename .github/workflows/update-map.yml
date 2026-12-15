@@ -245,11 +245,16 @@ jobs:
           PY
 
       # the feeds' own addresses (D-67); unzipped where gtfs_import.py looks (git-ignored)
+      # If a feed cannot be downloaded (Amtrak's server timed out on 15.12.2026), the map is built from
+      # last week's import in data/us/ - it covers 120 days - instead of holding back the whole update.
+      # A stalled download gives up after a minute without data, not after 5 minutes x 4 tries.
       - name: Download the GTFS feeds
+        id: feeds
+        continue-on-error: true
         run: |
           set -euo pipefail
           d=amtrak_source_data_for_git_to_ignore
-          get() { curl -fsSL --retry 3 --retry-delay 20 --max-time 300 -o "$2" "$1"; }
+          get() { curl -fsSL --retry 2 --retry-delay 20 --connect-timeout 30 --speed-limit 1000 --speed-time 60 --max-time 600 -o "$2" "$1" || { echo "::warning::could not download $1"; return 1; }; }
           get https://content.amtrak.com/content/gtfs/GTFS.zip amtrak.zip
           get https://gtfs.gis.flix.tech/gtfs_generic_us.zip flix.zip || get http://gtfs.gis.flix.tech/gtfs_generic_us.zip flix.zip
           get https://www.viarail.ca/sites/all/files/gtfs/viarail.zip via.zip     # Open Government Licence - Canada
@@ -264,6 +269,7 @@ jobs:
           ls -la "$d"/*/feed_info.txt
 
       - name: Import the timetables into data/us/
+        if: steps.feeds.outcome == 'success'
         run: python3 gtfs_import.py --start "$(date +%F)" --days 120 | tee us-import.log
 
       - name: Build the map
@@ -285,7 +291,12 @@ jobs:
         run: |
           ok=true
           c=out/us/parts/check-usa.md
-          python3 tests/check_pages.py out/site/us > "$c" || ok=false
+          : > "$c"
+          if [ "${{ steps.feeds.outcome }}" != "success" ]; then
+            echo "- **USA**: the timetables could not be downloaded this week (see *Download the GTFS feeds*); the map is built from last week's import in data/us/." >> "$c"
+            echo "::warning::USA map built from last week's timetables"
+          fi
+          python3 tests/check_pages.py out/site/us >> "$c" || ok=false
           { echo; echo '```'; node tests/check_router.mjs out/us out/site/us; echo '```'; } >> "$c" || ok=false
           { echo; python3 check_build.py --summary out/us/summary.json | sed 's/^## Map update check/### USA: compared with last week/'; } >> "$c" || ok=false
           if [ "$ok" = "true" ]; then touch out/us/parts/ok-usa; fi
@@ -416,6 +427,9 @@ jobs:
           python3 check_thin.py > thin.md 2> thin.err || { rm -f thin.md; echo "_Thin connections: the check failed – $(tail -1 thin.err)_" > attention-thin.md; }
           if [ -s thin.md ]; then { echo; echo "## Thin connections"; echo; cat thin.md; } >> attention.md; fi
           if [ -s attention-thin.md ]; then { echo; cat attention-thin.md; } >> attention.md; fi
+          if grep -q "could not be downloaded" out/us/parts/check-usa.md 2>/dev/null; then
+            { echo; echo "## USA timetables"; echo; echo "- Not downloaded this week (a feed timed out); the USA map was built from last week's import. If this repeats, check the feed addresses in the workflow."; } >> attention.md
+          fi
           if [ -s attention.md ]; then
             {
               echo "Timetable lookup for the week of ${{ needs.lookup.outputs.tue }}. Map published: ${{ steps.check.outputs.ok == 'true' && 'yes' || 'no (see the held-back issue)' }}."
