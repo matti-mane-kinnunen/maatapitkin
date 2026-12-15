@@ -1,6 +1,6 @@
 # Journeys from Paris
 
-_leave Paris Tue 22.12.2026 from 06:00 · generated 14.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
+_leave Paris Tue 22.12.2026 from 06:00 · generated 15.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -25,10 +25,10 @@ _leave Paris Tue 22.12.2026 from 06:00 · generated 14.12.2026. Change 20 min (m
 | Copenhagen | Tue 22.12. 07:16 | Tue 22.12. 21:47 | 14 h 31 min | 2 | 0 | 0 |  |
 | Warsaw | Tue 22.12. 07:16 | Tue 22.12. 23:02 | 15 h 46 min | 2 | 0 | 0 |  |
 | Budapest | Tue 22.12. 06:22 | Tue 22.12. 23:35 | 17 h 13 min | 4 | 0 | 0 | fewest changes: 26 h 09 min, 1 ch., 0 hotel |
-| Dublin | Tue 22.12. 07:12 | Wed 23.12. 05:00 | 22 h 48 min | 2 | 1 | 0 | fewest changes: 31 h 01 min, 1 ch., 0 hotel |
-| Ljubljana | Tue 22.12. 07:30 | Wed 23.12. 07:59 | 24 h 29 min | 2 | 0 | 1 (Trieste) | fewest changes: 24 h 36 min, 1 ch., 1 hotel; fewest hotel nights: 29 h 35 min, 3 ch., 0 hotel |
+| Dublin | Tue 22.12. 07:12 | Wed 23.12. 05:00 | 22 h 48 min | 2 | 1 | 0 | fewest changes: 28 h 32 min, 1 ch., 0 hotel |
+| Ljubljana | Tue 22.12. 07:30 | Wed 23.12. 07:59 | 24 h 29 min | 2 | 0 | 1 (Trieste) | fewest changes: 24 h 36 min, 1 ch., 1 hotel; fewest hotel nights: 26 h 30 min, 3 ch., 0 hotel |
 | Stockholm | Tue 22.12. 07:16 | Wed 23.12. 08:43 | 25 h 27 min | 4 | 1 | 0 | fewest changes: 30 h 01 min, 2 ch., 0 hotel |
-| Belfast | Tue 22.12. 07:12 | Wed 23.12. 07:58 | 25 h 46 min | 3 | 1 | 0 | fewest changes: 33 h 31 min, 2 ch., 0 hotel |
+| Belfast | Tue 22.12. 07:12 | Wed 23.12. 07:58 | 25 h 46 min | 3 | 1 | 0 | fewest changes: 31 h 02 min, 2 ch., 0 hotel |
 | Zagreb | Tue 22.12. 07:20 | Wed 23.12. 10:30 | 27 h 10 min | 1 | 1 | 0 |  |
 | Tirana | Tue 22.12. 07:30 | Wed 23.12. 12:40 | 29 h 10 min | 3 | 1 | 0 |  |
 | Oslo | Tue 22.12. 07:16 | Wed 23.12. 13:45 | 30 h 29 min | 4 | 1 | 0 | fewest changes: 37 h 53 min, 3 ch., 0 hotel |
@@ -97,8 +97,8 @@ _Night trains and night buses left out; night ferries still used._
 | Helsinki | Thu 24.12. 10:00 | 49 h 44 min | 3 | 0 | +1 h 25 min |
 | Podgorica | Thu 24.12. 09:10 | 49 h 40 min | 4 | 1 (Tirana) | +3 h 16 min |
 | Riga | Thu 24.12. 11:34 | 51 h 18 min | 5 | 2 (Warsaw, Vilnius) | same |
-| Kyiv | Thu 24.12. 15:58 | 55 h 42 min | 4 | 2 (Berlin, Lviv) | +22 h 23 min |
 | Athens | Thu 24.12. 17:30 | 57 h 00 min | 3 | 1 (Bari) | same |
+| Kyiv | Thu 24.12. 17:35 | 57 h 19 min | 3 | 2 (Berlin, Przemyśl) | +24 h 00 min |
 | Tallinn | Thu 24.12. 18:20 | 58 h 04 min | 7 | 2 (Warsaw, Vilnius) | same |
 | Pristina | Thu 24.12. 17:30 | 49 h 35 min | 5 | 2 (Munich, Subotica) | +4 h 55 min |
 | Sofia | Thu 24.12. 21:27 | 60 h 32 min | 7 | 2 (Budapest, Brașov) | – |
@@ -115,7 +115,7 @@ _Night trains and night buses left out; night ferries still used._
 | Brussels | Tue 22.12. 17:24 | Tue 22.12. 18:47 | 1 h 23 min | arrives 11 h 00 min later |
 | London | Tue 22.12. 17:12 | Tue 22.12. 18:30 | 2 h 18 min | arrives 10 h 00 min later |
 | Luxembourg | Tue 22.12. 17:40 | Tue 22.12. 19:53 | 2 h 13 min | arrives 10 h 08 min later |
-| Amsterdam | Tue 22.12. 17:24 | Tue 22.12. 22:06 | 4 h 42 min | arrives 12 h 16 min later |
+| Amsterdam | Tue 22.12. 19:23 | Tue 22.12. 22:50 | 3 h 27 min | arrives 13 h 00 min later |
 | Bern | Tue 22.12. 18:22 | Tue 22.12. 22:56 | 4 h 34 min | arrives 11 h 00 min later |
 | Cardiff | Tue 22.12. 17:12 | Tue 22.12. 21:37 | 5 h 25 min | arrives 9 h 57 min later |
 | Monaco | Tue 22.12. 20:08 | Wed 23.12. 10:17 | 14 h 09 min | arrives 20 h 49 min later |
@@ -165,8 +165,8 @@ _Night trains and night buses left out; night ferries still used._
 
 | City | Arrive | Door to door | Changes | Hotel nights |
 |---|---|---|---|---|
-| Lille | Tue 22.12. 07:48 | 1 h 03 min | 0 | 0 |
 | Lyon | Tue 22.12. 07:53 | 1 h 53 min | 0 | 0 |
+| Lille | Tue 22.12. 08:07 | 1 h 15 min | 0 | 0 |
 | Rennes | Tue 22.12. 08:15 | 1 h 27 min | 0 | 0 |
 | Dijon | Tue 22.12. 08:31 | 1 h 39 min | 0 | 0 |
 | Strasbourg | Tue 22.12. 08:41 | 2 h 01 min | 0 | 0 |
@@ -182,31 +182,30 @@ _Night trains and night buses left out; night ferries still used._
 | Köln | Tue 22.12. 10:15 | 3 h 53 min | 1 | 0 |
 | Basel | Tue 22.12. 10:26 | 3 h 06 min | 0 | 0 |
 | Brest | Tue 22.12. 10:31 | 3 h 43 min | 0 | 0 |
-| Caen | Tue 22.12. 10:37 | 2 h 08 min | 0 | 0 |
 | Utrecht | Tue 22.12. 10:41 | 4 h 19 min | 1 | 0 |
 | The Hague | Tue 22.12. 10:59 | 4 h 37 min | 1 | 0 |
 | Frankfurt | Tue 22.12. 11:01 | 3 h 45 min | 0 | 0 |
 | Stuttgart | Tue 22.12. 11:04 | 3 h 11 min | 0 | 0 |
-| Düsseldorf | Tue 22.12. 11:09 | 4 h 47 min | 2 | 0 |
+| Düsseldorf | Tue 22.12. 11:10 | 4 h 48 min | 2 | 0 |
 | Montpellier | Tue 22.12. 11:11 | 3 h 29 min | 0 | 0 |
+| Freiburg | Tue 22.12. 11:24 | 4 h 04 min | 1 | 0 |
 | Duisburg | Tue 22.12. 11:24 | 5 h 02 min | 2 | 0 |
 | Zürich | Tue 22.12. 11:26 | 4 h 06 min | 0 | 0 |
-| Freiburg | Tue 22.12. 11:27 | 4 h 07 min | 1 | 0 |
 | Leicester | Tue 22.12. 10:36 | 4 h 24 min | 1 | 0 |
 | Maastricht | Tue 22.12. 11:45 | 3 h 50 min | 1 | 0 |
 | Hendaye | Tue 22.12. 11:47 | 4 h 41 min | 0 | 0 |
 | Essen | Tue 22.12. 11:50 | 5 h 28 min | 2 | 0 |
-| Cherbourg | Tue 22.12. 11:52 | 3 h 23 min | 0 | 0 |
 | Portsmouth | Tue 22.12. 10:57 | 4 h 45 min | 1 | 0 |
 | Birmingham | Tue 22.12. 10:57 | 4 h 45 min | 1 | 0 |
-| Heidelberg | Tue 22.12. 11:58 | 4 h 42 min | 1 | 0 |
 | Bristol | Tue 22.12. 10:59 | 4 h 47 min | 1 | 0 |
 | Bochum | Tue 22.12. 12:02 | 5 h 40 min | 2 | 0 |
 | Lucerne | Tue 22.12. 12:05 | 4 h 45 min | 1 | 0 |
+| Caen | Tue 22.12. 12:06 | 2 h 07 min | 0 | 0 |
 | Zwolle | Tue 22.12. 12:11 | 5 h 49 min | 1 | 0 |
 | Dortmund | Tue 22.12. 12:14 | 5 h 52 min | 2 | 0 |
 | York | Tue 22.12. 11:16 | 5 h 04 min | 1 | 0 |
 | Torino | Tue 22.12. 12:20 | 5 h 35 min | 0 | 0 |
+| Heidelberg | Tue 22.12. 12:33 | 4 h 40 min | 1 | 0 |
 | Toulouse | Tue 22.12. 12:35 | 5 h 29 min | 1 | 0 |
 | Nice | Tue 22.12. 12:37 | 6 h 33 min | 1 | 0 |
 | Irun | Tue 22.12. 12:38 | 5 h 32 min | 1 | 0 |
@@ -222,6 +221,7 @@ _Night trains and night buses left out; night ferries still used._
 | Bradford | Tue 22.12. 12:31 | 6 h 19 min | 2 | 0 |
 | Swansea | Tue 22.12. 12:33 | 6 h 21 min | 1 | 0 |
 | Newcastle | Tue 22.12. 12:37 | 6 h 25 min | 2 | 0 |
+| Cherbourg | Tue 22.12. 13:42 | 3 h 43 min | 1 | 0 |
 | Groningen | Tue 22.12. 13:42 | 7 h 20 min | 2 | 0 |
 | Barcelona | Tue 22.12. 13:49 | 6 h 53 min | 0 | 0 |
 | Milan | Tue 22.12. 13:56 | 7 h 11 min | 1 | 0 |
@@ -258,18 +258,19 @@ _Night trains and night buses left out; night ferries still used._
 | Ayr | Tue 22.12. 16:24 | 10 h 12 min | 2 | 0 |
 | Ancona | Tue 22.12. 17:34 | 10 h 04 min | 1 | 0 |
 | Leipzig | Tue 22.12. 17:47 | 10 h 31 min | 2 | 0 |
+| Pisa | Tue 22.12. 17:51 | 10 h 21 min | 3 | 0 |
 | Aberdeen | Tue 22.12. 17:06 | 10 h 54 min | 1 | 0 |
+| Livorno | Tue 22.12. 18:11 | 10 h 41 min | 3 | 0 |
 | Dresden | Tue 22.12. 18:27 | 11 h 11 min | 2 | 0 |
 | Bolzano | Tue 22.12. 18:31 | 11 h 01 min | 2 | 0 |
 | Linz | Tue 22.12. 18:34 | 12 h 12 min | 4 | 0 |
 | Rostock | Tue 22.12. 18:36 | 11 h 20 min | 2 | 0 |
-| Pisa | Tue 22.12. 18:37 | 11 h 07 min | 2 | 0 |
 | Hannover | Tue 22.12. 18:49 | 12 h 27 min | 2 | 0 |
 | Valencia | Tue 22.12. 19:02 | 12 h 06 min | 1 | 0 |
-| Livorno | Tue 22.12. 19:24 | 11 h 54 min | 2 | 0 |
 | Trieste | Tue 22.12. 19:27 | 11 h 57 min | 1 | 0 |
 | Kolding | Tue 22.12. 19:47 | 12 h 31 min | 2 | 0 |
 | Naples | Tue 22.12. 19:48 | 12 h 18 min | 2 | 0 |
+| Udine | Tue 22.12. 19:51 | 12 h 21 min | 2 | 0 |
 | Holyhead | Tue 22.12. 18:54 | 12 h 42 min | 1 | 0 |
 | Stranraer | Tue 22.12. 18:57 | 12 h 45 min | 3 | 0 |
 | Burgos | Tue 22.12. 20:16 | 13 h 10 min | 4 | 0 |
@@ -288,7 +289,6 @@ _Night trains and night buses left out; night ferries still used._
 | Malaga | Tue 22.12. 22:17 | 15 h 21 min | 3 | 0 |
 | Santiago de Compostela | Tue 22.12. 22:19 | 15 h 23 min | 2 | 0 |
 | Graz | Tue 22.12. 22:19 | 15 h 57 min | 4 | 0 |
-| Udine | Tue 22.12. 22:37 | 15 h 07 min | 2 | 0 |
 | Brno | Tue 22.12. 22:41 | 16 h 19 min | 4 | 0 |
 | Malmö | Tue 22.12. 22:55 | 15 h 39 min | 3 | 0 |
 | Aalborg | Tue 22.12. 22:59 | 15 h 43 min | 4 | 0 |
@@ -398,7 +398,7 @@ _Night trains and night buses left out; night ferries still used._
 | Istanbul | Fri 25.12. 08:00 | 70 h 40 min | 4 | 1 |
 | Chania | Fri 25.12. 07:00 | 70 h 30 min | 4 | 0 |
 | Kemijärvi | Fri 25.12. 08:50 | 72 h 34 min | 5 | 1 |
-| Plovdiv | Fri 25.12. 09:15 | 72 h 55 min | 4 | 2 |
+| Plovdiv | Fri 25.12. 10:32 | 74 h 12 min | 5 | 1 |
 | Kolari | Fri 25.12. 10:55 | 74 h 39 min | 4 | 0 |
 | Ivalo | Fri 25.12. 12:00 | 75 h 44 min | 5 | 0 |
 | Izmir | Sat 26.12. 10:01 | 96 h 41 min | 6 | 1 |
@@ -606,10 +606,10 @@ _Fastest: 22 h 48 min, arrive Wed 23.12. 05:00, 2 changes, 0 hotel nights_
 - Wed 23.12. 01:30 → Wed 23.12. 05:00  **Holyhead → Dublin**  Irish Ferries 01:30  (night)
 
 ### Dublin — fewest changes
-_Fewest changes: 31 h 01 min, arrive Wed 23.12. 14:30, 1 changes, 0 hotel nights_
+_Fewest changes: 28 h 32 min, arrive Wed 23.12. 14:30, 1 changes, 0 hotel nights_
 
-- Tue 22.12. 08:29 → Tue 22.12. 11:52  **Paris → Cherbourg**  TER
-- Wait 7 h 38 min in Cherbourg
+- Tue 22.12. 10:58 → Tue 22.12. 14:05  **Paris → Cherbourg**  TER
+- Wait 5 h 25 min in Cherbourg
 - Tue 22.12. 19:30 → Wed 23.12. 14:30  **Cherbourg → Dublin**  Irish Ferries 19:30  (night)
 
 ### Ljubljana
@@ -628,14 +628,13 @@ _Fewest changes: 24 h 36 min, arrive Wed 23.12. 16:31, 1 changes, 1 hotel nights
 - Wed 23.12. 10:16 → Wed 23.12. 16:31  **Munich → Ljubljana**  IC
 
 ### Ljubljana — fewest hotel nights
-_Fewest hotel nights: 29 h 35 min, arrive Wed 23.12. 13:05, 3 changes, 0 hotel nights_
+_Fewest hotel nights: 26 h 30 min, arrive Wed 23.12. 10:00, 3 changes, 0 hotel nights_
 
 - Tue 22.12. 07:30 → Tue 22.12. 14:11  **Paris → Milan**  FR
-- Tue 22.12. 14:34 → Tue 22.12. 15:42  **Milan → Bologna**  FR
-- Wait 12 h 43 min in Bologna
-- Wed 23.12. 04:25 → Wed 23.12. 09:57  **Bologna → Trieste**  IC  (night)
-- Wait 1 h 33 min in Trieste
-- Wed 23.12. 11:30 → Wed 23.12. 13:05  **Trieste → Ljubljana**  FlixBus 11:30
+- Tue 22.12. 14:44 → Tue 22.12. 17:12  **Milan → Venice**  FR
+- Wait 11 h 34 min in Venice
+- Wed 23.12. 04:46 → Wed 23.12. 08:04  **Venice → Trieste**  RV  (night)
+- Wed 23.12. 08:35 → Wed 23.12. 10:00  **Trieste → Ljubljana**  FlixBus 08:35
 
 ### Stockholm
 _Fastest: 25 h 27 min, arrive Wed 23.12. 08:43, 4 changes, 0 hotel nights_
@@ -666,10 +665,10 @@ _Fastest: 25 h 46 min, arrive Wed 23.12. 07:58, 3 changes, 0 hotel nights_
 - Wed 23.12. 05:50 → Wed 23.12. 07:58  **Dublin → Belfast**  rail
 
 ### Belfast — fewest changes
-_Fewest changes: 33 h 31 min, arrive Wed 23.12. 17:00, 2 changes, 0 hotel nights_
+_Fewest changes: 31 h 02 min, arrive Wed 23.12. 17:00, 2 changes, 0 hotel nights_
 
-- Tue 22.12. 08:29 → Tue 22.12. 11:52  **Paris → Cherbourg**  TER
-- Wait 7 h 38 min in Cherbourg
+- Tue 22.12. 10:58 → Tue 22.12. 14:05  **Paris → Cherbourg**  TER
+- Wait 5 h 25 min in Cherbourg
 - Tue 22.12. 19:30 → Wed 23.12. 14:30  **Cherbourg → Dublin**  Irish Ferries 19:30  (night)
 - Wed 23.12. 14:50 → Wed 23.12. 17:00  **Dublin → Belfast**  rail
 
