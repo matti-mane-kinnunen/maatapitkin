@@ -5910,3 +5910,17 @@ legs:
   - {from: Malmö, to: Hamburg, service: "IC", mode: train, runs: "fri", times: ["14:40-21:32"], query: "*", checked: 2026-12-14, source: transitous}
   - {from: Malmö, to: Hamburg, service: "IC", mode: train, runs: "mon-thu,sun", times: ["15:55-21:55"], query: "*", checked: 2026-12-14, source: transitous}
   - {from: Malmö, to: Hamburg, service: "IC", mode: train, runs: "sun", times: ["21:55-05:05"], query: "*", checked: 2026-12-14, source: transitous}
+  - {from: Montpellier, to: Lyon, service: "TGV INOUI", mode: train, times: ["06:25-08:24", "10:00-11:48", "11:29-13:20", "13:56-15:50", "14:54-16:49", "16:40-18:20",
+      "18:02-19:50"], query: "*", checked: 2026-12-15, source: transitous}
+  - {from: Montpellier, to: Lyon, service: "TGV INOUI", mode: train, runs: "fri", times: ["11:59-13:49"], query: "*", checked: 2026-12-15, source: transitous}
+  - {from: Montpellier, to: Lyon, service: "TGV INOUI", mode: train, runs: "fri,sat,sun", times: ["09:02-10:50"], query: "*", checked: 2026-12-15, source: transitous}
+  - {from: Montpellier, to: Lyon, service: "TGV INOUI", mode: train, runs: "mon-fri,sat", times: ["19:59-21:38"], query: "*", checked: 2026-12-15, source: transitous}
+  - {from: Montpellier, to: Lyon, service: "TGV INOUI", mode: train, runs: "sun", times: ["20:04-21:56"], query: "*", checked: 2026-12-15, source: transitous}
+  - {from: Lyon, to: Montpellier, service: "TGV INOUI", mode: train, times: ["11:06-12:55", "11:11-12:54", "12:10-14:02", "12:50-14:09", "14:35-16:24", "17:10-19:03",
+      "18:10-20:02", "20:10-22:02"], query: "*", checked: 2026-12-15, source: transitous}
+  - {from: Lyon, to: Montpellier, service: "TGV INOUI", mode: train, runs: "fri,sat,sun", times: ["10:07-11:57"], query: "*", checked: 2026-12-15, source: transitous}
+  - {from: Lyon, to: Montpellier, service: "TGV INOUI", mode: train, runs: "mon-fri,sat", times: ["09:40-11:19"], query: "*", checked: 2026-12-15, source: transitous}
+  - {from: Lyon, to: Montpellier, service: "TGV INOUI", mode: train, runs: "mon-thu,sat,sun", times: ["06:39-08:34", "14:10-15:50"], query: "*", checked: 2026-12-15, source: transitous}
+  - {from: Lyon, to: Montpellier, service: "TGV INOUI", mode: train, runs: "sun", times: ["11:59-13:48", "16:36-18:29", "18:40-20:31"], query: "*", checked: 2026-12-15, source: transitous}
+  - {from: Strasbourg, to: Montpellier, service: "TGV INOUI", mode: train, times: ["06:47-12:55", "13:05-19:03"], query: "*", checked: 2026-12-15, source: transitous}
+  - {from: Montpellier, to: Strasbourg, service: "TGV INOUI", mode: train, times: ["06:25-12:24", "13:56-20:13"], query: "*", checked: 2026-12-15, source: transitous}
