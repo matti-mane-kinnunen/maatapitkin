@@ -152,3 +152,6 @@ wiki_credit_post: " – bidragydere, CC BY-SA"
 add_calendar: "Føj til kalender"
 calendar_title: "Hent rejsen som kalenderfil (.ics): hvert tog, hver færge og hotelnat, i lokal tid"
 ics_check: "Fra rejseplanlæggeren Maata pitkin. Tjek tiderne og book hos operatøren før rejsen."
+# timeline above the day-by-day list (Matti, 15.12.2026)
+tl_head: "Tidslinje"
+tl_stay: "hotel eller ophold"

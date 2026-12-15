@@ -105,6 +105,24 @@ h2 { font-size: 18px; margin: 22px 0 8px; }
 .day li.leg { border-color: var(--route); }
 .day li.stay { color: var(--muted); }
 .day li.visit { font-weight: 600; border-color: var(--stop); background: var(--soft); }
+.tl { margin: 6px 0 10px; }
+.tlsvg { width: 100%; max-width: 100%; height: auto; display: block; font-size: 14px; }
+.tlsvg .band { fill: var(--soft); }
+.tlsvg .grid { stroke: var(--line); stroke-width: 1; }
+.tlsvg .hr { fill: var(--muted); font-size: 12px; }
+.tlsvg .dl { fill: var(--fg); font-size: 12.5px; }
+.tlsvg .dl.pass { fill: var(--ok); font-weight: 600; }
+.tlsvg .stay rect, .tlleg .stayk { fill: var(--bg); stroke: var(--muted); stroke-width: 1; }
+.tlsvg .stay text { fill: var(--fg); font-size: 12px; }
+.tlsvg .wait { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 2 3; }
+.tl .leg { stroke-width: 7; stroke-linecap: butt; }
+.tl .leg.train { stroke: var(--route); }
+.tl .leg.night { stroke: var(--night); }
+.tl .leg.bus { stroke: var(--route); stroke-dasharray: 6 3; }
+.tl .leg.ferry { stroke: var(--cap); stroke-dasharray: 6 3; }
+.tlleg { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; color: var(--muted); margin-top: 4px; }
+.tlleg span { display: inline-flex; align-items: center; gap: 5px; }
+.tlleg svg { width: 26px; height: 10px; }
 .day li.wikislot { font-size: 13px; line-height: 1.45; border-left: 2px solid var(--line); padding-left: 10px; }
 .day li.wikislot summary { cursor: pointer; color: var(--muted); }
 .day li.wikislot p { margin: 4px 0 0; }
@@ -648,6 +666,9 @@ function planNow() {
    residence() ? T("how_flexi_res", { res: cname(residence()) }) : T("how_flexi")]
     .forEach(s => how.append(typeof s === "string" ? el("p", { class: "muted" }, s) : s));
   box.append(how);
+  // timeline (Matti, 15.12.2026): one row per day, 00-24 across, above the list
+  const passDays0 = new Map(f.days.map((d, i) => [d.day - router.startDay, i + 1]));
+  box.append(el("h2", {}, T("tl_head")), timeline(res, router, passDays0));
   // days
   box.append(el("h2", {}, T("day_by_day")));
   // Add to calendar, as the maps (IDEA-18; Matti, 15.12.2026): the whole trip as an .ics file, made here
@@ -742,6 +763,74 @@ function bahnUrl(from, to, t, router) {
   const id = n => encodeURIComponent(`A=1@L=${n}@`);
   return `https://www.bahn.de/buchung/fahrplan/suche#sts=true&so=${encodeURIComponent(from)}&zo=${encodeURIComponent(to)}` +
     `&soid=${id(a)}&zoid=${id(b)}&hd=${hd}&hza=D`;
+}
+
+// ---- timeline (Matti, 15.12.2026) ------------------------------------------------------------
+// The trip as a picture: one row per day, the hours across (most visitors are on phones, so rows
+// rather than one long strip). Trains, night trains, buses and ferries in the map's colours and line
+// styles; hotel nights and stays as blocks with the city; changes of an hour or more as a thin line.
+// Times are local at each place, as in the list. Each bar has a <title> (hover) with its times.
+function timeline(res, router, passDays) {
+  const steps = res.steps, legs = steps.filter(s => s.kind === "leg");
+  const wrap = el("div", { class: "tl" });
+  if (!legs.length) return wrap;
+  const d0 = dayNo(legs[0].dep), d1 = dayNo(Math.max(legs[legs.length - 1].arr - 1, legs[legs.length - 1].dep));
+  // drawn at the page's own width (1 unit = 1 px), so the text keeps its size on a phone
+  const W = Math.round(Math.max(300, Math.min(1100, ($("result").clientWidth || 800)))), narrow = W < 560;
+  const LW = narrow ? 84 : 140, RH = narrow ? 28 : 30, TOP = 22, X = t => LW + (t / R.DAY) * (W - LW - 4);
+  const H = TOP + (d1 - d0 + 1) * RH + 4;
+  const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, class: "tlsvg", role: "img", "aria-label": T("tl_head") });
+  for (const h of [0, 6, 12, 18, 24]) {           // hours across the top, with faint grid lines
+    svg.append(sv("line", { x1: X(h * 60), x2: X(h * 60), y1: TOP - 4, y2: H - 4, class: "grid" }));
+    svg.append(sv("text", { x: X(h * 60), y: TOP - 8, class: "hr", "text-anchor": h === 0 ? "start" : h === 24 ? "end" : "middle" }, narrow ? String(h) : pad(h) + ":00"));
+  }
+  for (let d = d0; d <= d1; d++) {                // the day rows, labelled as the list
+    const y = TOP + (d - d0) * RH;
+    if ((d - d0) % 2) svg.append(sv("rect", { x: 0, y, width: W, height: RH, class: "band" }));
+    const lab = sv("text", { x: 4, y: y + RH / 2 + 5, class: "dl" + (passDays.has(d) ? " pass" : "") },
+      narrow ? dateOf(router, d * R.DAY) : `${d - d0 + 1} · ${dateOf(router, d * R.DAY)}`);
+    if (passDays.has(d)) lab.append(sv("title", {}, T("pass_day", { n: passDays.get(d) })));
+    svg.append(lab);
+  }
+  // an interval [a, b) in trip minutes, split into its day rows
+  const pieces = (a, b) => { const out = []; b = Math.max(b, a + 1);
+    for (let d = dayNo(a); d <= dayNo(b - 1); d++) out.push([d, Math.max(a, d * R.DAY) - d * R.DAY, Math.min(b, (d + 1) * R.DAY) - d * R.DAY]);
+    return out.filter(p => p[0] >= d0 && p[0] <= d1); };
+  const row = d => TOP + (d - d0) * RH;
+  for (const s of steps) {
+    if (s.kind === "stay" || (s.kind === "stopover" && s.asked !== 0)) {
+      for (const [d, a, b] of pieces(s.from, s.to)) {
+        const x = X(a), w = X(b) - X(a), y = row(d);
+        const g = sv("g", { class: "stay" });
+        g.append(sv("rect", { x, y: y + 6, width: Math.max(w, 1), height: RH - 12, rx: 3 }));
+        if (w > 40) g.append(sv("text", { x: x + 4, y: y + RH / 2 + 4 }, LN(s.place).slice(0, Math.floor((w - 6) / 6.5))));
+        g.append(sv("title", {}, s.kind === "stay" ? T("hotel_on_way", { place: LN(s.place) }) : `${LN(s.place)} · ${T("visit_nights", { n: s.nights })}`));
+        svg.append(g);
+      }
+    } else if (s.kind === "change" && s.to - s.from >= 60) {
+      for (const [d, a, b] of pieces(s.from, s.to))
+        svg.append(sv("line", { x1: X(a), x2: X(b), y1: row(d) + RH / 2, y2: row(d) + RH / 2, class: "wait" }));
+    } else if (s.kind === "leg") {
+      const l = s.leg, m = l.mode || "train";
+      const cls = m === "ferry" ? "ferry" : m === "bus" ? "bus" : l.night ? "night" : "train";
+      const tip = `${clk(s.dep)} ${LN(l.frm)} → ${LN(l.to)} ${clk(s.arr)} · ${l.service}${m !== "train" ? " (" + T("mode_" + m) + ")" : ""}`;
+      for (const [d, a, b] of pieces(s.dep, s.arr)) {
+        const y = row(d) + RH / 2, ln = sv("line", { x1: X(a), x2: Math.max(X(b), X(a) + 2), y1: y, y2: y, class: "leg " + cls });
+        ln.append(sv("title", {}, tip)); svg.append(ln);
+      }
+    }
+  }
+  const sw = (cls, label) => { const sp = el("span"), k = sv("svg", { viewBox: "0 0 26 10" });
+    k.append(sv("line", { x1: 2, y1: 5, x2: 24, y2: 5, class: "leg " + cls })); sp.append(k, document.createTextNode(label)); return sp; };
+  const legend = el("div", { class: "tlleg" });
+  const st = el("span"), k = sv("svg", { viewBox: "0 0 26 10" }); k.append(sv("rect", { x: 2, y: 1, width: 22, height: 8, rx: 2, class: "stayk" }));
+  st.append(k, document.createTextNode(T("tl_stay")));
+  const used = new Set(legs.map(s => { const m = s.leg.mode || "train"; return m === "ferry" || m === "bus" ? m : s.leg.night ? "night" : "train"; }));
+  for (const [c, w] of [["train", T("leg_train")], ["night", T("leg_night")], ["bus", T("mode_bus")], ["ferry", T("mode_ferry")]])
+    if (used.has(c)) legend.append(sw(c, w));                  // only what the trip uses
+  if (steps.some(s => s.kind === "stay" || (s.kind === "stopover" && s.asked !== 0))) legend.append(st);
+  wrap.append(svg, legend);
+  return wrap;
 }
 
 // ---- add to calendar (as the maps, IDEA-18) ---------------------------------------------------

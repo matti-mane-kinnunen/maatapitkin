@@ -152,3 +152,6 @@ wiki_credit_post: " – Autorinnen und Autoren, CC BY-SA"
 add_calendar: "In den Kalender"
 calendar_title: "Diese Reise als Kalenderdatei (.ics) laden: jeder Zug, jede Fähre und Hotelnacht, in Ortszeit"
 ics_check: "Vom Reiseplaner Maata pitkin. Zeiten vor der Reise prüfen und beim Anbieter buchen."
+# timeline above the day-by-day list (Matti, 15.12.2026)
+tl_head: "Zeitleiste"
+tl_stay: "Hotel oder Aufenthalt"

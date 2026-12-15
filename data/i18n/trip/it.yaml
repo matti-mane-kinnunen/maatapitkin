@@ -152,3 +152,6 @@ wiki_credit_post: " – autori, CC BY-SA"
 add_calendar: "Aggiungi al calendario"
 calendar_title: "Scarica il viaggio come file di calendario (.ics): ogni treno, traghetto e notte in albergo, in ora locale"
 ics_check: "Dal pianificatore di viaggio Maata pitkin. Controlla gli orari e prenota presso l’operatore prima di partire."
+# timeline above the day-by-day list (Matti, 15.12.2026)
+tl_head: "Cronologia"
+tl_stay: "albergo o soggiorno"

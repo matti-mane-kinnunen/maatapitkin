@@ -152,3 +152,6 @@ wiki_credit_post: " – kirjoittajat, CC BY-SA"
 add_calendar: "Lisää kalenteriin"
 calendar_title: "Lataa matka kalenteritiedostona (.ics): jokainen juna, lautta ja hotelliyö paikallisin ajoin"
 ics_check: "Maata pitkin -matkasuunnittelijasta. Tarkista ajat ja varaa liikennöitsijältä ennen matkaa."
+# timeline above the day-by-day list (Matti, 15.12.2026)
+tl_head: "Aikajana"
+tl_stay: "hotelli tai oleskelu"

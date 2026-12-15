@@ -152,3 +152,6 @@ wiki_credit_post: " – contributeurs, CC BY-SA"
 add_calendar: "Ajouter à l’agenda"
 calendar_title: "Télécharger ce voyage en fichier agenda (.ics) : chaque train, ferry et nuit d’hôtel, en heure locale"
 ics_check: "Depuis le planificateur de voyage Maata pitkin. Vérifiez les horaires et réservez auprès de l’opérateur avant de partir."
+# timeline above the day-by-day list (Matti, 15.12.2026)
+tl_head: "Chronologie"
+tl_stay: "hôtel ou séjour"
