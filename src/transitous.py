@@ -42,6 +42,48 @@ def get(path: str, params: dict) -> dict:
 _plan_path = None
 
 
+# What the answers say about bikes and seat reservations, per feed (Matti, 15.12.2026): counted once per
+# trip, to see which countries' data fills these fields before the planner relies on them.
+ATTRS: dict = {}
+
+
+def note_attributes(res: dict) -> None:
+    for it in res.get("itineraries", []) or []:
+        for l in it.get("legs", []) or []:
+            if l.get("mode") in ("WALK", None) or not l.get("tripId"):
+                continue
+            feed = str((l.get("from") or {}).get("stopId") or "?").split("_")[0] or "?"
+            a = ATTRS.setdefault(feed, {"trips": set(), "bike": {}, "res": {}, "ex": {}})
+            if l["tripId"] in a["trips"]:
+                continue
+            a["trips"].add(l["tripId"])
+            b = "yes" if l.get("bikesAllowed") is True else "no" if l.get("bikesAllowed") is False else "missing"
+            r = str(l.get("reservation") or "missing")
+            a["bike"][b] = a["bike"].get(b, 0) + 1
+            a["res"][r] = a["res"].get(r, 0) + 1
+            for k in (f"bike {b}", f"reservation {r}"):
+                ex = a["ex"].setdefault(k, [])
+                name = label(l)
+                if len(ex) < 3 and name and name not in ex:
+                    ex.append(name)
+
+
+def attributes_report() -> list[str]:
+    """Lines for the end of the lookup log: per feed, the trips seen and what they say."""
+    if not ATTRS:
+        return []
+    out = ["Bike and reservation data in the answers (each trip counted once; 'no' may mean 'not filled in'):",
+           f"  {'feed':<18} {'trips':>6}  bikes yes / no / missing   reservation"]
+    for feed, a in sorted(ATTRS.items(), key=lambda kv: -len(kv[1]["trips"])):
+        bk = a["bike"]
+        res = ", ".join(f"{k.lower()} {v}" for k, v in sorted(a["res"].items(), key=lambda kv: -kv[1]))
+        out.append(f"  {feed:<18} {len(a['trips']):>6}  {bk.get('yes', 0):>5} / {bk.get('no', 0):>4} / {bk.get('missing', 0):>4}      {res}")
+        for k in ("bike yes", "reservation COMPULSORY", "reservation RECOMMENDED"):
+            if a["ex"].get(k):
+                out.append(f"      {k.lower()}: e.g. {', '.join(a['ex'][k])}")
+    return out
+
+
 def plan(params: dict) -> dict:
     """Call the MOTIS plan endpoint, discovering which API version the server speaks."""
     global _plan_path
@@ -51,6 +93,10 @@ def plan(params: dict) -> dict:
         try:
             res = get(path, params)
             _plan_path = path
+            try:
+                note_attributes(res)
+            except Exception:                 # counting must never stop a lookup
+                pass
             return res
         except urllib.error.HTTPError as e:
             last = e
