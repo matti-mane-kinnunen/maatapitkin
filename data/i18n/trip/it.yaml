@@ -148,3 +148,7 @@ times_local: "Gli orari sono locali. Provengono da una settimana tipo; verifica 
 wiki_about: "Su {place}"
 wiki_credit_pre: "Testo: "
 wiki_credit_post: " – autori, CC BY-SA"
+# add to calendar, as the maps (Matti, 15.12.2026)
+add_calendar: "Aggiungi al calendario"
+calendar_title: "Scarica il viaggio come file di calendario (.ics): ogni treno, traghetto e notte in albergo, in ora locale"
+ics_check: "Dal pianificatore di viaggio Maata pitkin. Controlla gli orari e prenota presso l’operatore prima di partire."

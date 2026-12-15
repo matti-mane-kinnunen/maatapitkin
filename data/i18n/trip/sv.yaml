@@ -148,3 +148,7 @@ times_local: "Tiderna är lokala. Tiderna kommer från en typisk vecka; kontroll
 wiki_about: "Om {place}"
 wiki_credit_pre: "Text: "
 wiki_credit_post: " – skribenter, CC BY-SA"
+# add to calendar, as the maps (Matti, 15.12.2026)
+add_calendar: "Lägg till i kalendern"
+calendar_title: "Ladda ner resan som kalenderfil (.ics): varje tåg, färja och hotellnatt, i lokal tid"
+ics_check: "Från reseplaneraren Maata pitkin. Kontrollera tiderna och boka hos operatören före resan."

@@ -148,3 +148,7 @@ times_local: "Die Zeiten sind Ortszeiten. Sie stammen aus einer typischen Woche;
 wiki_about: "Über {place}"
 wiki_credit_pre: "Text: "
 wiki_credit_post: " – Autorinnen und Autoren, CC BY-SA"
+# add to calendar, as the maps (Matti, 15.12.2026)
+add_calendar: "In den Kalender"
+calendar_title: "Diese Reise als Kalenderdatei (.ics) laden: jeder Zug, jede Fähre und Hotelnacht, in Ortszeit"
+ics_check: "Vom Reiseplaner Maata pitkin. Zeiten vor der Reise prüfen und beim Anbieter buchen."

@@ -148,3 +148,7 @@ times_local: "Ajat ovat paikallista aikaa. Ajat ovat tyypilliseltä viikolta; ta
 wiki_about: "Tietoa: {place}"
 wiki_credit_pre: "Teksti: "
 wiki_credit_post: " – kirjoittajat, CC BY-SA"
+# add to calendar, as the maps (Matti, 15.12.2026)
+add_calendar: "Lisää kalenteriin"
+calendar_title: "Lataa matka kalenteritiedostona (.ics): jokainen juna, lautta ja hotelliyö paikallisin ajoin"
+ics_check: "Maata pitkin -matkasuunnittelijasta. Tarkista ajat ja varaa liikennöitsijältä ennen matkaa."

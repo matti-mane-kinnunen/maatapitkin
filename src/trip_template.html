@@ -650,6 +650,10 @@ function planNow() {
   box.append(how);
   // days
   box.append(el("h2", {}, T("day_by_day")));
+  // Add to calendar, as the maps (IDEA-18; Matti, 15.12.2026): the whole trip as an .ics file, made here
+  const cal = el("button", { type: "button", class: "cal", title: T("calendar_title") }, T("add_calendar"));
+  cal.onclick = () => downloadIcs(res, date);
+  const calP = el("p"); calP.append(cal); box.append(calP);
   const passDays = new Map(f.days.map((d, i) => [d.day - router.startDay, i + 1]));
   let cur = null, ul = null;
   const stretches = railStretches(res.steps);
@@ -738,6 +742,46 @@ function bahnUrl(from, to, t, router) {
   const id = n => encodeURIComponent(`A=1@L=${n}@`);
   return `https://www.bahn.de/buchung/fahrplan/suche#sts=true&so=${encodeURIComponent(from)}&zo=${encodeURIComponent(to)}` +
     `&soid=${id(a)}&zoid=${id(b)}&hd=${hd}&hza=D`;
+}
+
+// ---- add to calendar (as the maps, IDEA-18) ---------------------------------------------------
+// Step times are local clock minutes from the first travel day at each place; the file carries UTC,
+// worked out with the place's time zone (Router's utcOffset, as the build). Text: escaped, folded (RFC 5545).
+const icsTime = ms => new Date(ms).toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+const icsText = x => String(x).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n");
+const icsFold = line => {
+  const enc = new TextEncoder(), out = []; let cur = "", n = 0;
+  for (const ch of line) { const b = enc.encode(ch).length; if (n + b > 74) { out.push(cur); cur = " "; n = 1; } cur += ch; n += b; }
+  out.push(cur); return out.join("\r\n");
+};
+function icsFor(res) {
+  const n = network(), sd = res.startDay;
+  const utc = (t, place) => { const dn = sd + Math.floor(t / R.DAY), c = ((t % R.DAY) + R.DAY) % R.DAY;
+    return ((dn * R.DAY + c) - R.utcOffset(n, place, dn, c)) * 60000; };
+  const now = icsTime(Date.now()), note = `${T("ics_check")}\n${location.href}`, ev = [];
+  const add = (start, end, summary, where, desc) => ev.push(["BEGIN:VEVENT", `UID:${now}-${ev.length}@maatapitkin-trip`, `DTSTAMP:${now}`,
+    `DTSTART:${icsTime(start)}`, `DTEND:${icsTime(Math.max(end, start + 60000))}`, `SUMMARY:${icsText(summary)}`,
+    `LOCATION:${icsText(where)}`, `DESCRIPTION:${icsText(desc)}`, "END:VEVENT"]);
+  let last = null;
+  for (const s of res.steps) {
+    if (s.kind === "leg") {
+      const l = s.leg, m = l.mode || "train";
+      add(utc(s.dep, l.frm), utc(s.arr, l.to), `${l.service ? l.service + " " : ""}${LN(l.frm)} → ${LN(l.to)}`, LN(l.frm),
+        `${m !== "train" ? T("mode_" + m) + " · " : ""}${clk(s.dep)} → ${clk(s.arr)}${l.night ? T("overnight") : ""}\n${note}`);
+      last = s;
+    } else if (last && (s.kind === "stay" || (s.kind === "stopover" && s.asked !== 0))) {
+      add(utc(s.from, s.place), utc(s.to, s.place), s.kind === "stay" ? T("hotel_on_way", { place: LN(s.place) })
+        : `${LN(s.place)} · ${T("visit_nights", { n: s.nights })}`, LN(s.place), note);
+    }
+  }
+  const name = [S.start, ...S.stops.map(x => x.place), S.end].map(LN).join(" → ");
+  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Maata pitkin//Trip planner//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+    `X-WR-CALNAME:${icsText(name)}`, ...ev.flat(), "END:VCALENDAR"].map(icsFold).join("\r\n") + "\r\n";
+}
+function downloadIcs(res, date) {
+  const blob = new Blob([icsFor(res)], { type: "text/calendar;charset=utf-8" });
+  const a = el("a", { href: URL.createObjectURL(blob), download: `trip-${slug(S.start)}-${date}.ics` });
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 
 // ---- link ---------------------------------------------------------------------------------------

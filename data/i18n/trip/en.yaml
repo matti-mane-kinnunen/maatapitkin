@@ -171,3 +171,7 @@ times_local: "Times are local. Times come from a typical week; check the exact t
 wiki_about: "About {place}"
 wiki_credit_pre: "Text: "
 wiki_credit_post: " contributors, CC BY-SA"
+# add to calendar, as the maps (Matti, 15.12.2026)
+add_calendar: "Add to calendar"
+calendar_title: "Download this journey as a calendar file (.ics): every train, ferry and hotel night, in local times"
+ics_check: "From the Maata pitkin trip planner. Check the times and book with the operator before you travel."
