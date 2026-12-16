@@ -160,3 +160,12 @@ tl_waits: "väntan vid byten"
 
 app_update: "En nyare version av planeraren finns."
 app_reload: "Ladda om"
+# CO2, share, change of station, timetable change (Matti, 16.12.2026)
+co2_line: "Cirka {kg} kg CO2 med tåg, färja och buss. Samma stopp med flyg (sträckor över 300 km): cirka {fly} kg."
+co2_note: "Grovt: fågelvägen; starter och landningar räknas inte extra, så flyget är snarare ännu sämre."
+co2_source: "Faktorer: Chalmers / Klimatsmart semester"
+share: "Dela"
+link_copied: "Länken kopierad"
+station_change: "I {place} byter du station – planen ger minst {min} min."
+tt_change: "Din resa går över det årliga tidtabellsskiftet den {date}. Tiderna är från nuvarande tidtabell – kontrollera tågen närmare resan."
+tt_far: "Det är mer än två månader till resan. Tidtabellerna kan ändras – kontrollera tågen närmare resan."

@@ -160,3 +160,12 @@ tl_waits: "Warten beim Umsteigen"
 
 app_update: "Eine neuere Version des Planers ist bereit."
 app_reload: "Neu laden"
+# CO2, share, change of station, timetable change (Matti, 16.12.2026)
+co2_line: "Etwa {kg} kg CO2 mit Zug, Fähre und Bus. Dieselben Stationen geflogen (Strecken über 300 km): etwa {fly} kg."
+co2_note: "Grob: Luftlinien; Starts und Landungen zählen nicht extra, Fliegen ist also eher noch schlechter."
+co2_source: "Faktoren: Chalmers / Klimatsmart semester"
+share: "Teilen"
+link_copied: "Link kopiert"
+station_change: "In {place} wechselst du den Bahnhof – der Plan lässt mindestens {min} Min."
+tt_change: "Deine Reise liegt nach dem jährlichen Fahrplanwechsel am {date}. Die Zeiten stammen aus dem aktuellen Fahrplan – prüfe die Züge näher am Reisetermin."
+tt_far: "Bis zur Reise sind es mehr als zwei Monate. Fahrpläne ändern sich noch – prüfe die Züge näher am Reisetermin."

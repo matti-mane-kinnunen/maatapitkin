@@ -160,3 +160,12 @@ tl_waits: "odotusta vaihdoissa"
 
 app_update: "Suunnittelijasta on uudempi versio valmiina."
 app_reload: "Lataa uudelleen"
+# CO2, share, change of station, timetable change (Matti, 16.12.2026)
+co2_line: "Noin {kg} kg CO2 junalla, laivalla ja bussilla. Samat pysähdykset lentäen (yli 300 km:n osuudet): noin {fly} kg."
+co2_note: "Karkea arvio: linnuntiet; nousuja ja laskuja ei lasketa erikseen, joten lentäminen on pikemminkin vielä huonompi."
+co2_source: "Kertoimet: Chalmers / Klimatsmart semester"
+share: "Jaa"
+link_copied: "Linkki kopioitu"
+station_change: "{place}: vaihdat asemaa – suunnitelmassa on vähintään {min} min."
+tt_change: "Matkasi osuu vuosittaisen aikataulumuutoksen ({date}) jälkeen. Ajat ovat nykyisestä aikataulusta – tarkista junat lähempänä matkaa."
+tt_far: "Matkaan on yli kaksi kuukautta. Aikataulut voivat vielä muuttua – tarkista junat lähempänä matkaa."

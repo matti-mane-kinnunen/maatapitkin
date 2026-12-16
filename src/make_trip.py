@@ -194,8 +194,14 @@ def build(root: Path, site: Path, data: Path | None = None) -> Path:
             places[k]["db"] = v["db"]                 # DB station number, for the bahn.de links (as the maps, D-54)
         if v.get("capital"):
             places[k]["cap"] = 1
+        places[k]["la"], places[k]["lo"] = round(v["lat"], 3), round(v["lon"], 3)   # CO2 distances (Matti 16.12.2026)
+        if (v.get("min_transfer") or 0) >= 40:
+            places[k]["mt"] = v["min_transfer"]     # a change of station inside the city (Paris, London, Madrid, Istanbul)
+        if v.get("no_flights"):
+            places[k]["nf"] = 1
     w, h = make_map.size()
-    page_data = {"places": places, "vocab": vocab(data), "fares": fares(data),
+    settings = yaml.safe_load((data / "places.yaml").read_text()).get("settings") or {}
+    page_data = {"places": places, "vocab": vocab(data), "fares": fares(data), "co2": settings.get("co2"),
                  "examples": EXAMPLES, "i18n": texts(data), "display": display_names(data),
                  "goatcounter": (yaml.safe_load((data / "places.yaml").read_text()).get("settings") or {}).get("goatcounter")}
     tpl = (root / "src" / "trip_template.html").read_text().replace("<!--__HEAD__-->", head_tags(root, data))

@@ -673,6 +673,15 @@ function planNow() {
    residence() ? T("how_flexi_res", { res: cname(residence()) }) : T("how_flexi")]
     .forEach(s => how.append(typeof s === "string" ? el("p", { class: "muted" }, s) : s));
   box.append(how);
+  // the timetables are a typical week (Matti 16.12.2026): a trip across the yearly change (the second Sunday in
+  // December) or far ahead gets a reminder to check the trains nearer the date
+  { const iso = n => new Date(n * 864e5).toISOString().slice(0, 10);
+    const change = y => { const d = new Date(Date.UTC(y, 11, 1)); return Math.round(d / 864e5) + ((7 - d.getUTCDay()) % 7) + 7; };
+    const y = new Date(today * 864e5).getUTCFullYear(), next = change(y) > today ? change(y) : change(y + 1);
+    const d0 = router.startDay + dayNo(start), d1 = router.startDay + dayNo(end);
+    const fmt = n => { const d = new Date(n * 864e5); return `${d.getUTCDate()}.${d.getUTCMonth() + 1}.${d.getUTCFullYear()}`; };
+    if (d1 >= next) box.append(el("p", { class: "note" }, T("tt_change", { date: fmt(next) })));
+    else if (d0 > today + 60) box.append(el("p", { class: "note" }, T("tt_far"))); }
   // timeline (Matti, 15.12.2026): one row per day, 00-24 across, above the list
   const passDays0 = new Map(f.days.map((d, i) => [d.day - router.startDay, i + 1]));
   box.append(el("h2", {}, T("tl_head")), timeline(res, router, passDays0));
@@ -681,7 +690,15 @@ function planNow() {
   // Add to calendar, as the maps (IDEA-18; Matti, 15.12.2026): the whole trip as an .ics file, made here
   const cal = el("button", { type: "button", class: "cal", title: T("calendar_title") }, T("add_calendar"));
   cal.onclick = () => downloadIcs(res, date);
-  const calP = el("p"); calP.append(cal); box.append(calP);
+  // Share (Matti 16.12.2026): the phone's own share sheet; a computer copies the link
+  const share = el("button", { type: "button", class: "cal" }, T("share")), shareMsg = el("span", { class: "muted", role: "status" });
+  share.onclick = async () => {
+    const url = location.href;
+    try { if (navigator.share) { await navigator.share({ title: document.title, url }); return; } } catch (e) { if (e && e.name === "AbortError") return; }
+    try { await navigator.clipboard.writeText(url); shareMsg.textContent = " " + T("link_copied"); }
+    catch (e) { shareMsg.textContent = " " + url; }
+  };
+  const calP = el("p"); calP.append(cal, document.createTextNode(" "), share, shareMsg); box.append(calP);
   const passDays = new Map(f.days.map((d, i) => [d.day - router.startDay, i + 1]));
   let cur = null, ul = null;
   const stretches = railStretches(res.steps);
@@ -704,6 +721,9 @@ function planNow() {
         title: T("bahn_title") }, T("bahn_check", { from: LN(st.from), to: LN(st.to) }));
         b.append(a); ul.append(b); }
     } else if (s.kind === "stay") { head(s.from); ul.append(el("li", { class: "stay" }, T("hotel_on_way", { place: LN(s.place) }))); }
+    else if (s.kind === "change" && (D.places[s.place] || {}).mt && s.to > s.from) {   // a change of station (Paris, London ...)
+      head(s.from); ul.append(el("li", { class: "stay" }, T("station_change", { place: LN(s.place), min: D.places[s.place].mt }) +
+        (s.to - s.from >= 120 ? " " + T("wait_until", { place: LN(s.place), time: clk(s.to) }) + "." : ""))); }
     else if (s.kind === "change" && s.to - s.from >= 120) { head(s.from); ul.append(el("li", { class: "stay" }, T("wait_until", { place: LN(s.place), time: clk(s.to) }))); }
     else if (s.kind === "stopover") {
       head(s.from);
@@ -862,6 +882,37 @@ function travelSums(res) {
   if (waits > 0) parts.push(`${T("tl_waits")} ${hm(waits)}`);
   const p = el("p", { class: "tlsum" });
   p.append(el("b", {}, T("tl_moving", { d: hm(moving) })), document.createTextNode(" – " + parts.join(" · ")));
+  const c = co2Line(res);
+  if (!c) return p;
+  const box = el("div"); box.append(p, c); return box;
+}
+// CO2 (as the maps, IDEA-07, D-41, D-51; Matti 16.12.2026): the trip by train, ferry and bus against flying
+// the same stops. Each leg: factor x straight line x route_factor. The flights: one per stretch between the
+// trip's stops, straight line x the flight factor, only for stretches over 300 km (shorter ones nobody
+// flies: counted as travelled). Take-offs and landings are not counted extra, so flying is if anything worse.
+function co2Line(res) {
+  const C = D.co2; if (!C || !C.factors) return null;
+  const f = C.factors, P = D.places, rf = +(C.route_factor || 1.2), up = +(C.flight_uplift || 1), nordic = new Set(C.nordic_countries || []);
+  const km = (a, b) => { const p = P[a], q = P[b]; if (!p || !q || p.la == null || q.la == null) return 0;
+    const r = x => x * Math.PI / 180, h = Math.sin(r(q.la - p.la) / 2) ** 2 + Math.cos(r(p.la)) * Math.cos(r(q.la)) * Math.sin(r(q.lo - p.lo) / 2) ** 2;
+    return 6371 * 2 * Math.asin(Math.sqrt(h)); };
+  const legKg = l => { const m = l.mode || "train";
+    const k = m === "ferry" ? f.ferry : m === "bus" ? f.coach
+      : (f.rail_nordic != null && nordic.has((P[l.frm] || {}).c) && nordic.has((P[l.to] || {}).c)) ? f.rail_nordic : f.rail;
+    return k * km(l.frm, l.to) * rf; };
+  let trip = 0, fly = 0, from = null, stretch = 0;
+  const close = to => { if (from == null) return; const d = km(from, to);
+    fly += d > 300 && !(P[from] || {}).nf && !(P[to] || {}).nf ? d * up * f.flight : stretch; from = null; stretch = 0; };
+  for (const s of res.steps) {
+    if (s.kind === "leg") { const kg = legKg(s.leg); trip += kg; stretch += kg; if (from == null) from = s.leg.frm; }
+    else if (s.kind === "stopover" && s.asked !== 0) close(s.place);
+  }
+  const legs = res.steps.filter(s => s.kind === "leg"); if (legs.length) close(legs[legs.length - 1].leg.to);
+  const rnd = x => x < 100 ? Math.max(5, Math.round(x / 5) * 5) : Math.round(x / 10) * 10;
+  const p = el("p", { class: "tlsum" });
+  p.append(document.createTextNode(T("co2_line", { kg: rnd(trip), fly: rnd(fly) }) + " "));
+  const a = el("a", { href: C.source_url || "#", target: "_blank", rel: "noopener" }, T("co2_source"));
+  p.append(el("span", { class: "muted" }, T("co2_note") + " "), a);
   return p;
 }
 

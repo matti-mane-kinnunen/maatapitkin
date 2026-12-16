@@ -160,3 +160,12 @@ tl_waits: "ventetid ved skift"
 
 app_update: "En nyere version af planlæggeren er klar."
 app_reload: "Genindlæs"
+# CO2, share, change of station, timetable change (Matti, 16.12.2026)
+co2_line: "Omkring {kg} kg CO2 med tog, færge og bus. De samme stop med fly (strækninger over 300 km): omkring {fly} kg."
+co2_note: "Groft: afstande i luftlinje; start og landing tælles ikke ekstra, så fly er snarere endnu værre."
+co2_source: "Faktorer: Chalmers / Klimatsmart semester"
+share: "Del"
+link_copied: "Linket er kopieret"
+station_change: "I {place} skifter du station – planen giver mindst {min} min."
+tt_change: "Din rejse går over det årlige køreplansskift den {date}. Tiderne er fra den nuværende køreplan – tjek togene tættere på rejsen."
+tt_far: "Der er mere end to måneder til rejsen. Køreplanerne kan ændre sig – tjek togene tættere på rejsen."

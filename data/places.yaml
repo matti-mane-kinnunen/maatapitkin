@@ -37,7 +37,7 @@ settings:
       coach: 0.030           # diesel coach (29-32 in their report)
       ferry: 0.186           # ferry, standard value (emissions shared between passengers and freight by revenue)
       flight: 0.117          # scheduled flight, economy, standard jet fuel, incl. high-altitude effects (x1.5) and fuel production
-    nordic_countries: [FI, SE, NO]
+    nordic_countries: [FI, SE, "NO"]   # "NO" quoted: unquoted YAML reads it as false (fixed 16.12.2026)
     route_factor: 1.2        # tracks, roads and sea routes are about 20 % longer than the straight line
     flight_uplift: 1.0       # none: their flight factor is per straight-line (great-circle) km
 

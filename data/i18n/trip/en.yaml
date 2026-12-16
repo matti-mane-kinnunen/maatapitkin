@@ -184,3 +184,12 @@ tl_waits: "waiting at changes"
 # home-screen app: a newer build has arrived (16.12.2026)
 app_update: "A newer version of the planner is ready."
 app_reload: "Reload"
+# CO2, share, change of station, timetable change (Matti, 16.12.2026)
+co2_line: "About {kg} kg CO2 by train, ferry and bus. Flying the same stops (stretches over 300 km): about {fly} kg."
+co2_note: "Rough: straight-line distances; take-offs and landings are not counted extra, so flying is if anything worse."
+co2_source: "Factors: Chalmers / Klimatsmart semester"
+share: "Share"
+link_copied: "Link copied"
+station_change: "In {place} you change station – the plan allows at least {min} min."
+tt_change: "Your trip goes past the yearly timetable change on {date}. The times here are from the current timetable – check the trains nearer the date."
+tt_far: "Your trip is more than two months away. Timetables still change – check the trains nearer the date."
