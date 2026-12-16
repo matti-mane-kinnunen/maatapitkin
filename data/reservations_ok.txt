@@ -1,0 +1,4 @@
+# Services check_reservations.py should not report: the timetable data says "reservation compulsory",
+# but a pass holder really pays no fee (or our rules handle it another way). One per line:
+#   A -> B | service      or just      service
+# and say why after #. (Matti, 16.12.2026)

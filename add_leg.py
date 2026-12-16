@@ -71,7 +71,8 @@ class Quit(Exception):
     pass
 
 
-LOG: dict = {"status": None, "places": [], "guesses": [], "fast": [], "answers": 0, "elsewhere": Counter()}       # what happened, for the --file summary
+LOG: dict = {"status": None, "places": [], "guesses": [], "fast": [], "answers": 0, "elsewhere": Counter(),
+             "compulsory": {}}   # (from, to, service, night) -> labels of trains Transitous marks as compulsory reservation       # what happened, for the --file summary
 
 
 def status(text: str) -> bool:
@@ -625,6 +626,10 @@ def handle(line: str, args) -> bool:
                 obs.setdefault(f"{clock(d)}-{clock(a)}", set()).add(key)
                 kinds[service_type(lab)] += 1
                 legs_seen.append(leg); nights.append(is_night(d, a))
+                # seat reservation compulsory, says the timetable data: check_reservations.py compares
+                # these with the fee rules in data/fares.yaml (Matti, 16.12.2026; D-80)
+                if leg.get("reservation") == "COMPULSORY" and leg.get("mode") not in ("BUS", "COACH"):
+                    LOG["compulsory"].setdefault((frm, to, service_type(lab), is_night(d, a)), set()).add(lab)
         if LOG["elsewhere"]:
             where = ", ".join(f"{n} ({k}×)" for n, k in LOG["elsewhere"].most_common(3))
             print(f"  Not counted - they don't start in {frm} or don't end in {to}: {where}")
@@ -968,6 +973,10 @@ def run_file(lines: list[str], args) -> None:
         print("\nNew places in data/places.yaml - check the station, country and capital flag:")
         for p in LOG["places"]:
             print(f"  {p}")
+    if LOG["compulsory"]:
+        print("\nCompulsory reservation in the timetable data (for check_reservations.py):")
+        for (f, t, s, n), labs in sorted(LOG["compulsory"].items()):
+            print(f"  {f} -> {t} | {s} | {'night' if n else 'day'} | {', '.join(sorted(labs)[:3])}")
     if good:
         if args.build:
             print()
