@@ -110,6 +110,7 @@ rules:
   - {service: "^F\\d", countries: ["NO", "NO"], fee: 9}   # "NO" quoted: unquoted YAML reads it as false
   # Romania: InterCity and InterRegio (also IR-N) - a seat reservation is compulsory, about EUR 1, made at the
   # station (Seat61, via Matti 16.12.2026; found by check_reservations.py)
+  - {service: "^(IC|IR|IR-N)\\b|^InterCity", countries: [RO, RO], night: true, fee: night_berth}   # a night train: a couchette from EUR 39 (Seat61, via Matti 16.12.2026)
   - {service: "^(IC|IR|IR-N)\\b|^InterCity", countries: [RO, RO], fee: 1}
   # No reservation fees (Matti 13.12.2026): Poland, Finland, Greece, Turkey and Ukraine day trains - no rule, covered free
   # Not covered by Interrail
