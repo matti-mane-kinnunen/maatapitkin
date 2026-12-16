@@ -968,10 +968,6 @@ def run_file(lines: list[str], args) -> None:
         print("\nNew places in data/places.yaml - check the station, country and capital flag:")
         for p in LOG["places"]:
             print(f"  {p}")
-    attrs = T.attributes_report()
-    if attrs:
-        print()
-        print("\n".join(attrs))
     if good:
         if args.build:
             print()

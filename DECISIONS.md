@@ -83,6 +83,11 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-73 | A backup schedule for the weekly run | 7.12.2026 | Accepted |
 | D-74 | The same journey on the other travel days, under the journey options | 8.12.2026 | Accepted |
 | D-75 | A trip planner page beside the maps (amends D-37) | 11.12.2026 | Accepted |
+| D-76 | Separate-ticket prices from Greenpeace's 2025 fare survey | 11.12.2026 | Accepted |
+| D-77 | Youth and senior travellers in the trip planner; 1st class left out | 11.12.2026 | Accepted |
+| D-78 | The cheapest route in the trip planner | 11.12.2026 | Accepted |
+| D-79 | The trip planner in seven languages | 13.12.2026 | Accepted |
+| D-80 | No "with a bike" option: Transitous' bike data is too patchy | 16.12.2026 | Accepted |
 
 ---
 
@@ -1861,6 +1866,36 @@ to find. The comparison roughly doubles the work for trips with fee trains; it r
 **Why.** One page for everyone, like the maps. A separate folder keeps the maps' own `check_i18n.py` as it is. fares.js keeps its English notes for trip.py and adds the same notes as keys (`noteKeys`) for the page.
 
 **Consequences.** New page texts need a key in en.yaml and ideally in the six other files. The translations were written by Claude; native speakers should check them. Next: the sentence reader in other languages (step 3), one language at a time – Swedish and German first, then Finnish.
+
+## D-80 No "with a bike" option: Transitous' bike data is too patchy
+**Date:** 16.12.2026 · **Status:** Accepted
+
+**Context.** Matti asked whether the trip planner could show trips on which a bike can be taken along.
+Transitous (MOTIS) has the means: the plan query takes `requireBikeTransport=true`, and every leg in the
+answer carries `bikesAllowed` (true/false) and `reservation` (NONE / COMPULSORY / …). To see how well the
+data fills these in, one weekly lookup (week of 22.12.2026) counted them per timetable feed, each trip once.
+
+**Findings.**
+- Bikes: only a few feeds fill the field in - the Netherlands (OpenOV: 1,783 of 2,004 trips "yes"),
+  Denmark (Rejseplanen: 1,194 of 1,295), Czech Republic (CZPTT: 393 of 559), Finland (digitraffic: 418 of
+  518), Berlin (VBB), Lithuania (LTG Link), the Provence TER. The big long-distance feeds say "no" to every
+  trip: Germany (DELFI: 3 "yes" of 6,472), SNCF, Trenitalia, SBB, ÖBB, Renfe, SJ - although many of their
+  trains do take bikes. `bikesAllowed: false` there means "not filled in"; the API has no "unknown".
+- Reservations: closer to useful. "Compulsory" is set for Trenitalia's EC / Frecciarossa, SNCF's TGV /
+  OUIGO / ICE, Eurostar, Nightjets (ÖBB, Czech, Slovak), Norway's long-distance trains, Romania's IR-N,
+  FlixBus and BlaBlaCar - in line with data/fares.yaml. But Renfe's AVE and SJ show "none" throughout,
+  so the field cannot replace the hand-made fee rules.
+
+**Decision.** No bike option in the planner or the maps. The counting code was removed again after the
+one run (it added some 230 lines to every lookup log).
+
+**Why.** A bike option would work in five or six countries and wrongly say "no bikes" across Germany,
+France, Italy, Switzerland and Spain - worse than no option. Filling the gaps by hand is far too much work.
+
+**Consequences.** Recheck in about a year (the feeds improve; the counting is easy to bring back from
+git: commit a45a4b9 "Lookup: count what Transitous says about bikes and seat reservations"). The
+reservation field could later be used to check fares.yaml (trains marked compulsory but given no fee
+by our rules) - not done now.
 
 ## Template for a new decision
 
