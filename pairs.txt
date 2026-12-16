@@ -1727,3 +1727,10 @@ Montpellier -> Lyon : *
 Lyon -> Montpellier : *
 Strasbourg -> Montpellier : *
 Montpellier -> Strasbourg : *
+
+# -- Storlien / Östersund / Sundsvall the way back (Matti 16.12.2026): Trondheim -> Sundsvall went via Stockholm
+Storlien -> Östersund : *
+Storlien -> Sundsvall : *
+Östersund -> Sundsvall : *
+Östersund -> Stockholm : *
+Sundsvall -> Stockholm : *
