@@ -157,3 +157,6 @@ tl_head: "Zeitleiste"
 tl_stay: "Hotel oder Aufenthalt"
 tl_moving: "Unterwegs zwischen den Städten {d}"
 tl_waits: "Warten beim Umsteigen"
+
+app_update: "Eine neuere Version des Planers ist bereit."
+app_reload: "Neu laden"

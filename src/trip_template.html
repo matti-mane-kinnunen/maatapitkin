@@ -139,6 +139,10 @@ header { position: relative; }
 .ex-en:empty { display: none; }
 .langw select { font: inherit; font-size: 13.5px; padding: 3px 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); }
 h1 { padding-right: 120px; }
+#appupd { position: fixed; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 50;
+  background: var(--fg); color: var(--bg); border-radius: 10px; padding: 8px 10px 8px 14px; box-shadow: 0 6px 24px rgba(0,0,0,.25);
+  display: flex; gap: 10px; align-items: center; font-size: 14px; max-width: 92vw; }
+#appupd button { font: inherit; font-weight: 600; border: 0; border-radius: 7px; padding: 5px 10px; background: var(--route); color: #fff; }
 </style>
 </head>
 <body>
@@ -975,6 +979,23 @@ langSel.addEventListener("change", () => {
   $("found").textContent = "";                    // the list keeps the visitor's own edits
   if ($("result").childNodes.length) plan();
 });
+
+// ---- home-screen app, works offline (src/trip_sw.js, Matti 16.12.2026) ----------------------------
+// The worker keeps this page and its data; scope "trip" = this page only, not the maps. Not on file://
+// (the page checks) - only on the site and on localhost. When a newer build arrives, the old page keeps
+// running and offers Reload; it never reloads by itself.
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+  const hadWorker = !!navigator.serviceWorker.controller;      // first visit: this page already is the newest
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (!hadWorker || $("appupd")) return;
+    const bar = el("div", { id: "appupd", role: "status" });
+    const btn = el("button", { type: "button" }, T("app_reload"));
+    btn.addEventListener("click", () => location.reload());
+    bar.append(el("span", {}, T("app_update")), btn);
+    document.body.appendChild(bar);
+  });
+  navigator.serviceWorker.register("trip-sw.js", { scope: "trip" }).catch(() => { /* no offline use, the page works as before */ });
+}
 
 // ---- start --------------------------------------------------------------------------------------
 applyLang(); drawBase(); setVB(); renderList();

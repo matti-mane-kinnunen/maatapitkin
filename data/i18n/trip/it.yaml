@@ -157,3 +157,6 @@ tl_head: "Cronologia"
 tl_stay: "albergo o soggiorno"
 tl_moving: "In viaggio tra le città {d}"
 tl_waits: "attesa ai cambi"
+
+app_update: "È pronta una versione più recente del pianificatore."
+app_reload: "Ricarica"

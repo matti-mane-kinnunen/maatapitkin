@@ -157,3 +157,6 @@ tl_head: "Aikajana"
 tl_stay: "hotelli tai oleskelu"
 tl_moving: "Matkalla kaupunkien välillä {d}"
 tl_waits: "odotusta vaihdoissa"
+
+app_update: "Suunnittelijasta on uudempi versio valmiina."
+app_reload: "Lataa uudelleen"

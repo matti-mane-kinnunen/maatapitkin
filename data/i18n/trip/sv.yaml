@@ -157,3 +157,6 @@ tl_head: "Tidslinje"
 tl_stay: "hotell eller vistelse"
 tl_moving: "På resande fot mellan städerna {d}"
 tl_waits: "väntan vid byten"
+
+app_update: "En nyare version av planeraren finns."
+app_reload: "Ladda om"

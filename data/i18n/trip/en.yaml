@@ -180,3 +180,7 @@ tl_head: "Timeline"
 tl_stay: "hotel or stay"
 tl_moving: "Travelling between the cities {d}"
 tl_waits: "waiting at changes"
+
+# home-screen app: a newer build has arrived (16.12.2026)
+app_update: "A newer version of the planner is ready."
+app_reload: "Reload"

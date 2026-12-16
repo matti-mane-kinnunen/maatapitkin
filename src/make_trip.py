@@ -68,6 +68,11 @@ def head_tags(root: Path, data: Path) -> str:
     tags = [f"<title>{e(TITLE)}</title>", f'<meta name="description" content="{e(DESC)}">',
             '<meta property="og:type" content="website">', f'<meta property="og:title" content="{e(OG_TITLE)}">',
             f'<meta property="og:description" content="{e(DESC)}">', '<meta name="twitter:card" content="summary_large_image">']
+    # the home-screen app (works offline): manifest and icons, written by offline_files()
+    tags += ['<link rel="manifest" href="trip.webmanifest">', '<link rel="icon" href="trip-icon-192.png" type="image/png">',
+             '<link rel="apple-touch-icon" href="trip-apple-touch-icon.png">',
+             f'<meta name="apple-mobile-web-app-title" content="{e(APP_SHORT)}">',
+             '<meta name="theme-color" content="#2b5d8a">']
     base = ((yaml.safe_load((data / "places.yaml").read_text()).get("settings") or {}).get("site_url") or "").rstrip("/") + "/"
     if base != "/":
         tags += [f'<meta property="og:url" content="{e(base + "trip.html")}">', f'<link rel="canonical" href="{e(base + "trip.html")}">']
@@ -133,6 +138,48 @@ def fares(data: Path) -> dict:
     return f
 
 
+APP_NAME = "Maata pitkin trip planner"
+APP_SHORT = "Trip planner"
+ICONS = ("trip-icon-192.png", "trip-icon-512.png", "trip-icon-maskable-512.png", "trip-apple-touch-icon.png")
+
+
+def offline_files(root: Path, site: Path) -> list[Path]:
+    """The trip page as a home-screen app that works without a network (Matti, 16.12.2026).
+
+    trip.webmanifest: name, icons (static/trip-*.png, made once by hand), opens trip.html on its own
+    without the browser's bars. trip-sw.js: a service worker for trip.html only (the page registers it
+    with scope "trip", so the maps are not touched). It keeps trip.html, router-data.js, the city texts
+    (wiki-*.json) and the icons, and answers from them first - the page opens at once, also with no
+    network. Its version is a hash of those files, so every build that changes them makes a new
+    worker: the browser fetches the new files the next time the page is opened online, and the page
+    then offers "Reload" (it never reloads by itself - the visitor may be typing)."""
+    import hashlib
+    for f in ICONS:                                   # make_map copies static/ too; this makes trip.html alone work
+        src = root / "static" / f
+        if src.exists():
+            (site / f).write_bytes(src.read_bytes())
+    files = ["trip.html", "router-data.js", *sorted(p.name for p in site.glob("wiki-*.json")),
+             *(f for f in ICONS if (site / f).exists()), "trip.webmanifest"]
+    manifest = {"name": APP_NAME, "short_name": APP_SHORT, "description": DESC,
+                "start_url": "trip.html", "scope": "trip.html", "id": "trip.html", "display": "standalone",
+                "background_color": "#ffffff", "theme_color": "#2b5d8a",
+                "icons": [{"src": "trip-icon-192.png", "sizes": "192x192", "type": "image/png"},
+                          {"src": "trip-icon-512.png", "sizes": "512x512", "type": "image/png"},
+                          {"src": "trip-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
+    mf = site / "trip.webmanifest"
+    mf.write_text(json.dumps(manifest, ensure_ascii=False, indent=1))
+    h = hashlib.sha256()
+    for f in files:
+        if (site / f).exists():
+            h.update(f.encode() + b"\0" + (site / f).read_bytes())
+    have = [f for f in files if (site / f).exists()]
+    sw = (root / "src" / "trip_sw.js").read_text()
+    sw = sw.replace('"__VERSION__"', json.dumps(h.hexdigest()[:16])).replace("[/*__FILES__*/]", json.dumps(have))
+    path = site / "trip-sw.js"
+    path.write_text(sw)
+    return [mf, path]
+
+
 def build(root: Path, site: Path, data: Path | None = None) -> Path:
     data = data or root / "data"
     P = yaml.safe_load((data / "places.yaml").read_text())["places"]
@@ -163,6 +210,7 @@ def build(root: Path, site: Path, data: Path | None = None) -> Path:
     path = site / "trip.html"
     path.write_text(page)
     wiki_files(data, places, site)
+    offline_files(root, site)                 # after everything it keeps: its version is their hash
     return path
 
 
