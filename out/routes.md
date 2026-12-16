@@ -80,8 +80,8 @@ _Night trains and night buses left out; night ferries still used._
 | Cardiff | Thu 24.12. 17:09 | 49 h 34 min | 8 | 1 (Köln) | +1 h 33 min |
 | Budapest | Thu 24.12. 18:28 | 49 h 53 min | 7 | 1 (Berlin) | +5 h 26 min |
 | Edinburgh | Thu 24.12. 19:33 | 51 h 58 min | 8 | 1 (Köln) | +2 h 01 min |
-| Rome | Thu 24.12. 20:40 | 52 h 05 min | 9 | 1 (Frankfurt) | +4 h 26 min |
-| Vatican | Thu 24.12. 21:20 | 52 h 45 min | 10 | 1 (Frankfurt) | +4 h 26 min |
+| Rome | Thu 24.12. 20:40 | 52 h 05 min | 8 | 1 (Frankfurt) | +4 h 26 min |
+| Vatican | Thu 24.12. 21:20 | 52 h 45 min | 9 | 1 (Frankfurt) | +4 h 26 min |
 | Monaco | Thu 24.12. 21:20 | 52 h 45 min | 8 | 1 (Köln) | +2 h 53 min |
 | Zagreb | Thu 24.12. 22:31 | 53 h 56 min | 7 | 1 (Berlin) | +3 h 06 min |
 | Ljubljana | Fri 25.12. 00:54 | 56 h 19 min | 6 | 1 (Hamburg) | +8 h 23 min |
@@ -95,17 +95,17 @@ _Night trains and night buses left out; night ferries still used._
 | Sarajevo | Fri 25.12. 20:55 | 76 h 20 min | 8 | 2 (Berlin, Zagreb) | +14 h 20 min |
 | Sofia | Fri 25.12. 22:00 | 76 h 25 min | 8 | 2 (Hamburg, Szeged) | +0 h 33 min |
 | Skopje | Fri 25.12. 21:45 | 77 h 10 min | 8 | 2 (Hamburg, Szeged) | same |
-| Tirana | Sat 26.12. 12:40 | 92 h 05 min | 8 | 2 (Hamburg, Rome) | +24 h 00 min |
+| Tirana | Sat 26.12. 12:40 | 92 h 05 min | 7 | 2 (Hamburg, Milan) | +24 h 00 min |
 | Belfast | Sat 26.12. 13:30 | 93 h 55 min | 10 | 3 (Hamburg, Ayr, Stranraer) | same |
-| Lisbon | Sat 26.12. 14:30 | 94 h 55 min | 11 | 3 (Köln, Barcelona, Santiago de Compostela) | +21 h 30 min |
 | Chisinau | Sat 26.12. 17:00 | 95 h 25 min | 7 | 3 (Hamburg, Budapest, Bucharest) | +18 h 00 min |
-| Athens | Sat 26.12. 17:30 | 95 h 55 min | 8 | 2 (Hamburg, Rome) | same |
+| Athens | Sat 26.12. 17:30 | 95 h 55 min | 7 | 2 (Hamburg, Milan) | same |
 | Algiers | Sat 26.12. 17:00 | 96 h 25 min | 6 | 2 (Hamburg, Marseille) | same |
 | Pristina | Sat 26.12. 17:30 | 96 h 55 min | 8 | 3 (Hamburg, Szeged, Belgrade) | +24 h 00 min |
+| Lisbon | Sat 26.12. 17:00 | 97 h 25 min | 10 | 3 (Hamburg, Montpellier, Madrid) | +24 h 00 min |
 | Rabat | Sat 26.12. 19:22 | 99 h 47 min | 11 | 3 (Hamburg, Montpellier, Madrid) | +24 h 00 min |
 | Valletta | Sat 26.12. 21:15 | 100 h 40 min | 9 | 3 (Hamburg, Rome, Syracuse) | same |
 | Tunis | Sat 26.12. 22:30 | 101 h 55 min | 7 | 3 (Hamburg, Rome, Palermo) | same |
-| Podgorica | Sun 27.12. 09:10 | 112 h 35 min | 9 | 3 (Hamburg, Rome, Tirana) | +27 h 26 min |
+| Podgorica | Sun 27.12. 09:10 | 112 h 35 min | 8 | 3 (Hamburg, Milan, Tirana) | +27 h 26 min |
 | Ankara | Sun 27.12. 11:32 | 112 h 57 min | 10 | 4 (Hamburg, Szeged, Sofia, Istanbul) | +22 h 16 min |
 
 ## Leaving from 05:00 instead of 17:00
@@ -190,7 +190,7 @@ _Night trains and night buses left out; night ferries still used._
 | Odense | Wed 23.12. 14:59 | 22 h 24 min | 4 | 0 |
 | Visby | Wed 23.12. 15:00 | 22 h 25 min | 3 | 0 |
 | Kiruna | Wed 23.12. 15:03 | 22 h 43 min | 4 | 0 |
-| Kolding | Wed 23.12. 16:11 | 23 h 36 min | 5 | 0 |
+| Kolding | Wed 23.12. 15:46 | 23 h 11 min | 4 | 0 |
 | Aarhus | Wed 23.12. 16:38 | 24 h 03 min | 4 | 0 |
 | Luleå | Wed 23.12. 17:34 | 25 h 14 min | 4 | 0 |
 | Storlien | Wed 23.12. 18:27 | 25 h 52 min | 3 | 0 |
@@ -281,12 +281,12 @@ _Night trains and night buses left out; night ferries still used._
 | Montpellier | Thu 24.12. 14:09 | 45 h 34 min | 8 | 0 |
 | Avignon | Thu 24.12. 14:09 | 45 h 34 min | 9 | 0 |
 | Genoa | Thu 24.12. 14:18 | 45 h 43 min | 9 | 0 |
+| Venice | Thu 24.12. 14:25 | 45 h 50 min | 4 | 0 |
 | Florence | Thu 24.12. 14:39 | 46 h 04 min | 10 | 0 |
 | Hendaye | Thu 24.12. 14:47 | 46 h 12 min | 7 | 0 |
 | Aix en Provence | Thu 24.12. 14:47 | 46 h 12 min | 9 | 0 |
 | Brest | Thu 24.12. 14:50 | 46 h 15 min | 8 | 0 |
 | Leicester | Thu 24.12. 14:06 | 46 h 31 min | 9 | 0 |
-| Venice | Thu 24.12. 15:12 | 46 h 37 min | 9 | 0 |
 | Kaunas | Thu 24.12. 16:20 | 46 h 45 min | 9 | 0 |
 | Maribor | Thu 24.12. 15:25 | 46 h 50 min | 7 | 0 |
 | Birmingham | Thu 24.12. 14:27 | 46 h 52 min | 9 | 0 |
@@ -309,14 +309,14 @@ _Night trains and night buses left out; night ferries still used._
 | Liverpool | Thu 24.12. 15:23 | 47 h 48 min | 9 | 0 |
 | Donostia | Thu 24.12. 16:42 | 48 h 07 min | 9 | 0 |
 | Pécs | Thu 24.12. 16:47 | 48 h 12 min | 7 | 0 |
+| Udine | Thu 24.12. 16:51 | 48 h 16 min | 5 | 0 |
 | Bradford | Thu 24.12. 16:01 | 48 h 26 min | 10 | 0 |
 | Klaipėda | Thu 24.12. 18:03 | 34 h 33 min | 4 | 1 |
 | Newcastle | Thu 24.12. 16:09 | 48 h 34 min | 10 | 0 |
 | Swansea | Thu 24.12. 16:29 | 48 h 54 min | 9 | 0 |
 | Nice | Thu 24.12. 17:40 | 49 h 05 min | 9 | 0 |
 | Bodø | Thu 24.12. 17:42 | 49 h 07 min | 4 | 1 |
-| Trieste | Thu 24.12. 17:49 | 49 h 14 min | 10 | 0 |
-| Udine | Thu 24.12. 17:51 | 49 h 16 min | 10 | 0 |
+| Trieste | Thu 24.12. 17:49 | 49 h 14 min | 5 | 0 |
 | Košice | Thu 24.12. 17:53 | 49 h 18 min | 7 | 0 |
 | Ventimiglia | Thu 24.12. 18:02 | 49 h 27 min | 10 | 0 |
 | Naples | Thu 24.12. 18:08 | 49 h 33 min | 10 | 0 |
@@ -361,6 +361,7 @@ _Night trains and night buses left out; night ferries still used._
 | Santiago de Compostela | Fri 25.12. 11:32 | 66 h 57 min | 10 | 1 |
 | Sevilla | Fri 25.12. 12:31 | 67 h 56 min | 10 | 1 |
 | Ruse | Fri 25.12. 13:40 | 68 h 05 min | 6 | 0 |
+| Vigo | Fri 25.12. 12:58 | 68 h 23 min | 11 | 1 |
 | Alicante | Fri 25.12. 13:31 | 68 h 56 min | 10 | 1 |
 | Badajoz | Fri 25.12. 13:38 | 69 h 03 min | 10 | 1 |
 | Odesa | Fri 25.12. 14:50 | 69 h 15 min | 8 | 1 |
@@ -382,11 +383,11 @@ _Night trains and night buses left out; night ferries still used._
 | Bastia | Fri 25.12. 18:45 | 74 h 10 min | 7 | 0 |
 | Timișoara | Fri 25.12. 19:51 | 74 h 16 min | 6 | 0 |
 | Varna | Fri 25.12. 20:55 | 75 h 20 min | 8 | 0 |
-| Porto | Fri 25.12. 19:35 | 76 h 00 min | 11 | 1 |
 | Faro | Fri 25.12. 19:45 | 76 h 10 min | 12 | 1 |
 | Syracuse | Fri 25.12. 21:01 | 76 h 26 min | 6 | 0 |
 | Casablanca | Fri 25.12. 20:17 | 76 h 42 min | 13 | 1 |
 | Granada | Fri 25.12. 21:52 | 77 h 17 min | 8 | 1 |
+| Porto | Fri 25.12. 20:54 | 77 h 19 min | 13 | 1 |
 | Marrakech | Fri 25.12. 23:37 | 80 h 02 min | 14 | 1 |
 | Burgas | Sat 26.12. 06:12 | 84 h 37 min | 9 | 0 |
 | Istanbul | Sat 26.12. 08:00 | 85 h 25 min | 9 | 0 |
@@ -396,7 +397,6 @@ _Night trains and night buses left out; night ferries still used._
 | Thessaloniki | Sat 26.12. 12:25 | 90 h 50 min | 9 | 1 |
 | Patras | Sat 26.12. 13:00 | 91 h 25 min | 6 | 0 |
 | Pozzallo | Sat 26.12. 15:58 | 95 h 23 min | 6 | 1 |
-| Vigo | Sat 26.12. 22:40 | 102 h 05 min | 9 | 2 |
 | Chania | Sun 27.12. 07:00 | 109 h 25 min | 8 | 0 |
 | Izmir | Sun 27.12. 10:01 | 111 h 26 min | 11 | 0 |
 | Galway | Sun 27.12. 10:28 | 114 h 53 min | 7 | 2 |
@@ -1375,14 +1375,13 @@ _Fastest: 95 h 55 min, arrive Sat 26.12. 17:30, 7 changes, 0 hotel nights_
 
 - Tue 22.12. 17:35 → Tue 22.12. 20:03  **Helsinki → Turku**  IC
 - Tue 22.12. 20:55 → Wed 23.12. 06:30  **Turku → Stockholm**  Viking Line  (night)
-- Wait 4 h 15 min in Stockholm
-- Wed 23.12. 10:45 → Wed 23.12. 21:55  **Stockholm → Hamburg**  IC
-- Wed 23.12. 22:29 → Thu 24.12. 06:05  **Hamburg → Munich**  ICE  (night)
-- Wait 14 h 02 min in Munich
-- Thu 24.12. 20:07 → Fri 25.12. 10:05  **Munich → Rome**  NJ 295  (night)
-- Wait 3 h 10 min in Rome
-- Fri 25.12. 13:15 → Fri 25.12. 17:43  **Rome → Bari**  FR
-- Wait 1 h 47 min in Bari
+- Wait 10 h 04 min in Stockholm
+- Wed 23.12. 16:34 → Thu 24.12. 06:06  **Stockholm → Hamburg**  IC  (night)
+- Thu 24.12. 06:29 → Thu 24.12. 13:19  **Hamburg → Basel**  ICE
+- Wait 1 h 45 min in Basel
+- Thu 24.12. 15:04 → Thu 24.12. 19:51  **Basel → Milan**  EC
+- Thu 24.12. 21:09 → Fri 25.12. 07:00  **Milan → Bari**  FR  (night)
+- Wait 12 h 30 min in Bari
 - Fri 25.12. 19:30 → Sat 26.12. 13:00  **Bari → Patras**  Anek Superfast  (night)
 - Wait 1 h 30 min in Patras
 - Sat 26.12. 14:30 → Sat 26.12. 17:30  **Patras → Athens**  ?
