@@ -158,11 +158,14 @@ Santiago de Compostela -> Madrid : AVE 11:48 11:48-14:50
 Santiago de Compostela -> Madrid : AVE 14:37 14:37-17:37
 Santiago de Compostela -> Madrid : Avlo 16:26 16:26-19:51
 Santiago de Compostela -> Madrid : AVE 20:05 20:05-23:07
-Santiago de Compostela -> Porto : R 12411 / IC 420 06:12-10:23   # daily, change in Redondela de Galicia; IC reservation required; local times (Porto an hour behind) (Matti, bahn.de, 12.12.2026)
-Santiago de Compostela -> Porto : R 12431 / IC 422 16:46-19:35
-Porto -> Santiago de Compostela : IC 421 / R 12528 08:10-14:07   # daily, change in Redondela de Galicia; IC reservation required; local times (Santiago an hour ahead) (Matti, bahn.de, 12.12.2026); the way back
-Porto -> Vigo : IC 423 19:10-22:40   # daily; arrives Vigo-Guixar; IC reservation required; local times (Matti, bahn.de, 12.12.2026)
-Vigo -> Santiago de Compostela : R 12512 05:08-06:32   # daily, from Vigo-Urzáiz; with the IC 423 an uncomfortable night in Vigo (Matti, bahn.de, 12.12.2026)
+# Galicia <-> Porto (Celta IC 420-423 via Redondela): not found on bahn.de for 2027 (Matti 16.12.2026) - switched off; trips go via Madrid and Badajoz. Remove the # to switch them on again.
+#Santiago de Compostela -> Porto : R 12411 / IC 420 06:12-10:23   # daily, change in Redondela de Galicia; IC reservation required; local times (Porto an hour behind) (Matti, bahn.de, 12.12.2026)
+#Santiago de Compostela -> Porto : R 12431 / IC 422 16:46-19:35
+#Porto -> Santiago de Compostela : IC 421 / R 12528 08:10-14:07   # daily, change in Redondela de Galicia; IC reservation required; local times (Santiago an hour ahead) (Matti, bahn.de, 12.12.2026); the way back
+#Porto -> Vigo : IC 423 19:10-22:40   # daily; arrives Vigo-Guixar; IC reservation required; local times (Matti, bahn.de, 12.12.2026)
+#Vigo -> Santiago de Compostela : R 12512 05:08-06:32   # daily, from Vigo-Urzáiz; with the IC 423 an uncomfortable night in Vigo (Matti, bahn.de, 12.12.2026)
+Vigo -> Santiago de Compostela : *   # so Vigo stays reachable without the Porto trains (Matti 16.12.2026)
+Santiago de Compostela -> Vigo : *
 Madrid -> Valencia : *
 Bordeaux -> Hendaye : *
 Paris -> Hendaye : *
@@ -451,6 +454,7 @@ Stockholm -> Helsinki : Viking Line ferry night 16:00-10:10
 Stockholm -> Helsinki : Silja Line ferry night 16:30-10:30
 Stockholm -> Turku : Viking Line ferry night 20:00-07:35
 Stockholm -> Tallinn : Tallink ferry night 17:30-11:00 sun   # 3 sailings a week, only Sunday known (DATA-09)
+Tallinn -> Stockholm : Tallink ferry night 18:00-10:30   # the way back, daily (Matti 16.12.2026); overnight, arrives the next morning (Estonia an hour ahead)
 
 # --- North and east from Copenhagen, for the Copenhagen map (IDEA-04) ---
 Copenhagen -> Malmö : *
@@ -640,6 +644,9 @@ Budapest -> Kyiv : D 40347 night 21:41-18:10   # daily sleeper from Budapest-Kel
 Budapest -> Warsaw : EC 130 08:12-19:37             # Matti, bahn.de 11.12.2026, from Budapest-Nyugati; Transitous had it arriving 19:16 and no night train
 Budapest -> Warsaw : EN 476 night 19:30-08:38       # Matti, bahn.de 11.12.2026; reservation required
 Berlin -> Przemyśl : EC 59 08:31-18:48                # Matti, bahn.de, Nov 2026: S5 Berlin Hbf 08:31 -> Lichtenberg 08:50, EC 59 08:57 -> Przemyśl Główny 18:48; reservation required. Transitous misses it because of the S-Bahn start; Hbf time used so the change in Berlin is realistic
+Przemyśl -> Berlin : EC 56 05:20-15:07   # the way back (Matti, bahn.de 16.12.2026); reservation required; days not checked
+Przemyśl -> Berlin : EC 58 09:27-19:07
+Przemyśl -> Berlin : EC 430 night 18:58-06:07   # overnight, arrives the next morning
 
 # -- Andorra --
 Paris -> L'Hospitalet : *                                        # Intercités de Nuit 22:14-09:43 (Seat61, Nov 2026): fri,sat; daily Jun-Sep
@@ -844,6 +851,7 @@ Hamburg -> Copenhagen : IC 306 09:51-14:55   # to København Syd; earliest of th
 Hamburg -> Bonn : *
 Bonn -> Hamburg : *
 Bonn -> Brussels : NJ 448 night 05:18-09:59 mon,wed,fri   # Nightjet Berlin -> Brussels, leaves Berlin Tue, Thu, Sun (bahn.de, 15.11.–10.12.2026), so Bonn Wed, Fri, Mon mornings; reservation required
+Brussels -> Bonn : NJ 469 18:56-22:20 mon,wed,fri   # the way back (Matti, bahn.de 16.12.2026): Nightjet Brussels -> Berlin, to Bonn-Beuel (across the river from Bonn Hbf); an evening ride, so not flagged night; reservation required
 # -- Hamburg -> Oslo same day (Matti, bahn.de): IC 306 Hamburg 09:51 -> Malmö 15:35, X2 450 Malmö 17:31 -> Göteborg 19:50, IC 398 Göteborg 20:10 -> Oslo 23:47 (13 h 56; the map had 26 h 23 with a hotel night in Göteborg)
 #    Update 11.12.2026: IC 398 now leaves Göteborg 20:08, 18 min after X2 450 - too short after a train from Hamburg (Matti), so the normal 20-min change stays and this same-day connection is gone
 Hamburg -> Malmö : *
@@ -860,6 +868,9 @@ Badajoz -> Madrid : A 293 07:21-11:51   # daily, Alvia to Atocha (Matti, bahn.de
 Badajoz -> Madrid : A 295 17:38-22:17   # daily, Alvia to Atocha (Matti, bahn.de 11.12.2026; current notices on bahn.de)
 Badajoz -> Entroncamento : R 482 14:09-15:55    # via Elvas and Abrantes; run days not checked, entered as daily
 Entroncamento -> Lisbon : IC 512 15:59-17:00    # run days not checked, entered as daily
+Lisbon -> Entroncamento : IC every 60 06:39-22:39 1:01   # the way back, hourly, daily (Matti 16.12.2026); travel time 1:01 taken from IC 512 the other way - not checked
+Entroncamento -> Badajoz : R 481 09:06-12:54   # the way back, daily (Matti, bahn.de 16.12.2026); local times (Spain an hour ahead)
+Entroncamento -> Badajoz : R 485 13:36-17:30
 
 # -- Montenegro: Lovćen night train Belgrade - Podgorica - Bar, daily all year (timetable 2026 from Matti, Nov 2026, re-checked 2.12.2026; seasonal day train 1130/1131 left out)
 Belgrade -> Podgorica : Lovćen 433 night 19:54-05:44
@@ -1024,11 +1035,16 @@ Santa Cruz de Tenerife -> Cádiz : Baleària Sun ferry night 23:00-09:00+1 sun  
 Tallinn -> Warsaw : Lux Express 12:30 bus alt 12:30-04:45
 Tallinn -> Warsaw : Lux Express 22:30 bus alt 22:30-14:00
 Tallinn -> Riga : Lux Express 07:00 bus alt 07:00-11:35
+Riga -> Tallinn : Lux Express 16:40 bus alt 16:40-21:20   # the way back (Matti 16.12.2026, Premium bus); days not checked
+Riga -> Tallinn : Lux Express 18:00 bus alt 18:00-22:35
 Riga -> Warsaw : Lux Express 17:30 bus alt 17:30-04:45
+Warsaw -> Riga : Lux Express 21:30 bus alt 21:30-10:39   # the way back, daily (Matti 16.12.2026, Premium bus, Zachodnia -> Riga coach station); overnight
 Warsaw -> Tallinn : Lux Express 12:50 bus alt 12:50-06:55
 Warsaw -> Tallinn : Lux Express 21:45 bus alt 21:45-15:35
 Warsaw -> Vilnius : Lux Express 23:59 bus alt 23:59-08:45
+Vilnius -> Warsaw : Lux Express 22:00 bus alt 22:00-05:00   # the way back, daily (Matti 16.12.2026); overnight
 Vilnius -> Tallinn : Lux Express 09:00 bus alt 09:00-18:30
+Tallinn -> Vilnius : Lux Express 22:30 bus alt 22:30-06:55   # the way back, daily (Matti 16.12.2026); overnight
 # Milan - Vienna by day (Matti, 11.12.2026: the trip planner went via Zürich and Munich, 13.5 h;
 # Venice -> Vienna has only three direct trains). Udine is a new place.
 Milan -> Verona : *
@@ -1734,3 +1750,37 @@ Storlien -> Sundsvall : *
 Östersund -> Sundsvall : *
 Östersund -> Stockholm : *
 Sundsvall -> Stockholm : *
+
+# -- the way back for one-way lines (check_reverse.py, Matti 16.12.2026)
+Lugano -> Basel : *
+Basel -> Berlin : *
+Krakow -> Berlin : *
+Trieste -> Bologna : *
+Basel -> Frankfurt : *
+Köln -> Frankfurt : *
+Ayr -> Glasgow : *
+Munich -> Hamburg : *
+Offenburg -> Hamburg : *
+Prague -> Hamburg : *
+Vienna -> Hamburg : *
+Bologna -> Innsbruck : *
+Copenhagen -> Kolding : *
+Montpellier -> Marseille : *
+Palermo -> Messina : *
+Ancona -> Milan : *
+Basel -> Milan : *
+Florence -> Milan : *
+Geneve -> Milan : *
+Trieste -> Milan : *
+Venice -> Milan : *
+Bari -> Naples : *
+Strasbourg -> Offenburg : *
+Venice -> Rome : *
+Villa San Giovanni -> Rome : *
+Oulu -> Seinäjoki : *
+Rovaniemi -> Seinäjoki : *
+Belgrade -> Subotica : *
+Munich -> Venice : *
+Trieste -> Venice : *
+Bern -> Zürich : *
+Stuttgart -> Zürich : *
