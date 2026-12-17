@@ -1779,7 +1779,15 @@ Venice -> Rome : *
 Villa San Giovanni -> Rome : *
 Oulu -> Seinäjoki : *
 Rovaniemi -> Seinäjoki : *
-Belgrade -> Subotica : *
+Belgrade -> Subotica : IR 640 04:55-06:45   # IR, 11 stops, before the first SOKO (Matti, vozovi.rs, 21.12.2026)
+Belgrade -> Subotica : SOKO IC 540 06:01-07:28   # SOKO IC, Beograd Centar -> Subotica (Matti, vozovi.rs, Mon 21.12.2026); days not checked; Transitous has no Serbian trains here
+Belgrade -> Subotica : SOKO IC 552 08:35-10:00
+Belgrade -> Subotica : SOKO IC 556 10:34-11:59
+Belgrade -> Subotica : SOKO IC 550 12:35-14:00
+Belgrade -> Subotica : SOKO IC 554 14:35-16:00
+Belgrade -> Subotica : SOKO IC 544 16:02-17:28
+Belgrade -> Subotica : SOKO IC 558 16:35-18:00
+Belgrade -> Subotica : IR 652 21:04-22:54   # IR, the last train of the day
 Munich -> Venice : *
 Trieste -> Venice : *
 Bern -> Zürich : *
@@ -1863,3 +1871,9 @@ Innsbruck -> Zürich : *
 Zürich -> Innsbruck : *
 Verona -> Venice : *
 Venice -> Verona : *
+
+# -- Stuttgart <-> Zürich: the Gäubahn ICs start and end in Böblingen during the Stuttgart 21 works (Matti 17.12.2026)
+Stuttgart -> Böblingen : *
+Böblingen -> Stuttgart : *
+Böblingen -> Zürich : *
+Zürich -> Böblingen : *

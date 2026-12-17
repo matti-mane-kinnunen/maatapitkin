@@ -1897,6 +1897,17 @@ git: commit a45a4b9 "Lookup: count what Transitous says about bikes and seat res
 reservation field could later be used to check fares.yaml (trains marked compulsory but given no fee
 by our rules) - not done now.
 
+## D-81 The timetable lookup skips holiday weeks
+**Date:** 17.12.2026 · **Status:** Accepted
+
+**Context.** The lookup samples next week's Tue, Fri, Sat and Sun. The runs from 14.12. sampled 22., 25., 26. and 27.12.2026: Christmas Day and Boxing Day. Many trains don't run then, so they were stored as not running on Fridays or Saturdays at all - of the departures looked up from 14.12., only 59 % run on Fridays and 63 % on Saturdays, against 72 % on Sundays (Matti noticed Belgrade - Subotica: no trains on any of the four days).
+
+**Decision.** `lookup_week.py` picks the week: next week, or the first later week with no holiday in it (24.-26.12., 31.12., 1.1., 6.1., 1.5., Good Friday to Easter Monday, Ascension, Whitsun). add_leg.py uses it when no `--date` is given, and the workflow uses it for the lookup, the maps' dates and the "Weekly update: trains for the week of ..." check. In December 2026 that is the week of 12.1.2027.
+
+**Why.** A holiday timetable is not a typical week. Skipping a week costs nothing: Transitous has the new timetable year a month ahead.
+
+**Consequences.** The weekly runs of 21.12., 28.12. and 4.1. find "week of 2027-01-12" already done and skip (D-73). The data looked up from 14.12. stays wrong on Fridays and Saturdays until the lines are looked up again for 12.1.2027. Other holidays (national ones, e.g. 17 May in Norway) are not in the list.
+
 ## Template for a new decision
 
 ```

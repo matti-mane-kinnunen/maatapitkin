@@ -58,7 +58,7 @@ jobs:
           # every later job checks out this commit: a queued run must start from main as it is now,
           # not from the commit that triggered it (11.12.: rebase conflict after a queued pairs.txt run)
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
-          tue=$(python3 -c 'import datetime as d; t = d.date.today(); print(t + d.timedelta(days=7 - t.weekday() + 1))')
+          tue=$(python3 lookup_week.py | sed -n 's/^tue=//p')     # holiday weeks skipped, as the lookup (17.12.2026)
           msg="Weekly update: trains for the week of $tue"
           if [ "$EVENT" = "schedule" ] && git log -30 --format=%s | grep -qxF "$msg"; then
             echo "go=false" >> "$GITHUB_OUTPUT"
@@ -92,14 +92,8 @@ jobs:
 
       - name: Next week's travel dates (Tue, Fri, Sat, Sun)
         id: dates
-        run: |
-          python3 - >> "$GITHUB_OUTPUT" <<'PY'
-          import datetime as d
-          t = d.date.today()
-          tue = t + d.timedelta(days=7 - t.weekday() + 1)        # Tuesday of next week
-          print(f"tue={tue}")
-          print("dates=" + ",".join(str(tue + d.timedelta(days=k)) for k in (0, 3, 4, 5)))
-          PY
+        # next week, or the first later week without Christmas / New Year / Easter ... (lookup_week.py)
+        run: python3 lookup_week.py >> "$GITHUB_OUTPUT"
 
       # one map job per origin in places.yaml, so a new map needs no change here
       - name: The maps to build
@@ -235,14 +229,8 @@ jobs:
 
       - name: Next week's travel dates (Tue, Fri, Sat, Sun - as the lookup job)
         id: dates
-        run: |
-          python3 - >> "$GITHUB_OUTPUT" <<'PY'
-          import datetime as d
-          t = d.date.today()
-          tue = t + d.timedelta(days=7 - t.weekday() + 1)
-          print(f"tue={tue}")
-          print("dates=" + ",".join(str(tue + d.timedelta(days=k)) for k in (0, 3, 4, 5)))
-          PY
+        # next week, or the first later week without Christmas / New Year / Easter ... (lookup_week.py)
+        run: python3 lookup_week.py >> "$GITHUB_OUTPUT"
 
       # the feeds' own addresses (D-67); unzipped where gtfs_import.py looks (git-ignored)
       # If a feed cannot be downloaded (Amtrak's server timed out on 15.12.2026), the map is built from

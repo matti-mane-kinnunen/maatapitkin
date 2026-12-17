@@ -781,7 +781,7 @@ def main():
     ap = argparse.ArgumentParser(prog="add_leg.py", description=__doc__.split("\n\n")[0],
                                  epilog=__doc__.split("\n", 2)[2], formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("leg", nargs="*", help='e.g. "Stockholm -> Malmö : X2 523"')
-    ap.add_argument("--date", help="a day in the week to look trains up in, YYYY-MM-DD (default: next week)")
+    ap.add_argument("--date", help="a day in the week to look trains up in, YYYY-MM-DD (default: next week without holidays, lookup_week.py)")
     ap.add_argument("--days", default="tue,sat,sun",
                     help="sample days in that week: tue,sat,sun (default) or tue,fri,sat,sun. Tuesday stands for "
                          "Mon-Fri; a train missing on some of them is stored with 'runs' (e.g. mon-fri)")
@@ -801,7 +801,11 @@ def main():
     argv = [f"--{a}" if re.fullmatch(r"(date|pause|file|days|budget)=.*", a) else a for a in sys.argv[1:]]
     args = ap.parse_args(argv)
     today = dt.date.today()
-    args.date = dt.date.fromisoformat(args.date) if args.date else today + dt.timedelta(days=7)
+    if args.date:
+        args.date = dt.date.fromisoformat(args.date)
+    else:                                   # next week, skipping holiday weeks (lookup_week.py, 17.12.2026)
+        from lookup_week import lookup_tuesday
+        args.date = lookup_tuesday(today)
     args.days = [d.strip().lower()[:3] for d in args.days.split(",") if d.strip()]
     if not args.days or "tue" not in args.days or any(d not in ("tue", "fri", "sat", "sun") for d in args.days):
         ap.error("--days takes tue (required) and any of fri, sat, sun - e.g. tue,sat,sun")

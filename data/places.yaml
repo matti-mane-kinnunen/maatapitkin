@@ -309,7 +309,8 @@ places:
   Foggia: {lat: 41.466, lon: 15.553, country: "IT", db: 8300287}  # added by add_leg.py
   Aix en Provence: {lat: 43.455, lon: 5.317, country: "FR", aliases: ["Aix-en-Provence TGV"], db: 8704980}  # added by add_leg.py
   Avignon: {lat: 43.922, lon: 4.786, country: "FR", aliases: ["Avignon TGV"], db: 8796005}  # added by add_leg.py
-  Stuttgart: {lat: 48.718, lon: 9.108, country: "DE", aliases: ["Stuttgart, P+R"], db: 8000096}  # added by add_leg.py
+  Stuttgart: {lat: 48.784, lon: 9.182, country: "DE", aliases: ["Stuttgart, P+R", "Stuttgart Hbf"], db: 8000096}  # Hbf; was 48.718, 9.108 (a P+R stop 10 km south, from add_leg.py) - corrected by hand 17.12.2026
+  Böblingen: {lat: 48.685, lon: 9.011, country: DE, aliases: ["Boeblingen"], db: 8001055}  # station; the Gäubahn ICs to Zürich start here during the Stuttgart 21 works, S-Bahn S1 from Stuttgart Hbf (Matti 17.12.2026)
   Hannover: {lat: 52.382, lon: 9.767, country: "DE", aliases: ["Hannover Zoo"], db: 8000152}  # added by add_leg.py
   Geneve: {lat: 46.233, lon: 6.112, country: "CH", aliases: ["Genève-Aéroport"], db: 8501008}  # added by add_leg.py
   Przemyśl: {lat: 49.794, lon: 22.774, country: "PL", aliases: ["Przemysl Zasanie"], db: 5100234}  # added by add_leg.py
