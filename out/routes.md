@@ -155,7 +155,7 @@ _Night trains and night buses left out; night ferries still used._
 | Chisinau | – | – | – | no gain: take the 17:00 journey |
 | Podgorica | Tue 22.12. 05:32 | Fri 25.12. 05:44 | 73 h 12 min | arrives 24 h 00 min earlier |
 | Ankara | – | – | – | no gain: take the 17:00 journey |
-| Belfast | Tue 22.12. 05:32 | Fri 25.12. 09:30 | 77 h 58 min | arrives 28 h 00 min earlier |
+| Belfast | – | – | – | no gain: take the 17:00 journey |
 | Athens | – | – | – | no gain: take the 17:00 journey |
 | Algiers | – | – | – | no gain: take the 17:00 journey |
 | Valletta | – | – | – | no gain: take the 17:00 journey |
@@ -336,14 +336,14 @@ _Night trains and night buses left out; night ferries still used._
 | L'Hospitalet | Thu 24.12. 21:11 | 52 h 36 min | 7 | 0 |
 | Aberdeen | Thu 24.12. 20:44 | 53 h 09 min | 10 | 0 |
 | Zaragoza | Thu 24.12. 21:46 | 53 h 11 min | 8 | 0 |
-| Villa San Giovanni | Thu 24.12. 21:55 | 53 h 20 min | 10 | 0 |
+| Villa San Giovanni | Thu 24.12. 21:47 | 53 h 12 min | 10 | 0 |
 | Lviv | Thu 24.12. 22:56 | 53 h 21 min | 7 | 1 |
 | Vitoria-Gasteiz | Thu 24.12. 22:32 | 53 h 57 min | 9 | 0 |
 | Messina | Thu 24.12. 23:00 | 54 h 25 min | 11 | 0 |
 | Valencia | Thu 24.12. 23:34 | 54 h 59 min | 8 | 0 |
 | Inverness | Thu 24.12. 22:42 | 55 h 07 min | 10 | 0 |
 | Stranraer | Thu 24.12. 23:00 | 55 h 25 min | 9 | 0 |
-| Lecce | Fri 25.12. 00:55 | 56 h 20 min | 7 | 0 |
+| Lecce | Fri 25.12. 00:43 | 56 h 08 min | 7 | 0 |
 | Moskenes | Fri 25.12. 05:15 | 60 h 40 min | 5 | 1 |
 | Palma | Fri 25.12. 05:30 | 60 h 55 min | 6 | 0 |
 | Brașov | Fri 25.12. 07:48 | 62 h 13 min | 5 | 0 |
