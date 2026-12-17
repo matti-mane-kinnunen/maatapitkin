@@ -347,26 +347,63 @@ class Router:
         first = (a - self.night_point) // DAY * DAY + self.night_point + DAY
         return 0 if first > b else (b - first) // DAY + 1
 
-    def search(self, origin: str, start: int = 0, objective: str = "fastest", until: int | None = None):
+    def lower_bounds(self, target: str) -> dict[str, int]:
+        """Least possible travel time from each place to `target`: leg durations only - no waits, no
+        changes - over the legs this router uses. A true lower bound, so arriving at a place later than
+        (target's arrival - bound) can never reach the target by then (the sweep's pruning, 17.12.2026)."""
+        cache = self.__dict__.setdefault("_lbs", {})
+        if target in cache:
+            return cache[target]
+        rev = self.__dict__.get("_rev")
+        if rev is None:
+            rev = {}
+            for frm, legs in self.out.items():
+                for leg in legs:
+                    d = rev.setdefault(leg.to, {})
+                    if leg.duration < d.get(frm, 1 << 60):
+                        d[frm] = leg.duration
+            self._rev = rev
+        dist, pq = {target: 0}, [(0, target)]
+        while pq:
+            d, node = heapq.heappop(pq)
+            if d > dist[node]:
+                continue
+            for frm, w in rev.get(node, {}).items():
+                if d + w < dist.get(frm, 1 << 60):
+                    dist[frm] = d + w
+                    heapq.heappush(pq, (d + w, frm))
+        cache[target] = dist
+        return dist
+
+    def search(self, origin: str, start: int = 0, objective: str = "fastest", until: int | None = None,
+               deadline: dict[str, int] | None = None):
         """Dijkstra over states (place, incoming leg).
 
         Each state carries (changes, hotel nights, arrival time); `objective` decides
         which of them is minimised first (the others break ties). `until` ("fastest" only): stop
         once every arrival up to this time is settled - labels pop in arrival order, so nothing found
-        later can arrive by then (the earlier-start sweep, 12.12.2026; as router.js)."""
+        later can arrive by then (the earlier-start sweep, 12.12.2026; as router.js).
+        `deadline` (the sweep, 17.12.2026): {place: latest useful arrival}; a label arriving later
+        (or at a place not listed) is dropped. With deadlines from lower_bounds() this drops only
+        labels that cannot be part of a journey arriving by the targets' times - every label of such a
+        journey, and its whole chain back to the origin, stays - so those journeys come out unchanged."""
         key = self.OBJECTIVES[objective]
         lab = {(origin, -1): (0, 0, start)}
         parent: dict = {(origin, -1): None}
         pq = [(key(0, 0, start), origin, -1)]
+        done: set = set()                          # states popped with their final label
         while pq:
             k, node, inc = heapq.heappop(pq)
             if until is not None and objective == "fastest" and k[0] > until:
                 break
             c, h, t = lab[(node, inc)]
-            if key(c, h, t) < k:
+            if key(c, h, t) < k or (node, inc) in done:
                 continue
+            done.add((node, inc))
             inc_leg = self.net.legs[inc] if inc >= 0 else None
             for leg in self.out.get(node, []):
+                if (leg.to, leg.idx) in done:         # settled: a key only grows along a journey, so nothing
+                    continue                          # found now can beat it - skip the boarding work (17.12.2026)
                 ct = self.change_time(node, inc_leg, leg)
                 dep = self.board(t, t + ct, leg, first_leg=inc_leg is None)
                 if dep is None:
@@ -375,6 +412,8 @@ class Router:
                 nc = c + (0 if inc_leg is None or same_train else 1)
                 nh = h + (self.stay_nights(t, dep, leg) if inc_leg is not None else 0)
                 nt = dep + leg.duration
+                if deadline is not None and nt > deadline.get(leg.to, -1):
+                    continue
                 st = (leg.to, leg.idx)
                 if st not in lab or key(nc, nh, nt) < key(*lab[st]):
                     lab[st] = (nc, nh, nt)

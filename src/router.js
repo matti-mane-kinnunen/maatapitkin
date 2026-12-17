@@ -210,13 +210,16 @@ class Router {
     const parent = new Map([[-1, null]]);
     const pq = new Heap();
     pq.push([key(0, 0, start), origin, -1]);
+    const done = new Set();                       // states popped with their final label (as journeys.py, 17.12.2026)
     while (pq.size) {
       const [k, node, inc] = pq.pop();
       if (until !== null && objective === "fastest" && k[0] > until) break;
       const [c, h, t] = lab.get(inc).l;
-      if (cmp(key(c, h, t), k) < 0) continue;
+      if (cmp(key(c, h, t), k) < 0 || done.has(inc)) continue;
+      done.add(inc);
       const incLeg = inc >= 0 ? legs[inc] : null;
       for (const leg of this.out.get(node) || []) {
+        if (done.has(leg.idx)) continue;           // settled: a key only grows, nothing found now can beat it
         const ct = this.changeTime(node, incLeg, leg);
         const dep = this.board(t, t + ct, leg, incLeg === null);
         if (dep === null) continue;

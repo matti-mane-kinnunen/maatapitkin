@@ -362,6 +362,9 @@ def start_times(args, s: dict, start_time: str, ap) -> list[str]:
     return sorted({clock_arg(x) for x in raw if str(x).strip()} | {start_time})
 
 
+PRUNE = os.environ.get("SWEEP_PRUNE", "1") != "0"     # 0: the sweep without pruning, to compare (17.12.2026)
+
+
 class Journeys:
     """Every journey from one origin: the fastest to each place, its alternatives (fewest
     changes, fewest hotel nights), and the variants per travel date, start time and with or
@@ -515,11 +518,21 @@ class Journeys:
             open_ = {p for p, (_, a) in best.items() if p not in ev or a < ev[p]["arrive"]}
             # move the start later as long as the arrival stays the same
             ts = time.monotonic()
+            dl, dl_for = None, None
             while open_:
                 t2 = min(best[p][0] for p in open_) + 1
                 stats["sweep"] += 1
-                # only "same arrival or not?" matters: stop the search at the latest arrival still open
-                router.search(origin, t2, "fastest", until=max(best[p][1] for p in open_))
+                # only "same arrival or not?" matters: stop the search at the latest arrival still open,
+                # and drop every label that cannot reach an open place by its arrival (lower_bounds();
+                # the same journeys, Stockholm's sweep was 34 s a search without it - 17.12.2026)
+                if PRUNE and dl_for != open_:
+                    dl, dl_for = {}, set(open_)
+                    for p in open_:
+                        a = best[p][1]
+                        for node, lb in router.lower_bounds(p).items():
+                            if a - lb > dl.get(node, -1):
+                                dl[node] = a - lb
+                router.search(origin, t2, "fastest", until=max(best[p][1] for p in open_), deadline=dl)
                 for p in list(open_):
                     j = router.journey(p)
                     legs = [x for x in j if x["kind"] == "leg"] if j else []
