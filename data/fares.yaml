@@ -68,7 +68,7 @@ passes:
 rules:
   # Morocco: not in Interrail (Matti, 12.12.2026) - trains there are "not included", priced as separate tickets
   - {countries: [MA, MA], cover: none}
-  # Eurostar (compulsory). Eurostars are "EST ..." in our data; "ES 4xx" is European Sleeper (13.12.2026)
+  # Eurostar (compulsory). Eurostars are "EST ..." in our data; "ES" and "ES 4xx" are European Sleeper (13.12. / 17.12.2026)
   - {service: "^(EST\\b|EUROSTAR)", countries: [GB, "*"], fee: 35}
   - {service: "^(EST\\b|EUROSTAR)", countries: [BE, FR], fee: 27}
   - {service: "^(EST\\b|EUROSTAR)", countries: [BE, NL], fee: 22}
@@ -81,7 +81,7 @@ rules:
   - {service: "^TGV", countries: [FR, ES], fee: 35}
   - {service: "^TGV", countries: [FR, BE], fee: 20}
   - {service: "^TGV", countries: [FR, LU], fee: 20}                              # placeholder: as to Brussels
-  - {service: "^(TGV|OUIGO)", countries: [FR, FR], fee: [10, 20]}
+  - {service: "^(TGV|OUIGO|ICE)", countries: [FR, FR], fee: [10, 20]}           # ICE: Frankfurt - Marseille inside France, as a TGV (assumed; check_reservations.py 17.12.2026)
   # Italy, Spain (compulsory)
   - {service: "^(FR|FA)\\b|^FR ?\\d|^Frecciarossa", fee: 13}
   - {service: "^FB\\b|^FB ?\\d|^Frecciabianca", fee: 10}
@@ -90,6 +90,7 @@ rules:
   # Spain, Portugal, Italy, France, Sweden, Croatia: compulsory seat reservations (Matti 13.12.2026)
   - {service: "^(Intercity|IC\\b|A ?\\d|Renfe|IR\\b)", countries: [ES, ES], fee: 5}     # Renfe Intercity, Media Distancia ...
   - {service: "^(AP|IC)\\b", countries: [PT, "*"], fee: 5}                                  # Alfa Pendular, Intercidades (also to Vigo / Santiago)
+  - {service: "^EC\\b", countries: [IT, IT], fee: 10}                                     # EuroCity inside Italy, e.g. Venice - Verona on the Geneva / Zürich trains (rail.cc: EUR 10; 17.12.2026)
   - {service: "^IC\\b", countries: [IT, IT], fee: 3}                                       # Intercity (not ICN - a night train)
   - {service: "^IC\\b", countries: [FR, FR], fee: 10}                                      # Intercités
   - {service: "^X2", countries: [SE, "*"], fee: 7}                                         # SJ X2 (high-speed)
@@ -102,7 +103,12 @@ rules:
   # "LP... / ICN ...", Chopin (Warsaw - Vienna / Munich), Istanbul - Sofia 12503, Norway's F4/F5/F6 night trains.
   # Ukraine and Turkey: no fee on day trains, EUR 40 on night trains (Matti 13.12.2026).
   # Only with the night flag, so day runs of the same names stay free.
-  - {service: "Nightjet|European Sleeper|^ES ?4\\d\\d|Ankara Ekspres|^D ?40\\d|^INT ?401|^UZ|/ ?ICN|Chopin|^12503|^F[456]$", night: true, fee: night_berth}
+  - {service: "Nightjet|European Sleeper|^ES( ?4\\d\\d)?$|Ankara Ekspres|^D ?40\\d|^INT ?401|^UZ|/ ?ICN|Chopin|^12503|^F[456]$", night: true, fee: night_berth}
+  # The same night trains on a short leg in the evening or early morning (Düsseldorf - Duisburg, Brussels - Liège,
+  # Innsbruck - Zürich): a seat, compulsory. Nightjet / EuroNight EUR 14 (nightjet.com, "all other Nightjets"),
+  # European Sleeper EUR 11-21 (interrail.com) (check_reservations.py, 17.12.2026)
+  - {service: "^(NJ|EN)\\b|Nightjet|EuroNight", fee: 14}
+  - {service: "European Sleeper|^ES( ?4\\d\\d)?$", fee: [11, 21]}   # "ES" alone from Transitous, "ES 452" by hand
   # Hungary: InterCity seat reservation EUR 3, a night train EUR 40 (Matti 13.12.2026); Norway: EUR 9 (Matti) -
   # after the night trains above, so Norway's night trains F4-F6 keep the berth
   - {service: "InterCity|^IC\\b|^EN", countries: [HU, "*"], night: true, fee: night_berth}
@@ -114,6 +120,6 @@ rules:
   - {service: "^(IC|IR|IR-N)\\b|^InterCity", countries: [RO, RO], fee: 1}
   # No reservation fees (Matti 13.12.2026): Poland, Finland, Greece, Turkey and Ukraine day trains - no rule, covered free
   # Not covered by Interrail
-  - {service: "^(Flix|Lux|Kamil|Ecolines|Coach)", cover: none}
+  - {service: "^(Flix|FLX|Lux|Kamil|Ecolines|Coach)", cover: none}     # FLX10/20/30: FlixTrain, excluded (interrail.com railway companies, Germany; 17.12.2026)
   # Swedish trains with only a number (mostly SJ long-distance, many X2): EUR 7 as X2 (Matti 13.12.2026: close enough)
   - {service: "^\\d+$", countries: [SE, SE], fee: 7}
