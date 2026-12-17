@@ -415,6 +415,10 @@ jobs:
           python3 check_thin.py > thin.md 2> thin.err || { rm -f thin.md; echo "_Thin connections: the check failed – $(tail -1 thin.err)_" > attention-thin.md; }
           if [ -s thin.md ]; then { echo; echo "## Thin connections"; echo; cat thin.md; } >> attention.md; fi
           if [ -s attention-thin.md ]; then { echo; cat attention-thin.md; } >> attention.md; fi
+          # stale legs: timetables not checked for 6 months, mostly own times (check_stale.py, Matti 17.12.2026)
+          python3 check_stale.py > stale.md 2> stale.err || { rm -f stale.md; echo "_Old timetables: the check failed – $(tail -1 stale.err)_" > attention-stale.md; }
+          if [ -s stale.md ]; then { echo; echo "## Old timetables"; echo; cat stale.md; } >> attention.md; fi
+          if [ -s attention-stale.md ]; then { echo; cat attention-stale.md; } >> attention.md; fi
           if grep -q "could not be downloaded" out/us/parts/check-usa.md 2>/dev/null; then
             { echo; echo "## USA timetables"; echo; echo "- Not downloaded this week (a feed timed out); the USA map was built from last week's import. If this repeats, check the feed addresses in the workflow."; } >> attention.md
           fi

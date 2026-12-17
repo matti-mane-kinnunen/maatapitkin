@@ -49,6 +49,7 @@ fill_db_ids.py        adds missing DB station numbers to places.yaml (one-off; a
 tidy_legs.py          legs.yaml entries that no pairs.txt line looks after any more; --apply removes them
 lookup_report.py      from the lookup log, only what needs a person (the weekly issue)
 check_thin.py         '*' lines that found few or no direct trains (a change, another station) – in the weekly issue; data/thin_ok.txt: accepted ones
+check_stale.py        legs whose times have not been checked for 6 months (mostly own times) – in the weekly issue
 check_reservations.py trains the timetable data marks 'reservation compulsory' but data/fares.yaml charges no fee for – a weekly issue; data/reservations_ok.txt: checked ones
 check_build.py        is the new map at least as good as last week's? (holds the update back if not)
 whats_changed.py      which capitals got faster, slower, reachable or unreachable since last week (IDEA-08)
