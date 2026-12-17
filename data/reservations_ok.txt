@@ -8,3 +8,5 @@ Munich -> Stuttgart | ICE       # Paris - Munich train inside Germany: reservati
 Stuttgart -> Munich | ICE       # the same
 Freiburg -> Offenburg | TGV INOUI   # TGV inside Germany: as above
 Offenburg -> Freiburg | TGV INOUI   # the same
+Zürich -> Basel | EC            # EuroCity from Italy, inside Switzerland: reservation only to / from Italy (rail.cc; 17.12.2026)
+Frankfurt -> Basel | EC         # the same train in Germany / Switzerland: no reservation needed
