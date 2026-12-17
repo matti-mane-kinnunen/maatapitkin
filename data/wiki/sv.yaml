@@ -1,5 +1,17 @@
 # City texts in 'sv' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
+Aachen:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 78893
+  section: Fakta om Aachen
+  source: wikivoyage
+  text: Aachen är en stad i den tyska delstaten Nordrhein-Westfalen Under första århundradet e.Kr. byggde romarna
+    ett militärbad på platsen, där tidigare också kelter hade bott. Den frankiske kungen Pippin den lille uppförde
+    på 700-talet en herrgård i Aachen. Hans son Karl den store ärvde kungariket och herrgården i Aachen och utvidgade
+    den till ett palats, som han valde som sitt residens.
+  title: Aachen
+  url: https://sv.wikivoyage.org/wiki/Aachen
 Aalborg:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -147,6 +159,17 @@ Athens:
     till en början regerats av honom och hans avkomlingar.
   title: Aten
   url: https://sv.wikivoyage.org/wiki/Aten
+Augsburg:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 59319994
+  source: wikipedia
+  text: Augsburg är en kretsfri stad i regeringsområdet Schwaben och är den tredje största staden (efter München
+    och Nürnberg) i förbundslandet Bayern i södra Tyskland. Folkmängden uppgick till cirka 266 600 invånare (2012)
+    och hade vid årsskiftet 2022/23 ökat till cirka 302 000 invånare. Den är belägen i södra Bayern vid floden Lech
+    på ett avstånd av cirka 60 kilometer från München.
+  title: Augsburg
+  url: https://sv.wikipedia.org/wiki/Augsburg
 Avignon:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -526,6 +549,15 @@ Burgos:
     Camera regia (Kungliga rummet), Prima voce et fide (Först i tal och tro).
   title: Burgos
   url: https://sv.wikipedia.org/wiki/Burgos
+Böblingen:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 57586123
+  source: wikipedia
+  text: Böblingen är en stad i Baden-Württemberg i Tyskland och huvudort i Landkreis Böblingen. Staden är hopvuxen
+    med Sindelfingen och har cirka 51 000 invånare.
+  title: Böblingen
+  url: https://sv.wikipedia.org/wiki/B%C3%B6blingen
 Caen:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1157,6 +1189,16 @@ Kaisiadorys:
   text: Kaišiadorys är en stad som ligger mellan Vilnius och Kaunas i centrala Litauen.
   title: Kaišiadorys
   url: https://sv.wikipedia.org/wiki/Kai%C5%A1iadorys
+Karlsruhe:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 55769584
+  source: wikipedia
+  text: Karlsruhe är en kretsfri stad i regionen Mittlerer Oberrhein i Regierungsbezirk Karlsruhe i förbundslandet
+    Baden-Württemberg i Tyskland. Staden ligger vid Rhen, nära gränsen till Frankrike och omkring 60 km söder om
+    Mannheim och Ludwigshafen och cirka 80 km nordväst om Stuttgart. Folkmängden uppgår till cirka 309 000 invånare.
+  title: Karlsruhe
+  url: https://sv.wikipedia.org/wiki/Karlsruhe
 Karlstad:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1336,6 +1378,17 @@ Las Palmas:
     till den största staden på Gran Canaria och Kanarieöarna.
   title: Las Palmas de Gran Canaria
   url: https://sv.wikipedia.org/wiki/Las_Palmas_de_Gran_Canaria
+Lausanne:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 58955104
+  source: wikipedia
+  text: Lausanne är en stad och kommun vid Genèvesjöns norra strand i Schweiz. Den är huvudort i kantonen Vaud och
+    i distriktet Lausanne. Kommunen har 144 873 invånare (2024). Lausanne är beläget i den fransktalande delen av
+    Schweiz, kallat Romandiet. Staden är byggd på en sluttning, där två korta vattendrag (Flon och Louve) tidigare
+    flödade genom.
+  title: Lausanne
+  url: https://sv.wikipedia.org/wiki/Lausanne
 Lecce:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1619,6 +1672,17 @@ Manchester:
     kallas för norra Englands huvudstad.
   title: Manchester
   url: https://sv.wikivoyage.org/wiki/Manchester
+Mannheim:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 55769568
+  source: wikipedia
+  text: Mannheim är en kretsfri stad i det tyska förbundslandet Baden-Württemberg. Den är belägen i förbundslandets
+    nordvästra hörn, vid floden Neckars utflöde i Rhen. Staden har cirka 320 000 invånare och är en viktig industri-
+    och universitetsstad. På andra sidan Rhen ligger Ludwigshafen i Rheinland-Pfalz, och strax sydost om Mannheim
+    ligger Heidelberg.
+  title: Mannheim
+  url: https://sv.wikipedia.org/wiki/Mannheim
 Maribor:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1660,6 +1724,17 @@ Messina:
     Reggio di Calabria.
   title: Messina
   url: https://sv.wikipedia.org/wiki/Messina
+Metz:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 57765074
+  source: wikipedia
+  text: Metz är en stad och kommun i departementet Moselle i regionen Grand Est i nordöstra Frankrike vid floden
+    Mosel. År 2023 hade Metz 122 572 invånare. Metz är en flodhamn och handelsstad och har bland annat livsmedels-
+    och metallindustri samt elektroteknisk tillverkning. I Metz finns den stora och mycket vackra Metz katedral,
+    helgad åt Sankt Stefan. Universitetet i Metz med cirka 15 000 studerande har gamla anor.
+  title: Metz
+  url: https://sv.wikipedia.org/wiki/Metz
 Milan:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1703,6 +1778,14 @@ Moskenes:
     Fjället Hermannsdalstind (1.029 m ö.h.) är högst i västra Lofoten.
   title: Moskenes kommun
   url: https://sv.wikipedia.org/wiki/Moskenes_kommun
+Mulhouse:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 56198863
+  source: wikipedia
+  text: Mulhouse är en stad och kommun i departementet Haut-Rhin i regionen Grand Est i Frankrike.
+  title: Mulhouse
+  url: https://sv.wikipedia.org/wiki/Mulhouse
 Munich:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2728,6 +2811,17 @@ Udine:
     Udine, Povoletto, Pozzuolo del Friuli, Pradamano, Reana del Rojale, Remanzacco och Tavagnacco.
   title: Udine
   url: https://sv.wikipedia.org/wiki/Udine
+Ulm:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 55769571
+  source: wikipedia
+  text: Ulm är en kretsfri stad i förbundslandet Baden-Württemberg i Tyskland, belägen på den norra stranden av
+    Donau nära motorväg A8, cirka 100 kilometer sydost om Stuttgart och cirka 70 kilometer väster om Augsburg. Staden,
+    som har cirka 130 000 invånare, är belägen direkt intill delstatens gräns mot Bayern och dess närmaste granne
+    är Neu-Ulm på andra sidan Donau. Ulm är känd för sin väldiga stadskyrka, Ulmer Münster.
+  title: Ulm
+  url: https://sv.wikipedia.org/wiki/Ulm
 Umeå:
   checked: '2026-12-11'
   fetched: '2026-12-11'

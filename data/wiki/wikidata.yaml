@@ -1,5 +1,11 @@
 # Wikidata items for places.yaml, found by fetch_wiki.py by name and distance (IDEA-22).
 # A wrong one: put the right wd: on the place in places.yaml - that always wins.
+Aachen:
+  checked: '2026-12-17'
+  description: city in North Rhine-Westphalia, Germany
+  km: 1.0
+  label: Aachen
+  wd: Q1017
 Aalborg:
   checked: '2026-12-13'
   description: city in Denmark
@@ -85,6 +91,12 @@ Athens:
   km: 2.2
   label: Athens
   wd: Q1524
+Augsburg:
+  checked: '2026-12-17'
+  description: city in Bavaria, Germany
+  km: 0.9
+  label: Augsburg
+  wd: Q2749
 Avignon:
   checked: '2026-11-13'
   description: commune in Vaucluse, France
@@ -302,6 +314,12 @@ Burgos:
   km: 4.1
   label: Burgos
   wd: Q9580
+Böblingen:
+  checked: '2026-12-17'
+  description: city in Baden-Württemberg, Germany
+  km: 0.8
+  label: Böblingen
+  wd: Q6931
 Caen:
   checked: '2026-12-13'
   description: commune in Calvados, France
@@ -686,6 +704,12 @@ Kaisiadorys:
   km: 1.6
   label: Kaišiadorys
   wd: Q614855
+Karlsruhe:
+  checked: '2026-12-17'
+  description: city in Baden-Württemberg, Germany
+  km: 2.5
+  label: Karlsruhe
+  wd: Q1040
 Karlstad:
   checked: '2026-12-13'
   description: urban area in Karlstad Municipality, Sweden
@@ -788,6 +812,12 @@ Las Palmas:
   km: 1.8
   label: Las Palmas de Gran Canaria
   wd: Q11974
+Lausanne:
+  checked: '2026-12-17'
+  description: capital city of the canton of Vaud, Switzerland
+  km: 1.8
+  label: Lausanne
+  wd: Q807
 Lecce:
   checked: '2026-11-13'
   description: Italian comune
@@ -944,6 +974,12 @@ Manchester:
   km: 0.1
   label: Manchester
   wd: Q18125
+Mannheim:
+  checked: '2026-12-17'
+  description: city in Karlsruhe Government Region, Baden-Württemberg, Germany
+  km: 1.0
+  label: Mannheim
+  wd: Q2119
 Maribor:
   checked: '2026-12-13'
   description: city in Slovenia
@@ -968,6 +1004,12 @@ Messina:
   km: 1.0
   label: Messina
   wd: Q13666
+Metz:
+  checked: '2026-12-17'
+  description: city in Grand Est, France
+  km: 1.1
+  label: Metz
+  wd: Q22690
 Milan:
   checked: '2026-11-13'
   description: Italian commune and capital city of Lombardy
@@ -998,6 +1040,12 @@ Moskenes:
   km: 4.8
   label: Moskenes
   wd: Q487636
+Mulhouse:
+  checked: '2026-12-17'
+  description: commune in Haut-Rhin, France
+  km: 0.8
+  label: Mulhouse
+  wd: Q79815
 Munich:
   checked: '2026-11-13'
   description: capital and most populous city of Bavaria, Germany
@@ -1574,6 +1622,12 @@ Udine:
   km: 1.4
   label: Udine
   wd: Q2790
+Ulm:
+  checked: '2026-12-17'
+  description: large city in Baden-Württemberg, Germany
+  km: 0.6
+  label: Ulm
+  wd: Q3012
 Umeå:
   checked: '2026-11-13'
   description: urban area in Umeå Municipality, Sweden

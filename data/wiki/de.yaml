@@ -1,5 +1,16 @@
 # City texts in 'de' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
+Aachen:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 1811452
+  section: Hintergrund
+  source: wikivoyage
+  text: Aachen ist eine Großstadt im Westen des deutschen Bundeslandes Nordrhein-Westfalen. Aachen liegt im Westen
+    von Deutschland, direkt an der Grenze zu den Niederlanden und Belgien. Die Stadt hat ca. 250.000 Einwohner und
+    mit ca. 47.000 Studenten außerdem einen hohen Studentenanteil.
+  title: Aachen
+  url: https://de.wikivoyage.org/wiki/Aachen
 Aalborg:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -149,6 +160,17 @@ Athens:
     Zentrum des gleichnamigen Ballungsraums ist mit einer Fläche von etwa 39 km² dabei relativ klein.
   title: Athen
   url: https://de.wikipedia.org/wiki/Athen
+Augsburg:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 1815901
+  source: wikivoyage
+  text: Augsburg ist eine bayerische Universitätsstadt und ist nach Trier die zweitälteste urkundlich erwähnte Stadt
+    Deutschlands. Inzwischen mit rund 300.000 Einwohnern drittgrösste Stadt Bayerns. Gegründet als Römerlager. Später
+    Bischofssitz. Durch seine Lage zwischen Lech und Wertach mit vielen Kanälen Handwerkerstadt im Mittelalter.
+    Augsburg ist bekannt als ehemalige Textilstadt.
+  title: Augsburg
+  url: https://de.wikivoyage.org/wiki/Augsburg
 Avignon:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -539,6 +561,18 @@ Burgos:
     Burg war Opfer zweier Belagerungen.
   title: Burgos
   url: https://de.wikivoyage.org/wiki/Burgos
+Böblingen:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 1775510
+  section: Hintergrund
+  source: wikivoyage
+  text: Böblingen liegt im Großraum Stuttgart und ist allgemein bekannt als Produktionsstätte von PKW der Marke
+    Mercedes-Benz. Ein beachtlicher Teil der historischen Bausubstanz wurde während des Krieges zerstört, darunter
+    auch das Schloss. Der von Westen und Süden markant schichtbare Hügel, um den sich die noch verbliebenen Reste
+    der Altstadt gruppieren, trägt trotzdem noch den Namen Schlossberg.
+  title: Böblingen
+  url: https://de.wikivoyage.org/wiki/B%C3%B6blingen
 Caen:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1213,6 +1247,18 @@ Kaisiadorys:
     und mehrere kleinere Unternehmen.
   title: Kaišiadorys
   url: https://de.wikipedia.org/wiki/Kai%C5%A1iadorys
+Karlsruhe:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 1807034
+  section: Hintergrund
+  source: wikivoyage
+  text: Karlsruhe ist (knapp hinter Mannheim) die drittgrößte Stadt in Baden-Württemberg. Zu Karlsruhe gehören u.a.
+    die Stadtteile Durlach, Knielingen, Mühlburg, Rüppurr und Neureut. Der Legende nach hatte der in Durlach residierende
+    Markgraf Karl Wilhelm von Baden Anfang des 18. Jahrhunderts im Traum eine Vision einer fächerförmig angelegten
+    Stadt.
+  title: Karlsruhe
+  url: https://de.wikivoyage.org/wiki/Karlsruhe
 Karlstad:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1391,6 +1437,16 @@ Las Palmas:
     gibt es nicht. Keimzelle ist die malerische Altstadt "Vegueta".
   title: Las Palmas
   url: https://de.wikivoyage.org/wiki/Las_Palmas
+Lausanne:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 1749124
+  source: wikivoyage
+  text: Lausanne, die Hauptstadt des Schweizer Kantons Waadt liegt am nördlichsten Punkt des Genfersees (Lac Léman).
+    und ist mit ihren fast 130'000 Einwohner die viertgrösste Stadt der Schweiz nach Zürich, Genf und Basel, aber
+    vor Bern.
+  title: Lausanne
+  url: https://de.wikivoyage.org/wiki/Lausanne
 Lecce:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1689,6 +1745,17 @@ Manchester:
     Salford zusammengewachsen.
   title: Manchester
   url: https://de.wikivoyage.org/wiki/Manchester
+Mannheim:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 1814130
+  source: wikivoyage
+  text: Mannheim liegt im äußersten Nordwesten von Baden-Württemberg. Die Stadt ist Teil der Metropolregion Rhein-Neckar.
+    Im zweiten Weltkrieg wurde die Stadt stark zerstört. Der Wiederaufbau der Innenstadt basierte auf der Architektur
+    der 1950er Jahre. Das gitterförmige Straßennetz ist erhalten geblieben und hat der Stadt den Beinamen Quadratestadt
+    gebracht.
+  title: Mannheim
+  url: https://de.wikivoyage.org/wiki/Mannheim
 Maribor:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1730,6 +1797,17 @@ Messina:
     wird Messina auch das Tor Siziliens genannt.
   title: Messina
   url: https://de.wikivoyage.org/wiki/Messina
+Metz:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 272700970
+  source: wikipedia
+  text: Metz ist eine an der Mosel gelegene Stadt mit 122.572 Einwohnern im Nordosten Frankreichs. Die Hauptstadt
+    des Départements Moselle war zuvor Hauptort der früheren Region Lothringen, die seit 2016 in der Region Grand
+    Est aufgegangen ist. Im Mittelalter war Metz ein Zentrum des merowingischen und des fränkischen Reichs und der
+    Herkunftsort der Karolinger.
+  title: Metz
+  url: https://de.wikipedia.org/wiki/Metz
 Milan:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1783,6 +1861,18 @@ Moskenes:
     2028 mit Vestvågøy fusioniert wird.
   title: Moskenes
   url: https://de.wikipedia.org/wiki/Moskenes
+Mulhouse:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 1817119
+  section: Hintergrund
+  source: wikivoyage
+  text: Mülhausen (Milhüsa im örtlichen Dialekt und Mulhouse auf Französisch) ist eine französische Stadt im Département
+    Haut-Rhin, im Elsass. Die zweitgrößte Stadt im Elsass ist auch Hauptstadt des Arrondissement Mulhouse und Verwaltungssitz
+    von vier Kantonen. Die Stadt liegt an der Ill und dem Rhein-Rhone-Kanal auf der Grenze zwischen der Oberrheinebene
+    und dem Sundgau.
+  title: Mülhausen
+  url: https://de.wikivoyage.org/wiki/M%C3%BClhausen
 Munich:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2838,6 +2928,17 @@ Udine:
     Friaul, sie liegt nur 20 km von der slowenischen Grenze entfernt.
   title: Udine
   url: https://de.wikivoyage.org/wiki/Udine
+Ulm:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 1820100
+  source: wikivoyage
+  text: Ulm ist eine schwäbische Großstadt im Osten von Baden-Württemberg und liegt an der Donau. Die ehemalige
+    Reichsstadt und Bundesfestung liegt an der Mündung der Flüsse Blau und Iller in die Donau und hat ungefähr 120.000
+    Einwohner. 2004 feierte sie ihren 1150. Jahrestag der ersten urkundlichen Erwähnung. Neben dem Schneider von
+    Ulm gilt Albert Einstein als bedeutendste Ulmer Persönlichkeit.
+  title: Ulm
+  url: https://de.wikivoyage.org/wiki/Ulm
 Umeå:
   checked: '2026-12-11'
   fetched: '2026-12-11'

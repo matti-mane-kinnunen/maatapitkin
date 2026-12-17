@@ -1,5 +1,15 @@
 # City texts in 'en' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
+Aachen:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 1391906021
+  source: wikipedia
+  text: Aachen is the 13th-largest city in North Rhine-Westphalia and the 27th-largest city of Germany, with around
+    264,000 inhabitants. It is the western-most major city in Germany, lying approximately 61 km (38 mi) west of
+    Cologne and Bonn, directly bordering Belgium in the southwest, and the Netherlands in the northwest.
+  title: Aachen
+  url: https://en.wikipedia.org/wiki/Aachen
 Aalborg:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -151,6 +161,16 @@ Athens:
     modern Greek culture, business and social life flourish amidst ancient monuments.
   title: Athens
   url: https://en.wikivoyage.org/wiki/Athens
+Augsburg:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 5433637
+  source: wikivoyage
+  text: Augsburg is a lovely metropolitan city of 300,000 people and around 885,000 in the urban area (2023) in
+    the German Bundesland (Federal State) of Bavaria. Some 60 km northwest of Munich, it is one of the oldest German
+    cities. It boasts a rich history and has developed a modern urban vibe.
+  title: Augsburg
+  url: https://en.wikivoyage.org/wiki/Augsburg
 Avignon:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -539,6 +559,18 @@ Burgos:
     The mediaeval hero El Cid was born near Burgos and is buried in the cathedral.
   title: Burgos (city)
   url: https://en.wikivoyage.org/wiki/Burgos_%28city%29
+Böblingen:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 5440270
+  section: Understand
+  source: wikivoyage
+  text: 'Böblingen is a city in Baden-Württemberg, near Stuttgart. The town is a part of the wider metropolitan
+    area of Stuttgart and has a close neighbour that is similar in size, Sindelfingen. The city can be seen as made
+    up of three parts: to the west of the rail line and around the old airfield a mainly industrial and commercial
+    area; east of the rail station a modern shopping area; and the old town further east going up the hill.'
+  title: Böblingen
+  url: https://en.wikivoyage.org/wiki/B%C3%B6blingen
 Caen:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1193,6 +1225,16 @@ Kaisiadorys:
     The Lithuanian Veterinary Institute is located there.
   title: Kaišiadorys
   url: https://en.wikipedia.org/wiki/Kai%C5%A1iadorys
+Karlsruhe:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 5406311
+  source: wikivoyage
+  text: Karlsruhe is a city on the Rhine in Baden-Württemberg in Germany. It is in the north of the Black Forest,
+    close to the French border. Karlsruhe is famous in Germany for both hosting two federal courts and being a major
+    hub for science and technology. With 300,000 people, Karlsruhe is the largest city within 60 km.
+  title: Karlsruhe
+  url: https://en.wikivoyage.org/wiki/Karlsruhe
 Karlstad:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1374,6 +1416,16 @@ Las Palmas:
     2025). Las Palmas is famous for its urban beaches, of which there are five.
   title: Las Palmas
   url: https://en.wikivoyage.org/wiki/Las_Palmas
+Lausanne:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 5458872
+  source: wikivoyage
+  text: Lausanne, the capital of the Swiss canton of Vaud, is a city of 140,000 people (2020) that sits at the northernmost
+    point of Lake Geneva (Lac Léman). It is the public transport hub of Vaud, and a gateway to the alpine Canton
+    of the Valais, home to some of the best-known ski slopes in the world.
+  title: Lausanne
+  url: https://en.wikivoyage.org/wiki/Lausanne
 Lecce:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1668,6 +1720,17 @@ Manchester:
     of England, and sometimes regarded as England's second city.
   title: Manchester
   url: https://en.wikivoyage.org/wiki/Manchester
+Mannheim:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 5410495
+  source: wikivoyage
+  text: Mannheim is a city in the northwest corner of the state of Baden-Württemberg in Germany, at the confluence
+    of the Rhine and Neckar rivers. It is close to Ludwigshafen. Modern Mannheim is the second biggest city in Baden-Württemberg
+    and one of the hotspots of immigration. Because of that you'll encounter a lively and colourful mixture of nationalities
+    and cultures in the city.
+  title: Mannheim
+  url: https://en.wikivoyage.org/wiki/Mannheim
 Maribor:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1711,6 +1774,16 @@ Messina:
     what was left. Nevertheless, it has enough sights to justify spending a day.
   title: Messina
   url: https://en.wikivoyage.org/wiki/Messina
+Metz:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 5445489
+  source: wikivoyage
+  text: Metz is in the Lorraine region of France that borders Luxembourg and Germany. Metz and the rest of the region
+    offer much to view of historical interest, as well as a well-rounded shopping scene, ranging from the low- to
+    high-end and including a great Saturday farmers' market.
+  title: Metz
+  url: https://en.wikivoyage.org/wiki/Metz
 Milan:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1761,6 +1834,16 @@ Moskenes:
     is often described as one of the most scenic parts of Norway.
   title: Lofoten
   url: https://en.wikivoyage.org/wiki/Lofoten
+Mulhouse:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 5411707
+  source: wikivoyage
+  text: Mulhouse is an industrial city in Alsace, France west of the Rhine near the border to Germany. Thanks to
+    its history, cultural heritage, geographic location, and a plethora of investments made to gentrify neighbourhoods,
+    rehabilitate public transportation, and new stores, the city is slowly but surely getting out of its dark ages.
+  title: Mulhouse
+  url: https://en.wikivoyage.org/wiki/Mulhouse
 Munich:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -2773,6 +2856,18 @@ Udine:
     taste these products and to start a visit to this less traveled part of Italy.
   title: Udine
   url: https://en.wikivoyage.org/wiki/Udine
+Ulm:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 5387947
+  section: Understand
+  source: wikivoyage
+  text: Ulm is a town at the edge of Bavaria in Baden-Württemberg, southwestern Germany. It is home to the highest
+    church steeple in the world (161.53 m), even higher than the Cathedral (Dom in German) of Cologne. With a population
+    of 127,000 inhabitants (2017), Ulm forms an urban district and administrative centre of the region. Ulm, founded
+    around 850, is rich in history and traditions as a former Free Imperial City.
+  title: Ulm
+  url: https://en.wikivoyage.org/wiki/Ulm
 Umeå:
   checked: '2026-12-11'
   fetched: '2026-12-11'

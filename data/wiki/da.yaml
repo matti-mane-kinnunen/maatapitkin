@@ -1,5 +1,16 @@
 # City texts in 'da' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
+Aachen:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 12175381
+  source: wikipedia
+  text: Aachen er en by i delstaten Nordrhein-Westfalen i det vestlige Tyskland. Byen har 263.703(2025) indbyggere.
+    Den ligger tæt på grænsen til både Belgien og Nederlandene og er Tysklands vestligste storby. Kommunen er en
+    af ti kommuner i Städteregion Aachen fra 21. oktober 2009, som er en fusion af købstadskommunen Aachen med amtskommunen
+    Kreis Aachen (1972-2009).
+  title: Aachen
+  url: https://da.wikipedia.org/wiki/Aachen
 Aalborg:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -141,6 +152,16 @@ Athens:
     hurtigt i de senere år og lider under luftforurening, trafik og overbefolkning.
   title: Athen
   url: https://da.wikipedia.org/wiki/Athen
+Augsburg:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 12261658
+  source: wikipedia
+  text: Augsburg er en by i den tyske delstat Bayern, grundlagt af romerne i år 15 f.Kr. under navnet Augusta Vindelicorum.
+    Den blev en fristad i det tysk-romerske rige i 1276. Handelen blomstrede på grund af byens strategiske position
+    som bindeled mellem Tyskland og Italien. Det var her den rige bankierfamilie Fugger stammede fra.
+  title: Augsburg
+  url: https://da.wikipedia.org/wiki/Augsburg
 Avignon:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -502,6 +523,15 @@ Burgos:
     2021 begyndte i Burgos på grund af Katedralen i Burgos samme år fylder 800 år.
   title: Burgos
   url: https://da.wikipedia.org/wiki/Burgos
+Böblingen:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 12097935
+  source: wikipedia
+  text: Böblingen er en by i den tyske delstat Baden-Württemberg i det sydvestlige Tyskland. Byen har et areal på
+    39,04 km² og har 46.419 indbyggere (2006).
+  title: Böblingen
+  url: https://da.wikipedia.org/wiki/B%C3%B6blingen
 Caen:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1086,6 +1116,17 @@ Jyväskylä:
     Zar Nikolaj 1. af Rusland. Den berømte arkitekt Alvar Aalto stammer fra byen.
   title: Jyväskylä
   url: https://da.wikipedia.org/wiki/Jyv%C3%A4skyl%C3%A4
+Karlsruhe:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 12311353
+  source: wikipedia
+  text: Karlsruhe er en by i den tyske delstat Baden-Württemberg i det sydvestlige Tyskland. Den ligger ved Rhinen
+    ved grænsen til Frankrig ca. 60 km syd for Ludwigshafen og ca. 80 km nordvest for Stuttgart. Karlsruhe har ca.
+    310.000 indbyggere (2018). Byen blev grundlagt 17. juni 1715 af markgreve Karl 3. Vilhelm af Baden-Durlach ved
+    bygningen af slottet Karlsruhe.
+  title: Karlsruhe
+  url: https://da.wikipedia.org/wiki/Karlsruhe
 Karlstad:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1222,6 +1263,17 @@ Las Palmas:
     Gran Canaria i Atlanterhavet.
   title: Las Palmas de Gran Canaria
   url: https://da.wikipedia.org/wiki/Las_Palmas_de_Gran_Canaria
+Lausanne:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 10975737
+  source: wikipedia
+  text: Lausanne er en by i den fransktalende del af Schweiz ved bredden af Genevesøen. Byen er hovedstad i kantonen
+    Vaud. Lausanne har 144.873(2024) indbyggere. Den Internationale Olympiske Komite (IOC) har sit hovedkvarter
+    i Lausanne, hvor også det Olympiske museum, Collection de l'Art Brut og et kunstmuseum. Pierre de Coubertin,
+    grundlæggeren af de moderne olympiske lege, ligger begravet i Lausanne.
+  title: Lausanne
+  url: https://da.wikipedia.org/wiki/Lausanne
 Lecce:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1505,6 +1557,16 @@ Manchester:
     sammen danner en konurbation. Det kommunale selvstyre er Manchester City Council.
   title: Manchester
   url: https://da.wikipedia.org/wiki/Manchester
+Mannheim:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 11052205
+  source: wikipedia
+  text: Mannheim er en by i den sydvestlige del af Tyskland. Byen har 309.370 indbyggere (31. december 2018), hvilket
+    gør den til den tredje største by i delstaten Baden-Württemberg, kun overgået af delstatens hovedstad Stuttgart
+    og Karlsruhe.
+  title: Mannheim
+  url: https://da.wikipedia.org/wiki/Mannheim
 Maribor:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1545,6 +1607,16 @@ Messina:
     vulkanen Etna.
   title: Messina
   url: https://da.wikipedia.org/wiki/Messina
+Metz:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 12391968
+  source: wikipedia
+  text: Metz er en by i det nordøstlige Frankrig og hovedstad i departementet Moselle og i regionen Grand Est. Metz
+    er også det økonomiske hjerte i Lorraine-regionen. Byen ligger ved sammenløbet af floderne Mosel og Seille tæt
+    ved grænsen mellem Frankrig, Tyskland og Luxembourg og centralt i SaarLorLux-regionen.
+  title: Metz
+  url: https://da.wikipedia.org/wiki/Metz
 Milan:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1586,6 +1658,17 @@ Moskenes:
     I kommunen ligger flere fiskerihavne som Hamnøy, Sakrisøy, Reine, Moskenes, Sørvågen, Tind og Å.
   title: Moskenes
   url: https://da.wikipedia.org/wiki/Moskenes
+Mulhouse:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 11267199
+  source: wikipedia
+  text: Mulhouse er en by og en kommune i regionen Grand Est i det østlige Frankrig, tæt på grænserne til Schweiz
+    og Tyskland. Mulhouse er hovedbyen i et arrondissement i departementet Haut-Rhin, som den er under-præfektur
+    for, men skønt den er langt den folkerigeste by i Haut-Rhin med mere end 230.000 indbyggere i storbyområdet,
+    er nabobyen Colmar departementets hovedby (præfektur).
+  title: Mulhouse
+  url: https://da.wikipedia.org/wiki/Mulhouse
 Munich:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2537,6 +2620,15 @@ Udine:
     og har hjemme på Stadio Friuli.
   title: Udine
   url: https://da.wikipedia.org/wiki/Udine
+Ulm:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 11428179
+  source: wikipedia
+  text: Ulm er en by ved Donaufloden i den tyske delstat Baden-Württemberg med 120.000 indbyggere (pr. 2006). De
+    nærmeste storbyer er Augsburg og Stuttgart.
+  title: Ulm
+  url: https://da.wikipedia.org/wiki/Ulm
 Umeå:
   checked: '2026-12-11'
   fetched: '2026-11-13'

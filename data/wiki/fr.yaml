@@ -1,5 +1,17 @@
 # City texts in 'fr' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
+Aachen:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 241952241
+  source: wikipedia
+  text: Aix-la-Chapelle (en allemand Aachen, en francique ripuaire Oche) est une ville d'Allemagne située dans le
+    Land de Rhénanie-du-Nord-Westphalie. Ses habitants sont les Aixois et les Aixoises (Aachener en allemand). Son
+    centre-ville se situe à 5 km de la jonction des frontières de l'Allemagne, des Pays-Bas et de la Belgique, où
+    l'extrémité ouest de son territoire rejoint les communes belge de Plombières (section de Gemmenich) et néerlandaise
+    de Vaals.
+  title: Aix-la-Chapelle
+  url: https://fr.wikipedia.org/wiki/Aix-la-Chapelle
 Aalborg:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -152,6 +164,16 @@ Athens:
     On peut aussi y embarquer pour l'Afrique.
   title: Athènes
   url: https://fr.wikivoyage.org/wiki/Ath%C3%A8nes
+Augsburg:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 242063107
+  source: wikipedia
+  text: Augsbourg, en allemand Augsburg, appelée sous l'Empire romain Augusta Vindelicorum, est une commune allemande
+    ayant le statut de ville, située dans le land de Bavière, dans la région de la Souabe bavaroise, sur la Route
+    romantique.
+  title: Augsbourg
+  url: https://fr.wikipedia.org/wiki/Augsbourg
 Avignon:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -538,6 +560,17 @@ Burgos:
     une des plus célèbres du pays.
   title: Burgos
   url: https://fr.wikivoyage.org/wiki/Burgos
+Böblingen:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 242330478
+  source: wikipedia
+  text: Böblingen est une ville allemande du Land de Bade-Wurtemberg, à environ 20 km au sud-ouest de Stuttgart.
+    C'est un chef-lieu d'arrondissement et après Sindelfingen, la deuxième plus grosse ville de son arrondissement.
+    Sa conurbation avec Sindelfingen en fait un centre régional. La ville a été classée chef-lieu principal (Grosse
+    Kreisstadt) au 1er février 1962.
+  title: Böblingen
+  url: https://fr.wikipedia.org/wiki/B%C3%B6blingen
 Caen:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1180,6 +1213,18 @@ Kaisiadorys:
     en Lituanie.
   title: Kaišiadorys
   url: https://fr.wikipedia.org/wiki/Kai%C5%A1iadorys
+Karlsruhe:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 651940
+  section: Comprendre
+  source: wikivoyage
+  text: Karlsruhe est une ville de Bade-Wurtemberg, au sud-ouest de l'Allemagne. Karlsruhe est une ville sur le
+    Rhin dans le Bade-Wurtemberg en Allemagne. Elle est située au nord de la Forêt-Noire, à proximité de la frontière
+    française. Karlsruhe est célèbre en Allemagne pour avoir hébergé deux cours fédérales et être une plaque tournante
+    majeure pour la science et la technologie.
+  title: Karlsruhe
+  url: https://fr.wikivoyage.org/wiki/Karlsruhe
 Karlstad:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1345,6 +1390,17 @@ Las Palmas:
     Cruz de Tenerife, le transfert des pouvoirs s'opérant tous les quatre ans.
   title: Las Palmas de Grande Canarie
   url: https://fr.wikipedia.org/wiki/Las_Palmas_de_Grande_Canarie
+Lausanne:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 667591
+  section: Comprendre
+  source: wikivoyage
+  text: Lausanne est la capitale du canton de Vaud. Située au bord du Lac Léman et aux portes des terrasses de Lavaux,
+    c'est aussi le siège du Comité international olympique ainsi que de nombreuses fédérations sportives. Cinquième
+    ville de Suisse avec 144 873 habitants, Lausanne est située dans la partie nord du Léman.
+  title: Lausanne
+  url: https://fr.wikivoyage.org/wiki/Lausanne
 Lecce:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1639,6 +1695,17 @@ Manchester:
     population ne lui permettent pas de surpasser Birmingham.
   title: Manchester
   url: https://fr.wikipedia.org/wiki/Manchester
+Mannheim:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 652763
+  section: Comprendre
+  source: wikivoyage
+  text: Mannheim est une ville de Bade-Wurtemberg. Troisième ville du Bade Wurtemberg de par sa population, Mannheim
+    a été totalement détruite durant la 2nd guerre mondiale. Elle a su se reconstruire et devenir une métropole
+    pleine de charme.
+  title: Mannheim
+  url: https://fr.wikivoyage.org/wiki/Mannheim
 Maribor:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1681,6 +1748,17 @@ Messina:
     ses limites administratives et 595 948 dans sa métropole en 2025.
   title: Messine
   url: https://fr.wikipedia.org/wiki/Messine
+Metz:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 669788
+  source: wikivoyage
+  text: Metz, ville du Nord-Est de la France (Lorraine) est âgée de 3 000 ans. Elle possède de ce fait un éclectisme
+    architectural très étendu joignant l'Antiquité au XXe siècle. Son histoire est liée de très près à sa situation
+    frontalière qui lui donne un visage à la fois français et germanique notamment avec son « quartier Impérial
+    ».
+  title: Metz
+  url: https://fr.wikivoyage.org/wiki/Metz
 Milan:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1726,6 +1804,18 @@ Moskenes:
     parfois peu pratique. Possibilité de rejoindre aussi les île de Væeroy et Røst.
   title: Moskenes
   url: https://fr.wikivoyage.org/wiki/Moskenes
+Mulhouse:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 669876
+  section: Comprendre
+  source: wikivoyage
+  text: Mulhouse est la plus grande ville du Haut-Rhin en France. Mulhouse est une ville industrielle, ce qui a
+    marqué son architecture, on y trouve beaucoup d'immeubles haussmanniens. Située dans le Sud de l'Alsace, elle
+    est proche de Colmar dans le Haut-Rhin, de Belfort dans le Territoire de Belfort, de Montbéliard dans le Doubs,
+    de Bâle en Suisse, du département du Bas-Rhin et des Vosges.
+  title: Mulhouse
+  url: https://fr.wikivoyage.org/wiki/Mulhouse
 Munich:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2757,6 +2847,18 @@ Udine:
     peu visitée par les touristes, bien qu'elle ne manque pas de charme.
   title: Udine
   url: https://fr.wikivoyage.org/wiki/Udine
+Ulm:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 671119
+  section: Comprendre
+  source: wikivoyage
+  text: Ulm est une ville de Bade-Wurtemberg. La ville d'Ulm, située d'un côté du Danube, possèdent une ville jumelle
+    Neu-Ulm, située en Bavière de l’autre côté du fleuve. La ville d’Ulm cultive tradition et modernité à travers
+    son architecture. Un trait de plume a suffi pour que le Danube devienne soudain frontière entre deux nouveaux
+    royaumes. Ce fut autrefois une barrière. Et aujourd'hui?
+  title: Ulm
+  url: https://fr.wikivoyage.org/wiki/Ulm
 Umeå:
   checked: '2026-12-11'
   fetched: '2026-12-11'

@@ -1,5 +1,14 @@
 # City texts in 'fi' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
+Aachen:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 23393762
+  source: wikipedia
+  text: Aachen on noin 260 000 asukkaan kaupunki Saksan länsiosassa, aivan Belgian ja Alankomaiden rajan tuntumassa.
+    Se kuuluu Nordrhein-Westfalenin osavaltioon.
+  title: Aachen
+  url: https://fi.wikipedia.org/wiki/Aachen
 Aalborg:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -147,6 +156,17 @@ Athens:
     pinta-ala on 38,964 neliökilometriä ja väkiluku on 643 452 asukasta.
   title: Ateena
   url: https://fi.wikipedia.org/wiki/Ateena
+Augsburg:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 24037005
+  source: wikipedia
+  text: Augsburg on yliopisto- ja korkeakoulukaupunki Etelä-Saksassa Baijerin lounaisosassa. Noin 284 000 asukkaan
+    kaupunki on Baijerin kolmanneksi suurin kaupunki ja Etelä-Saksan merkittävimpiä kauppa- ja teollisuuskeskuksia.
+    Augsburg on Schwabenin hallintopiirin keskuskaupunki. Augsburg sijaitsee Lech- ja Wertachjokien varrella Alppien
+    etumaassa noin 50 kilometriä Münchenistä luoteeseen.
+  title: Augsburg
+  url: https://fi.wikipedia.org/wiki/Augsburg
 Avignon:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -514,6 +534,16 @@ Burgos:
     El Cidin hautapaikka.
   title: Burgos
   url: https://fi.wikipedia.org/wiki/Burgos
+Böblingen:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 23129240
+  source: wikipedia
+  text: Böblingen on kaupunki Stuttgartin metropolialueella Baden-Württembergin osavaltiossa Lounais-Saksassa. Se
+    on piirikuntansa keskuskaupunki ja korkean teknologian keskittymä. Kesäkuun 2022 lopussa kaupungissa oli 51
+    425 asukasta.
+  title: Böblingen
+  url: https://fi.wikipedia.org/wiki/B%C3%B6blingen
 Caen:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1140,6 +1170,17 @@ Kaisiadorys:
     hallinnollisena keskuksena. Vuonna 2010 kaupungin väkiluku oli 9 642 asukasta.
   title: Kaišiadorys
   url: https://fi.wikipedia.org/wiki/Kai%C5%A1iadorys
+Karlsruhe:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 22952828
+  source: wikipedia
+  text: Karlsruhe on kaupunki Saksassa Baden-Württembergin osavaltiossa lähellä Ranskan rajaa. Se sijaitsee noin
+    75 km Stuttgartista luoteeseen ja noin 60 km Mannheimista etelään. Kaupunki perustettiin 1715, joten se on saksalaiseksi
+    kaupungiksi hyvin nuori. Karlsruhe oli Badenin pääkaupunki vuodesta 1724 vuoteen 1945. Ennen toista maailmansotaa
+    se tunnettiin hallinto- ja varuskuntakaupunkina.
+  title: Karlsruhe
+  url: https://fi.wikipedia.org/wiki/Karlsruhe
 Karlstad:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1309,6 +1350,17 @@ Las Palmas:
     sijaitsevan Santa Cruzin kanssa.
   title: Las Palmas de Gran Canaria
   url: https://fi.wikipedia.org/wiki/Las_Palmas_de_Gran_Canaria
+Lausanne:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 22840458
+  source: wikipedia
+  text: Lausanne on kaupunki Sveitsissä Genevenjärven pohjoisrannalla Ranskan rajan lähellä. Vuoden 2022 lopulla
+    kaupungissa oli yli 141 000 vakinaista asukasta. Lausanne on rakennettu kolmelle jyrkkärinteiseille kukkulalle.
+    Lausanne tunnetaan erityisesti kansainvälisenä olympiakaupunkina. Kansainvälisen olympiakomitean päämaja on
+    toiminut kaupungissa vuodesta 1915.
+  title: Lausanne
+  url: https://fi.wikipedia.org/wiki/Lausanne
 Lecce:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1598,6 +1650,16 @@ Manchester:
     ihmistä.
   title: Manchester
   url: https://fi.wikipedia.org/wiki/Manchester
+Mannheim:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 21652725
+  source: wikipedia
+  text: Mannheim on Saksan Baden-Württembergin osavaltion toiseksi suurin kaupunki Stuttgartin jälkeen. Kesäkuun
+    2022 lopussa siellä oli 314 428 asukasta. Kaupunki on merkittävä teollisuuskeskus ja yliopistokaupunki, ja Euroopan
+    toiseksi suurin sisäsatama ja järjestelyratapiha tekevät siitä myös tärkeän liikennesolmun.
+  title: Mannheim
+  url: https://fi.wikipedia.org/wiki/Mannheim
 Maribor:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1644,6 +1706,15 @@ Messina:
     muassa sitrushedelmien viennin ansiosta.
   title: Messina
   url: https://fi.wikipedia.org/wiki/Messina
+Metz:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 24005658
+  source: wikipedia
+  text: Metz on ranskalainen kaupunki Mosellen departementissa, Lorrainessa lähellä Saksan rajaa. Kaupungissa asui
+    120 874 asukasta vuonna 2021. Metzissä on modernin ja nykytaiteen museo Centre Pompidou-Metz.
+  title: Metz
+  url: https://fi.wikipedia.org/wiki/Metz
 Milan:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -1688,6 +1759,15 @@ Moskenes:
     Lofoottien saariston pitkälle Atlanttiin työntyvään kärkeen.
   title: Moskenes
   url: https://fi.wikipedia.org/wiki/Moskenes
+Mulhouse:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 20851346
+  source: wikipedia
+  text: Mulhouse on kaupunki ja kunta Itä-Ranskassa, lähellä Saksan ja Sveitsin rajaa. Mulhouse sijaitsee Grand
+    Estin alueella (région), Haut-Rhinin departementissa. Mulhouse on arrondissementtinsa aliprefektuuri.
+  title: Mulhouse
+  url: https://fi.wikipedia.org/wiki/Mulhouse
 Munich:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2645,6 +2725,17 @@ Udine:
     pinta-ala on 57 km² ja asukasluku noin 100 000. Esikaupungit mukaan lukien asukkaita on 172 000lähde?.
   title: Udine
   url: https://fi.wikipedia.org/wiki/Udine
+Ulm:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 24439437
+  source: wikipedia
+  text: Ulm on Saksan Baden-Württembergin osavaltiossa sijaitseva kaupunki, joka on tunnettu 161,53 metriä korkeasta
+    tuomiokirkon tornistaan. Kaupunki sijaitsee Saksan eteläosassa parin tunnin matkan päässä Münchenistä. Vuoden
+    2022 lopussa kaupungissa oli noin 129 200 asukasta, joista noin 30 400 oli ulkomaalaisia. Sen lisäksi noin 50
+    000 ihmistä matkustaa kaupunkiin töihin päivittäin.
+  title: Ulm
+  url: https://fi.wikipedia.org/wiki/Ulm
 Umeå:
   checked: '2026-12-11'
   fetched: '2026-11-13'

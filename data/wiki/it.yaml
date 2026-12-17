@@ -1,5 +1,16 @@
 # City texts in 'it' for the maps (IDEA-22), written by fetch_wiki.py - do not edit by hand,
 # use overrides.yaml. Texts: Wikivoyage / Wikipedia contributors, CC BY-SA 4.0 (see each url).
+Aachen:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 914735
+  section: Da sapere
+  source: wikivoyage
+  text: Aquisgrana è una città della Germania. La città di Aquisgrana sorge in una valle circondata da alture boscose,
+    la valle del Wurm, un affluente del Roer, fiume tributario della Mosa. Per questa sua posizione è la città più
+    occidentale della Germania.
+  title: Aquisgrana
+  url: https://it.wikivoyage.org/wiki/Aquisgrana
 Aalborg:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -159,6 +170,18 @@ Athens:
     a nord dal monte Pendeli e ad ovest da una serie di basse alture (monte Aigaleo).
   title: Atene
   url: https://it.wikivoyage.org/wiki/Atene
+Augsburg:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 945458
+  section: Da sapere
+  source: wikivoyage
+  text: Augusta è una città della Baviera, capoluogo del distretto della Svevia. Augusta è una graziosa città metropolitana
+    di 300.000 abitanti e circa 885.000 nell'area urbana (2023) nel Bundesland (stato federale) tedesco della Baviera.
+    A circa 60 km a nord-ovest di Monaco di Baviera, è una delle città tedesche più antiche. Vanta una ricca storia
+    e ha sviluppato un'atmosfera urbana moderna.
+  title: Augusta (Germania)
+  url: https://it.wikivoyage.org/wiki/Augusta_%28Germania%29
 Avignon:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -557,6 +580,15 @@ Burgos:
     medievale El Cid, nato vicino a Burgos e sepolto nella cattedrale.
   title: Burgos
   url: https://it.wikivoyage.org/wiki/Burgos
+Böblingen:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 140234842
+  source: wikipedia
+  text: Böblingen (in alemanno Beblenga) è una città tedesca di 51 460 abitanti, situata nel Land del Baden-Württemberg,
+    capoluogo dell'omonimo circondario.
+  title: Böblingen
+  url: https://it.wikipedia.org/wiki/B%C3%B6blingen
 Caen:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1233,6 +1265,17 @@ Jyväskylä:
     e capoluogo della Finlandia centrale. Circa un terzo dei 148.000 abitanti della città (2023) sono studenti.
   title: Jyväskylä
   url: https://it.wikivoyage.org/wiki/Jyv%C3%A4skyl%C3%A4
+Karlsruhe:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 950178
+  section: Da sapere
+  source: wikivoyage
+  text: Karlsruhe è una città nel Baden-Württemberg, stato federato nel sudest della Germania. Karlsruhe è famosa
+    in Germania sia perché ospita due tribunali federali sia per essere un importante polo scientifico e tecnologico.
+    Non c'è molto traffico turistico verso la città ed è la città più grande nel raggio di 60 km.
+  title: Karlsruhe
+  url: https://it.wikivoyage.org/wiki/Karlsruhe
 Karlstad:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1408,6 +1451,17 @@ Las Palmas:
     turistico di Gran Canaria.
   title: Las Palmas de Gran Canaria
   url: https://it.wikivoyage.org/wiki/Las_Palmas_de_Gran_Canaria
+Lausanne:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 153066288
+  source: wikipedia
+  text: Losanna è una città della Svizzera, capitale del Canton Vaud e dell'omonimo distretto. Situata sulla sponda
+    settentrionale del lago Lemano (Lac Léman in francese), chiamato anche lago di Ginevra, conta 140 202 abitanti
+    (424 000 nell'hinterland), è la quarta città più grande della Svizzera, preceduta in ordine decrescente da Zurigo,
+    Ginevra e Basilea, ed è collegata alla cittadina francese di Évian tramite battello.
+  title: Losanna
+  url: https://it.wikipedia.org/wiki/Losanna
 Lecce:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1718,6 +1772,18 @@ Manchester:
     rispetto alla media generale del Regno Unito.
   title: Manchester
   url: https://it.wikivoyage.org/wiki/Manchester
+Mannheim:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 923068
+  section: Da sapere
+  source: wikivoyage
+  text: Mannheim è una città del Baden-Württemberg. Mannheim è una città situata al nord-ovest del Baden-Württemberg.
+    È, dopo Stoccarda, la città più grande della regione. Fa parte di una conurbazione detta del Reno-Neckar e ha
+    un milione circa di abitanti. Mannheim è una città prospera, votata all'industria e ai commerci. Per questi
+    motivi, parecchi potrebbero trovarla non interessante.
+  title: Mannheim
+  url: https://it.wikivoyage.org/wiki/Mannheim
 Maribor:
   checked: '2026-12-13'
   fetched: '2026-12-13'
@@ -1766,6 +1832,17 @@ Messina:
     a Reggio Calabria; Capo Peloro, nella zona nord della città, è invece dirimpettaio a Scilla.
   title: Messina
   url: https://it.wikivoyage.org/wiki/Messina
+Metz:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 923604
+  section: Da sapere
+  source: wikivoyage
+  text: Metz è una città della Francia, capoluogo della regione della Lorena e del dipartimento della Mosella, vicino
+    al confine con la Germania e il Lussemburgo. A causa della sua eredità tedesca e tradizione militare, Metz deve
+    ancora guadagnarsi molto rispetto agli occhi dei francesi.
+  title: Metz
+  url: https://it.wikivoyage.org/wiki/Metz
 Milan:
   checked: '2026-12-11'
   fetched: '2026-12-11'
@@ -1811,6 +1888,18 @@ Moskenes:
     di Sørvagen. All'interno del comune sono presenti i piccoli villaggi di Sørvågen e Å.
   title: Moskenes
   url: https://it.wikivoyage.org/wiki/Moskenes
+Mulhouse:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 924028
+  section: Da sapere
+  source: wikivoyage
+  text: Mulhouse è una città industriale dell'Alsazia situata nel dipartimento dell'Alto Reno, vicino al confine
+    con la Germania. Poche città in Francia possono affermare di essere industriali come Mulhouse. Considerata la
+    Manchester francese, la storia di Mulhouse ha avuto alti e bassi con l'ascesa e la caduta di varie industrie.
+    Fino agli anni '70 era tra le città più ricche della Francia.
+  title: Mulhouse
+  url: https://it.wikivoyage.org/wiki/Mulhouse
 Munich:
   checked: '2026-12-11'
   fetched: '2026-11-13'
@@ -2894,6 +2983,17 @@ Udine:
     Forum Iulii.
   title: Udine
   url: https://it.wikivoyage.org/wiki/Udine
+Ulm:
+  checked: '2026-12-17'
+  fetched: '2026-12-17'
+  revid: 944030
+  section: Da sapere
+  source: wikivoyage
+  text: Ulma è una città del Baden-Württemberg ai margini della Baviera nel sud ovest della Germania. Intorno alla
+    città, ci sono molte statue di passeri (Spatzen). Spatzen è un soprannome per i residenti di Ulma e un simbolo
+    della città.
+  title: Ulma
+  url: https://it.wikivoyage.org/wiki/Ulma
 Umeå:
   checked: '2026-12-11'
   fetched: '2026-11-13'
