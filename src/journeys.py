@@ -228,6 +228,7 @@ class Router:
         q0, q1 = str(s.get("quiet_hours", "00:00-05:00")).replace("–", "-").split("-")
         self.quiet = (hm(q0), hm(q1))
         self.out: dict[str, list[Leg]] = {}
+        self._place_ct: dict[str, tuple] = {}
         self._runs: dict[tuple[int, int], bool] = {}
         # only departures that can run in the next `search_days` days (14): a GTFS import holds months of
         # timetable in date-bound entries, and the search skipping them one by one was 9x slower (US, D-67)
@@ -257,19 +258,30 @@ class Router:
     def change_time(self, place: str, incoming: Leg | None, nxt: Leg) -> int:
         if incoming is None:
             return 0
-        if (incoming.timed and nxt.timed and norm_service(incoming.service) == norm_service(nxt.service)
-                and incoming.arr == nxt.dep):
+        if (incoming.dep is not None and nxt.dep is not None and incoming.arr == nxt.dep
+                and norm_service(incoming.service) == norm_service(nxt.service)):
             return 0                                          # stay on the same train
-        here = self.net.places.get(place, {})
+        pc = self._place_ct.get(place)
+        if pc is None:
+            pc = self._place_ct[place] = self._change_times_at(place)
         if nxt.mode == "ferry":                       # a port next to the station may have its own (D-36)
-            return int(here.get("ferry_checkin", self.ferry_checkin))
+            return pc[0]
         if norm_service(nxt.service).startswith(("EST", "ES")):
             return self.eurostar_checkin
-        if (incoming.mode == "bus" or nxt.mode == "bus") and ("bus_transfer" in here or self.bus_transfer is not None):
-            return int(here.get("bus_transfer", self.bus_transfer))   # Lamy, Maricopa: Amtrak's own bus waits for the train
+        if (incoming.mode == "bus" or nxt.mode == "bus") and pc[2] is not None:
+            return pc[2]                              # Lamy, Maricopa: Amtrak's own bus waits for the train
+        return pc[1]
+
+    def _change_times_at(self, place: str) -> tuple:
+        """(ferry check-in, change time, bus change time or None) at a place, for change_time() -
+        worked out once per place and search (18.12.2026)."""
+        here = self.net.places.get(place, {})
+        bus = (int(here.get("bus_transfer", self.bus_transfer))
+               if ("bus_transfer" in here or self.bus_transfer is not None) else None)
         # a station's own change time wins: longer where you change station (Paris), shorter at
         # small border stations with planned same-platform connections (Valga, Mockava) (D-36)
-        return int(here["min_transfer"]) if "min_transfer" in here else self.min_transfer
+        return (int(here.get("ferry_checkin", self.ferry_checkin)),
+                int(here["min_transfer"]) if "min_transfer" in here else self.min_transfer, bus)
 
     def morning_at(self, place: str) -> int:
         """Earliest departure after a hotel night at this place: its own `morning_departure`
@@ -499,6 +511,17 @@ class Router:
             inc_leg = self.net.legs[inc] if inc >= 0 else None
             for leg in self.out.get(node, []):
                 ct = self.change_time(node, inc_leg, leg)
+                cur = at_state.get((leg.to, leg.idx))
+                if cur:
+                    # Beaten before boarding? (18.12.2026) The leg leaves at the earliest at its next clock
+                    # time after t + ct, changes and hotel nights can only grow (a change unless ct is 0) -
+                    # if a label here already beats these lower bounds, the full check below would drop
+                    # this one too, so skip the costly boarding rules. The same labels come out.
+                    r = t + ct
+                    lb_t = r + ((leg.dep - r) % DAY if leg.dep is not None else 0) + leg.duration
+                    lb_c = c if inc_leg is None or ct == 0 else c + 1
+                    if any(labels[o][0] <= lb_c and labels[o][1] <= h and labels[o][2] <= lb_t for o in cur):
+                        continue
                 dep = self.board(t, t + ct, leg, first_leg=inc_leg is None)
                 if dep is None:
                     continue

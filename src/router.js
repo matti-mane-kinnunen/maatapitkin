@@ -344,6 +344,14 @@ class Router {
       const incLeg = inc >= 0 ? legs[inc] : null;
       for (const leg of this.out.get(node) || []) {
         const ct = this.changeTime(node, incLeg, leg);
+        const pre = atState.get(leg.idx);
+        if (pre && pre.length) {
+          // beaten before boarding? lower bounds as in journeys.py pareto() (18.12.2026): the same labels come out
+          const r = t + ct;
+          const lbT = r + (leg.dep == null ? 0 : (((leg.dep - r) % DAY) + DAY) % DAY) + leg.duration;
+          const lbC = incLeg === null || ct === 0 ? c : c + 1;
+          if (pre.some(o => labels[o][0] <= lbC && labels[o][1] <= h && labels[o][2] <= lbT)) continue;
+        }
         const dep = this.board(t, t + ct, leg, incLeg === null);
         if (dep === null) continue;
         const same = incLeg !== null && ct === 0 && dep === t;
