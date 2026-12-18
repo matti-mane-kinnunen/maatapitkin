@@ -170,6 +170,7 @@ Madrid -> Valencia : *
 Bordeaux -> Hendaye : *
 Paris -> Hendaye : *
 Hendaye -> Irun : *
+Hendaye -> Irun : Euskotren E2 every 30 06:34-22:34 0:04   # the Topo, daily: Transitous had it only on Sat/Sun in the lookup, so Mon-Fri trips went round via Paris and Madrid (18.12.2026); times = its weekend pattern, weekdays not checked
 Irun -> Donostia : *
 Donostia -> Irun : *   # the way back (Matti 12.12.2026)
 Vitoria-Gasteiz -> Donostia : *
@@ -1331,6 +1332,7 @@ Bari -> Milan : *
 Montpellier -> Paris : *
 L'Hospitalet -> Toulouse : *
 Irun -> Hendaye : *
+Irun -> Hendaye : Euskotren E2 every 30 07:23-22:53 0:02   # the same, the way back (weekend pattern from Transitous, weekdays not checked)
 Hendaye -> Bordeaux : *
 Hendaye -> Paris : *
 Luxembourg -> Paris : *
