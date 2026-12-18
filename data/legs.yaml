@@ -7404,3 +7404,4 @@ legs:
   - {from: Strasbourg, to: Metz, service: "TER", mode: train, runs: "sat", times: ["05:33-07:12", "07:52-09:21", "11:47-13:16", "16:47-18:15", "18:49-20:17"], query: "*", checked: 2026-12-17, source: transitous}
   - {from: Strasbourg, to: Metz, service: "TER", mode: train, runs: "sat,sun", times: ["09:49-11:24", "13:49-15:16"], query: "*", checked: 2026-12-17, source: transitous}
   - {from: Strasbourg, to: Metz, service: "TER", mode: train, runs: "sun", times: ["14:01-14:36", "15:50-17:25", "17:49-19:17", "18:48-20:17"], query: "*", checked: 2026-12-17, source: transitous}
+  - {from: Turku, to: Helsinki, dep: "08:05", arr: "10:40", service: "IC 948", mode: train, checked: 2026-12-18, source: manual}
