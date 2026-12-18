@@ -1080,6 +1080,7 @@ Barcelona -> Paris : *            # the way back for trips (IDEA-28); only Paris
 
 # -- Return directions that were missing (11.12.2026): the other direction was in, so journeys took detours --
 Turku -> Helsinki : *
+Turku -> Helsinki : IC 948 08:05-10:40   # from Turku Satama (the harbour), meets the Viking Line ferry from Stockholm (07:35); Transitous lacks it (Matti, vr.fi, Tue 12.1.2027); days not checked
 Tampere -> Helsinki : *
 Stockholm -> Copenhagen : *
 Copenhagen -> Berlin : *
