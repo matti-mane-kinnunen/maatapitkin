@@ -49,7 +49,7 @@ _leave Helsinki Tue 12.1.2027 from 17:00 · generated 18.12.2026. Change 20 min 
 | Ankara | Tue 12.1. 17:35 | Sat 16.1. 13:16 | 90 h 41 min | 10 | 4 | 0 |  |
 | Belfast | Tue 12.1. 17:35 | Sat 16.1. 13:30 | 93 h 55 min | 10 | 2 | 2 (Ayr, Stranraer) |  |
 | Athens | Tue 12.1. 17:35 | Sat 16.1. 17:30 | 95 h 55 min | 6 | 3 | 1 (Bologna) | fewest hotel nights: 95 h 55 min, 7 ch., 0 hotel |
-| Algiers | Tue 12.1. 17:35 | Sat 16.1. 17:00 | 96 h 25 min | 6 | 4 | 0 |  |
+| Algiers | Tue 12.1. 17:35 | Sat 16.1. 17:00 | 96 h 25 min | 6 | 4 | 0 | fewest changes: 73 h 15 min, 5 ch., 0 hotel |
 | Valletta | Tue 12.1. 17:35 | Sat 16.1. 21:15 | 100 h 40 min | 7 | 3 | 1 (Syracuse) |  |
 | Tunis | Tue 12.1. 17:35 | Sat 16.1. 22:30 | 101 h 55 min | 6 | 3 | 1 (Palermo) | fewest hotel nights: 101 h 55 min, 6 ch., 0 hotel |
 
@@ -187,12 +187,12 @@ _Night trains and night buses left out; night ferries still used._
 | Haparanda | Wed 13.1. 12:23 | 8 h 20 min | 0 | 0 |
 | Östersund | Wed 13.1. 12:37 | 20 h 17 min | 4 | 0 |
 | Valga | Wed 13.1. 14:06 | 6 h 36 min | 1 | 0 |
+| Luleå | Wed 13.1. 13:42 | 21 h 22 min | 4 | 0 |
 | Odense | Wed 13.1. 14:59 | 22 h 24 min | 4 | 0 |
 | Visby | Wed 13.1. 15:00 | 22 h 25 min | 3 | 0 |
 | Kiruna | Wed 13.1. 15:03 | 22 h 43 min | 4 | 0 |
 | Kolding | Wed 13.1. 15:46 | 23 h 11 min | 4 | 0 |
 | Aarhus | Wed 13.1. 16:38 | 24 h 03 min | 4 | 0 |
-| Luleå | Wed 13.1. 17:34 | 25 h 14 min | 4 | 0 |
 | Storlien | Wed 13.1. 18:27 | 25 h 52 min | 3 | 0 |
 | Aalborg | Wed 13.1. 18:31 | 25 h 56 min | 5 | 0 |
 | Hamburg | Wed 13.1. 19:03 | 26 h 28 min | 4 | 0 |
@@ -207,7 +207,7 @@ _Night trains and night buses left out; night ferries still used._
 | Hannover | Wed 13.1. 20:48 | 28 h 13 min | 5 | 0 |
 | Bergen | Wed 13.1. 21:34 | 28 h 59 min | 3 | 0 |
 | Osnabrück | Wed 13.1. 21:34 | 28 h 59 min | 5 | 0 |
-| Rostock | Wed 13.1. 22:34 | 29 h 59 min | 5 | 0 |
+| Rostock | Wed 13.1. 22:17 | 29 h 42 min | 5 | 0 |
 | Frankfurt | Wed 13.1. 23:14 | 30 h 39 min | 5 | 0 |
 | Stavanger | Wed 13.1. 23:14 | 30 h 39 min | 3 | 0 |
 | Dortmund | Wed 13.1. 23:32 | 30 h 57 min | 6 | 0 |
@@ -276,7 +276,6 @@ _Night trains and night buses left out; night ferries still used._
 | Narvik | Thu 14.1. 12:43 | 44 h 08 min | 3 | 0 |
 | Avignon | Thu 14.1. 12:44 | 44 h 09 min | 9 | 0 |
 | Milan | Thu 14.1. 12:51 | 44 h 16 min | 8 | 0 |
-| Caen | Thu 14.1. 12:52 | 44 h 17 min | 8 | 0 |
 | Nantes | Thu 14.1. 12:54 | 44 h 19 min | 8 | 0 |
 | Graz | Thu 14.1. 13:19 | 44 h 44 min | 6 | 0 |
 | Bolzano | Thu 14.1. 13:27 | 44 h 52 min | 5 | 0 |
@@ -285,6 +284,7 @@ _Night trains and night buses left out; night ferries still used._
 | Mockava | Thu 14.1. 14:43 | 45 h 08 min | 8 | 0 |
 | Marseille | Thu 14.1. 13:56 | 45 h 21 min | 10 | 0 |
 | Montpellier | Thu 14.1. 14:02 | 45 h 27 min | 9 | 0 |
+| Caen | Thu 14.1. 14:02 | 45 h 27 min | 6 | 0 |
 | Brescia | Thu 14.1. 14:21 | 45 h 46 min | 9 | 0 |
 | Venice | Thu 14.1. 14:25 | 45 h 50 min | 4 | 0 |
 | Bologna | Thu 14.1. 14:34 | 45 h 59 min | 9 | 0 |
@@ -314,7 +314,7 @@ _Night trains and night buses left out; night ferries still used._
 | Leeds | Thu 14.1. 15:49 | 48 h 14 min | 9 | 0 |
 | Udine | Thu 14.1. 16:51 | 48 h 16 min | 5 | 0 |
 | Pisa | Thu 14.1. 16:59 | 48 h 24 min | 10 | 0 |
-| Klaipėda | Thu 14.1. 18:03 | 34 h 33 min | 4 | 1 |
+| Klaipėda | Thu 14.1. 18:01 | 34 h 31 min | 4 | 1 |
 | Liverpool | Thu 14.1. 16:04 | 48 h 29 min | 9 | 0 |
 | Exeter | Thu 14.1. 16:12 | 48 h 37 min | 9 | 0 |
 | Swansea | Thu 14.1. 16:29 | 48 h 54 min | 9 | 0 |
@@ -355,28 +355,30 @@ _Night trains and night buses left out; night ferries still used._
 | Porto Torres | Fri 15.1. 07:30 | 62 h 55 min | 7 | 0 |
 | Rosslare | Fri 15.1. 06:46 | 63 h 11 min | 8 | 0 |
 | Durrës | Fri 15.1. 08:00 | 63 h 25 min | 10 | 0 |
+| Córdoba | Fri 15.1. 08:53 | 64 h 18 min | 9 | 1 |
 | Palermo | Fri 15.1. 09:05 | 64 h 30 min | 6 | 0 |
 | Burgos | Fri 15.1. 09:13 | 64 h 38 min | 9 | 1 |
 | Leon | Fri 15.1. 09:25 | 64 h 50 min | 9 | 1 |
+| Cork | Fri 15.1. 08:35 | 65 h 00 min | 7 | 0 |
 | Sibiu | Fri 15.1. 11:11 | 65 h 36 min | 6 | 0 |
-| Córdoba | Fri 15.1. 10:14 | 65 h 39 min | 9 | 1 |
 | Oviedo | Fri 15.1. 10:33 | 65 h 58 min | 9 | 1 |
 | Malaga | Fri 15.1. 10:35 | 66 h 00 min | 9 | 1 |
+| Sevilla | Fri 15.1. 10:39 | 66 h 04 min | 10 | 1 |
 | Vitoria-Gasteiz | Fri 15.1. 10:46 | 66 h 11 min | 9 | 1 |
 | Alicante | Fri 15.1. 11:30 | 66 h 55 min | 9 | 1 |
 | Santiago de Compostela | Fri 15.1. 11:32 | 66 h 57 min | 9 | 1 |
 | Cádiz | Fri 15.1. 11:58 | 67 h 23 min | 9 | 1 |
-| Sevilla | Fri 15.1. 12:31 | 67 h 56 min | 9 | 1 |
 | Ruse | Fri 15.1. 13:40 | 68 h 05 min | 6 | 0 |
 | Vigo | Fri 15.1. 12:58 | 68 h 23 min | 10 | 1 |
 | Taormina | Fri 15.1. 13:10 | 68 h 35 min | 6 | 0 |
 | Badajoz | Fri 15.1. 13:38 | 69 h 03 min | 9 | 1 |
 | Odesa | Fri 15.1. 14:50 | 69 h 15 min | 8 | 1 |
 | Algeciras | Fri 15.1. 13:59 | 69 h 24 min | 9 | 1 |
+| Huelva | Fri 15.1. 14:17 | 69 h 42 min | 11 | 1 |
 | Split | Fri 15.1. 14:18 | 69 h 43 min | 5 | 1 |
 | Salerno | Fri 15.1. 14:30 | 69 h 55 min | 6 | 0 |
 | Murcia | Fri 15.1. 14:39 | 70 h 04 min | 9 | 1 |
-| Huelva | Fri 15.1. 14:48 | 70 h 13 min | 10 | 1 |
+| Granada | Fri 15.1. 14:51 | 70 h 16 min | 11 | 1 |
 | Cluj-Napoca | Fri 15.1. 16:01 | 70 h 26 min | 6 | 0 |
 | Gorna Oryahovitsa | Fri 15.1. 16:30 | 70 h 55 min | 7 | 0 |
 | Bilbao | Fri 15.1. 15:53 | 71 h 18 min | 10 | 1 |
@@ -388,29 +390,27 @@ _Night trains and night buses left out; night ferries still used._
 | Entroncamento | Fri 15.1. 15:55 | 72 h 20 min | 10 | 1 |
 | Tanger Med | Fri 15.1. 16:30 | 72 h 55 min | 10 | 1 |
 | Tanger | Fri 15.1. 17:00 | 73 h 25 min | 11 | 1 |
+| Limerick | Fri 15.1. 17:43 | 74 h 08 min | 7 | 0 |
 | Bastia | Fri 15.1. 18:45 | 74 h 10 min | 6 | 1 |
-| Timișoara | Fri 15.1. 19:51 | 74 h 16 min | 6 | 0 |
 | Varna | Fri 15.1. 20:55 | 75 h 20 min | 8 | 0 |
 | Faro | Fri 15.1. 19:45 | 76 h 10 min | 11 | 1 |
 | Syracuse | Fri 15.1. 21:01 | 76 h 26 min | 5 | 0 |
 | Casablanca | Fri 15.1. 20:17 | 76 h 42 min | 12 | 1 |
 | Irun | Fri 15.1. 21:25 | 76 h 50 min | 9 | 1 |
-| Granada | Fri 15.1. 21:52 | 77 h 17 min | 8 | 1 |
 | Porto | Fri 15.1. 20:54 | 77 h 19 min | 12 | 1 |
+| Galway | Fri 15.1. 21:42 | 78 h 07 min | 8 | 0 |
 | Marrakech | Fri 15.1. 23:37 | 80 h 02 min | 13 | 1 |
 | Burgas | Sat 16.1. 06:12 | 84 h 37 min | 9 | 0 |
 | Istanbul | Sat 16.1. 08:00 | 85 h 25 min | 9 | 0 |
 | Bar | Sat 16.1. 06:54 | 86 h 19 min | 6 | 1 |
-| Plovdiv | Sat 16.1. 10:32 | 88 h 57 min | 10 | 0 |
+| Timișoara | Sat 16.1. 08:16 | 86 h 41 min | 6 | 0 |
 | Cairnryan | Sat 16.1. 10:20 | 90 h 45 min | 9 | 2 |
 | Thessaloniki | Sat 16.1. 12:25 | 90 h 50 min | 9 | 1 |
 | Patras | Sat 16.1. 13:00 | 91 h 25 min | 5 | 1 |
 | Pozzallo | Sat 16.1. 15:58 | 95 h 23 min | 6 | 1 |
+| Plovdiv | Sun 17.1. 05:50 | 108 h 15 min | 10 | 0 |
 | Chania | Sun 17.1. 07:00 | 109 h 25 min | 7 | 1 |
 | Izmir | Sun 17.1. 10:01 | 111 h 26 min | 11 | 0 |
-| Galway | Sun 17.1. 10:28 | 114 h 53 min | 7 | 2 |
-| Cork | Sun 17.1. 12:33 | 116 h 58 min | 7 | 2 |
-| Limerick | Sun 17.1. 13:38 | 118 h 03 min | 7 | 2 |
 | Santa Cruz de Tenerife | Sun 17.1. 20:00 | 124 h 25 min | 8 | 2 |
 | Las Palmas | Thu 21.1. 02:30 | 202 h 55 min | 8 | 5 |
 
@@ -1404,11 +1404,13 @@ _Fewest hotel nights: 95 h 55 min, arrive Sat 16.1. 17:30, 7 changes, 0 hotel ni
 - Tue 12.1. 20:55 → Wed 13.1. 06:30  **Turku → Stockholm**  Viking Line  (night)
 - Wait 10 h 04 min in Stockholm
 - Wed 13.1. 16:34 → Thu 14.1. 06:06  **Stockholm → Hamburg**  IC  (night)
-- Thu 14.1. 06:29 → Thu 14.1. 13:19  **Hamburg → Basel**  ICE
-- Wait 1 h 45 min in Basel
-- Thu 14.1. 15:04 → Thu 14.1. 19:51  **Basel → Milan**  EC
-- Thu 14.1. 21:09 → Fri 15.1. 07:00  **Milan → Bari**  FR  (night)
-- Wait 12 h 30 min in Bari
+- Wait 1 h 55 min in Hamburg
+- Thu 14.1. 08:01 → Thu 14.1. 13:43  **Hamburg → Munich**  ICE
+- Thu 14.1. 13:43 → Thu 14.1. 20:16  **Munich → Bologna**  ICE
+- Wait 4 h 41 min in Bologna
+- Fri 15.1. 00:57 → Fri 15.1. 07:03  **Bologna → Rome**  FR  (night)
+- Fri 15.1. 08:00 → Fri 15.1. 12:40  **Rome → Bari**  FR
+- Wait 6 h 50 min in Bari
 - Fri 15.1. 19:30 → Sat 16.1. 13:00  **Bari → Patras**  Anek Superfast  (night)
 - Wait 1 h 30 min in Patras
 - Sat 16.1. 14:30 → Sat 16.1. 17:30  **Patras → Athens**  ?
@@ -1425,6 +1427,18 @@ _Fastest: 96 h 25 min, arrive Sat 16.1. 17:00, 6 changes, 0 hotel nights_
 - Wait 9 h 19 min in Paris
 - Thu 14.1. 21:25 → Fri 15.1. 06:34  **Paris → Marseille**  TGV INOUI  (night)
 - Wait 12 h 26 min in Marseille
+- Fri 15.1. 19:00 → Sat 16.1. 17:00  **Marseille → Algiers**  Nouris Elbahr  (night)
+
+### Algiers — fewest changes
+_Fewest changes: 73 h 15 min, arrive Sat 16.1. 17:00, 5 changes, 0 hotel nights_
+
+- Wed 13.1. 16:45 → Thu 14.1. 10:00  **Helsinki → Stockholm**  Silja Line  (night)
+- Thu 14.1. 10:45 → Thu 14.1. 21:55  **Stockholm → Hamburg**  IC
+- Thu 14.1. 22:29 → Fri 15.1. 06:04  **Hamburg → Munich**  ICE  (night)
+- Fri 15.1. 06:51 → Fri 15.1. 12:06  **Munich → Paris**  ICE
+- Wait 2 h 04 min in Paris
+- Fri 15.1. 14:10 → Fri 15.1. 17:14  **Paris → Marseille**  TGV INOUI
+- Wait 1 h 46 min in Marseille
 - Fri 15.1. 19:00 → Sat 16.1. 17:00  **Marseille → Algiers**  Nouris Elbahr  (night)
 
 ### Valletta
