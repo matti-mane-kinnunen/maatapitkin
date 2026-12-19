@@ -1,6 +1,6 @@
 # Journeys from Helsinki
 
-_leave Helsinki Tue 12.1.2027 from 17:00 · generated 18.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
+_leave Helsinki Tue 12.1.2027 from 17:00 · generated 19.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -20,7 +20,7 @@ _leave Helsinki Tue 12.1.2027 from 17:00 · generated 18.12.2026. Change 20 min 
 | Luxembourg | Tue 12.1. 17:35 | Thu 14.1. 10:51 | 42 h 16 min | 8 | 2 | 0 | fewest changes: 45 h 40 min, 5 ch., 0 hotel |
 | Brussels | Tue 12.1. 17:35 | Thu 14.1. 11:06 | 42 h 31 min | 7 | 2 | 0 | fewest changes: 45 h 00 min, 4 ch., 0 hotel |
 | Vilnius | Wed 13.1. 07:30 | Thu 14.1. 12:23 | 28 h 53 min | 3 | 0 | 1 (Riga) | fewest hotel nights: 47 h 50 min, 9 ch., 0 hotel |
-| Prague | Tue 12.1. 17:35 | Thu 14.1. 11:25 | 42 h 50 min | 7 | 1 | 1 (Dresden) | fewest changes: 48 h 50 min, 3 ch., 0 hotel; fewest hotel nights: 44 h 46 min, 5 ch., 0 hotel |
+| Prague | Tue 12.1. 17:35 | Thu 14.1. 12:07 | 43 h 32 min | 6 | 1 | 1 (Berlin) | fewest changes: 48 h 50 min, 3 ch., 0 hotel; fewest hotel nights: 44 h 46 min, 5 ch., 0 hotel |
 | Budapest | Tue 12.1. 17:35 | Thu 14.1. 12:35 | 44 h 00 min | 6 | 2 | 0 | fewest changes: 46 h 00 min, 4 ch., 0 hotel |
 | London | Tue 12.1. 17:35 | Thu 14.1. 12:30 | 44 h 55 min | 8 | 2 | 0 | fewest changes: 50 h 12 min, 4 ch., 0 hotel |
 | Ljubljana | Tue 12.1. 17:35 | Thu 14.1. 16:31 | 47 h 56 min | 4 | 2 | 0 |  |
@@ -66,11 +66,11 @@ _Night trains and night buses left out; night ferries still used._
 | Riga | Wed 13.1. 16:46 | 9 h 16 min | 2 | 0 | same |
 | Berlin | Wed 13.1. 21:21 | 28 h 46 min | 5 | 0 | same |
 | Vilnius | Thu 14.1. 12:23 | 28 h 53 min | 3 | 1 (Riga) | same |
-| Prague | Thu 14.1. 11:25 | 42 h 50 min | 7 | 1 (Dresden) | same |
 | Amsterdam | Thu 14.1. 11:29 | 42 h 54 min | 6 | 1 (Köln) | +4 h 01 min |
 | Brussels | Thu 14.1. 11:35 | 43 h 00 min | 6 | 1 (Köln) | +0 h 29 min |
 | Warsaw | Thu 14.1. 12:02 | 43 h 27 min | 7 | 1 (Poznań) | +5 h 38 min |
 | Paris | Thu 14.1. 12:05 | 43 h 30 min | 6 | 1 (Köln) | +2 h 31 min |
+| Prague | Thu 14.1. 12:07 | 43 h 32 min | 6 | 1 (Berlin) | same |
 | Bern | Thu 14.1. 12:26 | 43 h 51 min | 7 | 1 (Frankfurt) | +4 h 30 min |
 | Luxembourg | Thu 14.1. 13:45 | 45 h 10 min | 9 | 1 (Frankfurt) | +2 h 54 min |
 | Vienna | Thu 14.1. 14:54 | 46 h 19 min | 6 | 1 (Berlin) | +5 h 36 min |
@@ -128,7 +128,7 @@ _Night trains and night buses left out; night ferries still used._
 | Luxembourg | – | – | – | no gain: take the 17:00 journey |
 | Brussels | Tue 12.1. 05:32 | Wed 13.1. 23:36 | 43 h 04 min | arrives 11 h 30 min earlier |
 | Vilnius | Tue 12.1. 07:30 | Wed 13.1. 12:23 | 28 h 53 min | arrives 24 h 00 min earlier |
-| Prague | Tue 12.1. 05:32 | Wed 13.1. 23:37 | 43 h 05 min | arrives 11 h 48 min earlier |
+| Prague | Tue 12.1. 05:32 | Thu 14.1. 00:25 | 43 h 53 min | arrives 11 h 42 min earlier |
 | Budapest | Tue 12.1. 05:32 | Thu 14.1. 08:29 | 51 h 57 min | arrives 4 h 06 min earlier |
 | London | Tue 12.1. 05:32 | Thu 14.1. 08:57 | 53 h 25 min | arrives 3 h 33 min earlier |
 | Ljubljana | Tue 12.1. 05:32 | Thu 14.1. 13:54 | 57 h 22 min | arrives 2 h 37 min earlier |
@@ -210,11 +210,10 @@ _Night trains and night buses left out; night ferries still used._
 | Rostock | Wed 13.1. 22:17 | 29 h 42 min | 5 | 0 |
 | Frankfurt | Wed 13.1. 23:14 | 30 h 39 min | 5 | 0 |
 | Stavanger | Wed 13.1. 23:14 | 30 h 39 min | 3 | 0 |
-| Dortmund | Wed 13.1. 23:32 | 30 h 57 min | 6 | 0 |
+| Dortmund | Wed 13.1. 23:40 | 31 h 05 min | 6 | 0 |
 | Köln | Wed 13.1. 23:48 | 31 h 13 min | 5 | 0 |
 | Leipzig | Wed 13.1. 23:54 | 31 h 19 min | 6 | 0 |
 | Bonn | Thu 14.1. 00:08 | 31 h 33 min | 5 | 0 |
-| Dresden | Thu 14.1. 00:17 | 31 h 42 min | 6 | 0 |
 | Poznań | Thu 14.1. 00:51 | 32 h 16 min | 6 | 0 |
 | Würzburg | Thu 14.1. 01:28 | 32 h 53 min | 6 | 0 |
 | Wroclaw | Thu 14.1. 02:53 | 34 h 18 min | 6 | 0 |
@@ -223,6 +222,7 @@ _Night trains and night buses left out; night ferries still used._
 | Offenburg | Thu 14.1. 05:46 | 37 h 11 min | 5 | 0 |
 | Krakow | Thu 14.1. 06:03 | 37 h 28 min | 6 | 0 |
 | Basel | Thu 14.1. 06:21 | 37 h 46 min | 6 | 0 |
+| Nuremberg | Thu 14.1. 06:38 | 38 h 03 min | 7 | 0 |
 | Mannheim | Thu 14.1. 06:40 | 38 h 05 min | 5 | 0 |
 | Karlsruhe | Thu 14.1. 06:41 | 38 h 06 min | 5 | 0 |
 | Augsburg | Thu 14.1. 06:46 | 38 h 11 min | 8 | 0 |
@@ -230,20 +230,20 @@ _Night trains and night buses left out; night ferries still used._
 | Strasbourg | Thu 14.1. 07:04 | 38 h 29 min | 6 | 0 |
 | Heidelberg | Thu 14.1. 07:07 | 38 h 32 min | 5 | 0 |
 | Mulhouse | Thu 14.1. 07:13 | 38 h 38 min | 7 | 0 |
-| Nuremberg | Thu 14.1. 07:27 | 38 h 52 min | 8 | 0 |
 | Kemijärvi | Thu 14.1. 08:50 | 37 h 21 min | 1 | 1 |
 | Stuttgart | Thu 14.1. 07:51 | 39 h 16 min | 5 | 0 |
 | Zürich | Thu 14.1. 07:52 | 39 h 17 min | 7 | 0 |
 | Ulm | Thu 14.1. 07:56 | 39 h 21 min | 9 | 0 |
 | Salzburg | Thu 14.1. 07:58 | 39 h 23 min | 8 | 0 |
-| Essen | Thu 14.1. 07:58 | 39 h 23 min | 7 | 1 |
 | Regensburg | Thu 14.1. 08:00 | 39 h 25 min | 8 | 0 |
 | Lucerne | Thu 14.1. 08:05 | 39 h 30 min | 7 | 0 |
+| Essen | Thu 14.1. 08:07 | 39 h 32 min | 7 | 1 |
+| Dresden | Thu 14.1. 08:08 | 39 h 33 min | 6 | 1 |
 | Utrecht | Thu 14.1. 08:11 | 39 h 36 min | 7 | 0 |
 | Düsseldorf | Thu 14.1. 08:20 | 39 h 45 min | 6 | 1 |
 | Łódź | Thu 14.1. 08:32 | 39 h 57 min | 8 | 0 |
 | The Hague | Thu 14.1. 08:34 | 39 h 59 min | 7 | 0 |
-| Duisburg | Thu 14.1. 08:35 | 40 h 00 min | 8 | 1 |
+| Duisburg | Thu 14.1. 08:36 | 40 h 01 min | 6 | 1 |
 | Daugavpils | Thu 14.1. 09:47 | 26 h 17 min | 3 | 1 |
 | Böblingen | Thu 14.1. 08:50 | 40 h 15 min | 6 | 0 |
 | Dijon | Thu 14.1. 09:02 | 40 h 27 min | 8 | 0 |
@@ -370,11 +370,11 @@ _Night trains and night buses left out; night ferries still used._
 | Sibiu | Fri 15.1. 11:11 | 65 h 36 min | 6 | 0 |
 | Oviedo | Fri 15.1. 10:33 | 65 h 58 min | 9 | 1 |
 | Malaga | Fri 15.1. 10:35 | 66 h 00 min | 9 | 1 |
-| Alicante | Fri 15.1. 11:30 | 66 h 55 min | 9 | 1 |
 | Santiago de Compostela | Fri 15.1. 11:32 | 66 h 57 min | 9 | 1 |
 | Cádiz | Fri 15.1. 11:58 | 67 h 23 min | 9 | 1 |
 | Ruse | Fri 15.1. 13:40 | 68 h 05 min | 6 | 0 |
 | Vigo | Fri 15.1. 12:58 | 68 h 23 min | 10 | 1 |
+| Alicante | Fri 15.1. 13:31 | 68 h 56 min | 7 | 1 |
 | Badajoz | Fri 15.1. 13:38 | 69 h 03 min | 9 | 1 |
 | Odesa | Fri 15.1. 14:50 | 69 h 15 min | 8 | 1 |
 | Algeciras | Fri 15.1. 13:59 | 69 h 24 min | 9 | 1 |
@@ -701,7 +701,7 @@ _Fewest hotel nights: 47 h 50 min, arrive Thu 14.1. 17:25, 9 changes, 0 hotel ni
 - Thu 14.1. 15:07 → Thu 14.1. 17:25  **Mockava → Vilnius**  32
 
 ### Prague
-_Fastest: 42 h 50 min, arrive Thu 14.1. 11:25, 7 changes, 1 hotel nights_
+_Fastest: 43 h 32 min, arrive Thu 14.1. 12:07, 6 changes, 1 hotel nights_
 
 - Tue 12.1. 17:35 → Tue 12.1. 20:03  **Helsinki → Turku**  IC
 - Tue 12.1. 20:55 → Wed 13.1. 06:30  **Turku → Stockholm**  Viking Line  (night)
@@ -709,9 +709,8 @@ _Fastest: 42 h 50 min, arrive Thu 14.1. 11:25, 7 changes, 1 hotel nights_
 - Wed 13.1. 12:20 → Wed 13.1. 12:58  **Malmö → Copenhagen**  6802
 - Wed 13.1. 14:13 → Wed 13.1. 19:03  **Copenhagen → Hamburg**  ECE
 - Wed 13.1. 19:34 → Wed 13.1. 21:21  **Hamburg → Berlin**  ICE
-- Wed 13.1. 22:41 → Thu 14.1. 00:17  **Berlin → Dresden**  ICE
-- 🛏 Overnight in Dresden (Thu 14.1. 00:17 → Thu 14.1. 09:10)
-- Thu 14.1. 09:10 → Thu 14.1. 11:25  **Dresden → Prague**  ICE
+- 🛏 Overnight in Berlin (Wed 13.1. 21:21 → Thu 14.1. 06:11)
+- Thu 14.1. 06:11 → Thu 14.1. 12:07  **Berlin → Prague**  RJ
 
 ### Prague — fewest changes
 _Fewest changes: 48 h 50 min, arrive Thu 14.1. 17:25, 3 changes, 0 hotel nights_

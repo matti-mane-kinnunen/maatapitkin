@@ -1,6 +1,6 @@
 # Journeys from Seattle
 
-_leave Seattle Tue 12.1.2027 from 06:00 · generated 18.12.2026. Change 60 min (more at some stations), to or from a bus 45 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and night buses run. Clock times are local; door-to-door times are corrected for time zones._
+_leave Seattle Tue 12.1.2027 from 06:00 · generated 19.12.2026. Change 60 min (more at some stations), to or from a bus 45 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and night buses run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -28,10 +28,10 @@ _leave Seattle Tue 12.1.2027 from 06:00 · generated 18.12.2026. Change 60 min (
 | Annapolis | Tue 12.1. 16:55 | Fri 15.1. 16:10 | 68 h 15 min | 2 | 2 | 0 |  |
 | Baton Rouge | Tue 12.1. 16:55 | Fri 15.1. 18:05 | 71 h 10 min | 2 | 2 | 0 |  |
 | Raleigh | Tue 12.1. 16:55 | Fri 15.1. 19:41 | 71 h 46 min | 1 | 2 | 0 |  |
-| Hartford | Tue 12.1. 16:55 | Fri 15.1. 20:11 | 72 h 16 min | 2 | 2 | 0 |  |
 | Dover | Tue 12.1. 16:55 | Fri 15.1. 20:20 | 72 h 25 min | 3 | 2 | 0 | fewest changes: 78 h 35 min, 2 ch., 0 hotel |
 | Boston | Tue 12.1. 16:55 | Fri 15.1. 20:24 | 72 h 29 min | 1 | 2 | 0 |  |
 | Denver | Tue 12.1. 09:55 | Fri 15.1. 18:27 | 79 h 32 min | 1 | 2 | 0 |  |
+| Hartford | Tue 12.1. 16:55 | Fri 15.1. 20:50 | 72 h 55 min | 2 | 2 | 0 |  |
 | Lansing | Tue 12.1. 16:55 | Fri 15.1. 20:55 | 73 h 00 min | 1 | 1 | 1 (Chicago) |  |
 | Providence | Tue 12.1. 16:55 | Fri 15.1. 21:10 | 73 h 15 min | 2 | 2 | 0 |  |
 | Topeka | Tue 12.1. 16:55 | Fri 15.1. 23:21 | 76 h 26 min | 1 | 1 | 1 (Chicago) |  |
@@ -95,10 +95,10 @@ Not reachable without night trains: Washington, Toronto, Ottawa, Québec City, W
 | Annapolis | Tue 12.1. 16:55 | Fri 15.1. 16:10 | 68 h 15 min | same arrival |
 | Baton Rouge | Tue 12.1. 16:55 | Fri 15.1. 18:05 | 71 h 10 min | same arrival |
 | Raleigh | Tue 12.1. 16:55 | Fri 15.1. 19:41 | 71 h 46 min | same arrival |
-| Hartford | Tue 12.1. 16:55 | Fri 15.1. 20:11 | 72 h 16 min | same arrival |
 | Dover | Tue 12.1. 16:55 | Fri 15.1. 20:20 | 72 h 25 min | same arrival |
 | Boston | Tue 12.1. 16:55 | Fri 15.1. 20:24 | 72 h 29 min | same arrival |
 | Denver | Tue 12.1. 16:55 | Sat 16.1. 07:56 | 86 h 01 min | arrives 13 h 29 min later |
+| Hartford | Tue 12.1. 16:55 | Fri 15.1. 20:50 | 72 h 55 min | same arrival |
 | Lansing | Tue 12.1. 16:55 | Fri 15.1. 20:55 | 73 h 00 min | same arrival |
 | Providence | Tue 12.1. 16:55 | Fri 15.1. 21:10 | 73 h 15 min | same arrival |
 | Topeka | Tue 12.1. 16:55 | Fri 15.1. 23:21 | 76 h 26 min | same arrival |
@@ -361,15 +361,6 @@ _Fastest: 71 h 46 min, arrive Fri 15.1. 19:41, 1 changes, 0 hotel nights_
 - Wait 1 h 55 min in Chicago
 - Thu 14.1. 18:40 → Fri 15.1. 19:41  **Chicago → Raleigh**  Floridian 41  (night)
 
-### Hartford
-_Fastest: 72 h 16 min, arrive Fri 15.1. 20:11, 2 changes, 0 hotel nights_
-
-- Tue 12.1. 16:55 → Thu 14.1. 16:45  **Seattle → Chicago**  Empire Builder 8  (night)
-- Wait 4 h 45 min in Chicago
-- Thu 14.1. 21:30 → Fri 15.1. 17:49  **Chicago → Springfield, MA**  Lake Shore Limited 448  (night)
-- Wait 1 h 51 min in Springfield, MA
-- Fri 15.1. 19:40 → Fri 15.1. 20:11  **Springfield, MA → Hartford**  Valley Flyer 479
-
 ### Dover
 _Fastest: 72 h 25 min, arrive Fri 15.1. 20:20, 3 changes, 0 hotel nights_
 
@@ -403,6 +394,15 @@ _Fastest: 79 h 32 min, arrive Fri 15.1. 18:27, 1 changes, 0 hotel nights_
 - Tue 12.1. 09:55 → Thu 14.1. 06:28  **Seattle → Sacramento**  Coast Starlight 11  (night)
 - Wait 3 h 45 min in Sacramento
 - Thu 14.1. 10:13 → Fri 15.1. 18:27  **Sacramento → Denver**  California Zephyr 6  (night)
+
+### Hartford
+_Fastest: 72 h 55 min, arrive Fri 15.1. 20:50, 2 changes, 0 hotel nights_
+
+- Tue 12.1. 16:55 → Thu 14.1. 16:45  **Seattle → Chicago**  Empire Builder 8  (night)
+- Wait 4 h 45 min in Chicago
+- Thu 14.1. 21:30 → Fri 15.1. 17:49  **Chicago → Springfield, MA**  Lake Shore Limited 448  (night)
+- Wait 2 h 27 min in Springfield, MA
+- Fri 15.1. 20:16 → Fri 15.1. 20:50  **Springfield, MA → Hartford**  Valley Flyer 479
 
 ### Lansing
 _Fastest: 73 h 00 min, arrive Fri 15.1. 20:55, 1 changes, 1 hotel nights_

@@ -1,6 +1,6 @@
 # Journeys from Chicago
 
-_leave Chicago Tue 12.1.2027 from 06:00 · generated 18.12.2026. Change 60 min (more at some stations), to or from a bus 45 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and night buses run. Clock times are local; door-to-door times are corrected for time zones._
+_leave Chicago Tue 12.1.2027 from 06:00 · generated 19.12.2026. Change 60 min (more at some stations), to or from a bus 45 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and night buses run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -29,10 +29,10 @@ _leave Chicago Tue 12.1.2027 from 06:00 · generated 18.12.2026. Change 60 min (
 | Richmond | Tue 12.1. 18:40 | Wed 13.1. 15:57 | 20 h 17 min | 0 | 1 | 0 |  |
 | Raleigh | Tue 12.1. 18:40 | Wed 13.1. 19:41 | 24 h 01 min | 0 | 1 | 0 |  |
 | Austin | Tue 12.1. 14:10 | Wed 13.1. 19:07 | 28 h 57 min | 0 | 1 | 0 |  |
-| Hartford | Tue 12.1. 21:30 | Wed 13.1. 20:11 | 21 h 41 min | 1 | 1 | 0 |  |
 | Tallahassee | Tue 12.1. 06:10 | Wed 13.1. 20:15 | 37 h 05 min | 1 | 0 | 1 (Nashville) | fewest hotel nights: 36 h 30 min, 2 ch., 0 hotel |
 | Boston | Tue 12.1. 21:30 | Wed 13.1. 20:24 | 21 h 54 min | 0 | 1 | 0 |  |
 | Baton Rouge | Tue 12.1. 07:15 | Wed 13.1. 19:30 | 36 h 15 min | 1 | 1 | 0 |  |
+| Hartford | Tue 12.1. 21:30 | Wed 13.1. 20:50 | 22 h 20 min | 1 | 1 | 0 |  |
 | Providence | Tue 12.1. 18:40 | Wed 13.1. 21:10 | 25 h 30 min | 1 | 1 | 0 |  |
 | Oklahoma City | Tue 12.1. 14:10 | Wed 13.1. 21:27 | 31 h 17 min | 1 | 1 | 0 |  |
 | Columbia | Tue 12.1. 18:40 | Thu 14.1. 00:25 | 28 h 45 min | 0 | 1 | 0 |  |
@@ -108,10 +108,10 @@ Not reachable without night trains: Washington, Toronto, Ottawa, Québec City, W
 | Richmond | Tue 12.1. 18:40 | Wed 13.1. 15:57 | 20 h 17 min | same arrival |
 | Raleigh | Tue 12.1. 18:40 | Wed 13.1. 19:41 | 24 h 01 min | same arrival |
 | Austin | Tue 12.1. 14:10 | Wed 13.1. 19:07 | 28 h 57 min | same arrival |
-| Hartford | Tue 12.1. 21:30 | Wed 13.1. 20:11 | 21 h 41 min | same arrival |
 | Tallahassee | Tue 12.1. 13:00 | Wed 13.1. 20:15 | 30 h 15 min | same arrival |
 | Boston | Tue 12.1. 21:30 | Wed 13.1. 20:24 | 21 h 54 min | same arrival |
 | Baton Rouge | Tue 12.1. 14:10 | Wed 13.1. 19:30 | 29 h 20 min | same arrival |
+| Hartford | Tue 12.1. 21:30 | Wed 13.1. 20:50 | 22 h 20 min | same arrival |
 | Providence | Tue 12.1. 18:40 | Wed 13.1. 21:10 | 25 h 30 min | same arrival |
 | Oklahoma City | Tue 12.1. 14:10 | Wed 13.1. 21:27 | 31 h 17 min | same arrival |
 | Columbia | Tue 12.1. 18:40 | Thu 14.1. 00:25 | 28 h 45 min | same arrival |
@@ -335,13 +335,6 @@ _Fastest: 28 h 57 min, arrive Wed 13.1. 19:07, 0 changes, 0 hotel nights_
 
 - Tue 12.1. 14:10 → Wed 13.1. 19:07  **Chicago → Austin**  Texas Eagle 21  (night)
 
-### Hartford
-_Fastest: 21 h 41 min, arrive Wed 13.1. 20:11, 1 changes, 0 hotel nights_
-
-- Tue 12.1. 21:30 → Wed 13.1. 17:49  **Chicago → Springfield, MA**  Lake Shore Limited 448  (night)
-- Wait 1 h 51 min in Springfield, MA
-- Wed 13.1. 19:40 → Wed 13.1. 20:11  **Springfield, MA → Hartford**  Valley Flyer 479
-
 ### Tallahassee
 _Fastest: 37 h 05 min, arrive Wed 13.1. 20:15, 1 changes, 1 hotel nights_
 
@@ -369,6 +362,13 @@ _Fastest: 36 h 15 min, arrive Wed 13.1. 19:30, 1 changes, 0 hotel nights_
 - Tue 12.1. 07:15 → Tue 12.1. 12:01  **Chicago → St. Louis**  Lincoln Service 301
 - Wait 12 h 59 min in St. Louis
 - Wed 13.1. 01:00 → Wed 13.1. 19:30  **St. Louis → Baton Rouge**  Greyhound US1173  (night)
+
+### Hartford
+_Fastest: 22 h 20 min, arrive Wed 13.1. 20:50, 1 changes, 0 hotel nights_
+
+- Tue 12.1. 21:30 → Wed 13.1. 17:49  **Chicago → Springfield, MA**  Lake Shore Limited 448  (night)
+- Wait 2 h 27 min in Springfield, MA
+- Wed 13.1. 20:16 → Wed 13.1. 20:50  **Springfield, MA → Hartford**  Valley Flyer 479
 
 ### Providence
 _Fastest: 25 h 30 min, arrive Wed 13.1. 21:10, 1 changes, 0 hotel nights_

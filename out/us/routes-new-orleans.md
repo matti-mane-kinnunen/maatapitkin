@@ -1,6 +1,6 @@
 # Journeys from New Orleans
 
-_leave New Orleans Tue 12.1.2027 from 06:00 · generated 18.12.2026. Change 60 min (more at some stations), to or from a bus 45 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and night buses run. Clock times are local; door-to-door times are corrected for time zones._
+_leave New Orleans Tue 12.1.2027 from 06:00 · generated 19.12.2026. Change 60 min (more at some stations), to or from a bus 45 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and night buses run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -29,9 +29,9 @@ _leave New Orleans Tue 12.1.2027 from 06:00 · generated 18.12.2026. Change 60 m
 | Richmond | Tue 12.1. 13:45 | Thu 14.1. 15:57 | 49 h 12 min | 1 | 2 | 0 |  |
 | Raleigh | Tue 12.1. 13:45 | Thu 14.1. 19:41 | 52 h 56 min | 1 | 2 | 0 |  |
 | Austin | Tue 12.1. 13:45 | Thu 14.1. 19:07 | 53 h 22 min | 1 | 2 | 0 |  |
-| Hartford | Tue 12.1. 13:45 | Thu 14.1. 20:11 | 53 h 26 min | 2 | 2 | 0 |  |
 | Dover | Tue 12.1. 13:45 | Thu 14.1. 20:20 | 53 h 35 min | 3 | 2 | 0 | fewest changes: 59 h 45 min, 2 ch., 0 hotel |
 | Boston | Tue 12.1. 13:45 | Thu 14.1. 20:24 | 53 h 39 min | 1 | 2 | 0 |  |
+| Hartford | Tue 12.1. 13:45 | Thu 14.1. 20:50 | 54 h 05 min | 2 | 2 | 0 |  |
 | Providence | Tue 12.1. 13:45 | Thu 14.1. 21:10 | 54 h 25 min | 2 | 2 | 0 |  |
 | Oklahoma City | Tue 12.1. 13:45 | Thu 14.1. 21:27 | 55 h 42 min | 2 | 2 | 0 |  |
 | Indianapolis | Tue 12.1. 13:45 | Thu 14.1. 23:49 | 57 h 04 min | 1 | 1 | 1 (Chicago) | fewest hotel nights: 57 h 04 min, 2 ch., 0 hotel |
@@ -103,9 +103,9 @@ Not reachable without night trains: Washington, Toronto, Ottawa, Québec City, W
 | Richmond | Tue 12.1. 13:45 | Thu 14.1. 15:57 | 49 h 12 min | same arrival |
 | Raleigh | Tue 12.1. 13:45 | Thu 14.1. 19:41 | 52 h 56 min | same arrival |
 | Austin | Tue 12.1. 13:45 | Thu 14.1. 19:07 | 53 h 22 min | same arrival |
-| Hartford | Tue 12.1. 13:45 | Thu 14.1. 20:11 | 53 h 26 min | same arrival |
 | Dover | Tue 12.1. 13:45 | Thu 14.1. 20:20 | 53 h 35 min | same arrival |
 | Boston | Tue 12.1. 13:45 | Thu 14.1. 20:24 | 53 h 39 min | same arrival |
+| Hartford | Tue 12.1. 13:45 | Thu 14.1. 20:50 | 54 h 05 min | same arrival |
 | Providence | Tue 12.1. 13:45 | Thu 14.1. 21:10 | 54 h 25 min | same arrival |
 | Oklahoma City | Tue 12.1. 13:45 | Thu 14.1. 21:27 | 55 h 42 min | same arrival |
 | Indianapolis | Tue 12.1. 13:45 | Thu 14.1. 23:49 | 57 h 04 min | same arrival |
@@ -378,15 +378,6 @@ _Fastest: 53 h 22 min, arrive Thu 14.1. 19:07, 1 changes, 0 hotel nights_
 - Wait 4 h 55 min in Chicago
 - Wed 13.1. 14:10 → Thu 14.1. 19:07  **Chicago → Austin**  Texas Eagle 21  (night)
 
-### Hartford
-_Fastest: 53 h 26 min, arrive Thu 14.1. 20:11, 2 changes, 0 hotel nights_
-
-- Tue 12.1. 13:45 → Wed 13.1. 09:15  **New Orleans → Chicago**  City of New Orleans 58  (night)
-- Wait 12 h 15 min in Chicago
-- Wed 13.1. 21:30 → Thu 14.1. 17:49  **Chicago → Springfield, MA**  Lake Shore Limited 448  (night)
-- Wait 1 h 51 min in Springfield, MA
-- Thu 14.1. 19:40 → Thu 14.1. 20:11  **Springfield, MA → Hartford**  Valley Flyer 479
-
 ### Dover
 _Fastest: 53 h 35 min, arrive Thu 14.1. 20:20, 3 changes, 0 hotel nights_
 
@@ -413,6 +404,15 @@ _Fastest: 53 h 39 min, arrive Thu 14.1. 20:24, 1 changes, 0 hotel nights_
 - Tue 12.1. 13:45 → Wed 13.1. 09:15  **New Orleans → Chicago**  City of New Orleans 58  (night)
 - Wait 12 h 15 min in Chicago
 - Wed 13.1. 21:30 → Thu 14.1. 20:24  **Chicago → Boston**  Lake Shore Limited 448  (night)
+
+### Hartford
+_Fastest: 54 h 05 min, arrive Thu 14.1. 20:50, 2 changes, 0 hotel nights_
+
+- Tue 12.1. 13:45 → Wed 13.1. 09:15  **New Orleans → Chicago**  City of New Orleans 58  (night)
+- Wait 12 h 15 min in Chicago
+- Wed 13.1. 21:30 → Thu 14.1. 17:49  **Chicago → Springfield, MA**  Lake Shore Limited 448  (night)
+- Wait 2 h 27 min in Springfield, MA
+- Thu 14.1. 20:16 → Thu 14.1. 20:50  **Springfield, MA → Hartford**  Valley Flyer 479
 
 ### Providence
 _Fastest: 54 h 25 min, arrive Thu 14.1. 21:10, 2 changes, 0 hotel nights_
