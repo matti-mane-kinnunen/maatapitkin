@@ -40,6 +40,9 @@ src/guide/<lang>.html the user guide per language
 data/basemap.geojson  country outlines for the map (Natural Earth, public domain)
 data/sources/         route lists (Eurostar, Frecce, railjet …) used with routes_to_pairs.py
 static/               files copied into the site as they are (link-preview pictures)
+social/               pictures for social-media posts: HTML cards (ticket prices from data/fares_rates.yaml via
+                      make_ticket_prices.py; reservation fees written by hand) -> JPGs with render.sh (Chrome, macOS).
+                      Not part of the site or the weekly build
 build.py              builds every map, route table and summary in out/ (class Journeys: the journeys;
                       routes_markdown, network_json, summary_of: the outputs; build_origin joins them, FIX-16)
 add_leg.py            looks pairs.txt lines up in Transitous and writes legs.yaml (new places get a DB station number)

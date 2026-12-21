@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fi"><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1080px; background: #f4f1ea; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; color: #1f2a30; }
+  .card { margin: 36px; background: #fff; border-radius: 18px; padding: 40px 44px 30px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+  h1 { font-size: 40px; line-height: 1.15; letter-spacing: -.5px; }
+  .sub { font-size: 21px; color: #5b6870; margin: 10px 0 26px; }
+  table { width: 100%; border-collapse: collapse; font-size: 20px; }
+  th { text-align: left; font-size: 15px; text-transform: uppercase; letter-spacing: .8px; color: #7a868c; padding: 0 10px 8px; border-bottom: 2px solid #1f2a30; }
+  th.fee, td.fee { text-align: right; white-space: nowrap; }
+  td { padding: 7px 10px; vertical-align: top; border-bottom: 1px solid #ebe8e1; }
+  td.c { font-weight: 700; width: 200px; }
+  tr.grp td { border-top: 2px solid #d8d3c8; }
+  td.fee { font-weight: 700; font-variant-numeric: tabular-nums; width: 120px; }
+  .n { color: #7a868c; font-size: 17px; }
+  tr.free td.fee { color: #2e7d4f; }
+  tr.no td.fee { color: #b23a2e; }
+  .foot { margin-top: 22px; font-size: 17px; color: #5b6870; line-height: 1.45; display: flex; justify-content: space-between; gap: 30px; }
+  .foot b { color: #1f2a30; }
+</style></head><body><div class="card">
+<h1>Interrail-passi: mihin juniin tarvitaan maksullinen paikkavaraus?</h1>
+<div class="sub">Varausmaksu passin lisäksi, 2. luokka, € / juna &nbsp;·&nbsp; joulukuu 2026</div>
+<table>
+<tr><th>Maa</th><th>Juna</th><th class="fee">Maksu €</th></tr>
+
+<tr class="grp"><td class="c">Iso-Britannia</td><td>Eurostar Lontooseen / Lontoosta</td><td class="fee">35</td></tr>
+<tr><td></td><td>Caledonian Sleeper Lontoo – Skotlanti <span class="n">(hytti; istumapaikka maksuton)</span></td><td class="fee">~170</td></tr>
+
+<tr class="grp"><td class="c">Eurostar</td><td>Bryssel – Pariisi / Köln</td><td class="fee">27</td></tr>
+<tr><td></td><td>Bryssel – Amsterdam</td><td class="fee">22</td></tr>
+<tr><td></td><td>Pariisi – Amsterdam / Köln</td><td class="fee">32</td></tr>
+
+<tr class="grp"><td class="c">Ranska</td><td>TGV, OUIGO Ranskan sisällä</td><td class="fee">10–20</td></tr>
+<tr><td></td><td>Intercités</td><td class="fee">10</td></tr>
+<tr><td></td><td>TGV Belgiaan / Luxemburgiin</td><td class="fee">20</td></tr>
+<tr><td></td><td>TGV, ICE Saksaan</td><td class="fee">19</td></tr>
+<tr><td></td><td>TGV Lyria Sveitsiin</td><td class="fee">29</td></tr>
+<tr><td></td><td>TGV Italiaan</td><td class="fee">31</td></tr>
+<tr><td></td><td>TGV Espanjaan</td><td class="fee">35</td></tr>
+
+<tr class="grp"><td class="c">Italia</td><td>Frecciarossa</td><td class="fee">13</td></tr>
+<tr><td></td><td>Frecciabianca, EuroCity Italian sisällä</td><td class="fee">10</td></tr>
+<tr><td></td><td>Intercity</td><td class="fee">3</td></tr>
+<tr><td></td><td>EuroCity Sveitsiin</td><td class="fee">13–17</td></tr>
+
+<tr class="grp"><td class="c">Espanja</td><td>AVE <span class="n">(myös Ranskaan)</span>, Avlo, Alvia, Avant, Euromed</td><td class="fee">10</td></tr>
+<tr><td></td><td>Intercity, Media Distancia</td><td class="fee">5</td></tr>
+
+<tr class="grp"><td class="c">Portugali</td><td>Alfa Pendular, Intercidades</td><td class="fee">5</td></tr>
+
+<tr class="grp"><td class="c">Ruotsi</td><td>SJ X2000 ja muut SJ:n kaukojunat</td><td class="fee">7</td></tr>
+<tr><td></td><td>EuroNight Berliini – Tukholma, istumapaikka päiväosuudella</td><td class="fee">18,50</td></tr>
+
+<tr class="grp"><td class="c">Norja</td><td>Kaukoliikenteen päiväjunat</td><td class="fee">9</td></tr>
+<tr class="grp"><td class="c">Kroatia</td><td>Zagreb – Split</td><td class="fee">40</td></tr>
+<tr class="grp"><td class="c">Unkari</td><td>InterCity</td><td class="fee">3</td></tr>
+<tr class="grp"><td class="c">Romania</td><td>InterCity, InterRegio <span class="n">(varaus asemalta)</span></td><td class="fee">~1</td></tr>
+
+<tr class="grp"><td class="c">Yöjunat</td><td>Vuode- tai makuupaikka <span class="n">(Nightjet, European Sleeper, Snälltåget …)</span></td><td class="fee">alk. ~40</td></tr>
+<tr><td></td><td>Istumapaikka lyhyellä osuudella: Nightjet / EuroNight</td><td class="fee">14</td></tr>
+<tr><td></td><td>Istumapaikka lyhyellä osuudella: European Sleeper</td><td class="fee">11–21</td></tr>
+
+<tr class="grp free"><td class="c">Ei maksua</td><td>Suomi, Puola, Kreikka; Turkin ja Ukrainan päiväjunat; useimmat muut junat Euroopassa</td><td class="fee">0</td></tr>
+<tr class="no"><td class="c">Ei passissa</td><td>Marokko, FlixTrain, OUIGO Train Classique Pariisi – Bryssel, bussit</td><td class="fee">oma lippu</td></tr>
+</table>
+<div class="foot">
+  <div>~ = noin. Maksut muuttuvat – tarkista interrail.com ennen varaamista.<br>Yöjunien vuodepaikkojen hinnat vaihtelevat paljon.</div>
+  <div style="text-align:right"><b>Maata pitkin</b> – junalla Euroopan pääkaupunkeihin<br>matti-mane-kinnunen.github.io/maatapitkin</div>
+</div>
+</div></body></html>
