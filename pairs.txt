@@ -1936,3 +1936,18 @@ Metz -> Luxembourg : *
 Luxembourg -> Metz : *
 Metz -> Strasbourg : *
 Strasbourg -> Metz : *
+
+# -- Vienna <-> Miskolc (Matti 21.12.2026)
+Vienna -> Miskolc : *
+Miskolc -> Vienna : *
+Vienna -> Košice : *
+Košice -> Vienna : *
+Munich -> Verona : *   # Railjet / EC Brenner (Matti 21.12.2026)
+Verona -> Munich : *
+
+# -- Frecciarossa Munich - Verona - Milan / Rome, from summer 2027, two a day each way (Matti 21.12.2026).
+#    No trains in the data yet: the lookup reports "no direct trains" until they run.
+Munich -> Milan : *
+Milan -> Munich : *
+Munich -> Rome : *
+Rome -> Munich : *

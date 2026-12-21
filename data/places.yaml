@@ -320,6 +320,7 @@ places:
   Lausanne: {lat: 46.517, lon: 6.629, country: CH, db: 8501120}
   Metz: {lat: 49.110, lon: 6.177, country: FR, aliases: [Metz-Ville], db: 8700019}
   Mulhouse: {lat: 47.742, lon: 7.343, country: FR, aliases: [Mülhausen, Mulhouse-Ville], db: 8700031}
+  Miskolc: {lat: 48.098, lon: 20.810, country: HU, aliases: [Miskolc-Tiszai], db: 5500018}  # Tiszai station (Trainline station list), set 21.12.2026 (Matti)
   Hannover: {lat: 52.382, lon: 9.767, country: "DE", aliases: ["Hannover Zoo"], db: 8000152}  # added by add_leg.py
   Geneve: {lat: 46.233, lon: 6.112, country: "CH", aliases: ["Genève-Aéroport"], db: 8501008}  # added by add_leg.py
   Przemyśl: {lat: 49.794, lon: 22.774, country: "PL", aliases: ["Przemysl Zasanie"], db: 5100234}  # added by add_leg.py

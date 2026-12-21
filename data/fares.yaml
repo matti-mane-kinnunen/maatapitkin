@@ -95,13 +95,15 @@ rules:
   - {service: "^(Intercity|IC\\b|A ?\\d|Renfe|IR\\b)", countries: [ES, ES], fee: 5}     # Renfe Intercity, Media Distancia ...
   - {service: "^(AP|IC)\\b", countries: [PT, "*"], fee: 5}                                  # Alfa Pendular, Intercidades (also to Vigo / Santiago)
   - {service: "^EC\\b", countries: [IT, IT], fee: 10}                                     # EuroCity inside Italy, e.g. Venice - Verona on the Geneva / Zürich trains (rail.cc: EUR 10; 17.12.2026)
+  - {service: "^(RJX?|ECB?|Railjet)\\b", countries: [AT, IT], fee: 5.5}                   # Brenner Railjet / EuroCity Munich - Innsbruck - Verona - Bologna: reservation optional, supplement EUR 5.50 (interrail.com; Matti 21.12.2026)
+  - {service: "^(RJX?|ECB?|Railjet)\\b", countries: [DE, IT], fee: 5.5}                   # the same, Munich - Verona
   - {service: "^EC\\b", countries: [CH, IT], fee: [13, 17]}                              # EuroCity Switzerland - Italy (Milan - Zürich / Basel / Geneva / Lugano): interrail.com EUR 13-17 (17.12.2026)
   - {service: "^IC\\b", countries: [IT, IT], fee: 3}                                       # Intercity (not ICN - a night train)
   - {service: "^ICN\\b", countries: [IT, IT], night: false, fee: 3}                       # Intercity Notte on a day leg (Ancona - Foggia ...): a seat, EUR 3 (everyrail.com, Interrail fees June 2026; 17.12.2026)
   - {service: "^IC\\b", countries: [FR, FR], fee: 10}                                      # Intercités
   - {service: "^ICN\\b", countries: [FR, FR], night: false, fee: 10}                      # Intercités de Nuit on a day leg (Marseille - Nice): EUR 10, as Intercités (Matti's guess, 17.12.2026)
   - {service: "^X2", countries: [SE, "*"], fee: 7}                                         # SJ X2 (high-speed)
-  - {service: "^ICE? ?52\\d|^ICN", countries: [HR, HR], fee: 40}                            # Zagreb - Split tilting train
+  - {service: "^ICE? ?52\\d|^ICN", countries: [HR, HR], fee: 4}                             # Zagreb - Split tilting train: a few euros (Interrail Facebook group, Matti 21.12.2026; was EUR 40)
   # Caledonian Sleeper London - Scotland ("CS...."): a seat is free, but we count a Classic Room, GBP 145 = about EUR 170
   # (interrail.com) - with only a seat, faster day trains are the better choice (Matti 17.12.2026)
   - {service: "^CS\\d", fee: 170}
