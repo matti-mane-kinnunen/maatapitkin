@@ -1726,6 +1726,17 @@ Milan:
     (2012, Eurostat).
   title: Milano
   url: https://fi.wikipedia.org/wiki/Milano
+Miskolc:
+  checked: '2026-12-21'
+  fetched: '2026-12-21'
+  revid: 21804592
+  source: wikipedia
+  text: Miskolc on Koillis-Unkarin suurin kaupunki ja Borsod-Abaúj-Zemplénin läänin pääkaupunki, joka sijaitsee
+    Bükk-vuoriston itälaidalla. Se on väkiluvultaan Budapestin ja Debrecenin jälkeen Unkarin kolmanneksi suurin
+    kaupunki (esikaupunkialueet mukaan lukien toiseksi suurin) ja yksi maan viidestä alueellisesta keskuksesta.
+    Miskolcissa asui vuonna 2009 yhteensä 170 234 ihmistä.
+  title: Miskolc
+  url: https://fi.wikipedia.org/wiki/Miskolc
 Monaco:
   checked: '2026-12-11'
   fetched: '2026-11-13'

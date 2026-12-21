@@ -1,6 +1,6 @@
 # Journeys from Helsinki
 
-_leave Helsinki Tue 12.1.2027 from 17:00 · generated 19.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
+_leave Helsinki Tue 12.1.2027 from 17:00 · generated 21.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -29,7 +29,7 @@ _leave Helsinki Tue 12.1.2027 from 17:00 · generated 19.12.2026. Change 20 min 
 | Vatican | Tue 12.1. 17:35 | Thu 14.1. 17:25 | 48 h 50 min | 10 | 2 | 0 | fewest changes: 55 h 35 min, 5 ch., 0 hotel |
 | Monaco | Tue 12.1. 17:35 | Thu 14.1. 18:27 | 49 h 52 min | 12 | 2 | 0 | fewest changes: 52 h 45 min, 6 ch., 0 hotel |
 | Edinburgh | Tue 12.1. 17:35 | Thu 14.1. 17:36 | 50 h 01 min | 9 | 2 | 0 | fewest changes: 56 h 01 min, 5 ch., 0 hotel |
-| San Marino | Tue 12.1. 17:35 | Thu 14.1. 19:00 | 50 h 25 min | 11 | 2 | 0 | fewest changes: 51 h 25 min, 6 ch., 0 hotel |
+| San Marino | Tue 12.1. 17:35 | Thu 14.1. 19:00 | 50 h 25 min | 7 | 2 | 0 | fewest changes: 51 h 25 min, 6 ch., 0 hotel |
 | Zagreb | Tue 12.1. 17:35 | Thu 14.1. 19:25 | 50 h 50 min | 4 | 2 | 0 |  |
 | Belgrade | Tue 12.1. 17:35 | Thu 14.1. 21:15 | 52 h 40 min | 9 | 2 | 0 | fewest changes: 64 h 40 min, 7 ch., 1 hotel |
 | Madrid | Tue 12.1. 17:35 | Thu 14.1. 22:42 | 54 h 07 min | 8 | 2 | 0 | fewest changes: 65 h 17 min, 6 ch., 1 hotel |
@@ -278,20 +278,20 @@ _Night trains and night buses left out; night ferries still used._
 | Avignon | Thu 14.1. 12:44 | 44 h 09 min | 9 | 0 |
 | Milan | Thu 14.1. 12:51 | 44 h 16 min | 8 | 0 |
 | Nantes | Thu 14.1. 12:54 | 44 h 19 min | 8 | 0 |
+| Verona | Thu 14.1. 12:56 | 44 h 21 min | 4 | 0 |
 | Bolzano | Thu 14.1. 13:27 | 44 h 52 min | 5 | 0 |
 | Tours | Thu 14.1. 13:42 | 45 h 07 min | 6 | 0 |
 | Mockava | Thu 14.1. 14:43 | 45 h 08 min | 8 | 0 |
 | Marseille | Thu 14.1. 13:56 | 45 h 21 min | 10 | 0 |
 | Montpellier | Thu 14.1. 14:02 | 45 h 27 min | 9 | 0 |
 | Caen | Thu 14.1. 14:02 | 45 h 27 min | 6 | 0 |
-| Brescia | Thu 14.1. 14:21 | 45 h 46 min | 9 | 0 |
+| Brescia | Thu 14.1. 14:02 | 45 h 27 min | 5 | 0 |
 | Venice | Thu 14.1. 14:25 | 45 h 50 min | 4 | 0 |
 | Aix en Provence | Thu 14.1. 14:41 | 46 h 06 min | 10 | 0 |
 | Bologna | Thu 14.1. 14:42 | 46 h 07 min | 9 | 0 |
 | Hendaye | Thu 14.1. 14:47 | 46 h 12 min | 7 | 0 |
 | Torino | Thu 14.1. 14:54 | 46 h 19 min | 9 | 0 |
 | Brest | Thu 14.1. 14:54 | 46 h 19 min | 8 | 0 |
-| Verona | Thu 14.1. 14:58 | 46 h 23 min | 9 | 0 |
 | Kaunas | Thu 14.1. 16:20 | 46 h 45 min | 9 | 0 |
 | Maribor | Thu 14.1. 15:25 | 46 h 50 min | 6 | 0 |
 | Leicester | Thu 14.1. 14:35 | 47 h 00 min | 9 | 0 |
@@ -318,14 +318,14 @@ _Night trains and night buses left out; night ferries still used._
 | Klaipėda | Thu 14.1. 18:01 | 34 h 31 min | 4 | 1 |
 | Liverpool | Thu 14.1. 16:04 | 48 h 29 min | 9 | 0 |
 | Exeter | Thu 14.1. 16:12 | 48 h 37 min | 9 | 0 |
-| Rimini | Thu 14.1. 17:13 | 48 h 38 min | 10 | 0 |
-| Pisa | Thu 14.1. 17:28 | 48 h 53 min | 10 | 0 |
+| Rimini | Thu 14.1. 17:13 | 48 h 38 min | 6 | 0 |
+| Pisa | Thu 14.1. 17:28 | 48 h 53 min | 7 | 0 |
 | Swansea | Thu 14.1. 16:29 | 48 h 54 min | 9 | 0 |
 | Bradford | Thu 14.1. 16:33 | 48 h 58 min | 10 | 0 |
 | Newcastle | Thu 14.1. 16:38 | 49 h 03 min | 10 | 0 |
 | Nice | Thu 14.1. 17:40 | 49 h 05 min | 11 | 0 |
 | Bodø | Thu 14.1. 17:42 | 49 h 07 min | 4 | 1 |
-| Livorno | Thu 14.1. 17:48 | 49 h 13 min | 10 | 0 |
+| Livorno | Thu 14.1. 17:48 | 49 h 13 min | 7 | 0 |
 | Trieste | Thu 14.1. 17:49 | 49 h 14 min | 5 | 0 |
 | Naples | Thu 14.1. 18:23 | 49 h 48 min | 10 | 0 |
 | Przemyśl | Thu 14.1. 18:48 | 50 h 13 min | 6 | 1 |
@@ -345,14 +345,15 @@ _Night trains and night buses left out; night ferries still used._
 | Zaragoza | Thu 14.1. 21:46 | 53 h 11 min | 8 | 0 |
 | Holyhead | Thu 14.1. 20:55 | 53 h 20 min | 6 | 0 |
 | Lviv | Thu 14.1. 22:56 | 53 h 21 min | 7 | 1 |
-| Bari | Thu 14.1. 22:22 | 53 h 47 min | 10 | 0 |
+| Bari | Thu 14.1. 22:22 | 53 h 47 min | 6 | 0 |
 | Vitoria-Gasteiz | Thu 14.1. 22:32 | 53 h 57 min | 9 | 0 |
+| Miskolc | Thu 14.1. 22:59 | 54 h 24 min | 5 | 0 |
 | Villa San Giovanni | Thu 14.1. 23:00 | 54 h 25 min | 10 | 0 |
 | Valencia | Thu 14.1. 23:34 | 54 h 59 min | 8 | 0 |
 | Messina | Thu 14.1. 23:40 | 55 h 05 min | 11 | 0 |
 | Inverness | Thu 14.1. 22:42 | 55 h 07 min | 10 | 0 |
 | Stranraer | Thu 14.1. 23:00 | 55 h 25 min | 11 | 0 |
-| Lecce | Fri 15.1. 00:43 | 56 h 08 min | 11 | 0 |
+| Lecce | Fri 15.1. 00:43 | 56 h 08 min | 7 | 0 |
 | Moskenes | Fri 15.1. 05:15 | 60 h 40 min | 5 | 1 |
 | Palma | Fri 15.1. 05:30 | 60 h 55 min | 6 | 0 |
 | Brașov | Fri 15.1. 07:48 | 62 h 13 min | 5 | 0 |
@@ -932,19 +933,15 @@ _Fewest changes: 56 h 01 min, arrive Thu 14.1. 23:36, 5 changes, 0 hotel nights_
 - Thu 14.1. 19:00 → Thu 14.1. 23:36  **London → Edinburgh**  LNER
 
 ### San Marino
-_Fastest: 50 h 25 min, arrive Thu 14.1. 19:00, 11 changes, 0 hotel nights_
+_Fastest: 50 h 25 min, arrive Thu 14.1. 19:00, 7 changes, 0 hotel nights_
 
 - Tue 12.1. 17:35 → Tue 12.1. 20:03  **Helsinki → Turku**  IC
 - Tue 12.1. 20:55 → Wed 13.1. 06:30  **Turku → Stockholm**  Viking Line  (night)
-- Wed 13.1. 07:22 → Wed 13.1. 11:53  **Stockholm → Malmö**  X2 523
-- Wed 13.1. 12:20 → Wed 13.1. 12:58  **Malmö → Copenhagen**  6802
-- Wed 13.1. 14:13 → Wed 13.1. 19:03  **Copenhagen → Hamburg**  ECE
-- Wed 13.1. 19:29 → Wed 13.1. 23:14  **Hamburg → Frankfurt**  ICE
-- Wait 3 h 33 min in Frankfurt
-- Thu 14.1. 02:47 → Thu 14.1. 06:21  **Frankfurt → Basel**  ICE  (night)
-- Thu 14.1. 06:43 → Thu 14.1. 07:52  **Basel → Zürich**  IC3
-- Thu 14.1. 08:33 → Thu 14.1. 12:51  **Zürich → Milan**  EC
-- Thu 14.1. 13:34 → Thu 14.1. 14:42  **Milan → Bologna**  FR
+- Wait 4 h 15 min in Stockholm
+- Wed 13.1. 10:45 → Wed 13.1. 21:55  **Stockholm → Hamburg**  IC
+- Wed 13.1. 22:29 → Thu 14.1. 06:04  **Hamburg → Munich**  ICE  (night)
+- Thu 14.1. 07:32 → Thu 14.1. 12:56  **Munich → Verona**  ICE
+- Thu 14.1. 13:26 → Thu 14.1. 14:58  **Verona → Bologna**  FR
 - Thu 14.1. 16:00 → Thu 14.1. 17:13  **Bologna → Rimini**  FR
 - Thu 14.1. 18:10 → Thu 14.1. 19:00  **Rimini → San Marino**  Bonelli
 

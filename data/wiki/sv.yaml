@@ -1746,6 +1746,17 @@ Milan:
     Teatro alla Scala eller "La Scala".
   title: Milano
   url: https://sv.wikipedia.org/wiki/Milano
+Miskolc:
+  checked: '2026-12-21'
+  fetched: '2026-12-21'
+  revid: 59233138
+  source: wikipedia
+  text: Miskolc är en stad i provinsen Borsod-Abaúj-Zemplén i nordöstra Ungern, landets fjärde största stad efter
+    Budapest, Debrecen och Szeged. Staden har en total area på 236,68 km² och ett invånarantal som år 2011 var 168
+    075 (710,14 invånare per km²). Postnumren ligger i intervallet 3500–3549, och riktnumret är 46. Miskolc är huvudstad
+    i sin provins.
+  title: Miskolc
+  url: https://sv.wikipedia.org/wiki/Miskolc
 Monaco:
   checked: '2026-12-11'
   fetched: '2026-11-13'

@@ -1016,6 +1016,12 @@ Milan:
   km: 2.4
   label: Milan
   wd: Q490
+Miskolc:
+  checked: '2026-12-21'
+  description: city in Northeastern Hungary
+  km: 2.0
+  label: Miskolc
+  wd: Q102397
 Mockava:
   checked: '2026-11-13'
   description: village in Lithuania

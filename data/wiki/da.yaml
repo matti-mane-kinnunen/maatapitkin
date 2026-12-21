@@ -1628,6 +1628,17 @@ Milan:
     som overskrider de administrative grænser, har omkring 5,2 millioner indbyggere.
   title: Milano
   url: https://da.wikipedia.org/wiki/Milano
+Miskolc:
+  checked: '2026-12-21'
+  fetched: '2026-12-21'
+  revid: 12163310
+  source: wikipedia
+  text: Miskolc er en by i det nordøstlige Ungarn, der med 139.246(2026) indbyggere er landets fjerdestørste by
+    efter Budapest, Debrecen og Szeged. Byen er hovedstad i distriktet Borsod-Abaúj-Zemplén. Miskolcs historie går
+    helt tilbage til stenalderen, hvor området hvor den nuværende by ligger allerede var beboet. Byen fik sit nuværende
+    navn i 1173 og fik status som by i 1365.
+  title: Miskolc
+  url: https://da.wikipedia.org/wiki/Miskolc
 Monaco:
   checked: '2026-12-11'
   fetched: '2026-11-13'
