@@ -374,23 +374,21 @@ cities, and that list is what the trip is worked out from, so a mistake can be c
 | Start | *from, start, starting, leave, leaving, depart, departing, begin, beginning* before the first place |
 | End | *back, return, returning, end, ending, finish, finishing, home*, then the place, with or without *to / in / at* |
 | Round trip | *back, return, returning, round, home* anywhere |
-| Turning point, or the end of a one-way trip | *to* right before a place (the first one only) |
+| Turning point | *From X to Y via A, B and back*: Y comes last, after the *via* places. *From X to Y, A and B* is a plain list and keeps its order |
+| One-way trip | *From X to Y*, also with *via A, B*, and no round-trip word |
 | Passing through, 0 nights | *through X*, *change in X*. *Via X* is an ordinary stop with a night |
 | Nights | *2 nights in X, X for 2 nights, X 2, overnight*; *2 nights in each / every* for all. Numbers as digits or *one* – *seven*; *days* count as nights |
-| Night trains off | *no, without, avoid, avoiding, not, don't, skip, hate* right before *night trains* or *sleepers* |
+| Night trains off | *no, without, avoid, avoiding, not, don't, skip, hate, dislike* before *night trains* or *sleepers*, also *don't like …*, *not by …* |
 | Night trains on | *with, by, love, like* before them, or *ok, fine, allowed, welcome* after |
 | Date | *3 May, May 3rd, 3.5., 2027-05-03*; without a year, the next such day |
 
 **Weaknesses** (each tried on 24.12.2026):
 
-- **The order can change.** The place after the first *to* is taken as the turning point and moved last:
-  *From Stockholm to Paris, Rome and Vienna and back* gives Rome, Vienna, Paris. Without *and back* the trip
-  even ends in Paris. A plain list (*Stockholm, Paris, Rome, Vienna*) keeps its order.
-- **Ordinary words can be places.** *a* is read as Å (Moskenes, Lofoten), so *Paris for a week* adds a stop
-  there and *We want a trip from …* starts there. *Nice* is always the city.
+- **Stops on the way back can move.** In a *via* sentence every stop is put before the turning point: *From
+  Stockholm to Paris via Hamburg, and on the way back stop in Berlin* gives Hamburg, Berlin, Paris.
+- **Ordinary words can be places.** *Nice* is always the city: *a nice trip* adds a stop there.
 - **The start must come first.** *Visit Paris and Rome from Stockholm* starts in Paris.
-- **It doesn't understand *not* or *or*.** *Not via Hamburg* adds Hamburg; *Paris or Rome* adds both. *I don't
-  like night trains* switches them on; *no night trains* works.
+- **It doesn't understand *not* or *or*.** *Not via Hamburg* adds Hamburg; *Paris or Rome* adds both.
 - **Numbers are guessed.** *Paris, 2 adults* gives two nights in Paris, and *5/3* five nights. Weeks, number
   words above seven and *a couple of* are not understood.
 - **Dates:** only the first one counts. *Tomorrow, next Friday* and *in May* are ignored.
