@@ -31,7 +31,17 @@ evening on something that doesn't fit.
 ## Changing files
 
 Small changes to data or texts can be made on github.com: open the file, press the pencil, and GitHub
-guides you to a pull request. For code you need Python 3, Git, and Node for the JavaScript tests:
+guides you to a pull request. For code you need:
+
+- **Git** and **Python 3.10 or newer** (GitHub runs 3.12).
+- **PyYAML**, the only package needed to build the maps and run the tests.
+- **Node 18 or newer** for the JavaScript half of the tests; no npm packages. Without Node those tests are
+  skipped, but the check on your pull request runs them.
+- **Playwright** only if you want to run the browser check yourself (see the [README](README.md)). The check
+  on your pull request does it for you.
+
+The project is developed on macOS and Linux. On Windows, WSL is the safest choice; plain Windows is untested.
+
 
 ```
 git clone https://github.com/YOUR-NAME/maatapitkin.git      # your own fork
@@ -40,7 +50,7 @@ pip install pyyaml
 git config core.hooksPath .githooks                         # checks the data before each commit
 git checkout -b my-change
 python3 -m unittest discover -s tests                       # takes seconds
-python3 build.py only=Hamburg starts=17:00                  # builds one map into out/site/
+python3 build.py only=Hamburg starts=17:00                  # one map into out/site/; takes minutes
 ```
 
 The [README](README.md) explains what each file does and how journeys are built.
