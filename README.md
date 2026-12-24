@@ -23,7 +23,8 @@ realistic rather than optimal to the minute, and the map has to stay readable on
 This started from a hand-made Graphviz graph (MaataPitkin v1.9, April 2023, kept as data/original_MaataPitkin_v1.9.dot) and replaces it
 with data, a journey router and interactive maps.
 
-See DECISIONS.md for what was decided and why, BACKLOG.md for what is still open.
+See DECISIONS.md for what was decided and why, BACKLOG.md for what is still open. Want to help? See
+[CONTRIBUTING.md](CONTRIBUTING.md) – no code needed.
 
 ```
 pairs.txt             the connections ("A -> B : *" or own times) – the main input (pairs.example.txt: the format)
@@ -78,6 +79,7 @@ src/db_stations.py    DB station numbers from Trainline's open station list (for
 .github/weekly_issue.py  one issue per week for the workflow's reports (D-49)
 .githooks/pre-commit  refuses broken YAML, malformed pairs.txt lines and failing routing tests (git config core.hooksPath .githooks)
 .github/workflows/update-map.yml  the weekly update (below)
+.github/workflows/check-pr.yml    checks a pull request: tests, data files, one map in a browser; publishes nothing (D-83)
 .github/workflows/fetch-wiki.yml  city texts by hand (Actions → Fetch city texts), e.g. for one place
 .github/workflows/nearby-candidates.yml  the candidate lists by hand (Actions → Nearby candidates)
 ```
@@ -373,6 +375,18 @@ fetched one and is never overwritten.
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); each carries its article link, shown
 under the text, and `data/wiki/` is under that licence, not the repository's. They are third-party data:
 the page sets them as plain text, never as HTML, and no workflow passes them to a shell (D-47).
+
+## Licence
+
+Copyright (C) 2023–2026 Matti Kinnunen and contributors. The project is free software under the
+[GNU General Public License](LICENSE), version 3 or (at your option) any later version (D-82). It comes
+without any warranty. Material from others keeps its own terms:
+
+- `data/wiki/`: texts from Wikivoyage and Wikipedia, CC BY-SA 4.0 (see *City texts*).
+- `data/basemap.geojson`: Natural Earth, public domain.
+- DB station numbers (`db:` in `data/places.yaml`): from Trainline's station list, ODbL.
+- Timetables looked up from Transitous or imported from the operators' GTFS feeds (`data/legs.yaml`,
+  `data/us/`): the terms of those sources.
 
 ## Next steps
 

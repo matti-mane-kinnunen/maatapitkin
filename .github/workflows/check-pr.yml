@@ -1,0 +1,91 @@
+# Checks a pull request before it is merged: the data files read, the tests pass, and one map builds and
+# works in a real browser. It looks nothing up and publishes nothing: the lookup and the full update
+# start after the merge (update-map.yml).
+#
+# "pull_request", never "pull_request_target": a pull request brings its own code, and this runs it.
+# With pull_request, GitHub gives a fork's code a read-only token and no secrets (D-83).
+name: Check pull request
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# a new push to the same pull request replaces the run in progress
+concurrency:
+  group: check-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2                 # the merge commit and its parent, main
+          persist-credentials: false     # leave no token on disk for the pull request's code
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - run: pip install pyyaml
+
+      # without Node the JavaScript half of the tests is skipped without failing, so insist on it
+      - name: Node is there
+        run: node --version
+
+      - name: Tests (both routers, the trip planner)
+        run: python3 -m unittest discover -s tests -v
+
+      # The pre-commit hook checks what is staged. Stepping back to main but keeping the files stages
+      # exactly the pull request's changes, so the rules live in one place.
+      - name: Data files (the pre-commit hook)
+        run: |
+          git reset --soft HEAD^1
+          git diff --cached --stat
+          python3 .githooks/pre-commit
+
+      - name: Page texts
+        run: python3 check_i18n.py
+
+  map:
+    name: one map (Hamburg)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - run: pip install pyyaml playwright==1.63.0
+
+      - name: Travel date
+        id: dates
+        run: python3 lookup_week.py >> "$GITHUB_OUTPUT"
+
+      # one map, one day, evening start: a few minutes instead of the weekly run's hour
+      - name: Build the map
+        env:
+          DAY: ${{ steps.dates.outputs.tue }}
+        run: python3 build.py only=Hamburg "date=$DAY" "dates=$DAY" starts=17:00
+
+      - name: Install a browser for the page check
+        run: |
+          python3 -m playwright install --with-deps chromium || {
+            echo "::warning::apt failed - installing Chromium without the extra system packages"
+            python3 -m playwright install chromium
+          }
+
+      - name: Check the pages in a browser
+        run: python3 tests/check_pages.py out/site
+
+      - name: Both routers find the same journeys
+        run: node tests/check_router.mjs out
