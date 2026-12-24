@@ -350,6 +350,58 @@ place names (places.yaml aliases, names.yaml, nearby.yaml), data/fares.yaml with
 the texts in data/i18n/trip/; the network itself comes from `router-data.js`, shared with the maps.
 `trip.py` runs the same planner from the command line, for testing before a change reaches the page.
 
+### The sentence reader
+
+`src/trip_parse.js` turns the sentence into a start, stops with nights, an end and a date. It is a set of
+fixed rules that runs in the browser: no AI, nothing sent anywhere (D-75). The result fills the list of
+cities, and that list is what the trip is worked out from, so a mistake can be corrected there.
+
+**How it works.**
+
+1. The first date is found and taken out of the text.
+2. Every word, or group of words, is compared with about 1,100 place names: the places on the maps, their
+   names in the map languages, and nearby towns. Case and accents don't matter.
+3. A word of at least four letters that matches nothing may be a typo: one wrong letter is accepted, two in
+   words of seven letters or more. The page says so (*"Vianna" read as Vienna*).
+4. The words around each place decide whether it is the start, a stop or the end; numbers near it, the nights.
+5. What is missing gets a default: the first place is the start, a stop is one night, the trip ends where it
+   began.
+
+**Keywords** (English only; place names work in every map language):
+
+| Meaning | Words |
+|---|---|
+| Start | *from, start, starting, leave, leaving, depart, departing, begin, beginning* before the first place |
+| End | *back, return, returning, end, ending, finish, finishing, home*, then the place, with or without *to / in / at* |
+| Round trip | *back, return, returning, round, home* anywhere |
+| Turning point, or the end of a one-way trip | *to* right before a place (the first one only) |
+| Passing through, 0 nights | *through X*, *change in X*. *Via X* is an ordinary stop with a night |
+| Nights | *2 nights in X, X for 2 nights, X 2, overnight*; *2 nights in each / every* for all. Numbers as digits or *one* – *seven*; *days* count as nights |
+| Night trains off | *no, without, avoid, avoiding, not, don't, skip, hate* right before *night trains* or *sleepers* |
+| Night trains on | *with, by, love, like* before them, or *ok, fine, allowed, welcome* after |
+| Date | *3 May, May 3rd, 3.5., 2027-05-03*; without a year, the next such day |
+
+**Weaknesses** (each tried on 24.12.2026):
+
+- **The order can change.** The place after the first *to* is taken as the turning point and moved last:
+  *From Stockholm to Paris, Rome and Vienna and back* gives Rome, Vienna, Paris. Without *and back* the trip
+  even ends in Paris. A plain list (*Stockholm, Paris, Rome, Vienna*) keeps its order.
+- **Ordinary words can be places.** *a* is read as Å (Moskenes, Lofoten), so *Paris for a week* adds a stop
+  there and *We want a trip from …* starts there. *Nice* is always the city.
+- **The start must come first.** *Visit Paris and Rome from Stockholm* starts in Paris.
+- **It doesn't understand *not* or *or*.** *Not via Hamburg* adds Hamburg; *Paris or Rome* adds both. *I don't
+  like night trains* switches them on; *no night trains* works.
+- **Numbers are guessed.** *Paris, 2 adults* gives two nights in Paris, and *5/3* five nights. Weeks, number
+  words above seven and *a couple of* are not understood.
+- **Dates:** only the first one counts. *Tomorrow, next Friday* and *in May* are ignored.
+- **Unknown places are easy to miss.** They are listed only when written with a capital letter: *Atlantis* is
+  reported, *atlantis* silently left out. Countries are not known at all.
+- **Only cities, nights, the date and night trains are read.** *Without ferries* or a time of day has no
+  effect; use the options.
+
+Tests: `tests/parse_cases.yaml` (sentence → expected trip), run by `tests/test_parse_cases.py` with the real
+place names. When a sentence is misread, add it there first and then change the rule.
+
 ## City texts
 
 Under each destination, and behind *About …* at a hotel night, the map shows two or three sentences
