@@ -21,7 +21,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-11 | Guard against wrong places when names are looked up | 30–31.10.2026 | Accepted |
 | D-12 | The interactive map is the main output | 30.10.2026 | Accepted |
 | D-13 | Remove the Graphviz graph | 31.10.2026 | Accepted |
-| D-14 | Git workflow: Claude commits on the Mac, Matti pushes | 30.10.2026 | Accepted |
+| D-14 | Git workflow: Claude commits on the Mac, Matti pushes | 30.10.2026 | Accepted (maintainer's own workflow; contributors: CONTRIBUTING.md) |
 | D-15 | Which places count as capitals | 30.10.2026 | Accepted (updated 3.11.) |
 | D-16 | Time zones in door-to-door times | 31.10.2026 | Accepted |
 | D-17 | Trains that do not run every day | – | Superseded by D-24 |
@@ -48,7 +48,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-38 | An issue only when the lookup needs a person | 1.11.2026 | Accepted |
 | D-39 | A hotel night lasts at least 8 hours | 1.11.2026 | Accepted |
 | D-40 | Draft maps, parallel build, automatic tidy | 2.11.2026 | Accepted |
-| D-41 | Rough CO₂ per journey, compared with flying | 3.11.2026 | Accepted (factors replaced by D-51) |
+| D-41 | Rough CO₂ per journey, compared with flying | 3.11.2026 | Method accepted, factors **superseded by D-51** |
 | D-42 | Waiting for weekly services instead of looping | 3.11.2026 | Accepted |
 | D-43 | One map per origin | 1–3.11.2026 | Accepted |
 | D-44 | Draw only the connections a map's journeys use | 2.11.2026 | Accepted |
@@ -277,7 +277,8 @@ page in claude.ai.
 routes.md replace it. Graphviz is no longer needed.
 
 ## D-14 Git workflow: Claude commits on the Mac, Matti pushes
-**Date:** 30.10.2026 · **Status:** Accepted
+**Date:** 30.10.2026 · **Status:** Accepted – how the maintainer works, not a rule for contributors, who send pull requests
+(CONTRIBUTING.md, D-83)
 
 **Decision.** The repository is github.com/matti-mane-kinnunen/maatapitkin. The working copy
 is ~/Code/maatapitkin; Claude works and commits there through the linked folder, Matti reviews
@@ -780,7 +781,7 @@ GitHub. And running tidy_legs.py by hand after each lookup was easy to forget.
 and Baltic capitals and Bern, because many German, Baltic and Hamburg lines exist only one way.
 
 ## D-41 Rough CO₂ per journey, compared with flying
-**Date:** 3.11.2026 · **Status:** Accepted
+**Date:** 3.11.2026 · **Status:** Method accepted, factors superseded by D-51 (Chalmers instead of DESNZ)
 
 **Context.** IDEA-07: showing the climate benefit supports the map's purpose (D-37) – getting people
 over the step to travel by train. It must not pretend to a precision the data lacks.

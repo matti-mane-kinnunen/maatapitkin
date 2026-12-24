@@ -67,10 +67,26 @@ The [README](README.md) explains what each file does and how journeys are built.
 | A city's description | `data/wiki/overrides.yaml` – the other files in `data/wiki/` are fetched automatically |
 | Interrail prices and reservation fees | `data/fares.yaml` |
 
+### Good first code tasks
+
+Details are in [BACKLOG.md](BACKLOG.md). Open an issue to say you are taking one, so that two people don't
+do the same work.
+
+| Task | What | Where |
+|---|---|---|
+| FIX-03 | Show run days as "mon-sat" instead of "mon-fri,sat" | `add_leg.py` – cosmetic |
+| FIX-21 | Show the clock time on each line of the lookup log | `add_leg.py` – small |
+| FIX-23 | Don't mark an evening bus that arrives just after midnight as a night service | `add_leg.py` – small, the rule exists already (D-27) |
+| FIX-22 | A stay in the trip planner can end too early in the morning | `src/router.js` – harder; needs a case in `tests/trip_cases.yaml` |
+
 ### Rules that are easy to miss
 
 - **Leave `data/legs.yaml` and `out/` out of your pull request.** The weekly run writes them, and changes
   there collide with it. (`git checkout -- out` undoes what a test build changed.)
+- **To try a `pairs.txt` line safely,** run `python3 add_leg.py "A -> B : *"`. It shows what it found and asks
+  before adding it: answer `n`. Don't use `--file` or `--yes`, which write without asking. Afterwards
+  `git status` should not list `data/legs.yaml` or `data/places.yaml`; if it does,
+  `git checkout -- data/legs.yaml data/places.yaml` puts them back (also undoing your own edits there).
 - **Prefer looked-up trains:** `A -> B : *`. Type times by hand only when the timetable source, Transitous,
   lacks them, and add the source and date as a comment (D-46):
   `Tarvisio -> Udine : Example 10:00-11:20   # operator's site, Jan 2027`

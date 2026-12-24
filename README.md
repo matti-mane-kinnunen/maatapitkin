@@ -11,6 +11,10 @@ French, Italian (D-53) – links to the others at the
 top, has a short user guide at the end, and under each stretch of trains a *Check on bahn.de* link
 that opens Deutsche Bahn's planner at that departure (D-55).
 
+**USA and Canada.** https://matti-mane-kinnunen.github.io/maatapitkin/us/ – five maps from Chicago, New York, Seattle,
+New Orleans and Miami by Amtrak, VIA Rail and Flix/Greyhound (D-67). It is a network of its own, built by the same
+code from `data/us/` and the operators' own timetable files; pairs.txt and Transitous are only for Europe.
+
 **Trip planner.** https://matti-mane-kinnunen.github.io/maatapitkin/trip.html – a whole trip with stops,
 on the same network as the maps, and what it costs with an Interrail pass or separate tickets (IDEA-28,
 D-75 – D-79). See *Trip planner* below.
@@ -34,6 +38,7 @@ data/names.yaml       place names in each map's language (Tukholma, Köpenhamn, 
 data/nearby.yaml      towns a short hop from a place on the map (Versailles, Pisa …): shown, searched, not routed (IDEA-24, D-64)
 data/fares.yaml       the trip planner's prices: Interrail passes, reservation-fee rules, separate tickets, hotel night (D-75 – D-78)
 data/fares_rates.yaml separate-ticket prices per km by country, from Greenpeace's 2025 fare survey (fares_from_greenpeace.py, D-76)
+data/us/              the USA and Canada network (D-67): its own places.yaml, legs.yaml (written by gtfs_import.py), basemap, guide
 data/i18n/trip/       the trip planner's texts per language (D-79)
 data/wiki/            city texts per language from Wikivoyage / Wikipedia (CC BY-SA, written by fetch_wiki.py), Wikidata items, overrides.yaml
 data/i18n/<lang>.yaml page texts per language (en master; fi, sv, da, de, fr, it), D-53 – check_i18n.py lists gaps
@@ -47,6 +52,7 @@ social/               pictures for social-media posts: HTML cards (ticket prices
 build.py              builds every map, route table and summary in out/ (class Journeys: the journeys;
                       routes_markdown, network_json, summary_of: the outputs; build_origin joins them, FIX-16)
 add_leg.py            looks pairs.txt lines up in Transitous and writes legs.yaml (new places get a DB station number)
+gtfs_import.py        the operators' timetable files (GTFS: Amtrak, Flix/Greyhound, VIA Rail) -> data/us/legs.yaml
 fetch_wiki.py         city texts: Wikidata item per place, article intro per language -> data/wiki/ (runs on GitHub only)
 nearby_candidates.py  candidate nearby towns per capital from Wikidata, for review (runs on GitHub only)
 fill_db_ids.py        adds missing DB station numbers to places.yaml (one-off; add_leg.py does new places)
@@ -96,6 +102,7 @@ python build.py start=08:00        # leave in the morning (default: each origin'
 python build.py dates=2026-12-08,2026-12-11,2026-12-12   # travel dates to switch between on the map
 python build.py starts=06:00,17:00  # morning / evening switch on the map (default: each origin's start_times)
 python build.py only=Copenhagen     # build just one origin's map (quick test; summary.json not written)
+python build.py network=us only=Chicago   # a map of the USA and Canada network: data/us/ -> out/us/ and out/site/us/
 python build.py --help             # all options
 python add_leg.py "Stockholm -> Malmö : X2 523"   # add a train, looked up in Transitous
 python add_leg.py "Copenhagen -> Malmö : *"       # all direct trains of the day as one entry
