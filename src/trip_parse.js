@@ -89,7 +89,8 @@ function parse(text, vocab, today) {
   let [date, rest] = findDate(String(text || ""), today);
   out.date = date;
   const n0 = norm(rest);
-  if (/\b(no|without|avoid|avoiding|not|dont|don t|skip|hate)\b( any| the)? (night trains?|sleepers?|sleeper trains?)\b/.test(n0)) out.night = false;
+  // a "no" word, then at most five filler words: "no night trains", "I don't like night trains", "not by night train"
+  if (/\b(no|without|avoid|avoiding|not|dont|don t|skip|hate|dislike)( (any|the|a|by|with|on|in|like|love|want|to|take|taking|use|using|travel|sleep)){0,5} (night trains?|sleepers?|sleeper trains?)\b/.test(n0)) out.night = false;
   else if (/\b(night trains?|sleepers?) (are |is )?(ok|fine|allowed|welcome)\b|\b(with|by|love|like) (a )?(night trains?|sleepers?)\b/.test(n0)) out.night = true;
   // tokens with their original spelling (for unknown names)
   const raw = rest.match(/[\p{L}\p{N}]+(?:['’\-][\p{L}\p{N}]+)*/gu) || [];
@@ -98,7 +99,9 @@ function parse(text, vocab, today) {
   for (let i = 0; i < toks.length;) {
     let hit = null;
     for (let k = Math.min(V.maxWords, toks.length - i); k >= 1 && !hit; k--) {
-      const e = V.byName.get(toks.slice(i, i + k).map(t => t.n).join(" "));
+      const n = toks.slice(i, i + k).map(t => t.n).join(" ");
+      if (n.length === 1 && /^[a-z]$/i.test(toks[i].r)) continue;   // "a week" is not Å (Moskenes); a typed "Å" is
+      const e = V.byName.get(n);
       if (e) hit = [e, k];
     }
     if (hit) { items.push({ t: "place", e: hit[0], raw: toks.slice(i, i + hit[1]).map(t => t.r).join(" ") }); i += hit[1]; continue; }
@@ -149,7 +152,7 @@ function parse(text, vocab, today) {
     places.push({ k, it, role });
   });
   // nights: "N nights in each", "N nights in X", "X for N nights", "X N" / "X (N)"
-  const nightsOf = new Map();
+  const nightsOf = new Map(), nightsIn = new Set();        // nightsIn: given as "N nights in X"
   items.forEach((it, k) => {
     if (it.t !== "num") return;
     const nx = items[k + 1], unit = nx && nx.t === "word" && /^(nights?|days?)$/.test(nx.w);
@@ -158,7 +161,7 @@ function parse(text, vocab, today) {
       if (ahead.some(x => x.t === "word" && (x.w === "each" || x.w === "every"))) { out.defaultNights = it.n; return; }
       const nextPlace = ahead.findIndex(x => x.t === "place");
       const gap = nextPlace < 0 ? null : ahead.slice(0, nextPlace);
-      if (gap && gap.length && gap.every(x => x.t === "word" && ["in", "at", "for"].includes(x.w))) { nightsOf.set(k + 2 + nextPlace, it.n); return; }
+      if (gap && gap.length && gap.every(x => x.t === "word" && ["in", "at", "for"].includes(x.w))) { nightsOf.set(k + 2 + nextPlace, it.n); nightsIn.add(k + 2 + nextPlace); return; }
     }
     for (let j = k - 1; j >= Math.max(0, k - 3); j--) {
       if (items[j].t === "place") { if (unit || it.n <= 14) nightsOf.set(j, it.n); return; }
@@ -169,6 +172,16 @@ function parse(text, vocab, today) {
   const words = new Set(items.filter(x => x.t === "word").map(x => x.w));
   const roundTrip = words.has("back") || words.has("return") || words.has("returning") || words.has("round") || words.has("home");
   const dflt = out.defaultNights != null ? out.defaultNights : 1;
+  // Y turns the trip only in "from X to Y via A, B", or when nothing but changes ("change in A") follows it.
+  // "From X to Y, A and B" is a plain list: the visitor's order is kept.
+  const di = places.findIndex(p => p.role === "dest");
+  if (di >= 0) {
+    const d = places[di], next = places[di + 1];
+    const between = next ? items.slice(d.k + 1, next.k).filter(x => x.t === "word").map(x => x.w) : [];
+    const via = between.includes("via") && !between.some(w => END_W.has(w));   // "... and return via A" is the way back
+    const others = places.slice(di + 1).some(p => p.role === "stop" && p.it.e.place !== d.it.e.place);
+    if (!via && others) d.role = "listed";
+  }
   let dest = null;
   for (const { k, it, role } of places) {
     let place = it.e.place;
@@ -182,6 +195,10 @@ function parse(text, vocab, today) {
     const nights = nightsOf.has(k) ? nightsOf.get(k) : role === "pass" ? 0 : dflt;
     const stop = { place, nights, given: nightsOf.has(k) || role === "pass" || out.defaultNights != null };
     if (role === "dest") { dest = stop; continue; }
+    if (nightsIn.has(k)) {                        // "to Rome and Paris, 3 nights in Rome": the same stay, not a second one
+      const d = places[di], same = d && d.role === "listed" && d.k < k && d.it.e.place === place && out.stops.find(x => x.place === place);
+      if (same) { same.nights = nights; same.given = true; continue; }
+    }
     const last = out.stops.length ? out.stops[out.stops.length - 1].place : out.start;
     if (last === place) continue;                 // said twice in a row, or a nearby town of the city before
     out.stops.push(stop);

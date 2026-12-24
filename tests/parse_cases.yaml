@@ -111,3 +111,68 @@
   end: Paris
   stops: [[Barcelona, 3]]
   night: false
+
+# --- found while writing the README chapter (FIX-25, 24.12.2026)
+
+- name: a list after "to" keeps its order
+  text: "From Stockholm to Paris, Rome and Vienna and back"
+  start: Stockholm
+  end: Stockholm
+  stops: [[Paris, 1], [Rome, 1], [Vienna, 1]]
+  notes: 0
+
+- name: the same without "and back" - back to the start, with a note
+  text: "From Stockholm to Paris, Rome and Vienna"
+  start: Stockholm
+  end: Stockholm
+  stops: [[Paris, 1], [Rome, 1], [Vienna, 1]]
+  notes: ["Back to Stockholm"]
+
+- name: a list after "to", nights given afterwards - one stay, not two
+  text: "From Stockholm to Rome and Paris, 3 nights in Rome and back"
+  start: Stockholm
+  end: Stockholm
+  stops: [[Rome, 3], [Paris, 1]]
+
+- name: return via A - A is on the way back
+  text: "From Helsinki to Berlin and return via Warsaw"
+  start: Helsinki
+  end: Helsinki
+  stops: [[Berlin, 1], [Warsaw, 1]]
+
+- name: one place after "to" is still a one-way trip
+  text: "From Stockholm to Paris"
+  start: Stockholm
+  end: Paris
+  stops: []
+
+- name: the word "a" is not Å
+  text: "We want a trip from Stockholm to Paris and back"
+  start: Stockholm
+  end: Stockholm
+  stops: [[Paris, 1]]
+  notes: 0
+
+- name: a night in X
+  text: "From Stockholm to Paris, a night in Rome and back"
+  start: Stockholm
+  stops: [[Paris, 1], [Rome, 1]]
+
+- name: Å itself still works
+  text: "From Oslo to Å and back"
+  start: Oslo
+  stops: [[Moskenes, 1]]
+
+- name: don't like night trains
+  text: "From Stockholm to Paris and back, I don't like night trains"
+  start: Stockholm
+  stops: [[Paris, 1]]
+  night: false
+
+- name: not by night train
+  text: "From Stockholm to Paris and back, but not by night train"
+  night: false
+
+- name: a no about something else leaves night trains on
+  text: "From Stockholm to Paris and back, no buses, I like night trains"
+  night: true
