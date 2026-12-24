@@ -88,6 +88,9 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-78 | The cheapest route in the trip planner | 11.12.2026 | Accepted |
 | D-79 | The trip planner in seven languages | 13.12.2026 | Accepted |
 | D-80 | No "with a bike" option: Transitous' bike data is too patchy | 16.12.2026 | Accepted |
+| D-81 | The timetable lookup skips holiday weeks | 17.12.2026 | Accepted |
+| D-82 | The project's licence: GPL, version 3 or later | 24.12.2026 | Accepted |
+| D-83 | Pull requests are checked automatically, without write access | 24.12.2026 | Accepted |
 
 ---
 
@@ -1907,6 +1910,28 @@ by our rules) - not done now.
 **Why.** A holiday timetable is not a typical week. Skipping a week costs nothing: Transitous has the new timetable year a month ahead.
 
 **Consequences.** The weekly runs of 21.12., 28.12. and 4.1. find "week of 2027-01-12" already done and skip (D-73). The data looked up from 14.12. stays wrong on Fridays and Saturdays until the lines are looked up again for 12.1.2027. Other holidays (national ones, e.g. 17 May in Norway) are not in the list.
+
+## D-82 The project's licence: GPL, version 3 or later
+**Date:** 24.12.2026 · **Status:** Accepted
+
+**Context.** The repository is public but had no licence, so nobody else had permission to copy, change or share the code. CONTRIBUTING.md invites people to do just that.
+
+**Decision.** GPL (Matti), version 3 or later: `LICENSE` holds the text, README *Licence* lists the third-party material with its own terms. Contributions come under the same licence; no separate contributor agreement.
+
+**Why.** Anyone may use and change the project, and whoever distributes a changed version must share its source under the same terms. "Or later" is the FSF's usual wording and leaves room for a future version.
+
+**Consequences.** Contributors keep their copyright, so moving to another licence later would need their consent too.
+
+## D-83 Pull requests are checked automatically, without write access
+**Date:** 24.12.2026 · **Status:** Accepted
+
+**Context.** The workflows ran only on a schedule, by hand, or after a push to main. A mistake in a pull request would have shown up only after the merge.
+
+**Decision.** `.github/workflows/check-pr.yml` runs on every pull request to main, in two jobs. *tests*: the unit tests, the pre-commit hook on exactly the pull request's changes, and check_i18n.py. *map*: builds Hamburg for one day with an evening start, then the page check and the router check. It has no lookup, commits nothing and publishes nothing.
+
+**Why.** A pull request brings its own code, and the check runs it. So the event is `pull_request`, not `pull_request_target`: GitHub gives a fork a read-only token and no secrets. The workflow asks only for `contents: read` and leaves no token on disk. The hook is reused so that the data rules live in one place.
+
+**Consequences.** New pairs.txt lines are checked for form only; whether Transitous has the train is seen after the merge. A pull request can change the workflow and the tests themselves, so a green check is not a review. The other maps are built only in the full run.
 
 ## Template for a new decision
 
