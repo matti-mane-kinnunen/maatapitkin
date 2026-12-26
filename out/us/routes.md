@@ -1,6 +1,6 @@
 # Journeys from Chicago
 
-_leave Chicago Tue 12.1.2027 from 06:00 · generated 21.12.2026. Change 60 min (more at some stations), to or from a bus 45 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and night buses run. Clock times are local; door-to-door times are corrected for time zones._
+_leave Chicago Tue 12.1.2027 from 06:00 · generated 26.12.2026. Change 60 min (more at some stations), to or from a bus 45 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and night buses run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -20,9 +20,9 @@ _leave Chicago Tue 12.1.2027 from 06:00 · generated 21.12.2026. Change 60 min (
 | Montgomery | Tue 12.1. 06:10 | Wed 13.1. 08:15 | 26 h 05 min | 1 | 1 | 0 |  |
 | Denver | Tue 12.1. 14:00 | Wed 13.1. 07:56 | 18 h 56 min | 0 | 1 | 0 |  |
 | Harrisburg | Tue 12.1. 18:40 | Wed 13.1. 12:35 | 16 h 55 min | 1 | 1 | 0 |  |
-| Jackson | Tue 12.1. 20:05 | Wed 13.1. 11:40 | 15 h 35 min | 0 | 1 | 0 |  |
 | Washington | Tue 12.1. 18:40 | Wed 13.1. 13:10 | 17 h 30 min | 0 | 1 | 0 |  |
 | Cheyenne | Tue 12.1. 14:00 | Wed 13.1. 11:55 | 22 h 55 min | 1 | 1 | 0 |  |
+| Jackson | Tue 12.1. 22:05 | Wed 13.1. 13:40 | 15 h 35 min | 0 | 1 | 0 |  |
 | Albany | Tue 12.1. 21:30 | Wed 13.1. 14:53 | 16 h 23 min | 0 | 1 | 0 |  |
 | Santa Fe | Tue 12.1. 13:30 | Wed 13.1. 13:40 | 25 h 10 min | 1 | 1 | 0 |  |
 | Trenton | Tue 12.1. 18:40 | Wed 13.1. 15:46 | 20 h 06 min | 1 | 1 | 0 | fewest changes: 26 h 37 min, 0 ch., 0 hotel |
@@ -99,9 +99,9 @@ Not reachable without night trains: Washington, Toronto, Ottawa, Québec City, W
 | Montgomery | Tue 12.1. 13:00 | Wed 13.1. 08:15 | 19 h 15 min | same arrival |
 | Denver | Tue 12.1. 14:00 | Wed 13.1. 07:56 | 18 h 56 min | same arrival |
 | Harrisburg | Tue 12.1. 18:40 | Wed 13.1. 12:35 | 16 h 55 min | same arrival |
-| Jackson | Tue 12.1. 20:05 | Wed 13.1. 11:40 | 15 h 35 min | same arrival |
 | Washington | Tue 12.1. 18:40 | Wed 13.1. 13:10 | 17 h 30 min | same arrival |
 | Cheyenne | Tue 12.1. 14:00 | Wed 13.1. 11:55 | 22 h 55 min | same arrival |
+| Jackson | Tue 12.1. 22:05 | Wed 13.1. 13:40 | 15 h 35 min | same arrival |
 | Albany | Tue 12.1. 21:30 | Wed 13.1. 14:53 | 16 h 23 min | same arrival |
 | Santa Fe | Tue 12.1. 13:30 | Wed 13.1. 13:40 | 25 h 10 min | same arrival |
 | Trenton | Tue 12.1. 18:40 | Wed 13.1. 15:46 | 20 h 06 min | same arrival |
@@ -155,19 +155,19 @@ Not reachable without night trains: Washington, Toronto, Ottawa, Québec City, W
 | Lamy | Wed 13.1. 12:49 | 24 h 19 min | 0 | 0 |
 | Niagara Falls | Wed 13.1. 16:42 | 18 h 12 min | 1 | 0 |
 | New York | Wed 13.1. 16:43 | 21 h 03 min | 1 | 0 |
-| New Orleans | Wed 13.1. 15:47 | 19 h 42 min | 0 | 0 |
 | Springfield, MA | Wed 13.1. 17:49 | 19 h 19 min | 0 | 0 |
+| New Orleans | Wed 13.1. 17:47 | 19 h 42 min | 0 | 0 |
 | Norfolk | Wed 13.1. 19:09 | 23 h 29 min | 1 | 0 |
 | New Haven | Wed 13.1. 19:25 | 23 h 45 min | 2 | 0 |
 | Newport News | Wed 13.1. 20:09 | 24 h 29 min | 1 | 0 |
 | Burlington | Wed 13.1. 21:26 | 22 h 56 min | 1 | 0 |
 | Roanoke | Wed 13.1. 22:13 | 26 h 33 min | 1 | 0 |
-| Mobile | Wed 13.1. 21:14 | 25 h 09 min | 1 | 0 |
 | San Antonio | Wed 13.1. 22:46 | 32 h 36 min | 0 | 0 |
 | Brunswick | Thu 14.1. 01:45 | 27 h 15 min | 1 | 0 |
 | Charlotte | Thu 14.1. 02:30 | 30 h 50 min | 1 | 0 |
 | Savannah | Thu 14.1. 03:18 | 31 h 38 min | 0 | 0 |
 | Los Angeles | Thu 14.1. 07:27 | 43 h 57 min | 0 | 0 |
+| Mobile | Thu 14.1. 11:18 | 37 h 13 min | 1 | 1 |
 | Portland | Thu 14.1. 11:17 | 46 h 12 min | 0 | 0 |
 | Seattle | Thu 14.1. 11:29 | 46 h 24 min | 0 | 0 |
 | San Diego | Thu 14.1. 13:07 | 49 h 37 min | 1 | 0 |
@@ -280,11 +280,6 @@ _Fastest: 16 h 55 min, arrive Wed 13.1. 12:35, 1 changes, 0 hotel nights_
 - Wait 2 h 05 min in Pittsburgh
 - Wed 13.1. 07:10 → Wed 13.1. 12:35  **Pittsburgh → Harrisburg**  Pennsylvanian 42
 
-### Jackson
-_Fastest: 15 h 35 min, arrive Wed 13.1. 11:40, 0 changes, 0 hotel nights_
-
-- Tue 12.1. 20:05 → Wed 13.1. 11:40  **Chicago → Jackson**  City of New Orleans 59  (night)
-
 ### Washington
 _Fastest: 17 h 30 min, arrive Wed 13.1. 13:10, 0 changes, 0 hotel nights_
 
@@ -296,6 +291,11 @@ _Fastest: 22 h 55 min, arrive Wed 13.1. 11:55, 1 changes, 0 hotel nights_
 - Tue 12.1. 14:00 → Wed 13.1. 07:56  **Chicago → Denver**  California Zephyr 5  (night)
 - Wait 2 h 09 min in Denver
 - Wed 13.1. 10:05 → Wed 13.1. 11:55  **Denver → Cheyenne**  Greyhound US0560S
+
+### Jackson
+_Fastest: 15 h 35 min, arrive Wed 13.1. 13:40, 0 changes, 0 hotel nights_
+
+- Tue 12.1. 22:05 → Wed 13.1. 13:40  **Chicago → Jackson**  City of New Orleans 59  (night)
 
 ### Albany
 _Fastest: 16 h 23 min, arrive Wed 13.1. 14:53, 0 changes, 0 hotel nights_

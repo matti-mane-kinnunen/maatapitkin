@@ -1,6 +1,6 @@
 # Journeys from Helsinki
 
-_leave Helsinki Tue 12.1.2027 from 17:00 · generated 21.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
+_leave Helsinki Tue 12.1.2027 from 17:00 · generated 26.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -103,7 +103,7 @@ _Night trains and night buses left out; night ferries still used._
 | Pristina | Sat 16.1. 17:30 | 96 h 55 min | 8 | 3 (Hamburg, Szeged, Belgrade) | +24 h 00 min |
 | Lisbon | Sat 16.1. 17:00 | 97 h 25 min | 9 | 3 (Hamburg, Paris, Badajoz) | +24 h 00 min |
 | Rabat | Sat 16.1. 19:22 | 99 h 47 min | 10 | 3 (Hamburg, Paris, Madrid) | +24 h 00 min |
-| Valletta | Sat 16.1. 21:15 | 100 h 40 min | 11 | 3 (Frankfurt, Rome, Syracuse) | same |
+| Valletta | Sat 16.1. 21:15 | 100 h 40 min | 7 | 3 (Hamburg, Rome, Syracuse) | same |
 | Tunis | Sat 16.1. 22:30 | 101 h 55 min | 6 | 3 (Hamburg, Rome, Palermo) | same |
 | Podgorica | Sun 17.1. 09:10 | 112 h 35 min | 7 | 3 (Hamburg, Bologna, Tirana) | +27 h 26 min |
 | Ankara | Sun 17.1. 11:32 | 112 h 57 min | 10 | 4 (Hamburg, Szeged, Sofia, Istanbul) | +22 h 16 min |

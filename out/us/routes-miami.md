@@ -1,6 +1,6 @@
 # Journeys from Miami
 
-_leave Miami Tue 12.1.2027 from 06:00 · generated 21.12.2026. Change 60 min (more at some stations), to or from a bus 45 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and night buses run. Clock times are local; door-to-door times are corrected for time zones._
+_leave Miami Tue 12.1.2027 from 06:00 · generated 26.12.2026. Change 60 min (more at some stations), to or from a bus 45 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and night buses run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -40,8 +40,8 @@ _leave Miami Tue 12.1.2027 from 06:00 · generated 21.12.2026. Change 60 min (mo
 | Ottawa | Tue 12.1. 07:05 | Fri 15.1. 08:05 | 73 h 00 min | 2 | 1 | 2 (New York, Montreal) | fewest hotel nights: 73 h 00 min, 3 ch., 1 hotel |
 | Québec City | Tue 12.1. 07:05 | Fri 15.1. 09:25 | 74 h 20 min | 2 | 1 | 2 (New York, Montreal) | fewest hotel nights: 74 h 20 min, 3 ch., 1 hotel |
 | Denver | Tue 12.1. 11:05 | Fri 15.1. 07:56 | 70 h 51 min | 1 | 2 | 0 |  |
-| Jackson | Tue 12.1. 11:05 | Fri 15.1. 11:40 | 73 h 35 min | 1 | 2 | 0 |  |
 | Cheyenne | Tue 12.1. 11:05 | Fri 15.1. 11:55 | 74 h 50 min | 2 | 2 | 0 |  |
+| Jackson | Tue 12.1. 11:05 | Fri 15.1. 13:12 | 75 h 07 min | 1 | 2 | 0 |  |
 | Santa Fe | Tue 12.1. 11:05 | Fri 15.1. 13:40 | 76 h 35 min | 2 | 2 | 0 |  |
 | Austin | Tue 12.1. 11:05 | Fri 15.1. 19:07 | 81 h 02 min | 1 | 2 | 0 |  |
 | Oklahoma City | Tue 12.1. 11:05 | Fri 15.1. 21:27 | 83 h 22 min | 2 | 2 | 0 |  |
@@ -129,8 +129,8 @@ Not reachable without night trains: Winnipeg, Edmonton, Halifax, Regina, Little 
 | Ottawa | Tue 12.1. 11:05 | Fri 15.1. 08:05 | 69 h 00 min | same arrival |
 | Québec City | Tue 12.1. 11:05 | Fri 15.1. 09:25 | 70 h 20 min | same arrival |
 | Denver | Tue 12.1. 11:05 | Fri 15.1. 07:56 | 70 h 51 min | same arrival |
-| Jackson | Tue 12.1. 11:05 | Fri 15.1. 11:40 | 73 h 35 min | same arrival |
 | Cheyenne | Tue 12.1. 11:05 | Fri 15.1. 11:55 | 74 h 50 min | same arrival |
+| Jackson | Tue 12.1. 11:05 | Fri 15.1. 13:12 | 75 h 07 min | same arrival |
 | Santa Fe | Tue 12.1. 11:05 | Fri 15.1. 13:40 | 76 h 35 min | same arrival |
 | Austin | Tue 12.1. 11:05 | Fri 15.1. 19:07 | 81 h 02 min | same arrival |
 | Oklahoma City | Tue 12.1. 11:05 | Fri 15.1. 21:27 | 83 h 22 min | same arrival |
@@ -180,13 +180,13 @@ Not reachable without night trains: Winnipeg, Edmonton, Halifax, Regina, Little 
 | Windsor | Fri 15.1. 11:08 | 76 h 03 min | 2 | 2 |
 | Fort Worth | Fri 15.1. 13:45 | 75 h 40 min | 1 | 0 |
 | Lamy | Fri 15.1. 12:49 | 75 h 44 min | 1 | 0 |
-| New Orleans | Fri 15.1. 15:47 | 77 h 42 min | 1 | 0 |
 | Jonquière | Fri 15.1. 18:37 | 83 h 32 min | 2 | 2 |
+| New Orleans | Fri 15.1. 17:47 | 79 h 42 min | 1 | 0 |
 | Senneterre | Fri 15.1. 20:47 | 85 h 42 min | 2 | 2 |
-| Mobile | Fri 15.1. 21:14 | 83 h 09 min | 2 | 0 |
 | Sarnia | Fri 15.1. 22:49 | 87 h 44 min | 2 | 2 |
 | San Antonio | Fri 15.1. 22:46 | 84 h 41 min | 1 | 0 |
 | Los Angeles | Sat 16.1. 07:27 | 95 h 22 min | 1 | 0 |
+| Mobile | Sat 16.1. 11:18 | 97 h 13 min | 2 | 1 |
 | Moncton | Sat 16.1. 13:30 | 101 h 25 min | 2 | 2 |
 | Portland | Sat 16.1. 11:17 | 99 h 12 min | 1 | 0 |
 | Seattle | Sat 16.1. 11:29 | 99 h 24 min | 1 | 0 |
@@ -500,13 +500,6 @@ _Fastest: 70 h 51 min, arrive Fri 15.1. 07:56, 1 changes, 0 hotel nights_
 - Wait 5 h 15 min in Chicago
 - Thu 14.1. 14:00 → Fri 15.1. 07:56  **Chicago → Denver**  California Zephyr 5  (night)
 
-### Jackson
-_Fastest: 73 h 35 min, arrive Fri 15.1. 11:40, 1 changes, 0 hotel nights_
-
-- Tue 12.1. 11:05 → Thu 14.1. 08:45  **Miami → Chicago**  Floridian 40  (night)
-- Wait 11 h 20 min in Chicago
-- Thu 14.1. 20:05 → Fri 15.1. 11:40  **Chicago → Jackson**  City of New Orleans 59  (night)
-
 ### Cheyenne
 _Fastest: 74 h 50 min, arrive Fri 15.1. 11:55, 2 changes, 0 hotel nights_
 
@@ -515,6 +508,13 @@ _Fastest: 74 h 50 min, arrive Fri 15.1. 11:55, 2 changes, 0 hotel nights_
 - Thu 14.1. 14:00 → Fri 15.1. 07:56  **Chicago → Denver**  California Zephyr 5  (night)
 - Wait 2 h 09 min in Denver
 - Fri 15.1. 10:05 → Fri 15.1. 11:55  **Denver → Cheyenne**  Greyhound US0560S
+
+### Jackson
+_Fastest: 75 h 07 min, arrive Fri 15.1. 13:12, 1 changes, 0 hotel nights_
+
+- Tue 12.1. 11:05 → Thu 14.1. 08:45  **Miami → Chicago**  Floridian 40  (night)
+- Wait 13 h 20 min in Chicago
+- Thu 14.1. 22:05 → Fri 15.1. 13:12  **Chicago → Jackson**  City of New Orleans 1059  (night)
 
 ### Santa Fe
 _Fastest: 76 h 35 min, arrive Fri 15.1. 13:40, 2 changes, 0 hotel nights_

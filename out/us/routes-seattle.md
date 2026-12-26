@@ -1,6 +1,6 @@
 # Journeys from Seattle
 
-_leave Seattle Tue 12.1.2027 from 06:00 · generated 21.12.2026. Change 60 min (more at some stations), to or from a bus 45 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and night buses run. Clock times are local; door-to-door times are corrected for time zones._
+_leave Seattle Tue 12.1.2027 from 06:00 · generated 26.12.2026. Change 60 min (more at some stations), to or from a bus 45 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and night buses run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -20,17 +20,17 @@ _leave Seattle Tue 12.1.2027 from 06:00 · generated 21.12.2026. Change 60 min (
 | Phoenix | Tue 12.1. 09:55 | Fri 15.1. 07:20 | 68 h 25 min | 1 | 2 | 0 |  |
 | Jefferson City | Tue 12.1. 16:55 | Fri 15.1. 10:35 | 63 h 40 min | 2 | 1 | 1 (St. Louis) | fewest changes: 70 h 41 min, 1 ch., 1 hotel |
 | Harrisburg | Tue 12.1. 16:55 | Fri 15.1. 12:35 | 64 h 40 min | 2 | 2 | 0 |  |
-| Jackson | Tue 12.1. 16:55 | Fri 15.1. 11:40 | 64 h 45 min | 1 | 2 | 0 |  |
 | Washington | Tue 12.1. 16:55 | Fri 15.1. 13:10 | 65 h 15 min | 1 | 2 | 0 |  |
+| Jackson | Tue 12.1. 16:55 | Fri 15.1. 13:12 | 66 h 17 min | 1 | 2 | 0 |  |
 | Albany | Tue 12.1. 16:55 | Fri 15.1. 14:53 | 66 h 58 min | 1 | 2 | 0 |  |
 | Trenton | Tue 12.1. 16:55 | Fri 15.1. 15:46 | 67 h 51 min | 2 | 2 | 0 | fewest changes: 73 h 37 min, 1 ch., 0 hotel |
 | Richmond | Tue 12.1. 16:55 | Fri 15.1. 15:57 | 68 h 02 min | 1 | 2 | 0 |  |
 | Annapolis | Tue 12.1. 16:55 | Fri 15.1. 16:10 | 68 h 15 min | 2 | 2 | 0 |  |
-| Baton Rouge | Tue 12.1. 16:55 | Fri 15.1. 18:05 | 71 h 10 min | 2 | 2 | 0 |  |
 | Raleigh | Tue 12.1. 16:55 | Fri 15.1. 19:41 | 71 h 46 min | 1 | 2 | 0 |  |
 | Dover | Tue 12.1. 16:55 | Fri 15.1. 20:20 | 72 h 25 min | 3 | 2 | 0 | fewest changes: 78 h 35 min, 2 ch., 0 hotel |
 | Boston | Tue 12.1. 16:55 | Fri 15.1. 20:24 | 72 h 29 min | 1 | 2 | 0 |  |
 | Denver | Tue 12.1. 09:55 | Fri 15.1. 18:27 | 79 h 32 min | 1 | 2 | 0 |  |
+| Baton Rouge | Tue 12.1. 16:55 | Fri 15.1. 19:30 | 72 h 35 min | 2 | 2 | 0 |  |
 | Hartford | Tue 12.1. 16:55 | Fri 15.1. 20:50 | 72 h 55 min | 2 | 2 | 0 |  |
 | Lansing | Tue 12.1. 16:55 | Fri 15.1. 20:55 | 73 h 00 min | 1 | 1 | 1 (Chicago) |  |
 | Providence | Tue 12.1. 16:55 | Fri 15.1. 21:10 | 73 h 15 min | 2 | 2 | 0 |  |
@@ -87,17 +87,17 @@ Not reachable without night trains: Washington, Toronto, Ottawa, Québec City, W
 | Phoenix | Tue 12.1. 16:55 | Sat 16.1. 07:10 | 85 h 15 min | arrives 23 h 50 min later |
 | Jefferson City | Tue 12.1. 16:55 | Fri 15.1. 10:35 | 63 h 40 min | same arrival |
 | Harrisburg | Tue 12.1. 16:55 | Fri 15.1. 12:35 | 64 h 40 min | same arrival |
-| Jackson | Tue 12.1. 16:55 | Fri 15.1. 11:40 | 64 h 45 min | same arrival |
 | Washington | Tue 12.1. 16:55 | Fri 15.1. 13:10 | 65 h 15 min | same arrival |
+| Jackson | Tue 12.1. 16:55 | Fri 15.1. 13:12 | 66 h 17 min | same arrival |
 | Albany | Tue 12.1. 16:55 | Fri 15.1. 14:53 | 66 h 58 min | same arrival |
 | Trenton | Tue 12.1. 16:55 | Fri 15.1. 15:46 | 67 h 51 min | same arrival |
 | Richmond | Tue 12.1. 16:55 | Fri 15.1. 15:57 | 68 h 02 min | same arrival |
 | Annapolis | Tue 12.1. 16:55 | Fri 15.1. 16:10 | 68 h 15 min | same arrival |
-| Baton Rouge | Tue 12.1. 16:55 | Fri 15.1. 18:05 | 71 h 10 min | same arrival |
 | Raleigh | Tue 12.1. 16:55 | Fri 15.1. 19:41 | 71 h 46 min | same arrival |
 | Dover | Tue 12.1. 16:55 | Fri 15.1. 20:20 | 72 h 25 min | same arrival |
 | Boston | Tue 12.1. 16:55 | Fri 15.1. 20:24 | 72 h 29 min | same arrival |
 | Denver | Tue 12.1. 16:55 | Sat 16.1. 07:56 | 86 h 01 min | arrives 13 h 29 min later |
+| Baton Rouge | Tue 12.1. 16:55 | Fri 15.1. 19:30 | 72 h 35 min | same arrival |
 | Hartford | Tue 12.1. 16:55 | Fri 15.1. 20:50 | 72 h 55 min | same arrival |
 | Lansing | Tue 12.1. 16:55 | Fri 15.1. 20:55 | 73 h 00 min | same arrival |
 | Providence | Tue 12.1. 16:55 | Fri 15.1. 21:10 | 73 h 15 min | same arrival |
@@ -141,7 +141,7 @@ Not reachable without night trains: Washington, Toronto, Ottawa, Québec City, W
 | Detroit | Fri 15.1. 00:15 | 52 h 20 min | 1 | 0 |
 | St. Louis | Fri 15.1. 00:09 | 53 h 14 min | 1 | 0 |
 | Pontiac | Fri 15.1. 01:11 | 53 h 16 min | 1 | 0 |
-| Carbondale | Fri 15.1. 01:49 | 54 h 54 min | 1 | 0 |
+| Carbondale | Fri 15.1. 03:21 | 56 h 26 min | 1 | 0 |
 | Pittsburgh | Fri 15.1. 05:05 | 57 h 10 min | 1 | 0 |
 | San Diego | Fri 15.1. 05:35 | 67 h 40 min | 1 | 0 |
 | Buffalo | Fri 15.1. 08:53 | 60 h 58 min | 1 | 0 |
@@ -149,20 +149,20 @@ Not reachable without night trains: Washington, Toronto, Ottawa, Québec City, W
 | Kansas City | Fri 15.1. 13:50 | 66 h 55 min | 2 | 1 |
 | Niagara Falls | Fri 15.1. 16:42 | 68 h 47 min | 2 | 0 |
 | New York | Fri 15.1. 16:43 | 68 h 48 min | 2 | 0 |
-| New Orleans | Fri 15.1. 15:47 | 68 h 52 min | 1 | 0 |
 | Springfield, MA | Fri 15.1. 17:49 | 69 h 54 min | 1 | 0 |
+| New Orleans | Fri 15.1. 17:47 | 70 h 52 min | 1 | 0 |
 | Norfolk | Fri 15.1. 19:09 | 71 h 14 min | 2 | 0 |
 | New Haven | Fri 15.1. 19:25 | 71 h 30 min | 3 | 0 |
 | Newport News | Fri 15.1. 20:09 | 72 h 14 min | 2 | 0 |
 | Burlington | Fri 15.1. 21:26 | 73 h 31 min | 2 | 0 |
 | Roanoke | Fri 15.1. 22:13 | 74 h 18 min | 2 | 0 |
-| Mobile | Fri 15.1. 21:14 | 74 h 19 min | 2 | 0 |
 | Port Huron | Fri 15.1. 23:31 | 75 h 36 min | 1 | 1 |
 | Charlotte | Sat 16.1. 02:30 | 78 h 35 min | 2 | 0 |
 | Savannah | Sat 16.1. 03:18 | 79 h 23 min | 1 | 0 |
 | Maricopa | Sat 16.1. 06:35 | 91 h 40 min | 1 | 1 |
 | Jasper | Sat 16.1. 11:00 | 96 h 30 min | 1 | 3 |
 | Brunswick | Sat 16.1. 12:10 | 88 h 15 min | 2 | 1 |
+| Mobile | Sat 16.1. 11:18 | 88 h 23 min | 2 | 1 |
 | Lamy | Sat 16.1. 12:34 | 97 h 39 min | 1 | 1 |
 | Fort Worth | Sat 16.1. 13:45 | 90 h 50 min | 1 | 1 |
 | Miami | Sat 16.1. 18:09 | 94 h 14 min | 1 | 0 |
@@ -294,19 +294,19 @@ _Fastest: 64 h 40 min, arrive Fri 15.1. 12:35, 2 changes, 0 hotel nights_
 - Wait 2 h 05 min in Pittsburgh
 - Fri 15.1. 07:10 → Fri 15.1. 12:35  **Pittsburgh → Harrisburg**  Pennsylvanian 42
 
-### Jackson
-_Fastest: 64 h 45 min, arrive Fri 15.1. 11:40, 1 changes, 0 hotel nights_
-
-- Tue 12.1. 16:55 → Thu 14.1. 16:45  **Seattle → Chicago**  Empire Builder 8  (night)
-- Wait 3 h 20 min in Chicago
-- Thu 14.1. 20:05 → Fri 15.1. 11:40  **Chicago → Jackson**  City of New Orleans 59  (night)
-
 ### Washington
 _Fastest: 65 h 15 min, arrive Fri 15.1. 13:10, 1 changes, 0 hotel nights_
 
 - Tue 12.1. 16:55 → Thu 14.1. 16:45  **Seattle → Chicago**  Empire Builder 8  (night)
 - Wait 1 h 55 min in Chicago
 - Thu 14.1. 18:40 → Fri 15.1. 13:10  **Chicago → Washington**  Floridian 41  (night)
+
+### Jackson
+_Fastest: 66 h 17 min, arrive Fri 15.1. 13:12, 1 changes, 0 hotel nights_
+
+- Tue 12.1. 16:55 → Thu 14.1. 16:45  **Seattle → Chicago**  Empire Builder 8  (night)
+- Wait 5 h 20 min in Chicago
+- Thu 14.1. 22:05 → Fri 15.1. 13:12  **Chicago → Jackson**  City of New Orleans 1059  (night)
 
 ### Albany
 _Fastest: 66 h 58 min, arrive Fri 15.1. 14:53, 1 changes, 0 hotel nights_
@@ -345,14 +345,6 @@ _Fastest: 68 h 15 min, arrive Fri 15.1. 16:10, 2 changes, 0 hotel nights_
 - Thu 14.1. 18:40 → Fri 15.1. 13:10  **Chicago → Washington**  Floridian 41  (night)
 - Wait 2 h 20 min in Washington
 - Fri 15.1. 15:30 → Fri 15.1. 16:10  **Washington → Annapolis**  FlixBus 2601
-
-### Baton Rouge
-_Fastest: 71 h 10 min, arrive Fri 15.1. 18:05, 2 changes, 0 hotel nights_
-
-- Tue 12.1. 16:55 → Thu 14.1. 16:45  **Seattle → Chicago**  Empire Builder 8  (night)
-- Wait 3 h 20 min in Chicago
-- Thu 14.1. 20:05 → Fri 15.1. 15:47  **Chicago → New Orleans**  City of New Orleans 59  (night)
-- Fri 15.1. 16:40 → Fri 15.1. 18:05  **New Orleans → Baton Rouge**  FlixBus 2211
 
 ### Raleigh
 _Fastest: 71 h 46 min, arrive Fri 15.1. 19:41, 1 changes, 0 hotel nights_
@@ -394,6 +386,14 @@ _Fastest: 79 h 32 min, arrive Fri 15.1. 18:27, 1 changes, 0 hotel nights_
 - Tue 12.1. 09:55 → Thu 14.1. 06:28  **Seattle → Sacramento**  Coast Starlight 11  (night)
 - Wait 3 h 45 min in Sacramento
 - Thu 14.1. 10:13 → Fri 15.1. 18:27  **Sacramento → Denver**  California Zephyr 6  (night)
+
+### Baton Rouge
+_Fastest: 72 h 35 min, arrive Fri 15.1. 19:30, 2 changes, 0 hotel nights_
+
+- Tue 12.1. 16:55 → Thu 14.1. 16:45  **Seattle → Chicago**  Empire Builder 8  (night)
+- Wait 2 h 25 min in Chicago
+- Thu 14.1. 19:10 → Fri 15.1. 00:09  **Chicago → St. Louis**  Lincoln Service 307
+- Fri 15.1. 01:00 → Fri 15.1. 19:30  **St. Louis → Baton Rouge**  Greyhound US1173  (night)
 
 ### Hartford
 _Fastest: 72 h 55 min, arrive Fri 15.1. 20:50, 2 changes, 0 hotel nights_
@@ -452,9 +452,9 @@ _Fewest hotel nights: 87 h 21 min, arrive Sat 16.1. 03:16, 1 changes, 0 hotel ni
 _Fastest: 79 h 40 min, arrive Sat 16.1. 02:35, 2 changes, 0 hotel nights_
 
 - Tue 12.1. 16:55 → Thu 14.1. 16:45  **Seattle → Chicago**  Empire Builder 8  (night)
-- Wait 3 h 20 min in Chicago
-- Thu 14.1. 20:05 → Fri 15.1. 15:47  **Chicago → New Orleans**  City of New Orleans 59  (night)
-- Wait 5 h 03 min in New Orleans
+- Wait 5 h 20 min in Chicago
+- Thu 14.1. 22:05 → Fri 15.1. 17:47  **Chicago → New Orleans**  City of New Orleans 1059  (night)
+- Wait 3 h 03 min in New Orleans
 - Fri 15.1. 20:50 → Sat 16.1. 02:35  **New Orleans → Montgomery**  Greyhound US0602  (night)
 
 ### Little Rock
@@ -486,10 +486,10 @@ _Fastest: 84 h 48 min, arrive Sat 16.1. 08:43, 2 changes, 0 hotel nights_
 _Fastest: 87 h 05 min, arrive Sat 16.1. 11:00, 3 changes, 0 hotel nights_
 
 - Tue 12.1. 16:55 → Thu 14.1. 16:45  **Seattle → Chicago**  Empire Builder 8  (night)
-- Wait 3 h 20 min in Chicago
-- Thu 14.1. 20:05 → Fri 15.1. 15:47  **Chicago → New Orleans**  City of New Orleans 59  (night)
-- Fri 15.1. 16:40 → Fri 15.1. 18:05  **New Orleans → Baton Rouge**  FlixBus 2211
-- Wait 5 h 50 min in Baton Rouge
+- Wait 2 h 25 min in Chicago
+- Thu 14.1. 19:10 → Fri 15.1. 00:09  **Chicago → St. Louis**  Lincoln Service 307
+- Fri 15.1. 01:00 → Fri 15.1. 19:30  **St. Louis → Baton Rouge**  Greyhound US1173  (night)
+- Wait 4 h 25 min in Baton Rouge
 - Fri 15.1. 23:55 → Sat 16.1. 11:00  **Baton Rouge → Tallahassee**  Greyhound US0799  (night)
 
 ### Tallahassee — fewest changes

@@ -1,6 +1,6 @@
 # Journeys from New York
 
-_leave New York Tue 12.1.2027 from 06:00 · generated 21.12.2026. Change 60 min (more at some stations), to or from a bus 45 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and night buses run. Clock times are local; door-to-door times are corrected for time zones._
+_leave New York Tue 12.1.2027 from 06:00 · generated 26.12.2026. Change 60 min (more at some stations), to or from a bus 45 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and night buses run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -40,8 +40,8 @@ _leave New York Tue 12.1.2027 from 06:00 · generated 21.12.2026. Change 60 min 
 | Indianapolis | Wed 13.1. 07:12 | Thu 14.1. 05:55 | 22 h 43 min | 0 | 1 | 0 |  |
 | Denver | Tue 12.1. 15:40 | Thu 14.1. 07:56 | 42 h 16 min | 1 | 2 | 0 |  |
 | Tallahassee | Tue 12.1. 14:00 | Thu 14.1. 10:50 | 44 h 50 min | 1 | 2 | 0 |  |
-| Jackson | Tue 12.1. 15:40 | Thu 14.1. 11:40 | 45 h 00 min | 1 | 2 | 0 |  |
 | Cheyenne | Tue 12.1. 15:40 | Thu 14.1. 11:55 | 46 h 15 min | 2 | 2 | 0 |  |
+| Jackson | Tue 12.1. 15:40 | Thu 14.1. 13:40 | 47 h 00 min | 1 | 2 | 0 |  |
 | Santa Fe | Tue 12.1. 15:40 | Thu 14.1. 13:40 | 48 h 00 min | 2 | 2 | 0 |  |
 | Halifax | Tue 12.1. 08:15 | Thu 14.1. 18:36 | 57 h 21 min | 1 | 1 | 1 (Montreal) |  |
 | Austin | Tue 12.1. 15:40 | Thu 14.1. 19:07 | 52 h 27 min | 1 | 2 | 0 |  |
@@ -129,8 +129,8 @@ Not reachable without night trains: Winnipeg, Edmonton, Halifax, Regina, Little 
 | Indianapolis | Wed 13.1. 07:12 | Thu 14.1. 05:55 | 22 h 43 min | same arrival |
 | Denver | Tue 12.1. 15:40 | Thu 14.1. 07:56 | 42 h 16 min | same arrival |
 | Tallahassee | Tue 12.1. 14:00 | Thu 14.1. 10:50 | 44 h 50 min | same arrival |
-| Jackson | Tue 12.1. 15:40 | Thu 14.1. 11:40 | 45 h 00 min | same arrival |
 | Cheyenne | Tue 12.1. 15:40 | Thu 14.1. 11:55 | 46 h 15 min | same arrival |
+| Jackson | Tue 12.1. 15:40 | Thu 14.1. 13:40 | 47 h 00 min | same arrival |
 | Santa Fe | Tue 12.1. 15:40 | Thu 14.1. 13:40 | 48 h 00 min | same arrival |
 | Halifax | Wed 13.1. 08:15 | Sat 16.1. 18:36 | 81 h 21 min | arrives 48 h 00 min later |
 | Austin | Tue 12.1. 15:40 | Thu 14.1. 19:07 | 52 h 27 min | same arrival |
@@ -185,12 +185,12 @@ Not reachable without night trains: Winnipeg, Edmonton, Halifax, Regina, Little 
 | Moncton | Thu 14.1. 13:30 | 52 h 15 min | 1 | 1 |
 | Fort Worth | Thu 14.1. 13:45 | 47 h 05 min | 1 | 0 |
 | Lamy | Thu 14.1. 12:49 | 47 h 09 min | 1 | 0 |
-| New Orleans | Thu 14.1. 15:47 | 49 h 07 min | 1 | 0 |
 | White River | Thu 14.1. 17:05 | 57 h 49 min | 2 | 2 |
-| Mobile | Thu 14.1. 21:14 | 54 h 34 min | 2 | 0 |
+| New Orleans | Thu 14.1. 17:47 | 51 h 07 min | 1 | 0 |
 | San Antonio | Thu 14.1. 22:46 | 56 h 06 min | 1 | 0 |
 | Los Angeles | Fri 15.1. 07:27 | 66 h 47 min | 1 | 0 |
 | Saskatoon | Fri 15.1. 10:50 | 76 h 34 min | 1 | 1 |
+| Mobile | Fri 15.1. 11:18 | 68 h 38 min | 2 | 1 |
 | Portland | Fri 15.1. 11:17 | 70 h 37 min | 1 | 0 |
 | Seattle | Fri 15.1. 11:29 | 70 h 49 min | 1 | 0 |
 | San Diego | Fri 15.1. 13:07 | 72 h 27 min | 2 | 0 |
@@ -454,13 +454,6 @@ _Fastest: 44 h 50 min, arrive Thu 14.1. 10:50, 1 changes, 0 hotel nights_
 - Wait 19 h 32 min in Atlanta
 - Thu 14.1. 04:15 → Thu 14.1. 10:50  **Atlanta → Tallahassee**  Greyhound US0636s  (night)
 
-### Jackson
-_Fastest: 45 h 00 min, arrive Thu 14.1. 11:40, 1 changes, 0 hotel nights_
-
-- Tue 12.1. 15:40 → Wed 13.1. 10:12  **New York → Chicago**  Lake Shore Limited 49  (night)
-- Wait 9 h 53 min in Chicago
-- Wed 13.1. 20:05 → Thu 14.1. 11:40  **Chicago → Jackson**  City of New Orleans 59  (night)
-
 ### Cheyenne
 _Fastest: 46 h 15 min, arrive Thu 14.1. 11:55, 2 changes, 0 hotel nights_
 
@@ -469,6 +462,13 @@ _Fastest: 46 h 15 min, arrive Thu 14.1. 11:55, 2 changes, 0 hotel nights_
 - Wed 13.1. 14:00 → Thu 14.1. 07:56  **Chicago → Denver**  California Zephyr 5  (night)
 - Wait 2 h 09 min in Denver
 - Thu 14.1. 10:05 → Thu 14.1. 11:55  **Denver → Cheyenne**  Greyhound US0560S
+
+### Jackson
+_Fastest: 47 h 00 min, arrive Thu 14.1. 13:40, 1 changes, 0 hotel nights_
+
+- Tue 12.1. 15:40 → Wed 13.1. 10:12  **New York → Chicago**  Lake Shore Limited 49  (night)
+- Wait 11 h 53 min in Chicago
+- Wed 13.1. 22:05 → Thu 14.1. 13:40  **Chicago → Jackson**  City of New Orleans 59  (night)
 
 ### Santa Fe
 _Fastest: 48 h 00 min, arrive Thu 14.1. 13:40, 2 changes, 0 hotel nights_
