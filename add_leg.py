@@ -47,6 +47,7 @@ ROOT = Path(__file__).parent
 sys.path.insert(0, str(ROOT / "src"))
 import transitous as T  # noqa: E402
 import db_stations  # noqa: E402
+from journeys import overnight  # noqa: E402
 
 LEGS = ROOT / "data" / "legs.yaml"
 PLACES = ROOT / "data" / "places.yaml"
@@ -622,12 +623,15 @@ def every_entry(ln: Line, frm: str, to: str, today: str) -> dict | str:
 
 
 def own_entry(ln: Line, frm: str, to: str, today: str) -> dict:
-    """The legs.yaml entry for your own times, 'HH:MM-HH:MM[+N]'."""
+    """The legs.yaml entry for your own times, 'HH:MM-HH:MM[+N]'. A night service is one the line calls
+    'night', one that arrives a day later still (+N), or one the router would count as such (D-27,
+    journeys.overnight: through 01:00-05:00 and at least 3 hours) - not every trip past midnight:
+    an evening bus 16:45-00:05 is no night bus (FIX-23)."""
     d, a = _hhmm(ln.times[0]), _hhmm(ln.times[1])
     extra = ln.times[2]                                    # '16:00-02:30+1': one more day than the next morning
     dur = (_mins(a) - _mins(d)) % 1440
     e = {"from": frm, "to": to, "dep": d, "arr": a, "service": ln.service or "?", "mode": ln.mode,
-         "night": "night" in ln.flags or (dur >= 300 and a < d) or extra > 0, "runs": ln.runs,
+         "night": "night" in ln.flags or overnight(_mins(d), dur) or extra > 0, "runs": ln.runs,
          "checked": today, "source": "manual"}
     if extra:
         e["days"] = extra

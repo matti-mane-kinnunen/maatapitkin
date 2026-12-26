@@ -112,6 +112,17 @@ class OwnEntries(unittest.TestCase):
         self.assertEqual((e["days"], e["night"], e["mode"]), (1, True, "ferry"))
         self.assertNotIn("days", A.own_entry(parse("Bus 07:00-08:00"), "Rome", "Naples", TODAY))
 
+    def test_night_only_through_the_small_hours(self):                               # FIX-23, the router's rule (D-27)
+        night = lambda times: A.own_entry(parse(f"Coach bus {times}"), "Rome", "Naples", TODAY)["night"]
+        self.assertFalse(night("16:45-00:05"))         # an evening bus that ends just after midnight
+        self.assertFalse(night("23:13-00:43"))         # short, and over before 01:00
+        self.assertFalse(night("00:30-02:00"))         # under 3 hours
+        self.assertTrue(night("22:11-08:21"))
+        self.assertTrue(night("21:00-01:30"))          # runs into 01:00-05:00
+        self.assertTrue(night("02:30-13:00"))          # leaves after midnight (the Palermo ferry)
+        self.assertFalse(night("05:00-09:00"))
+        self.assertTrue(A.own_entry(parse("Coach bus night 16:45-00:05"), "Rome", "Naples", TODAY)["night"])   # said so
+
     def test_alt_and_no_name(self):
         e = A.own_entry(parse("07:00-08:00 bus alt"), "Rome", "Naples", TODAY)
         self.assertEqual((e["service"], e["alternative"]), ("?", True))
