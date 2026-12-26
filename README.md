@@ -95,7 +95,7 @@ src/db_stations.py    DB station numbers from Trainline's open station list (for
 ## Use
 
 ```
-pip install pyyaml
+pip install -r requirements.txt
 python build.py             # travel date = next Monday
 python build.py --date 2026-11-17
 python build.py transfer=15        # minimum change time in minutes (default: settings, 20)
@@ -179,7 +179,7 @@ been shared; to refresh it, paste the link into the
   start time, with and without night trains, the alternatives – and checks that the timetable
   shows, every bahn.de link starts at a departure of that journey, the controls work and there
   are no JavaScript errors (`tests/check_pages.py`, FIX-14; ~2 min per map). A problem holds the
-  update back like a lost capital. Locally: `pip install playwright && python3 -m playwright
+  update back like a lost capital. Locally: `pip install -r requirements-dev.txt && python3 -m playwright
   install chromium`, then `python3 tests/check_pages.py out/site`.
 - If the lookup finds something that needs you (a line lost its trains, an impossibly fast leg,
   a new place), an issue lists just that; GitHub emails it. No email means nothing to do.
@@ -217,6 +217,13 @@ entries made from own times, without Transitous. A new kind of line: change `par
 **Text from the data is never code** (FIX-31, D-47): service names come from Transitous. The pages' data goes
 into the `<script>` through `make_map.script_json()` (no `<` in it), and where map_template.html builds HTML
 from a service name, note or issue it goes through `esc()`. `tests/test_page_safety.py` checks both.
+
+**Lint and pinned packages.** `tests/test_lint.py` runs pyflakes on every Python file and checks that every
+JavaScript file and every `<script>` in the page templates reads as JavaScript; it runs with the other tests
+(pre-commit hook, pull-request check, weekly run). The Python packages are pinned to exact versions in
+`requirements.txt` (PyYAML) and `requirements-dev.txt` (Playwright, pyflakes); Dependabot
+(`.github/dependabot.yml`) opens a pull request when one of them, or an action in the workflows, has an
+update, and the pull-request check tries it. To update by hand, change the number and run the tests.
 
 **Routing tests** (FIX-15): `tests/test_journeys.py` checks the router's rules one by one on tiny
 made-up networks – change times (per station, ferry and Eurostar check-in), hotel nights, the morning

@@ -36,10 +36,9 @@ for f in files:
             if line and not LINE.match(line):
                 problems.append(f"pairs.txt line {n}: '{raw.strip()}' is not  A -> B : train")
 
-# the tests (routing FIX-15, both routers IDEA-21; add_leg.py's line reader FIX-26), when a router, add_leg.py or
-# a test changes; they take well under a second (they test the working copy, which is normally what is being committed)
-if any(f in ("src/journeys.py", "src/router.js", "src/router_data.py", "add_leg.py", "src/geo.py", "src/make_map.py", "src/make_trip.py",
-             "src/map_template.html", "src/trip_template.html", "src/page_common.js") or f.startswith("tests/") for f in files):
+# the tests (routing FIX-15, both routers IDEA-21, add_leg.py's line reader FIX-26, lint ...), when any code or
+# test changes; they take about a second (they test the working copy, which is normally what is being committed)
+if any(f.endswith((".py", ".js", ".mjs")) or f.startswith(("src/", "tests/")) for f in files):
     t = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests", "-q"],
                        capture_output=True, text=True)
     if t.returncode:

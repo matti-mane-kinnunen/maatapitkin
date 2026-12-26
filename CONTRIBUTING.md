@@ -34,7 +34,9 @@ Small changes to data or texts can be made on github.com: open the file, press t
 guides you to a pull request. For code you need:
 
 - **Git** and **Python 3.10 or newer** (GitHub runs 3.12).
-- **PyYAML**, the only package needed to build the maps and run the tests.
+- **PyYAML**, the only package needed to build the maps and run the tests (`requirements.txt`, exact version).
+- **pyflakes** if you want the lint test to run on your machine (`requirements-dev.txt`); without it that test is
+  skipped, and the check on your pull request runs it.
 - **Node 18 or newer** for the JavaScript half of the tests; no npm packages. Without Node those tests are
   skipped, but the check on your pull request runs them.
 - **Playwright** only if you want to run the browser check yourself (see the [README](README.md)). The check
@@ -46,7 +48,7 @@ The project is developed on macOS and Linux. On Windows, WSL is the safest choic
 ```
 git clone https://github.com/YOUR-NAME/maatapitkin.git      # your own fork
 cd maatapitkin
-pip install pyyaml
+pip install -r requirements.txt                             # -r requirements-dev.txt adds lint and the browser check
 git config core.hooksPath .githooks                         # checks the data before each commit
 git checkout -b my-change
 python3 -m unittest discover -s tests                       # takes seconds

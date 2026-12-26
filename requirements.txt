@@ -1,0 +1,4 @@
+# What the maps need to be built and the tests to run. Exact versions, so that a build today and a
+# build next month use the same code; Dependabot proposes updates as pull requests (.github/dependabot.yml),
+# and the pull-request check tries each one before it is merged.
+pyyaml==6.0.5

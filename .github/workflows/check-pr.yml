@@ -32,13 +32,13 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install pyyaml
+      - run: pip install -r requirements-dev.txt     # with pyflakes, for the lint test
 
       # without Node the JavaScript half of the tests is skipped without failing, so insist on it
       - name: Node is there
         run: node --version
 
-      - name: Tests (both routers, the trip planner)
+      - name: Tests (both routers, the trip planner, lint)
         run: python3 -m unittest discover -s tests -v
 
       # The pre-commit hook checks what is staged. Stepping back to main but keeping the files stages
@@ -65,7 +65,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install pyyaml playwright==1.63.0
+      - run: pip install -r requirements-dev.txt
 
       - name: Travel date
         id: dates

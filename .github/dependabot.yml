@@ -1,0 +1,20 @@
+# Dependabot: a pull request when a pinned version has an update - the Python packages in
+# requirements*.txt and the actions in .github/workflows (pinned to commit SHAs, FIX-02).
+# Each pull request runs the pull-request check (check-pr.yml) before anyone merges it.
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+      day: wednesday            # not Monday: the weekly map update runs then
+    open-pull-requests-limit: 5
+    ignore:
+      - dependency-name: pyflakes       # 4.1 needs Python 3.11; remove this when 3.10 is no longer supported
+        versions: [">=4.1"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: wednesday
+    open-pull-requests-limit: 5
