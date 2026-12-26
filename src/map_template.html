@@ -420,6 +420,9 @@ function T(key, v = {}) {
   if (typeof s === "object") s = s[PLURAL.select(v.n ?? 0)] ?? s.other;
   return String(s).replace(/\{(\w+)\}/g, (m, k) => v[k] ?? m);
 }
+// Text from the timetable data (service names come from Transitous; notes and issues from legs.yaml) is
+// third-party text: through esc() wherever it goes into innerHTML, so it can never become HTML (FIX-31, D-47)
+const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 // journeys exist per travel date and with/without night trains; start with the first date
 const VARS = NET.variants || null;
 let curDate = NET.dates ? NET.dates[0] : null;
@@ -794,12 +797,12 @@ function pairHtml(pr) {
     const kind = ls[0].mode === "ferry" ? T(ls[0].night ? "veh_night_ferry" : "veh_ferry") : ls[0].mode === "bus" ? T("veh_bus")
                : ls[0].mode === "local" ? T("veh_metro") : ls[0].night ? T("veh_night_train") : "";
     const note = kind ? ` <span class="chipnote">${kind}</span>` : "";
-    if (!timed.length) return { first: 1e9, html: `<div class="svc-row"><b>${svc}</b>${note}${T("svc_untimed", { dur: durTxt(ls[0].duration_true ?? ls[0].duration) })}</div>` };
+    if (!timed.length) return { first: 1e9, html: `<div class="svc-row"><b>${esc(svc)}</b>${note}${T("svc_untimed", { dur: durTxt(ls[0].duration_true ?? ls[0].duration) })}</div>` };
     const typical = durTxt(median(timed.map(l => l.duration_true ?? l.duration)));
     const nextDay = l => { const n = Math.floor((hm(l.dep) + l.duration) / 1440); return n > 0 ? "+" + n : ""; };   // +2 for a 35 h ferry
     if (timed.length === 1) {
       const l = timed[0];
-      return { first: hm(l.dep), html: `<div class="svc-row"><b>${svc}</b>${note} · <span class="t">${l.dep}–${l.arr}${nextDay(l)}</span> · ${typical}</div>` };
+      return { first: hm(l.dep), html: `<div class="svc-row"><b>${esc(svc)}</b>${note} · <span class="t">${l.dep}–${l.arr}${nextDay(l)}</span> · ${typical}</div>` };
     }
     const deps = timed.map(l => l.dep);
     const gaps = deps.slice(1).map((d, i) => hm(d) - hm(deps[i]));
@@ -807,7 +810,7 @@ function pairHtml(pr) {
     const gr = g < 60 ? Math.round(g / 5) * 5 : Math.round(g / 15) * 15;      // 32 min -> "every 30 min"
     const every = regular && g <= 120 ? T("svc_every", { x: gr < 60 ? gr + " min" : durTxt(gr) }) : "";
     const times = deps.length <= 14 ? deps.join(" ") : [...deps.slice(0, 6), "…", ...deps.slice(-3)].join(" ");
-    return { first: hm(deps[0]), html: `<div class="svc-row"><b>${svc}</b>${note} · ${T("n_departures", { n: deps.length })}${every} · ${typical}` +
+    return { first: hm(deps[0]), html: `<div class="svc-row"><b>${esc(svc)}</b>${note} · ${T("n_departures", { n: deps.length })}${every} · ${typical}` +
              `<div class="times">${times}</div></div>` };
   }).sort((a, b) => a.first - b.first);
   const more = rows.length > 6 ? `<div class="hint">${T("svc_more", { n: rows.length - 6 })}</div>` : "";
@@ -1111,7 +1114,6 @@ function updateFoot() { document.getElementById("foot").textContent =
   linkSources(document.getElementById("foot")); }
 // the timetable sources named in the footer, as links (Matti, 13.12.2026); the text stays plain text from T()
 function linkSources(el) {
-  const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   let html = esc(el.textContent);
   for (const [name, url] of [["Transitous", "https://transitous.org"], ["Seat61", "https://www.seat61.com"]])
     html = html.replace(name, `<a href="${url}" target="_blank" rel="noopener">${name}</a>`);
@@ -1236,8 +1238,8 @@ function select(cap, opt = 0, fromMap = false, fromList = false) {
     const chip = s.mode === "ferry" || s.mode === "local" ? `<span class="chip ${s.mode}">${T(s.mode === "local" ? "chip_metro" : s.night ? "chip_night_ferry" : "chip_ferry")}</span>`
       : s.night ? `<span class="chip night">${T("chip_night_train")}</span>` : "";
     li.innerHTML = `<div class="t">${s.timed ? s.dep_txt : `<em>${T("any_time")}</em>`}<br>${s.arr_txt}${s.timed ? "" : ` <em>${T("est")}</em>`}</div>
-      <div class="what"><b>${LN(s.from)} → ${LN(s.to)}</b>${chip}<div class="svc">${s.service}${s.note ? " · " + s.note : ""}${NET.repo_url ? ` · <a class="report" href="${reportUrl(s, cap)}" target="_blank" rel="noopener" title="${T("report_title")}">${T("report_problem")}</a>` : ""}</div>
-      ${s.issue ? `<div class="issue">⚠ ${s.issue}</div>` : ""}</div>`;
+      <div class="what"><b>${LN(s.from)} → ${LN(s.to)}</b>${chip}<div class="svc">${esc(s.service)}${s.note ? " · " + esc(s.note) : ""}${NET.repo_url ? ` · <a class="report" href="${reportUrl(s, cap)}" target="_blank" rel="noopener" title="${T("report_title")}">${T("report_problem")}</a>` : ""}</div>
+      ${s.issue ? `<div class="issue">⚠ ${esc(s.issue)}</div>` : ""}</div>`;
     ol.appendChild(li);
     const st = stretches.get(idx), url = st && bahnUrl(st.from, st.to, st.dep), bk = st && !url && bookingLink(st);
     if (url || bk) {

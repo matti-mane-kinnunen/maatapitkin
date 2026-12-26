@@ -212,6 +212,10 @@ git config core.hooksPath .githooks
 syntax (name, flags, `@08:30`, own times, `every …`, run days); `tests/test_add_leg.py` checks it and the
 entries made from own times, without Transitous. A new kind of line: change `parse_line()` and add a test.
 
+**Text from the data is never code** (FIX-31, D-47): service names come from Transitous. The pages' data goes
+into the `<script>` through `make_map.script_json()` (no `<` in it), and where map_template.html builds HTML
+from a service name, note or issue it goes through `esc()`. `tests/test_page_safety.py` checks both.
+
 **Routing tests** (FIX-15): `tests/test_journeys.py` checks the router's rules one by one on tiny
 made-up networks – change times (per station, ferry and Eurostar check-in), hotel nights, the morning
 rule (and a place's own, Budapest 05:00), the 8-hour minimum hotel stay, quiet hours, night trains and

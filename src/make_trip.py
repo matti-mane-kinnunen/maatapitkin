@@ -209,7 +209,7 @@ def build(root: Path, site: Path, data: Path | None = None) -> Path:
            (("ROUTER", "router.js"), ("FARES", "fares.js"), ("PARSE", "trip_parse.js"))}
     page = (tpl.replace("/*__ROUTER__*/", src["ROUTER"]).replace("/*__FARES__*/", src["FARES"])
                .replace("/*__PARSE__*/", src["PARSE"])
-               .replace("/*__DATA__*/null", json.dumps(page_data, ensure_ascii=False, separators=(",", ":")))
+               .replace("/*__DATA__*/null", make_map.script_json(page_data))
                .replace("__BASEMAP__", make_map.basemap_paths(base))
                .replace("__W__", str(w)).replace("__H__", str(h)))
     site.mkdir(parents=True, exist_ok=True)

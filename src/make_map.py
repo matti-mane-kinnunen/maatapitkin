@@ -66,6 +66,13 @@ def basemap_paths(geojson: dict) -> str:
     return "".join(out)
 
 
+def script_json(obj) -> str:
+    """JSON to put inside a <script> element. '<' is written as \\u003c (the same string to JavaScript),
+    so text in the data - a service name from Transitous - can never end the script with '</script>'
+    or open a comment with '<!--' (FIX-31)."""
+    return json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+
+
 def build(root: Path, net_file: str = "network.json", page_name: str = "index.html", fragment: bool = True,
           data: Path | None = None, out: Path | None = None, site: Path | None = None):
     """Write the map page for one origin: out/site/<page_name> (and out/map.html for the first origin).
@@ -96,7 +103,7 @@ def build(root: Path, net_file: str = "network.json", page_name: str = "index.ht
     # the in-browser router (IDEA-21): its source in the page, for the page and its background worker
     router_js = (root / "src" / "router.js").read_text()
     page = (tpl.replace("/*__ROUTER__*/", router_js)
-               .replace("/*__DATA__*/null", json.dumps(net, ensure_ascii=False, separators=(",", ":")))
+               .replace("/*__DATA__*/null", script_json(net))
                .replace("__BASEMAP__", basemap_paths(base))
                .replace("__W__", str(w)).replace("__H__", str(h))
                .replace("__ORIGIN_FROM__", html.escape(net.get("origin_from") or (net.get("display") or {}).get(net["origin"], net["origin"])))
