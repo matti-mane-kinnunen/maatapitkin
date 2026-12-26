@@ -6,7 +6,6 @@ request rate low and identify yourself with the User-Agent below.
 from __future__ import annotations
 
 import datetime as dt
-import math
 import json
 import re
 import time
@@ -15,6 +14,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
+
+from geo import km_places
 
 API = "https://api.transitous.org"
 UA = "maatapitkin/0.3 (https://github.com/matti-mane-kinnunen/maatapitkin)"
@@ -60,6 +61,11 @@ def plan(params: dict) -> dict:
     raise last
 
 
+def clock(t: dt.datetime) -> str:
+    """A time as the timetable shows it: '07:05'."""
+    return f"{t:%H:%M}"
+
+
 def parse_t(s: str) -> dt.datetime:
     return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
 
@@ -98,23 +104,17 @@ def core(legs: list[dict]) -> list[dict]:
     return legs
 
 
-def km_between(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
-    la1, lo1, la2, lo2 = map(math.radians, (lat1, lon1, lat2, lon2))
-    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
-    return 6371 * 2 * math.asin(math.sqrt(h))
-
-
 def near_km(pa: dict, pb: dict) -> float:
     """How close to A and B a train must start and end: 40 % of the A-B distance, 8-25 km
     (Istanbul Halkalı is 22 km out; Malmö -> Copenhagen is only 28 km in all)."""
-    return min(25.0, max(8.0, 0.4 * km_between(pa["lat"], pa["lon"], pb["lat"], pb["lon"])))
+    return min(25.0, max(8.0, 0.4 * km_places(pa, pb)))
 
 
 def stop_km(stop: dict, place: dict) -> float | None:
     """Distance from a leg's stop to a place, or None if the answer has no coordinates."""
     if not stop or stop.get("lat") is None or stop.get("lon") is None:
         return None
-    return km_between(stop["lat"], stop["lon"], place["lat"], place["lon"])
+    return km_places(stop, place)
 
 
 def reaches(legs: list[dict], pa: dict, pb: dict, km: float | None = None) -> bool:

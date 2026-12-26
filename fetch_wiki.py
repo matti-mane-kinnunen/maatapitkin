@@ -21,7 +21,6 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
-import math
 import unicodedata
 import re
 import sys
@@ -34,6 +33,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "src"))
+from geo import km  # noqa: E402
 UA = "maatapitkin/0.3 (https://github.com/matti-mane-kinnunen/maatapitkin; city texts, a few requests a week)"
 MAX_CHARS = 420            # about two or three sentences
 MIN_CHARS = 220            # a long next sentence may take it past MAX_CHARS (up to HARD_MAX) while shorter
@@ -188,12 +189,6 @@ def page_text(lang: str, site: str, title: str) -> dict | None:
 
 MAX_KM = 25                # a Wikidata item found by name must lie this close to our coordinates
 RETRY_DAYS = 28            # places with no item / texts are looked at again after this many days
-
-
-def km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
-    r = math.radians
-    a = math.sin(r(lat2 - lat1) / 2) ** 2 + math.cos(r(lat1)) * math.cos(r(lat2)) * math.sin(r(lon2 - lon1) / 2) ** 2
-    return 6371 * 2 * math.asin(math.sqrt(a))
 
 
 def coords(entity: dict) -> tuple[float, float] | None:

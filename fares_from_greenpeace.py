@@ -30,6 +30,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "src"))
+from geo import km_places  # noqa: E402
 MIN = 6
 URL = "https://www.greenpeace.org/eu-unit/issues/climate-energy/47717/low-cost-flights-up-to-26-times-cheaper-than-trains/"
 REGIONS = {
@@ -63,10 +65,8 @@ def main() -> None:
         for n in (names or {}).values():
             known.setdefault(norm(n), k)
 
-    def km(a, b):
-        la1, lo1, la2, lo2 = map(math.radians, (P[a]["lat"], P[a]["lon"], P[b]["lat"], P[b]["lon"]))
-        h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
-        return 6371 * 2 * math.asin(math.sqrt(h)) * factor
+    def km(a, b):                                    # along the route: the straight line times the route factor
+        return km_places(P[a], P[b]) * factor
 
     fares, missing = [], set()                       # (route, horizon, ca, cb, eur_per_km, fare)
     for sheet, hz in (("Short-Term", "short"), ("Mid-Term", "mid"), ("Long-Term", "long")):

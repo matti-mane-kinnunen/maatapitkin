@@ -80,6 +80,7 @@ tests/                routing tests (python3 -m unittest discover -s tests; rout
 src/make_map.py       the map pages (out/site/) from src/map_template.html (the page: HTML, CSS and JavaScript)
 src/i18n.py           page texts in the map's language (data/i18n/), with English as the fallback
 src/co2.py            rough CO2 per journey vs flying
+src/geo.py            the distance between two places (the one copy of the formula, FIX-34)
 src/transitous.py     talking to the Transitous API (used by add_leg.py and the checker)
 src/db_stations.py    DB station numbers from Trainline's open station list (for bahn.de links, D-54)
 .github/weekly_issue.py  one issue per week for the workflow's reports (D-49)

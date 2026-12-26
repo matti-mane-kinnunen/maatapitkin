@@ -21,20 +21,16 @@ from __future__ import annotations
 
 import argparse
 import heapq
-import math
 import re
+import sys
 from pathlib import Path
 
 import yaml
 
 ROOT = Path(__file__).parent
+sys.path.insert(0, str(ROOT / "src"))
+from geo import km_places  # noqa: E402
 STAR, HAND = 10_000, 1_000_000          # cost of a reversed * line / of one needing hand times (km on top)
-
-
-def km(p, q) -> float:
-    la1, lo1, la2, lo2 = map(math.radians, (p["lat"], p["lon"], q["lat"], q["lon"]))
-    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
-    return 6371 * 2 * math.asin(math.sqrt(h))
 
 
 def main() -> None:
@@ -83,7 +79,7 @@ def main() -> None:
             for v, c in out.get(u, []):
                 if (u, v) in chosen:
                     c = 0
-                nd = d + c + km(places[u], places[v])
+                nd = d + c + km_places(places[u], places[v])
                 if nd < dist.get(v, float("inf")):
                     dist[v], prev[v] = nd, (u, c)
                     heapq.heappush(pq, (nd, v))

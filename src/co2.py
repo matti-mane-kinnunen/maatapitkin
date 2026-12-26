@@ -10,13 +10,7 @@ Factors come from settings.co2 in places.yaml (source and year noted there; D-51
 Klimatsmart semester). Electric trains between two Nordic places use rail_nordic."""
 from __future__ import annotations
 
-import math
-
-
-def km(a: dict, b: dict) -> float:
-    la1, lo1, la2, lo2 = map(math.radians, (a["lat"], a["lon"], b["lat"], b["lon"]))
-    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
-    return 6371 * 2 * math.asin(math.sqrt(h))
+from geo import km_places
 
 
 class CO2:
@@ -50,13 +44,13 @@ class CO2:
         a, b = self.places.get(leg.frm), self.places.get(leg.to)
         if not a or not b:
             return 0.0
-        return self.factor(leg) * km(a, b) * float(self.cfg.get("route_factor", 1.2))
+        return self.factor(leg) * km_places(a, b) * float(self.cfg.get("route_factor", 1.2))
 
     def flight_kg(self, origin: str, dest: str) -> float:
         a, b = self.places.get(origin), self.places.get(dest)
         if not a or not b:
             return 0.0
-        return km(a, b) * float(self.cfg.get("flight_uplift", 1.08)) * self.cfg["factors"]["flight"]
+        return km_places(a, b) * float(self.cfg.get("flight_uplift", 1.08)) * self.cfg["factors"]["flight"]
 
     def journey(self, legs: list, origin: str, dest: str) -> dict | None:
         """{'co2': kg by train/bus/ferry, 'co2_flight': kg flying direct} - or None if not set up."""

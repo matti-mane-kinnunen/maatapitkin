@@ -24,21 +24,12 @@ import yaml
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "src"))
 sys.path.insert(0, str(HERE))
-from journeys import DAY, Router, load  # noqa: E402
+from journeys import Router, hm, load  # noqa: E402
 from router_data import export  # noqa: E402
-from test_journeys import SETTINGS  # noqa: E402
+from test_journeys import SETTINGS, clock  # noqa: E402
 
 TUESDAY = "2026-11-17"
 CASES = yaml.safe_load((HERE / "router_cases.yaml").read_text())
-
-
-def clock(t: int) -> str:
-    return f"day {t // DAY + 1} {t % DAY // 60:02d}:{t % 60:02d}"
-
-
-def hm(s: str) -> int:
-    h, m = str(s).split(":")
-    return int(h) * 60 + int(m)
 
 
 def network(case: dict):

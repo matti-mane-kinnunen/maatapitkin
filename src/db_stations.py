@@ -11,11 +11,12 @@ several stations with DB numbers, as the map shows cities, not stations (D-45).
 from __future__ import annotations
 
 import csv
-import math
 import time
 import unicodedata
 import urllib.request
 from pathlib import Path
+
+from geo import km
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".cache" / "trainline-stations.csv"
@@ -30,13 +31,6 @@ _rows: list[dict] | None = None
 def words(s: str) -> list[str]:
     s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
     return "".join(c if c.isalnum() else " " for c in s).split()
-
-
-def km(lat1, lon1, lat2, lon2) -> float:
-    p = math.pi / 180
-    a = (math.sin((lat2 - lat1) * p / 2) ** 2
-         + math.cos(lat1 * p) * math.cos(lat2 * p) * math.sin((lon2 - lon1) * p / 2) ** 2)
-    return 12742 * math.asin(math.sqrt(a))
 
 
 def rows() -> list[dict]:

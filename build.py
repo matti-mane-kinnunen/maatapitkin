@@ -290,8 +290,7 @@ def nearby_places(places: dict) -> dict:
                     and re.fullmatch(r"\d{1,2}:\d{2}", str(e.get("time", "")))):
                 print(f"nearby.yaml: {hub}: {e} needs name, by (train/bus/ferry) and time H:MM - left out")
                 continue
-            h, m = map(int, str(e["time"]).split(":"))
-            x = {"name": str(e["name"]), "by": e["by"], "min": h * 60 + m}
+            x = {"name": str(e["name"]), "by": e["by"], "min": hm(e["time"])}
             for k in ("every", "daily"):
                 if isinstance(e.get(k), int):
                     x[k] = e[k]

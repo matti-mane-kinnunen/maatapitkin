@@ -18,7 +18,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
-from journeys import DAY, Router, load, overnight, utc_offset  # noqa: E402
+from journeys import DAY, Router, hm, load, overnight, utc_offset  # noqa: E402
 
 TUESDAY = dt.date(2026, 11, 17)
 SETTINGS = {                                  # as in data/places.yaml
@@ -53,8 +53,7 @@ def clock(t: int) -> str:
 def trip(net, to="C", start="06:00", objective="fastest", night_trains=True, date=TUESDAY):
     """Search from A; return (arrival, changes, hotel nights) for `to`, or None."""
     r = Router(net, date, night_trains=night_trains)
-    h, m = map(int, start.split(":"))
-    best = r.search("A", h * 60 + m, objective)
+    best = r.search("A", hm(start), objective)
     if to not in best:
         return None
     c, nights, t = r._lab[best[to]]
@@ -64,8 +63,7 @@ def trip(net, to="C", start="06:00", objective="fastest", night_trains=True, dat
 def departures(net, to="C", start="06:00", **kw):
     """The departure clock of every leg of the journey, e.g. ['day 1 08:00', 'day 1 10:30']."""
     r = Router(net, TUESDAY, **kw)
-    h, m = map(int, start.split(":"))
-    r.search("A", h * 60 + m)
+    r.search("A", hm(start))
     return [clock(s["dep"]) for s in r.journey(to) if s["kind"] == "leg"]
 
 

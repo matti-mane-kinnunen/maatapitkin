@@ -45,10 +45,6 @@ def find_place(text: str) -> tuple[str, dict | None]:
     return text, None
 
 
-def hm(t: dt.datetime) -> str:
-    return t.strftime("%H:%M")
-
-
 def dur(a: dt.datetime, b: dt.datetime) -> str:
     m = int((b - a).total_seconds() // 60)
     return f"{m // 60}:{m % 60:02d}"
@@ -89,12 +85,12 @@ def transitous(a: str, pa: dict | None, b: str, pb: dict | None, day: dt.date, a
             trains.append(T.label(l) + ("" if l.get("mode") in ("RAIL", "HIGHSPEED_RAIL", "LONG_DISTANCE", "REGIONAL_RAIL",
                                                                  "REGIONAL_FAST_RAIL", "NIGHT_RAIL") else f" ({l.get('mode', '?').lower()})"))
             if i:
-                changes.append(f"{(l.get('from') or {}).get('name', '?')} {hm(T.parse_t(c[i - 1]['endTime']).astimezone(tz_b))}-{hm(T.parse_t(l['startTime']).astimezone(tz_b))}")
+                changes.append(f"{(l.get('from') or {}).get('name', '?')} {T.clock(T.parse_t(c[i - 1]['endTime']).astimezone(tz_b))}-{T.clock(T.parse_t(l['startTime']).astimezone(tz_b))}")
         rows.append((d, e, trains, changes, (c[0].get("from") or {}).get("name", "?"), (c[-1].get("to") or {}).get("name", "?")))
     if not rows:
         print("  nothing found")
     for d, e, trains, changes, s0, s1 in sorted(rows, key=lambda r: r[0]):
-        print(f"  {hm(d)}-{hm(e)}{plus_days(d, e)}  {dur(d, e):>6}  {' / '.join(trains)}")
+        print(f"  {T.clock(d)}-{T.clock(e)}{plus_days(d, e)}  {dur(d, e):>6}  {' / '.join(trains)}")
         print(f"        {s0} -> {s1}" + (f"; change {', '.join(changes)}" if changes else "  (direct)"))
 
 

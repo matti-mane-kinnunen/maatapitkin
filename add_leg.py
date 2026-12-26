@@ -47,7 +47,8 @@ ROOT = Path(__file__).parent
 sys.path.insert(0, str(ROOT / "src"))
 import transitous as T  # noqa: E402
 import db_stations  # noqa: E402
-from journeys import overnight  # noqa: E402
+from geo import km_places  # noqa: E402
+from journeys import hm, overnight  # noqa: E402
 
 LEGS = ROOT / "data" / "legs.yaml"
 PLACES = ROOT / "data" / "places.yaml"
@@ -244,13 +245,13 @@ def resolve(name: str, auto: bool, near: dict | None = None) -> tuple[str, dict]
     def in_town(m):   # a station in the town of that name beats a street stop called that elsewhere
         return any(T.fold(a.get("name", "")) == T.fold(name) for a in m.get("areas", []) or [])
     def dist(m):
-        return T.km_between(m["lat"], m["lon"], near["lat"], near["lon"]) if near else 0
+        return km_places(m, near) if near else 0
     matches = sorted(matches, key=lambda m: (not in_town(m), not T.fold(m.get("name", "")).startswith(T.fold(name)),
                                              dist(m)))
     # namesakes far apart (Ruse, BG / Ruše, SI): say which one was taken
     alike = [m for m in matches if T.fold(m.get("name", "")).startswith(T.fold(name)) or in_town(m)]
     others = {(m.get("country") or "?").upper() for m in alike[1:]
-              if T.km_between(m["lat"], m["lon"], alike[0]["lat"], alike[0]["lon"]) > 100}
+              if km_places(m, alike[0]) > 100}
     others.discard((alike[0].get("country") or "?").upper() if alike else None)
     if alike and others:
         LOG["guesses"].append(f"{name}: took {alike[0].get('name')} ({(alike[0].get('country') or '?').upper()}"
@@ -455,10 +456,6 @@ def is_night(dep: dt.datetime, arr: dt.datetime) -> bool:
     return (arr - dep) >= dt.timedelta(hours=5) and arr.date() > dep.date()
 
 
-def clock(t: dt.datetime) -> str:
-    return f"{t:%H:%M}"
-
-
 def find_train(pa: dict, pb: dict, service: str, date: dt.date, near: str | None, args):
     tz_a, tz_b = T.tz_of(pa), T.tz_of(pb)
     start = dt.datetime.combine(date, dt.time(0, 0), tz_a)
@@ -515,7 +512,7 @@ def find_all(pa: dict, pb: dict, pattern: str, date: dt.date, args, buses: bool 
             continue
         d = T.parse_t(c[0]["startTime"]).astimezone(tz_a)
         a = T.parse_t(c[0]["endTime"]).astimezone(tz_b)
-        found.setdefault(clock(d), (d, a, lab, c[0]))
+        found.setdefault(T.clock(d), (d, a, lab, c[0]))
     return [found[k] for k in sorted(found)]
 
 
@@ -600,22 +597,18 @@ def _hhmm(x: str) -> str:
     return f"{int(x.split(':')[0]):02d}:{x.split(':')[1]}"
 
 
-def _mins(x: str) -> int:
-    return int(x[:2]) * 60 + int(x[3:])
-
-
 def every_entry(ln: Line, frm: str, to: str, today: str) -> dict | str:
     """The legs.yaml entry for 'every N first-last duration' - or, as text, what is wrong with it."""
     step = ln.every[0]
     first, last, dur = (_hhmm(x) for x in ln.every[1:])
     if not 5 <= step <= 720:
         return "'every' takes minutes between 5 and 720, e.g. every 60"
-    if _mins(last) < _mins(first):
+    if hm(last) < hm(first):
         return "the last departure must be after the first, e.g. 07:00-21:00"
-    if _mins(dur) == 0:
+    if hm(dur) == 0:
         return "give the journey time as H:MM, e.g. 2:17"
     e = {"from": frm, "to": to, "service": ln.service or "?", "every": step, "first": first, "last": last,
-         "duration": f"{_mins(dur) // 60}:{_mins(dur) % 60:02d}", "runs": ln.runs,
+         "duration": f"{hm(dur) // 60}:{hm(dur) % 60:02d}", "runs": ln.runs,
          "mode": ln.mode, "night": "night" in ln.flags, "checked": today, "source": "manual"}
     if "alt" in ln.flags:
         e["alternative"] = True
@@ -629,9 +622,9 @@ def own_entry(ln: Line, frm: str, to: str, today: str) -> dict:
     an evening bus 16:45-00:05 is no night bus (FIX-23)."""
     d, a = _hhmm(ln.times[0]), _hhmm(ln.times[1])
     extra = ln.times[2]                                    # '16:00-02:30+1': one more day than the next morning
-    dur = (_mins(a) - _mins(d)) % 1440
+    dur = (hm(a) - hm(d)) % 1440
     e = {"from": frm, "to": to, "dep": d, "arr": a, "service": ln.service or "?", "mode": ln.mode,
-         "night": "night" in ln.flags or overnight(_mins(d), dur) or extra > 0, "runs": ln.runs,
+         "night": "night" in ln.flags or overnight(hm(d), dur) or extra > 0, "runs": ln.runs,
          "checked": today, "source": "manual"}
     if extra:
         e["days"] = extra
@@ -662,7 +655,7 @@ def handle(line: str, args) -> bool:
         if isinstance(e, str):
             print("  " + e)
             return status(e)
-        n = (_mins(e["last"]) - _mins(e["first"])) // e["every"] + 1
+        n = (hm(e["last"]) - hm(e["first"])) // e["every"] + 1
         print(f"  {frm} -> {to}  {e['service']}: {n} departures, every {e['every']} min {e['first']}-{e['last']}, "
               f"{e['duration']} each{' (' + runs_text(ln.runs) + ')' if ln.runs else ''} - not looked up")
         return save_entries([e], args)
@@ -689,7 +682,7 @@ def lookup_all(ln: Line, frm: str, to: str, pa: dict, pb: dict, samples: list, t
         deps = find_all(pa, pb, svc, day, args, buses="bus" in flags)
         print(f"    {day:%a %-d.%-m.}: {len(deps)} direct train{'' if len(deps) == 1 else 's'}")
         for d, a, lab, leg in deps:
-            obs.setdefault(f"{clock(d)}-{clock(a)}", set()).add(key)
+            obs.setdefault(f"{T.clock(d)}-{T.clock(a)}", set()).add(key)
             kinds[service_type(lab)] += 1
             legs_seen.append(leg); nights.append(is_night(d, a))
             # seat reservation compulsory, says the timetable data: check_reservations.py compares
@@ -748,7 +741,7 @@ def lookup_named(ln: Line, frm: str, to: str, pa: dict, pb: dict, samples: list,
         span = c if (whole and (first > 0 or last < len(c) - 1)) else c[first:last + 1]
         d = T.parse_t(span[0]["startTime"]).astimezone(tz_a)
         a = T.parse_t(span[-1]["endTime"]).astimezone(tz_b)
-        t = f"{clock(d)}-{clock(a)}"
+        t = f"{T.clock(d)}-{T.clock(a)}"
         obs.setdefault(t, set()).add(key)
         print(f"    {day:%a %-d.%-m.}: {t}")
         if info is None:
@@ -780,8 +773,7 @@ def too_fast(e: dict) -> str | None:
         return None
     pairs = [e["times"][0].split("-")] if e.get("times") else [(e["dep"], e["arr"])] if e.get("dep") else []
     if e.get("every") and e.get("duration"):
-        h, m = map(int, str(e["duration"]).split(":"))
-        mins = [h * 60 + m]
+        mins = [hm(e["duration"])]
     else:
         mins = []
         for d, a in pairs:
@@ -789,7 +781,7 @@ def too_fast(e: dict) -> str | None:
             t0 = dt.datetime.combine(day, dt.time(*map(int, d.split(":"))), T.tz_of(pa))
             t1 = dt.datetime.combine(day, dt.time(*map(int, a.split(":"))), T.tz_of(pb))
             mins.append(((t1 - t0).total_seconds() / 60) % 1440 + 1440 * int(e.get("days") or 0))
-    km = T.km_between(pa["lat"], pa["lon"], pb["lat"], pb["lon"])
+    km = km_places(pa, pb)
     for m in mins:
         if km > 20 and km / max(m, 1) * 60 > 300:
             return f"{e['from']} -> {e['to']}: {km:.0f} km in {int(m) // 60}:{int(m) % 60:02d} – is one of the places wrong?"

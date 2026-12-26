@@ -38,7 +38,7 @@ for f in files:
 
 # the tests (routing FIX-15, both routers IDEA-21; add_leg.py's line reader FIX-26), when a router, add_leg.py or
 # a test changes; they take well under a second (they test the working copy, which is normally what is being committed)
-if any(f in ("src/journeys.py", "src/router.js", "src/router_data.py", "add_leg.py", "src/make_map.py", "src/make_trip.py",
+if any(f in ("src/journeys.py", "src/router.js", "src/router_data.py", "add_leg.py", "src/geo.py", "src/make_map.py", "src/make_trip.py",
              "src/map_template.html", "src/trip_template.html") or f.startswith("tests/") for f in files):
     t = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests", "-q"],
                        capture_output=True, text=True)
