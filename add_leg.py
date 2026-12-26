@@ -38,6 +38,7 @@ import subprocess
 import time
 import sys
 from collections import Counter
+from dataclasses import dataclass
 from pathlib import Path
 
 import yaml
@@ -540,123 +541,189 @@ def split_flags(svc: str) -> tuple[set[str], str]:
     return flags, " ".join(svc[:tail.start()].split() + [w for w in words if w.lower() not in FLAGS])
 
 
-# --- one leg ---------------------------------------------------------------------
-def handle(line: str, args) -> bool:
+# --- a pairs.txt line taken apart (FIX-26) -----------------------------------------
+OWN_RE = re.compile(rf"({_T})\s*[-–]\s*({_T})(?:\+(\d))?\s*$")      # your own times: 16:00-02:30, 16:00-02:30+1
+
+
+@dataclass(frozen=True)
+class Line:
+    """'A -> B : service [flags] [@HH:MM] [own times | every ...] [run days]' in its parts.
+    The one place that knows the line's syntax: handle(), line_entries() and own_times() all read it."""
+    a: str                             # the places as written
+    b: str
+    service: str                       # what is left: 'X2 523', '*', 'EST*', a name for your own times
+    flags: frozenset = frozenset()     # ferry, bus, train, night, alt
+    near: str | None = None            # '@08:30': look from about this time
+    runs: str | None = None            # run days after your own times ('mon-fri'); None = daily
+    every: tuple | None = None         # (minutes, first, last, journey time) as written
+    times: tuple | None = None         # (dep, arr, extra days) as written
+
+    @property
+    def own_times(self) -> bool:
+        """Does the line give its own times? Those need no lookup."""
+        return bool(self.every or self.times)
+
+    @property
+    def mode(self) -> str:
+        return next((f for f in ("ferry", "bus") if f in self.flags), "train")
+
+
+def parse_line(line: str) -> Line | None:
+    """A pairs.txt line -> Line, or None when it is not 'A -> B : train'."""
     m = LINE_RE.match(line)
     if not m:
-        print("  Write it as:  A -> B : train   (e.g. Stockholm -> Malmö : X2 523)")
-        return status("not understood - write it as  A -> B : train")
-    svc = m["svc"]
-    flags, svc = split_flags(svc)
+        return None
+    flags, svc = split_flags(m["svc"])
     near = None
-    nm = re.search(r"@\s*(\d{1,2}:\d{2})", svc)
+    nm = re.search(rf"@\s*({_T})", svc)
     if nm:
         near, svc = nm.group(1), (svc[:nm.start()] + svc[nm.end():]).strip()
-    words = svc.split()
-    runs = None
-    if words and RUNS_WORD.match(words[-1]) and (EVERY_RE.search(" ".join(words[:-1])) or
-                                                  re.search(r"\d{1,2}:\d{2}\s*[-–]\s*\d{1,2}:\d{2}(?:\+\d)?$", " ".join(words[:-1]))):
-        runs = words[-1].lower()                            # e.g. "mon-fri" after your own times
-        runs = None if runs == "daily" else runs
-        svc = " ".join(words[:-1])
-    every = EVERY_RE.search(svc)
+    words, runs = svc.split(), None
+    if words and RUNS_WORD.match(words[-1]):
+        before = " ".join(words[:-1])
+        if EVERY_RE.search(before) or OWN_RE.search(before):   # run days count only after your own times
+            runs = None if words[-1].lower() == "daily" else words[-1].lower()
+            svc = before
+    every, times = EVERY_RE.search(svc), None
     if every:
         svc = svc[:every.start()].strip()
-    manual = None if every else re.search(r"(\d{1,2}:\d{2})\s*[-–]\s*(\d{1,2}:\d{2})(?:\+(\d))?\s*$", svc)
-    if manual:
-        svc = svc[:manual.start()].strip()
+    else:
+        own = OWN_RE.search(svc)
+        if own:
+            svc, times = svc[:own.start()].strip(), (own.group(1), own.group(2), int(own.group(3) or 0))
+    return Line(m["a"], m["b"], svc, frozenset(flags), near, runs,
+                (int(every.group(1)), *every.groups()[1:]) if every else None, times)
 
+
+def _hhmm(x: str) -> str:
+    return f"{int(x.split(':')[0]):02d}:{x.split(':')[1]}"
+
+
+def _mins(x: str) -> int:
+    return int(x[:2]) * 60 + int(x[3:])
+
+
+def every_entry(ln: Line, frm: str, to: str, today: str) -> dict | str:
+    """The legs.yaml entry for 'every N first-last duration' - or, as text, what is wrong with it."""
+    step = ln.every[0]
+    first, last, dur = (_hhmm(x) for x in ln.every[1:])
+    if not 5 <= step <= 720:
+        return "'every' takes minutes between 5 and 720, e.g. every 60"
+    if _mins(last) < _mins(first):
+        return "the last departure must be after the first, e.g. 07:00-21:00"
+    if _mins(dur) == 0:
+        return "give the journey time as H:MM, e.g. 2:17"
+    e = {"from": frm, "to": to, "service": ln.service or "?", "every": step, "first": first, "last": last,
+         "duration": f"{_mins(dur) // 60}:{_mins(dur) % 60:02d}", "runs": ln.runs,
+         "mode": ln.mode, "night": "night" in ln.flags, "checked": today, "source": "manual"}
+    if "alt" in ln.flags:
+        e["alternative"] = True
+    return e
+
+
+def own_entry(ln: Line, frm: str, to: str, today: str) -> dict:
+    """The legs.yaml entry for your own times, 'HH:MM-HH:MM[+N]'."""
+    d, a = _hhmm(ln.times[0]), _hhmm(ln.times[1])
+    extra = ln.times[2]                                    # '16:00-02:30+1': one more day than the next morning
+    dur = (_mins(a) - _mins(d)) % 1440
+    e = {"from": frm, "to": to, "dep": d, "arr": a, "service": ln.service or "?", "mode": ln.mode,
+         "night": "night" in ln.flags or (dur >= 300 and a < d) or extra > 0, "runs": ln.runs,
+         "checked": today, "source": "manual"}
+    if extra:
+        e["days"] = extra
+    if "alt" in ln.flags:
+        e["alternative"] = True
+    return e
+
+
+# --- one leg ---------------------------------------------------------------------
+def handle(line: str, args) -> bool:
+    ln = parse_line(line)
+    if not ln:
+        print("  Write it as:  A -> B : train   (e.g. Stockholm -> Malmö : X2 523)")
+        return status("not understood - write it as  A -> B : train")
     places, _ = load_places()
-    ka, kb = find_place(m["a"], places), find_place(m["b"], places)
+    ka, kb = find_place(ln.a, places), find_place(ln.b, places)
     # resolve a known end first, so the unknown one can be chosen near it
     if kb and not ka:
-        to, pb = resolve(m["b"], args.yes)
-        frm, pa = resolve(m["a"], args.yes, near=pb)
+        to, pb = resolve(ln.b, args.yes)
+        frm, pa = resolve(ln.a, args.yes, near=pb)
     else:
-        frm, pa = resolve(m["a"], args.yes)
-        to, pb = resolve(m["b"], args.yes, near=pa)
+        frm, pa = resolve(ln.a, args.yes)
+        to, pb = resolve(ln.b, args.yes, near=pa)
     today = dt.date.today().isoformat()
 
-    if every:                                              # your own regular departures
-        step = int(every.group(1))
-        first, last, dur = (f"{int(x.split(':')[0]):02d}:{x.split(':')[1]}" for x in every.groups()[1:])
-        mins = lambda x: int(x[:2]) * 60 + int(x[3:])
-        if not 5 <= step <= 720:
-            print('  ' + "'every' takes minutes between 5 and 720, e.g. every 60"); return status("'every' takes minutes between 5 and 720, e.g. every 60")
-        if mins(last) < mins(first):
-            print('  ' + "the last departure must be after the first, e.g. 07:00-21:00"); return status("the last departure must be after the first, e.g. 07:00-21:00")
-        if mins(dur) == 0:
-            print('  ' + "give the journey time as H:MM, e.g. 2:17"); return status("give the journey time as H:MM, e.g. 2:17")
-        n = (mins(last) - mins(first)) // step + 1
-        e = {"from": frm, "to": to, "service": svc or "?", "every": step, "first": first, "last": last,
-             "duration": f"{mins(dur) // 60}:{mins(dur) % 60:02d}", "runs": runs,
-             "mode": next((f for f in ("ferry", "bus") if f in flags), "train"),
-             "night": "night" in flags, "checked": today, "source": "manual"}
-        if "alt" in flags:
-            e["alternative"] = True
-        print(f"  {frm} -> {to}  {e['service']}: {n} departures, every {step} min {first}-{last}, "
-              f"{e['duration']} each{' (' + runs_text(runs) + ')' if runs else ''} - not looked up")
+    if ln.every:                                           # your own regular departures
+        e = every_entry(ln, frm, to, today)
+        if isinstance(e, str):
+            print("  " + e)
+            return status(e)
+        n = (_mins(e["last"]) - _mins(e["first"])) // e["every"] + 1
+        print(f"  {frm} -> {to}  {e['service']}: {n} departures, every {e['every']} min {e['first']}-{e['last']}, "
+              f"{e['duration']} each{' (' + runs_text(ln.runs) + ')' if ln.runs else ''} - not looked up")
         return save_entries([e], args)
 
-    if manual:                                             # the user's own times
-        d, a = (f"{int(x.split(':')[0]):02d}:{x.split(':')[1]}" for x in manual.groups()[:2])
-        extra = int(manual.group(3) or 0)                  # '16:00-02:30+1': one more day than the next morning
-        dur = (int(a[:2]) * 60 + int(a[3:]) - int(d[:2]) * 60 - int(d[3:])) % 1440
-        e = {"from": frm, "to": to, "dep": d, "arr": a, "service": svc or "?",
-             "mode": next((f for f in ("ferry", "bus") if f in flags), "train"),
-             "night": "night" in flags or (dur >= 300 and a < d) or extra > 0, "runs": runs, "checked": today, "source": "manual"}
-        if extra:
-            e["days"] = extra
-        if "alt" in flags:
-            e["alternative"] = True
-        print(f"  {frm} -> {to}  {d}-{a}  {e['service']}  ({e['mode']}{', night' if e['night'] else ''}) - not looked up")
+    if ln.times:                                           # the user's own times
+        e = own_entry(ln, frm, to, today)
+        print(f"  {frm} -> {to}  {e['dep']}-{e['arr']}  {e['service']}  ({e['mode']}{', night' if e['night'] else ''}) - not looked up")
         return save_entries([e], args)
 
     samples = sample_dates(args.date, args.days)
+    if "*" in ln.service:                                  # every direct train, on each sample day
+        return lookup_all(ln, frm, to, pa, pb, samples, today, args)
+    return lookup_named(ln, frm, to, pa, pb, samples, today, args)
+
+
+def lookup_all(ln: Line, frm: str, to: str, pa: dict, pb: dict, samples: list, today: str, args) -> bool:
+    """A '*' line: every direct train (matching the pattern) on each sample day, as entries by run days."""
+    svc, flags = ln.service, ln.flags
     when = ", ".join(f"{d:%a %-d.%-m.}" for _, d in samples)
+    print(f"  Collecting direct trains {frm} -> {to} on {when} ...")
+    obs, kinds, legs_seen, nights = {}, Counter(), [], []
+    LOG["answers"], LOG["elsewhere"] = 0, Counter()
+    for key, day in samples:
+        deps = find_all(pa, pb, svc, day, args, buses="bus" in flags)
+        print(f"    {day:%a %-d.%-m.}: {len(deps)} direct train{'' if len(deps) == 1 else 's'}")
+        for d, a, lab, leg in deps:
+            obs.setdefault(f"{clock(d)}-{clock(a)}", set()).add(key)
+            kinds[service_type(lab)] += 1
+            legs_seen.append(leg); nights.append(is_night(d, a))
+            # seat reservation compulsory, says the timetable data: check_reservations.py compares
+            # these with the fee rules in data/fares.yaml (Matti, 16.12.2026; D-80)
+            if leg.get("reservation") == "COMPULSORY" and leg.get("mode") not in ("BUS", "COACH"):
+                LOG["compulsory"].setdefault((frm, to, service_type(lab), is_night(d, a)), set()).add(lab)
+    if LOG["elsewhere"]:
+        where = ", ".join(f"{n} ({k}×)" for n, k in LOG["elsewhere"].most_common(3))
+        print(f"  Not counted - they don't start in {frm} or don't end in {to}: {where}")
+    if not obs:
+        print("  No direct trains found. Check the names with '*' alone, or give times yourself.")
+        olds = existing_all(frm, to, svc, svc)
+        if olds and LOG["answers"]:
+            # Transitous answered, but no train runs directly: old entries are wrong or gone
+            write_entries([], olds)
+            print(f"  Removed {len(olds)} old entr{'y' if len(olds) == 1 else 'ies'} for this line from legs.yaml.")
+            return status(f"no direct trains - removed {len(olds)} old entr{'y' if len(olds) == 1 else 'ies'}")
+        return status("no direct trains found")
+    print("  " + ", ".join(f"{k}: {n}" for k, n in kinds.most_common(4)))
+    name = kinds.most_common(1)[0][0]
+    name = ask(f"  Name for these trains [{name}]: ", name, args.yes)
+    # 'train' after the '*' (A -> B : * train): trains, whatever Transitous calls them (12.12.2026:
+    # Hellenic Train's IC50/IC51 Athens - Thessaloniki came back as FERRY)
+    mode = "train" if "train" in flags else mode_of(legs_seen)
+    entries = [{"from": frm, "to": to, "service": name, "mode": mode, "night": all(nights),
+                "times": times, "runs": runs, "query": svc, "checked": today, "source": "transitous"}
+               for runs, times in group_by_days(obs, args.days)]
+    for e in entries:
+        ts = e["times"]
+        print(f"  {runs_text(e['runs'])}: {len(ts)} departure{'' if len(ts) == 1 else 's'}, "
+              + (ts[0] if len(ts) == 1 else f"{ts[0]} … {ts[-1]}"))
+    return save_entries(entries, args)
 
-    if "*" in svc:                                         # every direct train, on each sample day
-        print(f"  Collecting direct trains {frm} -> {to} on {when} ...")
-        obs, kinds, legs_seen, nights = {}, Counter(), [], []
-        LOG["answers"], LOG["elsewhere"] = 0, Counter()
-        for key, day in samples:
-            deps = find_all(pa, pb, svc, day, args, buses="bus" in flags)
-            print(f"    {day:%a %-d.%-m.}: {len(deps)} direct train{'' if len(deps) == 1 else 's'}")
-            for d, a, lab, leg in deps:
-                obs.setdefault(f"{clock(d)}-{clock(a)}", set()).add(key)
-                kinds[service_type(lab)] += 1
-                legs_seen.append(leg); nights.append(is_night(d, a))
-                # seat reservation compulsory, says the timetable data: check_reservations.py compares
-                # these with the fee rules in data/fares.yaml (Matti, 16.12.2026; D-80)
-                if leg.get("reservation") == "COMPULSORY" and leg.get("mode") not in ("BUS", "COACH"):
-                    LOG["compulsory"].setdefault((frm, to, service_type(lab), is_night(d, a)), set()).add(lab)
-        if LOG["elsewhere"]:
-            where = ", ".join(f"{n} ({k}×)" for n, k in LOG["elsewhere"].most_common(3))
-            print(f"  Not counted - they don't start in {frm} or don't end in {to}: {where}")
-        if not obs:
-            print("  No direct trains found. Check the names with '*' alone, or give times yourself.")
-            olds = existing_all(frm, to, svc, svc)
-            if olds and LOG["answers"]:
-                # Transitous answered, but no train runs directly: old entries are wrong or gone
-                write_entries([], olds)
-                print(f"  Removed {len(olds)} old entr{'y' if len(olds) == 1 else 'ies'} for this line from legs.yaml.")
-                return status(f"no direct trains - removed {len(olds)} old entr{'y' if len(olds) == 1 else 'ies'}")
-            return status("no direct trains found")
-        print("  " + ", ".join(f"{k}: {n}" for k, n in kinds.most_common(4)))
-        name = kinds.most_common(1)[0][0]
-        name = ask(f"  Name for these trains [{name}]: ", name, args.yes)
-        # 'train' after the '*' (A -> B : * train): trains, whatever Transitous calls them (12.12.2026:
-        # Hellenic Train's IC50/IC51 Athens - Thessaloniki came back as FERRY)
-        mode = "train" if "train" in flags else mode_of(legs_seen)
-        entries = [{"from": frm, "to": to, "service": name, "mode": mode, "night": all(nights),
-                    "times": times, "runs": runs, "query": svc, "checked": today, "source": "transitous"}
-                   for runs, times in group_by_days(obs, args.days)]
-        for e in entries:
-            ts = e["times"]
-            print(f"  {runs_text(e['runs'])}: {len(ts)} departure{'' if len(ts) == 1 else 's'}, "
-                  + (ts[0] if len(ts) == 1 else f"{ts[0]} … {ts[-1]}"))
-        return save_entries(entries, args)
 
+def lookup_named(ln: Line, frm: str, to: str, pa: dict, pb: dict, samples: list, today: str, args) -> bool:
+    """One named train ('X2 523'): found on each sample day, stored with the days it runs."""
+    svc, near = ln.service, ln.near
+    when = ", ".join(f"{d:%a %-d.%-m.}" for _, d in samples)
     print(f"  Looking for {svc} {frm} -> {to} on {when} ...")
     obs, info, whole = {}, None, None
     for key, day in samples:
@@ -856,33 +923,24 @@ def main():
 
 def line_entries(line: str, places: dict | None = None) -> list:
     """The legs.yaml entries this pairs.txt line looked up last time (empty if none or places unknown)."""
-    m = LINE_RE.match(line)
-    if not m:
+    ln = parse_line(line)
+    if not ln:
         return []
     if places is None:
         places, _ = load_places()
-    frm, to = find_place(m["a"], places), find_place(m["b"], places)
+    frm, to = find_place(ln.a, places), find_place(ln.b, places)
     if not frm or not to:
         return []
-    svc = split_flags(m["svc"])[1]
-    svc = re.sub(r"@\s*\d{1,2}:\d{2}", "", svc)
-    if svc.split() and RUNS_WORD.match(svc.split()[-1]):
-        svc = " ".join(svc.split()[:-1])
-    svc = EVERY_RE.sub("", svc).strip()
-    svc = re.sub(r"\d{1,2}:\d{2}\s*[-–]\s*\d{1,2}:\d{2}(?:\+\d)?\s*$", "", svc).strip()
+    svc = ln.service
+    if not ln.own_times and svc.split() and RUNS_WORD.match(svc.split()[-1]):
+        svc = " ".join(svc.split()[:-1])       # as before FIX-26: a lookup line's last word, if run days, is not part of the name here
     return existing_all(frm, to, svc, svc if "*" in svc else None)
 
 
 def own_times(line: str) -> bool:
     """Does the line give its own times (HH:MM-HH:MM or 'every ...')? Those need no lookup."""
-    m = LINE_RE.match(line)
-    if not m:
-        return False
-    words = split_flags(m["svc"])[1].split()
-    if words and RUNS_WORD.match(words[-1]):
-        words = words[:-1]
-    svc = " ".join(words)
-    return bool(EVERY_RE.search(svc) or re.search(r"\d{1,2}:\d{2}\s*[-–]\s*\d{1,2}:\d{2}(?:\+\d)?\s*$", svc))
+    ln = parse_line(line)
+    return bool(ln and ln.own_times)
 
 
 def already_there(line: str) -> bool:

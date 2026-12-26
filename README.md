@@ -199,7 +199,7 @@ the nights – and `/l0900` when the journey goes on at another time than the mo
 ## Safety net before each commit
 
 `.githooks/pre-commit` refuses a commit when a YAML file doesn't read, a pairs.txt line isn't
-`A -> B : train`, or – when `src/journeys.py`, `src/router.js` or `tests/` change – the routing tests fail. Turn it on
+`A -> B : train`, or – when `src/journeys.py`, `src/router.js`, `add_leg.py` or `tests/` change – the tests fail. Turn it on
 once per clone:
 
 ```
@@ -207,6 +207,10 @@ git config core.hooksPath .githooks
 ```
 
 (`git commit --no-verify` skips it in an emergency.)
+
+**Reading a pairs.txt line** (FIX-26): `parse_line()` in add_leg.py is the one place that knows the line's
+syntax (name, flags, `@08:30`, own times, `every …`, run days); `tests/test_add_leg.py` checks it and the
+entries made from own times, without Transitous. A new kind of line: change `parse_line()` and add a test.
 
 **Routing tests** (FIX-15): `tests/test_journeys.py` checks the router's rules one by one on tiny
 made-up networks – change times (per station, ferry and Eurostar check-in), hotel nights, the morning
