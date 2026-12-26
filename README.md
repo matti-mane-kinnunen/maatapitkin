@@ -371,6 +371,11 @@ the texts in data/i18n/trip/; the network itself comes from `router-data.js`, sh
 fixed rules that runs in the browser: no AI, nothing sent anywhere (D-75). The result fills the list of
 cities, and that list is what the trip is worked out from, so a mistake can be corrected there.
 
+In the code `parse()` is four steps, each a function of its own (FIX-29): `tokenise` (the words become places,
+numbers and other words; misspelt names in `fuzzyPlace`), `findRoles` (start, end, turning point, pass, stop),
+`readNights` (which number of nights belongs to which place) and `assemble` (the trip and its notes);
+`nightTrains` reads the yes or no to night trains. A new rule usually belongs in just one of them.
+
 **How it works.**
 
 1. The first date is found and taken out of the text.
