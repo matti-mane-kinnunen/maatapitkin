@@ -42,7 +42,6 @@ import csv
 import datetime as dt
 import io
 import json
-import sys
 import zipfile
 from collections import defaultdict
 from pathlib import Path
@@ -517,7 +516,6 @@ def map_layers(places: dict, report: dict, feeds=FEEDS, tol: float = 0.01, basem
     # the whole train network (Amtrak, VIA Rail) and its stations, from every feed that has trains
     grid = lambda p: (round(p[0] * 100), round(p[1] * 100))
     edges: set = set()
-    calls = defaultdict(int)
     stn_rows = []
     for fname in ("amtrak", "via"):
         if fname not in by_feed or not Feed(by_feed[fname]["path"]).has("stop_times.txt"):

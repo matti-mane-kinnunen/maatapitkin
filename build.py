@@ -146,8 +146,8 @@ def main():
     for origin, summ in results:
         (parts_dir / f"summary-{slugify(origin)}.json").write_text(json.dumps(summ, indent=1) + "\n")
     if args.only:
-        print(f"Built one map only - its summary is in out/parts/; out/summary.json not written "
-              f"(build.py --merge joins the parts once every map is built).")
+        print("Built one map only - its summary is in out/parts/; out/summary.json not written "
+              "(build.py --merge joins the parts once every map is built).")
         return
     merge_summaries()
 
@@ -606,7 +606,7 @@ def routes_markdown(origin: str, version: str, router, routes: list, city_routes
           + f". A wait past {fmt_clock(router.night_point)} is a hotel stay; no departures before {fmt_clock(router.morning)} after a hotel night. "
           f"Between {fmt_clock(router.quiet[0])} and {fmt_clock(router.quiet[1])} only night trains"
           + (" and ferries" if any(l.mode == "ferry" for l in net.legs) else " and night buses") + " run. "
-          f"Clock times are local; door-to-door times are corrected for time zones._", "",
+          "Clock times are local; door-to-door times are corrected for time zones._", "",
           "| Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |",
           "|---|---|---|---|---|---|---|---|"]
     for r in routes:

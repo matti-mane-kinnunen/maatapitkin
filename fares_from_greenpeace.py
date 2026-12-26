@@ -104,7 +104,7 @@ def main() -> None:
         d, x = dom(cs), xb(cs)
         regions[name] = {"countries": " ".join(sorted(cs)), "domestic": med(d) if len(d) >= MIN else None, "n_domestic": len(d),
                          "cross_border": med(x) if len(x) >= MIN else None, "n_cross_border": len(x)}
-    alld, allx, allv = dom(set(c for c in countries) | {f[2] for f in ahead}), [f[4] for f in ahead if f[2] != f[3]], [f[4] for f in ahead]
+    allx, allv = [f[4] for f in ahead if f[2] != f[3]], [f[4] for f in ahead]
     q = st.quantiles(allv, n=4)
     by = {}
     for f in fares:
