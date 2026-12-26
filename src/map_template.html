@@ -410,7 +410,11 @@ __GUIDE__
 
 <script id="router-src">/*__ROUTER__*/</script>
 <script>
+/*__COMMON__*/
+</script>
+<script>
 const NET = /*__DATA__*/null;
+const PG = self.MPPage;    // shared with the trip planner (src/page_common.js, FIX-28)
 // page texts in this map's language (data/i18n/<lang>.yaml, IDEA-13); {name} filled in, {one, other} by n
 const I18N = NET.i18n || {}, LOCALE = I18N._locale || "en-GB", PLURAL = new Intl.PluralRules(LOCALE);
 function T(key, v = {}) {
@@ -1363,14 +1367,7 @@ function showWiki(cap) {
 // a hotel night, a ferry or a bus - opening Deutsche Bahn's planner at that departure. Needs DB
 // station numbers (places.yaml db:) at both ends; the link format is bahn.de's own (tested 4.11.2026).
 function bahnUrl(from, to, t) {
-  const a = (NET.places[from] || {}).db, b = (NET.places[to] || {}).db;
-  if (!a || !b || a === b) return null;
-  const d = new Date(curDate + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + Math.floor(t / 1440));
-  const m = ((t % 1440) + 1440) % 1440, p2 = n => String(n).padStart(2, "0");
-  const hd = `${d.getUTCFullYear()}-${p2(d.getUTCMonth() + 1)}-${p2(d.getUTCDate())}T${p2(Math.floor(m / 60))}:${p2(m % 60)}:00`;
-  const id = n => encodeURIComponent(`A=1@L=${n}@`);
-  return `https://www.bahn.de/buchung/fahrplan/suche#sts=true&so=${encodeURIComponent(from)}&zo=${encodeURIComponent(to)}` +
-    `&soid=${id(a)}&zoid=${id(b)}&hd=${hd}&hza=D`;
+  return PG.bahnUrl(from, to, (NET.places[from] || {}).db, (NET.places[to] || {}).db, Date.parse(curDate + "T12:00:00Z"), t);
 }
 // Where bahn.de has no station numbers (US, D-67): a link to the operator's own site with the
 // station codes to type in (settings.booking: {site, url, key}; amtrak.com has no documented deep link)
@@ -1381,20 +1378,7 @@ function bookingLink(st) {
   if (!a || !b || a === b) return null;
   return { url: bk.url, site: bk.site, from: LN(st.from), to: LN(st.to), a, b, when: whenTxt(curDate, st.dep) };
 }
-function railStretches(steps) {          // index of each stretch's last leg -> {from, to, dep}
-  const out = new Map(); let cur = null;
-  const close = () => { if (cur && cur.trains) out.set(cur.last, cur); cur = null; };
-  steps.forEach((s, i) => {
-    if (s.kind === "stay" || s.kind === "stopover") return close();
-    if (s.kind !== "leg") return;
-    if (s.mode === "ferry" || s.mode === "bus") return close();
-    if (!cur) cur = { from: s.from, dep: s.dep, trains: 0 };
-    cur.to = s.to; cur.last = i;
-    if (s.mode === "train") cur.trains++;
-  });
-  close();
-  return out;
-}
+function railStretches(steps) { return PG.railStretches(steps); }   // index of each stretch's last leg -> {from, to, dep}
 
 // Shareable links: #lisbon/sat/no-night/fewestchanges
 // The day is a weekday, not a date, so a link keeps working after the weekly update.
@@ -1511,23 +1495,9 @@ function utcAt(t, place) {
   let ms = local - tzOffsetMin(tz, local) * 60000;
   return local - tzOffsetMin(tz, ms) * 60000;                 // second pass: right across a summer-time change
 }
-const icsTime = ms => new Date(ms).toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
-const icsText = x => String(x).replace(/<[^>]*>/g, "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n");
-const utf8 = new TextEncoder();
-const icsFold = line => {                     // lines of at most 75 bytes (RFC 5545), never splitting a character
-  const out = []; let cur = "", n = 0;
-  for (const ch of line) {
-    const b = utf8.encode(ch).length;
-    if (n + b > 74) { out.push(cur); cur = " "; n = 1; }
-    cur += ch; n += b;
-  }
-  out.push(cur); return out.join("\r\n");
-};
 function icsFor(r, cap) {
-  const now = icsTime(Date.now()), link = location.href.split("#")[0] + location.hash, ev = [];
-  const add = (start, end, summary, where, desc) => ev.push(["BEGIN:VEVENT", `UID:${now}-${ev.length}-${slug(cap)}@maatapitkin`, `DTSTAMP:${now}`,
-    `DTSTART:${icsTime(start)}`, `DTEND:${icsTime(Math.max(end, start + 60000))}`, `SUMMARY:${icsText(summary)}`,
-    where ? `LOCATION:${icsText(where)}` : "", `DESCRIPTION:${icsText(desc)}`, "END:VEVENT"].filter(Boolean));
+  const link = location.href.split("#")[0] + location.hash, events = [];
+  const add = (start, end, summary, where, desc) => events.push({ start, end, summary, where, desc });
   const note = `${T("ics_check")}\n${link}`;
   let lastArr = null, lastPlace = null;
   for (const s of r.steps) {
@@ -1542,16 +1512,13 @@ function icsFor(r, cap) {
           s.kind === "stopover" ? T("stop_in", { n: s.nights, place: LN(s.place) }) : T("overnight_in", { place: LN(s.place) }), LN(s.place), note);
     }
   }
-  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Maata pitkin//Train map//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
-    `X-WR-CALNAME:${icsText(`${LN(NET.origin)} → ${LN(cap)}`)}`, ...ev.flat(), "END:VCALENDAR"].map(icsFold).join("\r\n") + "\r\n";
+  return PG.icsCalendar({ prodid: "-//Maata pitkin//Train map//EN", name: `${LN(NET.origin)} → ${LN(cap)}`,
+    uid: `-${slug(cap)}@maatapitkin`, events });
 }
 document.getElementById("ics").addEventListener("click", () => {
   if (!curRoute) return;
   const cap = [...Object.keys(buttons)].find(c => buttons[c].getAttribute("aria-pressed") === "true") || curRoute.capital;
-  const blob = new Blob([icsFor(curRoute, cap)], { type: "text/calendar;charset=utf-8" });
-  const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
-  a.download = `${slug(NET.origin)}-${slug(cap)}-${curDate}.ics`;
-  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  PG.download(icsFor(curRoute, cap), `${slug(NET.origin)}-${slug(cap)}-${curDate}.ics`, "text/calendar;charset=utf-8");
 });
 
 // --- "Report a problem" (IDEA-20): a GitHub issue, filled in, for one leg -------------------
@@ -1980,21 +1947,14 @@ document.fonts?.ready.then(() => { drawMarks(); layoutMain(); layoutCities(); pl
 // personal data, and no script of theirs: we send the same request GoatCounter's count.js would.
 // Only on the published site (github.io), never in tests or local files, nor in automated
 // browsers or when the browser asks not to be tracked (Do Not Track, Global Privacy Control).
-const COUNTING = (() => {
-  try {
-    return !!NET.goatcounter && /\.github\.io$/.test(location.hostname) &&
-      !(navigator.webdriver || navigator.doNotTrack === "1" || navigator.globalPrivacyControl);
-  } catch (e) { return false; }
-})();
+const COUNTING = PG.canCount(NET.goatcounter);
 (function countVisit() {
   try {
     if (!COUNTING) return;
-    const q = new URLSearchParams({
+    PG.gcSend(NET.goatcounter, {
       p: location.pathname,                          // which map: /maatapitkin/, /maatapitkin/stockholm.html ...
       t: document.title, r: document.referrer,       // where the visitor came from (Facebook, the blog ...)
-      s: String(screen.width), rnd: Math.random().toString(36).slice(2),
-    });
-    new Image().src = NET.goatcounter + "?" + q;
+      s: String(screen.width) });
   } catch (e) { /* counting must never break the map */ }
 })();
 
@@ -2052,10 +2012,7 @@ const COUNTING = (() => {
     if (!n || sent.has(n)) return;
     sent.add(n); window.__uiEvents.push(n);
     if (!COUNTING) return;
-    try {
-      new Image().src = NET.goatcounter + "?" + new URLSearchParams({
-        p: "ui-" + n, t: NET.origin, e: "true", rnd: Math.random().toString(36).slice(2) });
-    } catch (e) { /* counting must never break the map */ }
+    PG.gcSend(NET.goatcounter, { p: "ui-" + n, t: NET.origin, e: "true" });
   }
   // capture phase: an option card is replaced while its own click is handled
   document.addEventListener("click", e => { if (e.isTrusted) count(name(e.target, "click")); }, true);

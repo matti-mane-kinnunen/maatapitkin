@@ -103,6 +103,7 @@ def build(root: Path, net_file: str = "network.json", page_name: str = "index.ht
     # the in-browser router (IDEA-21): its source in the page, for the page and its background worker
     router_js = (root / "src" / "router.js").read_text()
     page = (tpl.replace("/*__ROUTER__*/", router_js)
+               .replace("/*__COMMON__*/", (root / "src" / "page_common.js").read_text())
                .replace("/*__DATA__*/null", script_json(net))
                .replace("__BASEMAP__", basemap_paths(base))
                .replace("__W__", str(w)).replace("__H__", str(h))

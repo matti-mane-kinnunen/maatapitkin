@@ -69,6 +69,7 @@ coverage_check.py     which European countries, links and ferries Transitous has
 src/journeys.py       loading, validation and the journey router
 src/router.js         the same router in JavaScript, for the map's own settings (IDEA-21, D-62)
 src/router_data.py    the network as the browser reads it (out/site/router-data.js)
+src/page_common.js    what the map pages and the trip planner share: bahn.de link, calendar file, visitor count (FIX-28)
 src/make_trip.py      the trip planner page (out/site/trip.html, wiki-<lang>.json) from src/trip_template.html; build.py runs it
 src/trip_parse.js     the trip planner's sentence reader ("From Stockholm to Vienna, Trieste and Rome and back")
 src/fares.js          the trip planner's prices: pass or separate tickets, travel days, the cheapest route

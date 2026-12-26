@@ -227,10 +227,13 @@ h1 { padding-right: 120px; }
 /*__PARSE__*/
 </script>
 <script>
+/*__COMMON__*/
+</script>
+<script>
 (function () {
 "use strict";
 const D = /*__DATA__*/null;
-const R = self.MPRouter, F = self.MPFares, P = self.MPTripParse;
+const R = self.MPRouter, F = self.MPFares, P = self.MPTripParse, PG = self.MPPage;   // PG: shared with the maps (src/page_common.js, FIX-28)
 const $ = id => document.getElementById(id);
 const SVGNS = "http://www.w3.org/2000/svg";
 const V = P.makeVocab(D.vocab);
@@ -767,29 +770,11 @@ function fillWiki(box) {
 // "Check on bahn.de" (as the maps, IDEA-14, D-54): one link per rail stretch - the trains between two
 // stops, a hotel night, a ferry or a bus - opening Deutsche Bahn's planner at that departure. Needs DB
 // station numbers (places.yaml db:) at both ends.
-function railStretches(steps) {          // the stretch's last leg step -> {from, to, dep}
-  const out = new Map(); let cur = null;
-  const close = () => { if (cur && cur.trains) out.set(cur.last, cur); cur = null; };
-  for (const s of steps) {
-    if (s.kind === "stay" || s.kind === "stopover") { close(); continue; }
-    if (s.kind !== "leg") continue;
-    const m = s.leg.mode || "train";
-    if (m === "ferry" || m === "bus") { close(); continue; }
-    if (!cur) cur = { from: s.leg.frm, dep: s.dep, trains: 0 };
-    cur.to = s.leg.to; cur.last = s;
-    if (m === "train") cur.trains++;
-  }
-  close();
-  return out;
+function railStretches(steps) {             // the stretch's last leg step -> {from, to, dep}
+  return PG.railStretches(steps, s => ({ from: s.leg.frm, to: s.leg.to, mode: s.leg.mode || "train" }), s => s);
 }
 function bahnUrl(from, to, t, router) {
-  const a = (D.places[from] || {}).db, b = (D.places[to] || {}).db;
-  if (!a || !b || a === b) return null;
-  const d = new Date((router.startDay + Math.floor(t / R.DAY)) * 864e5), m = ((t % R.DAY) + R.DAY) % R.DAY, p2 = n => String(n).padStart(2, "0");
-  const hd = `${d.getUTCFullYear()}-${p2(d.getUTCMonth() + 1)}-${p2(d.getUTCDate())}T${p2(Math.floor(m / 60))}:${p2(m % 60)}:00`;
-  const id = n => encodeURIComponent(`A=1@L=${n}@`);
-  return `https://www.bahn.de/buchung/fahrplan/suche#sts=true&so=${encodeURIComponent(from)}&zo=${encodeURIComponent(to)}` +
-    `&soid=${id(a)}&zoid=${id(b)}&hd=${hd}&hza=D`;
+  return PG.bahnUrl(from, to, (D.places[from] || {}).db, (D.places[to] || {}).db, router.startDay * 864e5, t);
 }
 
 // ---- timeline (Matti, 15.12.2026) ------------------------------------------------------------
@@ -919,21 +904,12 @@ function co2Line(res) {
 // ---- add to calendar (as the maps, IDEA-18) ---------------------------------------------------
 // Step times are local clock minutes from the first travel day at each place; the file carries UTC,
 // worked out with the place's time zone (Router's utcOffset, as the build). Text: escaped, folded (RFC 5545).
-const icsTime = ms => new Date(ms).toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
-const icsText = x => String(x).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n");
-const icsFold = line => {
-  const enc = new TextEncoder(), out = []; let cur = "", n = 0;
-  for (const ch of line) { const b = enc.encode(ch).length; if (n + b > 74) { out.push(cur); cur = " "; n = 1; } cur += ch; n += b; }
-  out.push(cur); return out.join("\r\n");
-};
 function icsFor(res) {
   const n = network(), sd = res.startDay;
   const utc = (t, place) => { const dn = sd + Math.floor(t / R.DAY), c = ((t % R.DAY) + R.DAY) % R.DAY;
     return ((dn * R.DAY + c) - R.utcOffset(n, place, dn, c)) * 60000; };
-  const now = icsTime(Date.now()), note = `${T("ics_check")}\n${location.href}`, ev = [];
-  const add = (start, end, summary, where, desc) => ev.push(["BEGIN:VEVENT", `UID:${now}-${ev.length}@maatapitkin-trip`, `DTSTAMP:${now}`,
-    `DTSTART:${icsTime(start)}`, `DTEND:${icsTime(Math.max(end, start + 60000))}`, `SUMMARY:${icsText(summary)}`,
-    `LOCATION:${icsText(where)}`, `DESCRIPTION:${icsText(desc)}`, "END:VEVENT"]);
+  const note = `${T("ics_check")}\n${location.href}`, events = [];
+  const add = (start, end, summary, where, desc) => events.push({ start, end, summary, where, desc });
   let last = null;
   for (const s of res.steps) {
     if (s.kind === "leg") {
@@ -947,13 +923,10 @@ function icsFor(res) {
     }
   }
   const name = [S.start, ...S.stops.map(x => x.place), S.end].map(LN).join(" → ");
-  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Maata pitkin//Trip planner//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
-    `X-WR-CALNAME:${icsText(name)}`, ...ev.flat(), "END:VCALENDAR"].map(icsFold).join("\r\n") + "\r\n";
+  return PG.icsCalendar({ prodid: "-//Maata pitkin//Trip planner//EN", name, uid: "@maatapitkin-trip", events });
 }
 function downloadIcs(res, date) {
-  const blob = new Blob([icsFor(res)], { type: "text/calendar;charset=utf-8" });
-  const a = el("a", { href: URL.createObjectURL(blob), download: `trip-${slug(S.start)}-${date}.ics` });
-  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  PG.download(icsFor(res), `trip-${slug(S.start)}-${date}.ics`, "text/calendar;charset=utf-8");
 }
 
 // ---- link ---------------------------------------------------------------------------------------
@@ -989,17 +962,8 @@ function readLink() {
 // One GoatCounter request per page view and a "trip-plan" event the first time the visitor clicks
 // Plan the trip - no cookies, no script of theirs, never what was typed or chosen. Only on the
 // published site (github.io), never in tests, automated browsers, Do Not Track or Global Privacy Control.
-const COUNTING = (() => {
-  try {
-    return !!D.goatcounter && /\.github\.io$/.test(location.hostname) &&
-      !(navigator.webdriver || navigator.doNotTrack === "1" || navigator.globalPrivacyControl);
-  } catch (e) { return false; }
-})();
-function gc(params) {
-  if (!COUNTING) return;
-  try { new Image().src = D.goatcounter + "?" + new URLSearchParams({ ...params, rnd: Math.random().toString(36).slice(2) }); }
-  catch (e) { /* counting must never break the page */ }
-}
+const COUNTING = PG.canCount(D.goatcounter);
+function gc(params) { if (COUNTING) PG.gcSend(D.goatcounter, params); }
 gc({ p: location.pathname, t: document.title, r: document.referrer, s: String(screen.width) });
 let planCounted = false;
 $("plan").addEventListener("click", e => {

@@ -206,9 +206,9 @@ def build(root: Path, site: Path, data: Path | None = None) -> Path:
                  "goatcounter": (yaml.safe_load((data / "places.yaml").read_text()).get("settings") or {}).get("goatcounter")}
     tpl = (root / "src" / "trip_template.html").read_text().replace("<!--__HEAD__-->", head_tags(root, data))
     src = {k: (root / "src" / f).read_text() for k, f in
-           (("ROUTER", "router.js"), ("FARES", "fares.js"), ("PARSE", "trip_parse.js"))}
+           (("ROUTER", "router.js"), ("FARES", "fares.js"), ("PARSE", "trip_parse.js"), ("COMMON", "page_common.js"))}
     page = (tpl.replace("/*__ROUTER__*/", src["ROUTER"]).replace("/*__FARES__*/", src["FARES"])
-               .replace("/*__PARSE__*/", src["PARSE"])
+               .replace("/*__PARSE__*/", src["PARSE"]).replace("/*__COMMON__*/", src["COMMON"])
                .replace("/*__DATA__*/null", make_map.script_json(page_data))
                .replace("__BASEMAP__", make_map.basemap_paths(base))
                .replace("__W__", str(w)).replace("__H__", str(h)))
