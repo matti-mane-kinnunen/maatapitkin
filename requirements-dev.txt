@@ -1,5 +1,5 @@
 # For the checks: the browser check of the built pages (tests/check_pages.py; also needs
 # `python3 -m playwright install chromium`) and the lint test (tests/test_lint.py).
 -r requirements.txt
-playwright==1.63.0
+playwright==1.66.1
 pyflakes==4.0.3          # 4.1 needs Python 3.11; we still support 3.10 (CONTRIBUTING.md)
