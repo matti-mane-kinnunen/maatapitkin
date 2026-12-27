@@ -91,6 +91,8 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-81 | The timetable lookup skips holiday weeks | 17.12.2026 | Accepted |
 | D-82 | The project's licence: GPL, version 3 or later | 24.12.2026 | Accepted |
 | D-83 | Pull requests are checked automatically, without write access | 24.12.2026 | Accepted |
+| D-84 | The Interrail Plus Pass in the ticket comparison | 27.12.2026 | Accepted |
+| D-85 | Tickets bought early or late, and the break-even | 27.12.2026 | Accepted |
 
 ---
 
@@ -1933,6 +1935,97 @@ by our rules) - not done now.
 **Why.** A pull request brings its own code, and the check runs it. So the event is `pull_request`, not `pull_request_target`: GitHub gives a fork a read-only token and no secrets. The workflow asks only for `contents: read` and leaves no token on disk. The hook is reused so that the data rules live in one place.
 
 **Consequences.** New pairs.txt lines are checked for form only; whether Transitous has the train is seen after the merge. A pull request can change the workflow and the tests themselves, so a green check is not a review. The other maps are built only in the full run.
+
+## D-84 The Interrail Plus Pass in the ticket comparison
+**Date:** 27.12.2026 · **Status:** Accepted
+
+**Context.** Since 2026 Interrail sells a Global Plus Pass (beta): a Flexi pass for 5 or 7 travel days in
+a month on which most seat reservations cost nothing when they are booked through Interrail, with three
+"credits" for the dear ones. The trip planner answers "pass or separate tickets, and which pass?", so this
+pass belongs in its table (IDEA-33).
+
+**Facts** (read 27.12.2026).
+- Prices, 2nd class, adult / youth / senior: 5 days €417 / €338 / €385, 7 days €480 / €385 / €442 – the
+  Flexi price + €99 throughout (the Interrail shop, Matti's screenshots).
+- Three credits per pass; past them a reservation is paid as with any pass (Plus Pass purchase conditions,
+  version 4, 1.5.2026).
+- Interrail's table of carriers (plus.interrail.com/en/global-plus-pass): one credit – Eurostar, the ICE
+  Germany – France, EuroCity Switzerland – Italy, SNCF's international trains (two in 1st class France –
+  Italy); "0 or 1, depending on demand" – SNCF's trains inside France, Nightjet and European Sleeper seats;
+  no credits – ÖBB, SNCB, ČD, DSB, DB, MÁV, Trenitalia, NS, PKP Intercity, SŽ, RENFE, SJ, Vy Tåg,
+  Snälltåget, SBB; HŽ, CFR and ZSSK on international trains only.
+- Not covered: couchettes and sleepers, paper reservations, and any train Interrail's own system cannot
+  reserve (so nothing changes in Portugal, Norway, Finland, Greece, the Baltic countries …).
+
+**Decision.**
+- data/fares.yaml: two passes with `plus: true, credits: 3`. A fee rule gets `plus: 0` (the reservation
+  is included), `plus: 1` (included for one credit) or no `plus` (the Plus Pass changes nothing).
+- Trains inside France count as included (Matti); Nightjet, EuroNight and European Sleeper seats as one
+  credit; OUIGO keeps its fee, now a rule of its own (whether a Plus Pass can reserve one is not checked).
+  A fee that is a guess "as" another train's takes that train's `plus`.
+- src/fares.js: a Plus Pass's days are chosen as a Flexi pass's, with included reservations at nothing;
+  then its credits go to the reservations that save most (`spendCredits` tries every set – a trip has a
+  handful) and the rest are paid. The option's kind is `plus`.
+- A Plus row is shown only when the pass would save a reservation fee on the trip – otherwise it is the
+  Flexi pass + €99. Under its name: reservations included, credits used, reservations still to pay. A
+  paragraph in *How is this worked out?*.
+
+**Why.** With Eurostar or TGVs across a border the Plus Pass can be the cheapest answer (Amsterdam – London
+– Paris – Barcelona – Milan – Amsterdam, May 2027: Plus 5 days €417, against Flexi 4 days + one day's
+tickets €471); without such trains it is not, and the table shows that by its price. One more key on the
+rules keeps the fee data in one place and one form.
+
+**Consequences.** A beta product: prices and terms can change – recheck with the yearly check (DATA-12).
+Not modelled: whether a reservation can still be had through Interrail, the "depending on demand" rule, a
+child's Plus Pass (about €99; free on the ordinary pass), 1st class, the Italy and Germany Plus Passes,
+whether a sale (`sale_pct`) applies. Four texts × 7 languages (Claude's translations). Four cases in
+tests/trip_cases.yaml.
+
+## D-85 Tickets bought early or late, and the break-even
+**Date:** 27.12.2026 · **Status:** Accepted
+
+**Context.** The separate-ticket rates are the cheapest fares found a month or more ahead (D-76); only
+trains leaving within a week of today were priced higher (×1.22). A pass is most useful in the other
+case – deciding on the way – and "it depends on when you book" is how the answer to "pass or tickets?"
+usually begins (IDEA-34). A peer calculator (railcalc.pages.dev) gives exactly that as its third verdict.
+
+**What buying late costs** (read 27.12.2026).
+
+| Source | Compared | Ratio |
+|---|---|---|
+| Greenpeace's 2025 sheet (our rates) | 2–7 days ahead / a month ahead, cheapest fare, 127 routes | ×1.22 (median) |
+| priceoftravel.com, 15 routes, March 2014 | a week / a month ahead | ×1.18 (median) |
+| same | the next day / a month ahead | ×1.71 |
+| same | the next day / three months ahead | ×2.21 |
+| UTK, Poland's rail regulator, Feb 2026 (as reported by railmarket.com) | Warsaw – Kraków, 1 day / 30 days ahead | ×3.3; London – Birmingham "more than tripling" |
+| zug-ticket-kaufen.de 2026 against our German rate | 11.3 ct/km 1–3 days ahead / 2.81 ct/km | ×4 (distances may be counted differently; our rate rests on 12 fares) |
+
+A week ahead is about ×1.2 – two sources agree, so the existing factor is right for what it measures.
+The day before is about ×1.8 against our rates, and ×3 or more on some routes.
+
+**Decision.**
+- An option *Tickets bought*: *early (a month or more ahead)* – as before, the default – or *late (the
+  day before or on the day)*. Link part `late`; `trip.py --late`.
+- data/fares.yaml `separate.late_factor: 2` (Matti) and `late_high: 3.3`. Late: every separate ticket
+  × 2, not a berth, not a ferry cabin. It replaces the within-a-week factor, which stays for *early* and
+  is now worded "bought a few days ahead".
+- `F.verdict()` works the trip out both ways, and under the table the page says one of three things: a
+  pass is the cheapest option either way; separate tickets are, even bought late; or it depends, with
+  both prices.
+- The break-even: the factor on the cheapest fares from which a pass is the cheapest option, found by
+  halving between 1 and `late_high`. Shown with "it depends", and with "separate tickets" when it lies
+  between 2 and 3.3.
+- The cheapest-route comparison (D-78) prices its routes the chosen way.
+
+**Why.** The break-even comes from the trip itself, so the answer does not hang on whether 2 is the right
+number: the factor only decides which sentence is shown. A dearer ticket never makes separate tickets
+better against a pass, so there is one break-even to find.
+
+**Consequences.** The 2014 sample is old and the 2026 figures are single routes: a better source for
+last-day fares is welcome. Eight texts × 7 languages (Claude's translations); `howto_7` is a sentence
+longer. Layout: the option has a row of its own under its label; a select can no longer widen the options
+block, and the ticket table's headings wrap – in Finnish and German the table was wider than a phone
+screen before. Five cases in tests/trip_cases.yaml.
 
 ## Template for a new decision
 

@@ -350,8 +350,9 @@ nights, *via*, a date and *without night trains* (*From Helsinki: 2 nights in Be
 back on 3 May*) – or add cities one by one, or click dots on the map (hovering a dot
 shows its name and its nearby towns). A nearby town (Versailles, Pisa …) is replaced by its place on the
 map, and the page says so. Each stop can have its own number of nights and leaving time. Options: travel
-date and start time, night trains, no ferries, faster buses (D-68), country of residence and traveller
-(adult, youth, senior; D-77). The address bar keeps the whole trip, so a trip can be shared as a link.
+date and start time, night trains, no ferries, faster buses (D-68), country of residence, traveller
+(adult, youth, senior; D-77) and whether the separate tickets are bought early or late (D-85). The address
+bar keeps the whole trip, so a trip can be shared as a link.
 
 **The result.** A day-by-day list: each train, ferry and bus with its times, hotel nights on the way,
 waits, a *Check on bahn.de* link per stretch of trains (as the maps), and under each stop and the
@@ -364,6 +365,15 @@ only when it shows a trip, so the page itself stays small). Above it, the price:
   tickets are average prices per km by country from Greenpeace's 2025 Europe-wide fare survey (D-76),
   buses at 0.6 × the train price, a night on a ferry €60 per night on board. Trains outside Interrail
   (Morocco, private buses) are priced as separate tickets in both. Rough by design: the page says so.
+- **The Plus Pass** (D-84): Interrail's beta pass of 2026 with most seat reservations included gets a row
+  when it would save a reservation fee on the trip. In data/fares.yaml a rule's `plus: 0` means the
+  reservation is included and `plus: 1` that it takes one of the pass's three credits (Eurostar, TGVs
+  across a border …); the credits go to the reservations that save most, the rest are paid. Night-train
+  berths and trains Interrail cannot reserve itself stay as they are.
+- **Bought early or late** (D-85): the rates are the cheapest advance fares. With *Tickets bought: late*
+  every separate ticket costs × 2 (`separate.late_factor`: the day before or on the day). Under the table
+  the page says whether a pass or separate tickets win either way, or that it depends – with the
+  break-even: how much dearer than the cheapest fares the tickets must be before a pass is the cheapest.
 - **The cheapest route** (D-78): the trip is also worked out without trains that need a paid reservation
   (TGV, Frecciarossa, Eurostar, AVE …), with the fewest hotel nights, and both; a way at most a day slower
   than the fastest is suggested when it saves at least €20, counting €60 for each hotel night it adds.

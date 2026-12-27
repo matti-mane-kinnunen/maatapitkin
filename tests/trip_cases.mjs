@@ -17,16 +17,20 @@ const out = cases.map(c => {
   const j = res.steps, legs = j.filter(s => s.kind === "leg");
   let fares = {};
   if (c.fares) {                                  // src/fares.js on the trip
-    const f = F.analyse(j, r.net.places, c.fares, r.startDay, c.residence ?? null, c.today == null ? null : r.startDay + c.today, c.traveller);
+    const today = c.today == null ? null : r.startDay + c.today;
+    const f = F.analyse(j, r.net.places, c.fares, r.startDay, c.residence ?? null, today, c.traveller, c.buy ?? "early");
+    const v = F.verdict(j, r.net.places, c.fares, r.startDay, c.residence ?? null, today, c.traveller);
     fares = { pass_days: f.days.map(d => `day ${d.day - r.startDay + 1}`), best: f.best.name,
               costs: Object.fromEntries(f.options.map(o => [o.name, Math.round(o.typical)])),
-              separate_only: f.separateOnly.map(l => [l.from, l.to]) };
+              separate_only: f.separateOnly.map(l => [l.from, l.to]),
+              verdict: v.kind, break_even: v.breakEven,           // early or late tickets (D-85)
+              plus: Object.fromEntries(f.options.filter(o => o.plus).map(o => [o.name, [o.plus.included, o.plus.credits, o.plus.paid]])) };   // D-84
   }
   if (c.cheapest) {                               // F.routes: the cheapest of the ways to do the trip
     const make = v => { const r2 = new R.Router(R.loadNetwork(c.data), c.date, { nightTrains: c.night_trains, skip: v.noFees ? l => F.hasFee(l, r.net.places, c.fares) : undefined });
       return { ...r2.trip("A", stops, c.end, R.hm(c.start), { ...opt, objective: v.objective,
         fallback: v.noFees ? new R.Router(R.loadNetwork(c.data), c.date, { nightTrains: c.night_trains }) : undefined }), startDay: r2.startDay }; };
-    const rr = F.routes(make, r.net.places, c.fares, c.residence ?? null, null, c.traveller);
+    const rr = F.routes(make, r.net.places, c.fares, c.residence ?? null, null, c.traveller, undefined, c.buy ?? "early");
     fares.cheapest = rr.cheapest ? rr.cheapest.key : null;
     fares.route_costs = Object.fromEntries(rr.all.map(x => [x.key, Math.round(x.total)]));
   }

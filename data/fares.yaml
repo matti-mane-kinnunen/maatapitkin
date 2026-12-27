@@ -35,6 +35,15 @@ separate:
   # routes, March-July 2026, booked 1-3 days ahead: train median 11.3 ct/km, FlixBus 6.7 ct/km (~0.6).
   # Germany only; read 12.12.2026.
   bus_factor: 0.6
+  # Tickets bought late - the day before or on the day (IDEA-34, D-85): every separate ticket times this,
+  # against the cheapest advance fares the rates are made of. Matti 27.12.2026: x2. What it rests on
+  # (read 27.12.2026): Greenpeace's sheet, 2-7 days ahead / a month ahead x1.22 (our soon_factor);
+  # priceoftravel.com's sample of 15 routes (March 2014): a week ahead x1.18, the next day x1.71 of a
+  # month ahead and x2.21 of three months ahead (medians); UTK, Poland's rail regulator (Feb 2026, as
+  # reported by railmarket.com): Warsaw - Krakow EUR 4.1 -> 13.6 per 100 km, 30 days -> 1 day ahead (x3.3).
+  late_factor: 2
+  # ... and how far the page looks for the break-even (the factor from which a pass is the cheapest): the UTK figure
+  late_high: 3.3
   # By hand, before the generated rates (fares_rates.yaml): countries Greenpeace has no routes for.
   # Morocco: Tanger - Casablanca EUR 25, Tanger - Marrakech EUR 50 (Matti, 13.12.2026) = 0.071 and 0.081
   # EUR/km on our distances.
@@ -53,6 +62,13 @@ passes:
   - {name: "Flexi 7 days in 1 month",  days: 7,  window: 1m, price: 381, youth: 286, senior: 343}
   - {name: "Flexi 10 days in 2 months", days: 10, window: 2m, price: 447, youth: 335, senior: 402}
   - {name: "Flexi 15 days in 2 months", days: 15, window: 2m, price: 553, youth: 415, senior: 498}
+  # Interrail Global Plus Pass (beta; IDEA-33, D-84): a Flexi pass with most seat reservations included when
+  # they are booked through Interrail, and 3 credits for the dear ones (`plus:` in the rules below). Prices:
+  # the Interrail shop, Matti's screenshots 27.12.2026 - the Flexi price + EUR 99 in every age group.
+  # What it includes: plus.interrail.com/en/global-plus-pass and the Plus Pass purchase conditions (v4,
+  # 1.5.2026), read 27.12.2026. A child (4-11) is not free on a Plus Pass (about EUR 99) - not counted here.
+  - {name: "Plus Pass (beta) 5 days in 1 month", days: 5, window: 1m, plus: true, credits: 3, price: 417, youth: 338, senior: 385}
+  - {name: "Plus Pass (beta) 7 days in 1 month", days: 7, window: 1m, plus: true, credits: 3, price: 480, youth: 385, senior: 442}
   - {name: "15 days continuous",       window: 15d, price: 476, youth: 357, senior: 428}
   - {name: "22 days continuous",       window: 22d, price: 586, youth: 440, senior: 527}
   - {name: "1 month continuous",       window: 1m,  price: 696, youth: 522, senior: 626}
@@ -65,44 +81,54 @@ passes:
 # cover: pass (covered; fee = reservation, a number or [low, high]; optional ones are left out) or
 # none (not covered: shown as "not included" with an estimate). Buses and ferries are `none`
 # unless a rule says otherwise. Fees: interrail.com reservation-fee pages, read 11.12.2026.
+# plus (D-84): what a Plus Pass does to the fee. 0: the reservation is included; 1 (or 2): included for
+# that many of the pass's credits; no `plus`: nothing - the fee is paid as with any pass (night-train
+# berths, and trains Interrail's own system cannot reserve: Portugal, Norway, Croatia and Romania inland ...).
+# From Interrail's table of carriers and credits (27.12.2026): Eurostar, ICE Germany - France, EuroCity
+# Switzerland - Italy and SNCF's international trains 1 credit; Nightjet and European Sleeper seats and
+# SNCF's trains inside France "0 or 1, depending on demand" - seats counted as 1, France as included
+# (Matti 27.12.2026); OEBB, DB, Trenitalia, RENFE, SJ, MAV, SBB ... no credits. A fee that is a guess
+# "as" another train's (the TGV inside Italy as Frecciarossa, TGV Lyria inside Switzerland as Paris -
+# Switzerland) takes that train's `plus` too.
 rules:
   # Morocco: not in Interrail (Matti, 12.12.2026) - trains there are "not included", priced as separate tickets
   - {countries: [MA, MA], cover: none}
   # OUIGO Train Classique Paris - Brussels: not open to pass holders (interrail.com, trains in Belgium; Matti 17.12.2026)
   - {service: "^OUIGO_TC|OUIGO Train Classique", countries: [FR, BE], cover: none}
   # Eurostar (compulsory). Eurostars are "EST ..." in our data; "ES" and "ES 4xx" are European Sleeper (13.12. / 17.12.2026)
-  - {service: "^(EST\\b|EUROSTAR)", countries: [GB, "*"], fee: 35}
-  - {service: "^(EST\\b|EUROSTAR)", countries: [BE, FR], fee: 27}
-  - {service: "^(EST\\b|EUROSTAR)", countries: [BE, NL], fee: 22}
-  - {service: "^(EST\\b|EUROSTAR)", countries: [BE, DE], fee: 27}
-  - {service: "^(EST\\b|EUROSTAR)", fee: 32}                      # Paris - Amsterdam / Cologne
+  - {service: "^(EST\\b|EUROSTAR)", countries: [GB, "*"], fee: 35, plus: 1}
+  - {service: "^(EST\\b|EUROSTAR)", countries: [BE, FR], fee: 27, plus: 1}
+  - {service: "^(EST\\b|EUROSTAR)", countries: [BE, NL], fee: 22, plus: 1}
+  - {service: "^(EST\\b|EUROSTAR)", countries: [BE, DE], fee: 27, plus: 1}
+  - {service: "^(EST\\b|EUROSTAR)", fee: 32, plus: 1}                      # Paris - Amsterdam / Cologne
   # TGV and other French high-speed trains (compulsory)
-  - {service: "^TGV", countries: [FR, IT], fee: 31}
-  - {service: "^TGV", countries: [IT, IT], fee: 13}                                       # the Paris - Milan TGV inside Italy (Turin - Milan): reservation needed (Matti 17.12.2026); fee a guess, as Frecciarossa
-  - {service: "^TGV", countries: [CH, CH], fee: 29}                                       # TGV Lyria inside Switzerland (Zürich - Basel): reservation needed (Matti 17.12.2026); fee a guess, as Paris - Switzerland
-  - {service: "^(TGV|ICE)", countries: [FR, DE], fee: 19}
-  - {service: "^TGV", countries: [FR, CH], fee: 29}                              # TGV Lyria
-  - {service: "^TGV", countries: [FR, ES], fee: 35}
-  - {service: "^TGV", countries: [FR, BE], fee: 20}
-  - {service: "^TGV", countries: [FR, LU], fee: 20}                              # placeholder: as to Brussels
-  - {service: "^(TGV|OUIGO|ICE)", countries: [FR, FR], fee: [10, 20]}           # ICE: Frankfurt - Marseille inside France, as a TGV (assumed; check_reservations.py 17.12.2026)
+  - {service: "^TGV", countries: [FR, IT], fee: 31, plus: 1}
+  - {service: "^TGV", countries: [IT, IT], fee: 13, plus: 0}                                       # the Paris - Milan TGV inside Italy (Turin - Milan): reservation needed (Matti 17.12.2026); fee a guess, as Frecciarossa
+  - {service: "^TGV", countries: [CH, CH], fee: 29, plus: 1}                                       # TGV Lyria inside Switzerland (Zürich - Basel): reservation needed (Matti 17.12.2026); fee a guess, as Paris - Switzerland
+  - {service: "^(TGV|ICE)", countries: [FR, DE], fee: 19, plus: 1}
+  - {service: "^TGV", countries: [FR, CH], fee: 29, plus: 1}                              # TGV Lyria
+  - {service: "^TGV", countries: [FR, ES], fee: 35, plus: 1}
+  - {service: "^TGV", countries: [FR, BE], fee: 20, plus: 1}
+  - {service: "^TGV", countries: [FR, LU], fee: 20, plus: 1}                              # placeholder: as to Brussels
+  - {service: "^(TGV|ICE)", countries: [FR, FR], fee: [10, 20], plus: 0}        # ICE: Frankfurt - Marseille inside France, as a TGV (assumed; check_reservations.py 17.12.2026)
+  - {service: "^OUIGO", countries: [FR, FR], fee: [10, 20]}                      # as before, but no `plus`: whether a Plus Pass can reserve an OUIGO is not checked (27.12.2026)
   # Italy, Spain (compulsory)
-  - {service: "^(FR|FA)\\b|^FR ?\\d|^Frecciarossa", fee: 13}
-  - {service: "^FB\\b|^FB ?\\d|^Frecciabianca", fee: 10}
-  - {service: "(^|/ ?)AVE\\b", fee: 10}                                          # AVE 10, also France - Spain "AVE INT" (Matti 13.12.2026)
-  - {service: "^(EUROMED|Alvia|ALVIA|Avant|AVANT|AVLO?\\b)", countries: [ES, ES], fee: 10}  # assumed as AVE (not checked); "AVL 4121" (Avlo) as bahn.de writes it
+  - {service: "^(FR|FA)\\b|^FR ?\\d|^Frecciarossa", fee: 13, plus: 0}
+  - {service: "^FB\\b|^FB ?\\d|^Frecciabianca", fee: 10, plus: 0}
+  - {service: "(^|/ ?)AVE\\b", fee: 10, plus: 0}                                          # AVE 10, also France - Spain "AVE INT" (Matti 13.12.2026)
+  - {service: "^(EUROMED|Alvia|ALVIA|Avant|AVANT|AVLO?\\b)", countries: [ES, ES], fee: 10, plus: 0}  # assumed as AVE (not checked); "AVL 4121" (Avlo) as bahn.de writes it
   # Spain, Portugal, Italy, France, Sweden, Croatia: compulsory seat reservations (Matti 13.12.2026)
-  - {service: "^(Intercity|IC\\b|A ?\\d|Renfe|IR\\b)", countries: [ES, ES], fee: 5}     # Renfe Intercity, Media Distancia ...
+  - {service: "^(Intercity|IC\\b|A ?\\d|Renfe|IR\\b)", countries: [ES, ES], fee: 5, plus: 0}     # Renfe Intercity, Media Distancia ...
   - {service: "^(AP|IC)\\b", countries: [PT, "*"], fee: 5}                                  # Alfa Pendular, Intercidades (also to Vigo / Santiago)
-  - {service: "^EC\\b", countries: [IT, IT], fee: 10}                                     # EuroCity inside Italy, e.g. Venice - Verona on the Geneva / Zürich trains (rail.cc: EUR 10; 17.12.2026)
-  - {service: "^(RJX?|ECB?|Railjet)\\b", countries: [AT, IT], fee: 5.5}                   # Brenner Railjet / EuroCity Munich - Innsbruck - Verona - Bologna: reservation optional, supplement EUR 5.50 (interrail.com; Matti 21.12.2026)
-  - {service: "^(RJX?|ECB?|Railjet)\\b", countries: [DE, IT], fee: 5.5}                   # the same, Munich - Verona
-  - {service: "^EC\\b", countries: [CH, IT], fee: [13, 17]}                              # EuroCity Switzerland - Italy (Milan - Zürich / Basel / Geneva / Lugano): interrail.com EUR 13-17 (17.12.2026)
-  - {service: "^IC\\b", countries: [IT, IT], fee: 3}                                       # Intercity (not ICN - a night train)
-  - {service: "^ICN\\b", countries: [IT, IT], night: false, fee: 3}                       # Intercity Notte on a day leg (Ancona - Foggia ...): a seat, EUR 3 (everyrail.com, Interrail fees June 2026; 17.12.2026)
-  - {service: "^IC\\b", countries: [FR, FR], fee: 10}                                      # Intercités
-  - {service: "^ICN\\b", countries: [FR, FR], night: false, fee: 10}                      # Intercités de Nuit on a day leg (Marseille - Nice): EUR 10, as Intercités (Matti's guess, 17.12.2026)
-  - {service: "^X2", countries: [SE, "*"], fee: 7}                                         # SJ X2 (high-speed)
+  - {service: "^EC\\b", countries: [IT, IT], fee: 10, plus: 0}                                     # EuroCity inside Italy, e.g. Venice - Verona on the Geneva / Zürich trains (rail.cc: EUR 10; 17.12.2026)
+  - {service: "^(RJX?|ECB?|Railjet)\\b", countries: [AT, IT], fee: 5.5, plus: 0}                   # Brenner Railjet / EuroCity Munich - Innsbruck - Verona - Bologna: reservation optional, supplement EUR 5.50 (interrail.com; Matti 21.12.2026)
+  - {service: "^(RJX?|ECB?|Railjet)\\b", countries: [DE, IT], fee: 5.5, plus: 0}                   # the same, Munich - Verona
+  - {service: "^EC\\b", countries: [CH, IT], fee: [13, 17], plus: 1}                              # EuroCity Switzerland - Italy (Milan - Zürich / Basel / Geneva / Lugano): interrail.com EUR 13-17 (17.12.2026)
+  - {service: "^IC\\b", countries: [IT, IT], fee: 3, plus: 0}                                       # Intercity (not ICN - a night train)
+  - {service: "^ICN\\b", countries: [IT, IT], night: false, fee: 3, plus: 0}                       # Intercity Notte on a day leg (Ancona - Foggia ...): a seat, EUR 3 (everyrail.com, Interrail fees June 2026; 17.12.2026)
+  - {service: "^IC\\b", countries: [FR, FR], fee: 10, plus: 0}                                      # Intercités
+  - {service: "^ICN\\b", countries: [FR, FR], night: false, fee: 10, plus: 0}                      # Intercités de Nuit on a day leg (Marseille - Nice): EUR 10, as Intercités (Matti's guess, 17.12.2026)
+  - {service: "^X2", countries: [SE, "*"], fee: 7, plus: 0}                                         # SJ X2 (high-speed)
   - {service: "^ICE? ?52\\d|^ICN", countries: [HR, HR], fee: 4}                             # Zagreb - Split tilting train: a few euros (Interrail Facebook group, Matti 21.12.2026; was EUR 40)
   # Caledonian Sleeper London - Scotland ("CS...."): a seat is free, but we count a Classic Room, GBP 145 = about EUR 170
   # (interrail.com) - with only a seat, faster day trains are the better choice (Matti 17.12.2026)
@@ -119,13 +145,13 @@ rules:
   # The same night trains on a short leg in the evening or early morning (Düsseldorf - Duisburg, Brussels - Liège,
   # Innsbruck - Zürich): a seat, compulsory. Nightjet / EuroNight EUR 14 (nightjet.com, "all other Nightjets"),
   # European Sleeper EUR 11-21 (interrail.com) (check_reservations.py, 17.12.2026)
-  - {service: "^(NJ|EN)\\b|Nightjet|EuroNight", fee: 14}
-  - {service: "European Sleeper|^ES( ?4\\d\\d)?$", fee: [11, 21]}   # "ES" alone from Transitous, "ES 452" by hand
+  - {service: "^(NJ|EN)\\b|Nightjet|EuroNight", fee: 14, plus: 1}
+  - {service: "European Sleeper|^ES( ?4\\d\\d)?$", fee: [11, 21], plus: 1}   # "ES" alone from Transitous, "ES 452" by hand
   - {service: "^NT$", countries: [SE, "*"], fee: 18.5}                                   # RDC EuroNight Berlin / Hamburg - Stockholm ("NT" in the data) on a day leg: seat EUR 18.50 (interrail.com, 17.12.2026)
   # Hungary: InterCity seat reservation EUR 3, a night train EUR 40 (Matti 13.12.2026); Norway: EUR 9 (Matti) -
   # after the night trains above, so Norway's night trains F4-F6 keep the berth
   - {service: "InterCity|^IC\\b|^EN", countries: [HU, "*"], night: true, fee: night_berth}
-  - {service: "InterCity|^IC\\b", countries: [HU, "*"], fee: 3}
+  - {service: "InterCity|^IC\\b", countries: [HU, "*"], fee: 3, plus: 0}
   - {service: "^F\\d", countries: ["NO", "NO"], fee: 9}   # "NO" quoted: unquoted YAML reads it as false
   # Romania: InterCity and InterRegio (also IR-N) - a seat reservation is compulsory, about EUR 1, made at the
   # station (Seat61, via Matti 16.12.2026; found by check_reservations.py)
@@ -135,4 +161,4 @@ rules:
   # Not covered by Interrail
   - {service: "^(Flix|FLX|Lux|Kamil|Ecolines|Coach)", cover: none}     # FLX10/20/30: FlixTrain, excluded (interrail.com railway companies, Germany; 17.12.2026)
   # Swedish trains with only a number (mostly SJ long-distance, many X2): EUR 7 as X2 (Matti 13.12.2026: close enough)
-  - {service: "^\\d+$", countries: [SE, SE], fee: 7}
+  - {service: "^\\d+$", countries: [SE, SE], fee: 7, plus: 0}

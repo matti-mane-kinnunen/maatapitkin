@@ -10,7 +10,7 @@ howto_3: "<b>Korjaa oikealla olevaa listaa</b>, jos suunnittelija ymmärsi jotai
 howto_4: "<b>Valitse öiden määrä</b> kussakin kaupungissa <b>+</b>- ja <b>–</b>-napeilla. Nolla yötä tarkoittaa, että vain vaihdat junaa jäämättä kaupunkiin."
 howto_5: "<b>Aseta, milloin lähdet kustakin kaupungista.</b> Myöhäisempi lähtö tuo joskus esiin yöjunan."
 howto_6: "<b>Valitse, miten matkustat:</b> sallitaanko <b>yöjunat</b>, vältetäänkö laivoja valinnalla <b>Ei laivoja</b> (esimerkiksi Balkanille maitse eikä Anconan tai Barin kautta) ja saavatko <b>nopeammat bussit</b> korvata junan, kun bussi on nopeampi."
-howto_7: "<b>Kerro, missä asut</b> (<b>Asuinmaa</b>), niin saat Interrail-hinnat. Alle 28 tai yli 60? Valitse <b>Nuori</b> tai <b>Seniori</b> kohdasta <b>Matkustaja</b>."
+howto_7: "<b>Kerro, missä asut</b> (<b>Asuinmaa</b>), niin saat Interrail-hinnat. Alle 28 tai yli 60? Valitse <b>Nuori</b> tai <b>Seniori</b> kohdasta <b>Matkustaja</b>. Ostatko liput vasta viime hetkellä? Valitse <b>myöhään</b> kohdasta <b>Liput ostetaan</b>."
 howto_8: '<b>Klikkaa "Suunnittele matka".</b> Saat reitin kartalle, aikataulun päivä päivältä ja arvion siitä, mikä Interrail-passi on edullisin – vai ovatko erilliset liput halvempia.'
 howto_note: "Suunnittelija antaa luonnoksen, ei varausta: tarkista junat ja osta liput juna-, laiva- ja bussiyhtiöiltä."
 q_ph: "Kirjoita englanniksi, esim. From Stockholm to London via Amsterdam, Lyon and Paris and back"
@@ -124,7 +124,7 @@ how_pass: "Passien hinnat: Interrail Global Passin listahinnat 2026, {who}, 2. l
 how_sep_simple: "Erilliset liput: noin {per100} sadalta kilometriltä, näytetään ×{low}–×{high}. Todelliset hinnat vaihtelevat paljon enemmän – tarkista ennen ostoa."
 how_sep_1: "Erilliset liput: kilometrikeskihinnat lähteestä "
 how_sep_2: " (halvimmat junaliput {n} heidän reitiltään, varattu kuukausi tai enemmän etukäteen) – maan sisällä maan oma keskiarvo, rajan yli kahden maan keskiarvo; matka: linnuntie × {rf}. Laivat: kuin juna samalla matkalla, lisäksi {hotel} jokaisesta yöstä laivalla. Bussit: ×{bf} junan hinnasta (kaukobussit maksavat Saksassa noin 60 % junan kilometrihinnasta: "
-how_sep_3: "). Junat viikon sisällä tästä päivästä: ×{soon} (ostettu myöhään){used}. Näytetään ×{low}–×{high}, kuten heidän hintansa vaihtelevat.{trav} Todelliset hinnat vaihtelevat enemmän – tarkista ennen ostoa. Kiitos, Greenpeace!"
+how_sep_3: "). Junat viikon sisällä tästä päivästä: ×{soon} (ostettu muutamaa päivää ennen){used}. Näytetään ×{low}–×{high}, kuten heidän hintansa vaihtelevat.{trav} Todelliset hinnat vaihtelevat enemmän – tarkista ennen ostoa. Kiitos, Greenpeace!"
 how_sep_used: " – käytetty yllä"
 how_sep_trav: " {who}: ×{x} aikuisen hinnasta – karkea arviomme; tavallisten lippujen alennukset vaihtelevat maittain ja vaativat usein alennuskortin."
 how_fastbus: "Nopeammat bussit (pois päältä, ellei valittu): bussit, joiden reitillä kulkee myös juna mutta bussi on paljon nopeampi, kuten Vitoria-Gasteiz – Bilbao tai Tallinna – Riika – Vilna – Varsova. Kun ne on valittu, matka käyttää niitä, jos ne vievät perille aiemmin."
@@ -169,3 +169,18 @@ link_copied: "Linkki kopioitu"
 station_change: "{place}: vaihdat asemaa – suunnitelmassa on vähintään {min} min."
 tt_change: "Matkasi osuu vuosittaisen aikataulumuutoksen ({date}) jälkeen. Ajat ovat nykyisestä aikataulusta – tarkista junat lähempänä matkaa."
 tt_far: "Matkaan on yli kaksi kuukautta. Aikataulut voivat vielä muuttua – tarkista junat lähempänä matkaa."
+
+# tickets bought early or late (IDEA-34, D-85) and the Plus Pass (IDEA-33, D-84) (Matti, 27.12.2026)
+lbl_buy: "Liput ostetaan"
+buy_early: "ajoissa (kuukausi tai enemmän ennen)"
+buy_late: "myöhään (edellisenä tai samana päivänä)"
+when_pass: "Passi on halvin vaihtoehto, ostitpa liput ajoissa tai myöhään."
+when_tickets: "Erilliset liput ovat halvin vaihtoehto myöhään ostettuinakin (noin ×{late} halvimmista hinnoista)."
+when_break_far: "Passi kannattaisi vasta, jos liput maksaisivat yli ×{k} halvimmista hinnoista."
+when_depends: "Riippuu siitä, milloin ostat liput. Ajoissa ostettuna: {a}, noin {ea}. Myöhään ostettuna: {b}, noin {lb}."
+when_break: "Passi kannattaa, kun liput maksavat yli ×{k} halvimmista hinnoista."
+how_buy: "Myöhään (edellisenä päivänä tai matkapäivänä) ostetut liput: jokainen erillinen lippu ×{late} halvimmasta ennakkohinnasta. Se on tulkintamme julkaistuista hintaotoksista – noin ×1,2 viikkoa ennen, ×1,7–2,2 edellisenä päivänä, joillakin reiteillä ×3 tai enemmän – joten laskemme myös kannattavuusrajan: kuinka paljon halvimpia hintoja kalliimpia lippujen pitää olla, ennen kuin passi on tämän matkan halvin vaihtoehto."
+how_plus: "Plus Pass (Interrailin beta-tuote, 2026): Global Pass 5 tai 7 matkapäivälle, jossa useimmat paikkavaraukset sisältyvät hintaan, kun ne varataan Interrailin kautta. Kalleimmat – Eurostar, rajan ylittävät TGV:t, ICE Saksan ja Ranskan välillä, EuroCity-junat Sveitsin ja Italian välillä, yöjunien istumapaikat – vievät kukin yhden passin kolmesta krediitistä; sen jälkeen ne maksetaan tavalliseen tapaan. Ranskan sisäiset ruuhkajunat voivat myös viedä krediitin; laskemme ne sisältyviksi. Eivät sisälly: yöjunien vuodepaikat eivätkä junat, joita Interrail ei itse voi varata (mm. Portugalissa, Norjassa, Kroatiassa ja Romaniassa). Rivi näytetään vain, kun passi säästäisi tällä matkalla varausmaksun."
+plus_incl: {one: "{n} paikkavaraus sisältyy", other: "{n} paikkavarausta sisältyy"}
+plus_credits: "{used}/{of} krediittiä käytetty"
+plus_paid: {one: "{n} varaus maksettava", other: "{n} varausta maksettava"}

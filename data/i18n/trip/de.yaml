@@ -10,7 +10,7 @@ howto_3: "<b>Passe die Liste rechts an</b>, wenn der Planer etwas falsch verstan
 howto_4: "<b>Wähle die Nächte</b> in jeder Stadt mit <b>+</b> und <b>–</b>. Null Nächte heißt, du fährst nur durch und steigst um, ohne zu bleiben."
 howto_5: "<b>Lege fest, wann du jede Stadt verlässt.</b> Eine spätere Abfahrt bringt manchmal einen Nachtzug."
 howto_6: "<b>Wähle, wie du reist:</b> ob <b>Nachtzüge</b> erlaubt sind, ob Fähren mit <b>Keine Fähren</b> vermieden werden (zum Beispiel auf dem Landweg auf den Balkan statt über Ancona oder Bari) und ob <b>schnellere Busse</b> den Zug ersetzen dürfen, wo der Bus schneller ist."
-howto_7: "<b>Sag uns, wo du wohnst</b> (<b>Ich wohne in</b>), für die Interrail-Preise. Unter 28 oder ab 60? Wähle <b>Jugend</b> oder <b>Senior</b> unter <b>Reisende/r</b>."
+howto_7: "<b>Sag uns, wo du wohnst</b> (<b>Ich wohne in</b>), für die Interrail-Preise. Unter 28 oder ab 60? Wähle <b>Jugend</b> oder <b>Senior</b> unter <b>Reisende/r</b>. Kaufst du die Tickets erst in letzter Minute? Wähle <b>spät</b> unter <b>Tickets gekauft</b>."
 howto_8: '<b>Klicke auf „Reise planen“.</b> Du bekommst die Route auf der Karte, einen Fahrplan Tag für Tag und eine Schätzung, welcher Interrail-Pass am günstigsten ist – oder ob Einzeltickets billiger sind.'
 howto_note: "Der Planer liefert eine Skizze, keine Buchung: prüfe die Züge und kaufe Tickets bei den Bahn-, Fähr- und Busunternehmen."
 q_ph: "Auf Englisch schreiben, z. B. From Stockholm to London via Amsterdam, Lyon and Paris and back"
@@ -124,7 +124,7 @@ how_pass: "Passpreise: Listenpreise des Interrail Global Pass 2026, {who}, 2. Kl
 how_sep_simple: "Einzeltickets: etwa {per100} pro 100 km, angezeigt von ×{low} bis ×{high}. Echte Preise schwanken viel stärker – prüfe vor dem Kauf."
 how_sep_1: "Einzeltickets: durchschnittliche Kilometerpreise aus "
 how_sep_2: " (die günstigsten Bahnpreise auf {n} ihrer Strecken, einen Monat oder mehr im Voraus gebucht) – innerhalb eines Landes dessen eigener Durchschnitt, über eine Grenze der Durchschnitt beider Länder; Entfernung: Luftlinie × {rf}. Fähren: wie ein Zug auf derselben Strecke, plus {hotel} für jede Nacht an Bord. Busse: ×{bf} des Zugpreises (Fernbusse kosten in Deutschland etwa 60 % des Zuges pro km: "
-how_sep_3: "). Züge innerhalb einer Woche ab heute: ×{soon} (spät gekauft){used}. Angezeigt von ×{low} bis ×{high}, so wie ihre Preise streuen.{trav} Echte Preise schwanken stärker – prüfe vor dem Kauf. Danke, Greenpeace!"
+how_sep_3: "). Züge innerhalb einer Woche ab heute: ×{soon} (wenige Tage vorher gekauft){used}. Angezeigt von ×{low} bis ×{high}, so wie ihre Preise streuen.{trav} Echte Preise schwanken stärker – prüfe vor dem Kauf. Danke, Greenpeace!"
 how_sep_used: " – oben verwendet"
 how_sep_trav: " {who}: ×{x} des Erwachsenenpreises – unsere grobe Schätzung; Ermäßigungen auf normale Tickets sind je nach Land verschieden und brauchen oft eine Bahncard o. Ä."
 how_fastbus: "Schnellere Busse (aus, wenn nicht angekreuzt): Busse, wo auch ein Zug fährt, der Bus aber viel schneller ist, etwa Vitoria-Gasteiz – Bilbao oder Tallinn – Riga – Vilnius – Warschau. Angekreuzt nutzt die Reise sie, wenn du damit früher ankommst."
@@ -169,3 +169,18 @@ link_copied: "Link kopiert"
 station_change: "In {place} wechselst du den Bahnhof – der Plan lässt mindestens {min} Min."
 tt_change: "Deine Reise liegt nach dem jährlichen Fahrplanwechsel am {date}. Die Zeiten stammen aus dem aktuellen Fahrplan – prüfe die Züge näher am Reisetermin."
 tt_far: "Bis zur Reise sind es mehr als zwei Monate. Fahrpläne ändern sich noch – prüfe die Züge näher am Reisetermin."
+
+# tickets bought early or late (IDEA-34, D-85) and the Plus Pass (IDEA-33, D-84) (Matti, 27.12.2026)
+lbl_buy: "Tickets gekauft"
+buy_early: "früh (einen Monat oder mehr vorher)"
+buy_late: "spät (am Vortag oder am Reisetag)"
+when_pass: "Ein Pass ist die günstigste Möglichkeit, ob du die Tickets früh oder spät kaufst."
+when_tickets: "Einzeltickets sind die günstigste Möglichkeit, selbst spät gekauft (etwa ×{late} der günstigsten Preise)."
+when_break_far: "Ein Pass würde sich erst lohnen, wenn die Tickets mehr als ×{k} der günstigsten Preise kosteten."
+when_depends: "Es hängt davon ab, wann du die Tickets kaufst. Früh gekauft: {a}, etwa {ea}. Spät gekauft: {b}, etwa {lb}."
+when_break: "Ein Pass lohnt sich, sobald die Tickets mehr als ×{k} der günstigsten Preise kosten."
+how_buy: "Spät gekaufte Tickets (am Vortag oder am Reisetag): jedes Einzelticket ×{late} des günstigsten Vorverkaufspreises. Das ist unsere Lesart veröffentlichter Preisstichproben – etwa ×1,2 eine Woche vorher, ×1,7–2,2 am Vortag, ×3 oder mehr auf manchen Strecken –, deshalb rechnen wir auch die Schwelle aus: um wie viel teurer als die günstigsten Preise die Tickets sein müssen, bevor ein Pass für diese Reise die günstigste Möglichkeit ist."
+how_plus: "Plus Pass (ein Beta-Produkt von Interrail, 2026): ein Global Pass für 5 oder 7 Reisetage, bei dem die meisten Sitzplatzreservierungen inklusive sind, wenn du sie über Interrail buchst. Die teuersten – Eurostar, TGV über eine Grenze, der ICE zwischen Deutschland und Frankreich, EuroCity-Züge zwischen der Schweiz und Italien, Sitzplätze in Nachtzügen – kosten je einen seiner drei Credits; danach zahlst du sie wie üblich. Volle Züge innerhalb Frankreichs können auch einen Credit kosten; wir rechnen sie als inklusive. Nicht inklusive: Schlafplätze in Nachtzügen und Züge, die Interrail nicht selbst reservieren kann (u. a. in Portugal, Norwegen, Kroatien und Rumänien). Die Zeile erscheint nur, wenn der Pass auf dieser Reise eine Reservierungsgebühr sparen würde."
+plus_incl: {one: "{n} Reservierung inklusive", other: "{n} Reservierungen inklusive"}
+plus_credits: "{used} von {of} Credits genutzt"
+plus_paid: {one: "{n} Reservierung zu zahlen", other: "{n} Reservierungen zu zahlen"}

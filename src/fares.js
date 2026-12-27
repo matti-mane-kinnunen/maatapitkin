@@ -25,7 +25,9 @@ function windowEnd(n, w) {
 }
 const range = (v, cfg) => v == null ? null : Array.isArray(v) ? v : v === "night_berth" ? [cfg.separate.night_berth, cfg.separate.night_berth] : [v, v];
 
-/* What a pass does for one leg: {cover: "pass" | "none" | "skip", fee: [low, high] | null, unknownFee} */
+/* What a pass does for one leg: {cover: "pass" | "none" | "skip", fee: [low, high] | null, unknownFee, berth, plus}.
+   plus (the rule's `plus`, D-84): what an Interrail Plus Pass does to the fee - 0: included, n: included
+   for n of the pass's credits, undefined: nothing, the fee is paid as with any pass. */
 function classify(leg, places, cfg) {
   if (leg.mode === "local") return { cover: "skip", fee: null };
   const a = (places[leg.frm] || {}).country, b = (places[leg.to] || {}).country, svc = String(leg.service || "");
@@ -40,7 +42,7 @@ function classify(leg, places, cfg) {
     }
     if (r.cover === "none") return { cover: "none", fee: null };
     if ((leg.mode || "train") !== "train" && !r.cover) break;     // a rule for trains never covers a bus or ferry
-    return { cover: "pass", fee: range(r.fee, cfg) || [0, 0], unknownFee: r.fee === null, berth: r.fee === "night_berth" };
+    return { cover: "pass", fee: range(r.fee, cfg) || [0, 0], unknownFee: r.fee === null, berth: r.fee === "night_berth", plus: r.plus ?? undefined };
   }
   if ((leg.mode || "train") !== "train") return { cover: "none", fee: null };
   return { cover: "pass", fee: [0, 0] };
@@ -60,13 +62,14 @@ function rate(ca, cb, cfg) {
 }
 
 /* The separate-ticket price of a leg: [low, typical, high]. soon: the train leaves within
-   rates.soon_days of today (bought late: rates.soon_factor dearer). factor: the traveller's
-   (cfg.travellers[...].separate), on the ticket, not on a berth. A bus: x cfg.separate.bus_factor.
+   rates.soon_days of today (bought a few days ahead: rates.soon_factor dearer). late: every ticket
+   times this instead (tickets bought the day before or on the day, D-85; 0: not asked). factor: the
+   traveller's (cfg.travellers[...].separate), on the ticket, not on a berth. A bus: x cfg.separate.bus_factor.
    A night ferry: + cfg.hotel_night for each night on board. */
-function separatePrice(leg, places, cfg, berth = false, soon = false, factor = 1) {
+function separatePrice(leg, places, cfg, berth = false, soon = false, factor = 1, late = 0) {
   // a berth only on the trains the night-train rule names (a seat train running at night has none)
   const s = cfg.separate, r = cfg.rates, a = places[leg.frm], b = places[leg.to];
-  const f = (soon && r ? r.soon_factor : 1) * (leg.mode === "bus" ? s.bus_factor ?? 1 : 1);   // a bus: cheaper than a train
+  const f = (late || (soon && r ? r.soon_factor : 1)) * (leg.mode === "bus" ? s.bus_factor ?? 1 : 1);   // a bus: cheaper than a train
   // a night on a ferry (night flag): a cabin or a hotel night's worth, cfg.hotel_night (Matti, 12.12.2026)
   // - one for each night on board: the midnights it sails through, at least one (Portsmouth - Bilbao: two)
   const onBoard = leg.timed && leg.dep != null ? Math.max(1, Math.floor((leg.dep + leg.duration) / DAY)) : 1;
@@ -78,15 +81,18 @@ function separatePrice(leg, places, cfg, berth = false, soon = false, factor = 1
 /* steps: Router.trip's steps; startDay: the router's startDay; residence: a country code;
    today: today's day number (as startDay), for the bought-late factor (null: none);
    traveller: a key of cfg.travellers (adult, youth, senior) - the pass price and the separate-ticket factor.
+   buy (D-85): "early" - the cheapest advance fares, as the rates are (trains within a week of today x
+   soon_factor); "late" - every ticket x cfg.separate.late_factor; a number - every ticket x it (verdict()).
    Returns {legs, days, uncovered, separateOnly, options, best, close, notes}. */
-function analyse(steps, places, cfg, startDay, residence, today = null, traveller = "adult") {
+function analyse(steps, places, cfg, startDay, residence, today = null, traveller = "adult", buy = "early") {
   const factor = ((cfg.travellers || {})[traveller] || {}).separate ?? 1;
+  const late = buy === "late" ? (cfg.separate || {}).late_factor ?? 1 : typeof buy === "number" ? buy : 0;
   const legs = steps.filter(s => s.kind === "leg").map(s => {
     const c = classify(s.leg, places, cfg);
     const dep = places[s.leg.frm] || {}, arr = places[s.leg.to] || {}, day = startDay + fdiv(s.dep, DAY);
-    const soon = today != null && cfg.rates != null && day - today < cfg.rates.soon_days;
+    const soon = !late && today != null && cfg.rates != null && day - today < cfg.rates.soon_days;
     return { from: s.leg.frm, to: s.leg.to, service: s.leg.service, mode: s.leg.mode || "train", night: !!s.leg.night,
-             day, dep: s.dep, soon, ...c, price: separatePrice(s.leg, places, cfg, c.berth, soon, factor),
+             day, dep: s.dep, soon, ...c, price: separatePrice(s.leg, places, cfg, c.berth, soon, factor, late),
              home: residence != null && (dep.country === residence || arr.country === residence) };
   });
   const notes = [], noteKeys = [];     // noteKeys: the same notes as text keys for the page (D-79)
@@ -133,29 +139,42 @@ function analyse(steps, places, cfg, startDay, residence, today = null, travelle
   const separateOnly = legs.filter(l => l.cover === "separate");
   const uncovered = legs.filter(l => l.cover === "none");
   const fixed = [sum(separateOnly, l => l.price[0]), sum(separateOnly, l => l.price[1]), sum(separateOnly, l => l.price[2])];
-  const resTyp = d => (d.res[0] + d.res[1]) / 2;
+  const mid = r => (r[0] + r[1]) / 2, fees = ls => [sum(ls, l => l.fee[0]), sum(ls, l => l.fee[1])];
   const options = [];
   options.push({ name: "Separate tickets", kind: "separate", price: 0, covers: [],
                  low: fixed[0] + sum(days, d => d.sep[0]), typical: fixed[1] + sum(days, d => d.sep[1]), high: fixed[2] + sum(days, d => d.sep[2]) });
   const sale = 1 - (cfg.sale_pct || 0) / 100;
   if (days.length) for (const p of cfg.passes || []) {
     const k = p.days || Infinity, price = Math.round((traveller === "adult" ? p.price : p[traveller] ?? p.price) * sale * 100) / 100;
+    // an Interrail Plus Pass (p.plus; beta, D-84): a reservation whose rule says plus: 0 is included; one
+    // with plus: n is included for n of the pass's credits (below: the dearest first); the rest are paid
+    const included = l => !!p.plus && l.plus === 0;
+    const res = d => fees(d.legs.filter(l => !included(l)));
     // best set of days: for each window start, the k days in it that save most (only those that save)
     let best = null;
     for (const s of days) {
       const end = windowEnd(s.day, p.window);
       const inside = days.filter(d => d.day >= s.day && d.day <= end)
-        .map(d => [d, d.sep[1] - resTyp(d)]).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1]).slice(0, k).map(([d]) => d);
-      const gain = sum(inside, d => d.sep[1] - resTyp(d));
+        .map(d => [d, d.sep[1] - mid(res(d))]).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1]).slice(0, k).map(([d]) => d);
+      const gain = sum(inside, d => d.sep[1] - mid(res(d)));
       if (!best || gain > best.gain) best = { covers: inside, gain };
     }
     const cov = new Set(best.covers), rest = days.filter(d => !cov.has(d));
     if (!cov.size) continue;
-    options.push({ name: p.name, kind: p.days ? "flexi" : "continuous", price, covers: best.covers.map(d => d.date).sort(),
-                   paidDays: rest.map(d => d.date),
-                   low: price + sum(best.covers, d => d.res[0]) + sum(rest, d => d.sep[0]) + fixed[0],
-                   typical: price + sum(best.covers, d => resTyp(d)) + sum(rest, d => d.sep[1]) + fixed[1],
-                   high: price + sum(best.covers, d => d.res[1]) + sum(rest, d => d.sep[2]) + fixed[2] });
+    let fee = fees(best.covers.flatMap(d => d.legs).filter(l => !included(l))), plus;
+    if (p.plus) {
+      const on = best.covers.flatMap(d => d.legs).filter(l => l.fee[1] > 0);
+      const free = on.filter(included), spent = spendCredits(on.filter(l => l.plus > 0), p.credits || 0);
+      if (!free.length && !spent.legs.length) continue;      // it includes nothing on this trip: the same pass, dearer
+      fee = [fee[0] - sum(spent.legs, l => l.fee[0]), fee[1] - sum(spent.legs, l => l.fee[1])];
+      plus = { included: free.length + spent.legs.length, credits: spent.used, of: p.credits || 0,
+               paid: on.length - free.length - spent.legs.length };
+    }
+    options.push({ name: p.name, kind: p.plus ? "plus" : p.days ? "flexi" : "continuous", price, covers: best.covers.map(d => d.date).sort(),
+                   paidDays: rest.map(d => d.date), ...(plus ? { plus } : {}),
+                   low: price + fee[0] + sum(rest, d => d.sep[0]) + fixed[0],
+                   typical: price + mid(fee) + sum(rest, d => d.sep[1]) + fixed[1],
+                   high: price + fee[1] + sum(rest, d => d.sep[2]) + fixed[2] });
   }
   options.sort((a, b) => a.typical - b.typical || a.price - b.price);
   // keep only the cheapest pass of each kind that covers the same days (a 7-day pass for 4 days is no news)
@@ -171,6 +190,43 @@ function analyse(steps, places, cfg, startDay, residence, today = null, travelle
            uncoveredEstimate: [sum(uncovered, l => l.price[0]), sum(uncovered, l => l.price[1]), sum(uncovered, l => l.price[2])] };
 }
 
+/* A Plus Pass's credits (D-84): which of the reservations that take credits (leg.plus > 0) to spend
+   them on - the set that saves most, with the fewest credits when two save the same. A trip has a
+   handful of such trains: every set is tried (the dearest twelve, should there ever be more). */
+function spendCredits(legs, credits) {
+  const mid = l => (l.fee[0] + l.fee[1]) / 2, ls = [...legs].sort((a, b) => mid(b) - mid(a)).slice(0, 12);
+  let best = { legs: [], used: 0, saved: 0 };
+  for (let m = 1; m < 1 << ls.length; m++) {
+    const pick = ls.filter((l, i) => m >> i & 1), used = pick.reduce((n, l) => n + l.plus, 0), saved = pick.reduce((n, l) => n + mid(l), 0);
+    if (used <= credits && (saved > best.saved || (saved === best.saved && used < best.used))) best = { legs: pick, used, saved };
+  }
+  return best;
+}
+
+/* Pass or separate tickets - and does it depend on when the tickets are bought? (IDEA-34, D-85)
+   analyse() both ways: early (the cheapest advance fares) and late (x cfg.separate.late_factor).
+   kind: "pass" - a pass is cheapest even against early tickets; "tickets" - separate tickets are
+   cheapest even bought late; "depends" - tickets early, a pass late; null - no pass applies.
+   breakEven: the factor on the cheapest fares from which a pass is the cheapest option (two decimals),
+   looked for up to cfg.separate.late_high; null when a pass wins anyway or never does. A dearer ticket
+   never makes separate tickets better against a pass, so the first such factor is found by halving. */
+function verdict(steps, places, cfg, startDay, residence, today = null, traveller = "adult") {
+  const run = buy => analyse(steps, places, cfg, startDay, residence, today, traveller, buy);
+  const pass = f => !!f.best && f.best.kind !== "separate";
+  const early = run("early"), late = run("late");
+  if (early.options.length < 2 && late.options.length < 2) return { early, late, kind: null, breakEven: null };
+  const kind = pass(early) ? "pass" : pass(late) ? "depends" : "tickets";
+  let breakEven = null;
+  if (kind !== "pass") {
+    const sep = cfg.separate || {};
+    let lo = 1, hi = Math.max(sep.late_high ?? 0, sep.late_factor ?? 1);
+    if (pass(run(hi))) {
+      for (let i = 0; i < 20 && hi - lo > 0.005; i++) { const m = (lo + hi) / 2; if (pass(run(m))) hi = m; else lo = m; }
+      breakEven = Math.round(hi * 100) / 100;
+    }
+  }
+  return { early, late, kind, breakEven };
+}
 
 /* The cheapest route (IDEA-28, Matti 11.12.2026): the same trip worked out a few ways, each priced
    with analyse() - the best ticket option plus the ferries and buses no pass covers - plus
@@ -212,7 +268,7 @@ function extraNights(steps) {
   }
   return n;
 }
-function routes(makeTrip, places, cfg, residence, today = null, traveller = "adult", maxLater = DAY) {
+function routes(makeTrip, places, cfg, residence, today = null, traveller = "adult", maxLater = DAY, buy = "early") {
   const night = cfg.hotel_night ?? 60, all = [];
   let fees = true, nights = true;          // can a variant find anything else? (each one costs a full search)
   for (const v of VARIANTS) {
@@ -226,7 +282,7 @@ function routes(makeTrip, places, cfg, residence, today = null, traveller = "adu
       nights = extraNights(r.steps) > 0;
     }
     if (v.key !== "fastest" && loops(r.steps)) continue;
-    const f = analyse(r.steps, places, cfg, r.startDay, residence, today, traveller);
+    const f = analyse(r.steps, places, cfg, r.startDay, residence, today, traveller, buy);
     const hotels = extraNights(r.steps);
     const sig = legs.map(l => l.leg.idx + "@" + l.dep).join(",");
     if (all.some(x => x.sig === sig)) continue;                 // the same route again
@@ -240,7 +296,7 @@ function routes(makeTrip, places, cfg, residence, today = null, traveller = "adu
   return { fastest, cheapest: ok[0] || null, all };
 }
 
-const API = { classify, separatePrice, rate, analyse, windowEnd, km, VARIANTS, hasFee, extraNights, routes };
+const API = { classify, separatePrice, rate, analyse, verdict, spendCredits, windowEnd, km, VARIANTS, hasFee, extraNights, routes };
 if (typeof module !== "undefined" && module.exports) module.exports = API;
 else root.MPFares = API;
 })(typeof self !== "undefined" ? self : this);

@@ -10,7 +10,9 @@
 # index of the first place that cannot be reached; len(stops) = the end).
 # Fares (src/fares.js): with `fares` (a data/fares.yaml-like table) and `residence`, also
 # pass_days (["day N", ...]), costs ({option name: typical euros, rounded}), best (an option name),
-# separate_only ([[from, to], ...] legs that need their own ticket).
+# separate_only ([[from, to], ...] legs that need their own ticket); `buy: late` prices the tickets as
+# bought late (D-85); verdict (pass / tickets / depends / null) and break_even (F.verdict);
+# plus ({Plus Pass name: [reservations included, credits used, reservations still paid]}, D-84).
 
 - name: chain - one night each, leave 09:00
   legs:
@@ -291,6 +293,142 @@
   traveller: senior
   fares: *ages
   costs: {"Separate tickets": 240, "Flexi 2": 180}
+
+# Tickets bought early or late (IDEA-34, D-85): `buy: late` - every separate ticket x separate.late_factor,
+# a berth not; F.verdict works the trip out both ways. Legs cost their km: A - B 111.2.
+- name: late - every ticket costs late_factor times more, a berth does not
+  legs:
+    - {from: A, to: B, dep: "20:00", arr: "07:00", service: NJ 1, night: true}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  residence: FI
+  buy: late
+  fares: &late
+    separate: {per_km: 1.0, route_factor: 1.0, low: 1.0, high: 1.0, night_berth: 40, late_factor: 2, late_high: 3}
+    passes:
+      - {name: Flexi 2, days: 2, window: 1m, price: 150}
+      - {name: Continuous 15d, window: 15d, price: 500}
+    rules:
+      - {service: "^NJ", night: true, fee: night_berth}
+  costs: {"Separate tickets": 485, "Flexi 2": 190, "Continuous 15d": 540}
+  verdict: pass
+  break_even: null
+
+- name: late - replaces the within-a-week factor, not on top of it
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 7]]
+  residence: FI
+  today: 0
+  buy: late
+  fares:
+    separate: {per_km: 9.0, route_factor: 1.0, low: 1.0, high: 1.0, night_berth: 40, late_factor: 2}
+    passes: []
+    rules: []
+    rates: {all: {domestic: 1.0, cross_border: 1.0}, low: 0.5, high: 2.0, soon_days: 7, soon_factor: 1.5}
+  costs: {"Separate tickets": 445}
+  verdict: null
+
+- name: verdict - separate tickets early, a pass late - it depends, with the break-even
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  residence: FI
+  fares:
+    separate: {per_km: 1.0, route_factor: 1.0, low: 1.0, high: 1.0, night_berth: 40, late_factor: 2, late_high: 3}
+    passes: [{name: Flexi 2, days: 2, window: 1m, price: 333}]
+    rules: []
+  costs: {"Separate tickets": 222, "Flexi 2": 333}
+  best: Separate tickets
+  verdict: depends
+  break_even: 1.5
+
+- name: verdict - separate tickets even bought late, a pass only beyond that
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  residence: FI
+  buy: late
+  fares:
+    separate: {per_km: 1.0, route_factor: 1.0, low: 1.0, high: 1.0, night_berth: 40, late_factor: 2, late_high: 3}
+    passes: [{name: Flexi 2, days: 2, window: 1m, price: 555}]
+    rules: []
+  costs: {"Separate tickets": 445, "Flexi 2": 555}
+  verdict: tickets
+  break_even: 2.5
+
+- name: verdict - separate tickets whenever bought - no break-even up to late_high
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  residence: FI
+  fares:
+    separate: {per_km: 1.0, route_factor: 1.0, low: 1.0, high: 1.0, night_berth: 40, late_factor: 2, late_high: 3}
+    passes: [{name: Flexi 2, days: 2, window: 1m, price: 1000}]
+    rules: []
+  verdict: tickets
+  break_even: null
+
+# Interrail Plus Pass (IDEA-33, D-84): a pass with `plus: true` and `credits`; a rule's `plus: 0` - the
+# reservation is included; `plus: n` - included for n credits; no `plus` - paid as with any pass.
+- name: plus - an included reservation costs nothing
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: FR 1}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  residence: FI
+  fares: &plus
+    separate: {per_km: 1.0, route_factor: 1.0, low: 1.0, high: 1.0, night_berth: 40}
+    passes:
+      - {name: Flexi 4, days: 4, window: 1m, price: 150}
+      - {name: Plus 4, days: 4, window: 1m, price: 170, plus: true, credits: 3}
+    rules:
+      - {service: "^NJ", night: true, fee: night_berth}
+      - {service: "^FR", fee: 13, plus: 0}
+      - {service: "^EST", fee: 35, plus: 1}
+      - {service: "^TGV", fee: 30, plus: 1}
+      - {service: "^LYR", fee: 31, plus: 2}
+      - {service: "^AP", fee: 5}
+  costs: {"Separate tickets": 222, "Flexi 4": 163, "Plus 4": 170}
+  plus: {"Plus 4": [1, 0, 0]}
+
+- name: plus - four trains that take a credit, three credits - the dearest three, one paid
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: EST 1}
+    - {from: B, to: C, dep: "09:00", arr: "11:00", service: TGV 1}
+    - {from: C, to: B, dep: "09:00", arr: "11:00", service: EST 2}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: TGV 2}
+  stops: [[B, 1], [C, 1], [B, 1]]
+  residence: FI
+  fares: *plus
+  costs: {"Separate tickets": 445, "Flexi 4": 280, "Plus 4": 200}
+  best: Plus 4
+  plus: {"Plus 4": [3, 3, 1]}
+
+- name: plus - credits go where they save most (one for 35 and two for 31 beat 35 and 30)
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: EST 1}
+    - {from: B, to: C, dep: "09:00", arr: "11:00", service: LYR 1}
+    - {from: C, to: A, dep: "09:00", arr: "12:00", service: TGV 1}
+  stops: [[B, 1], [C, 1]]
+  residence: FI
+  fares: *plus
+  costs: {"Separate tickets": 445, "Flexi 4": 246, "Plus 4": 200}
+  plus: {"Plus 4": [2, 3, 1]}
+
+- name: plus - a berth and a rule without plus are paid - no Plus row when nothing is included
+  legs:
+    - {from: A, to: B, dep: "20:00", arr: "07:00", service: NJ 1, night: true}
+    - {from: B, to: A, dep: "09:00", arr: "11:00", service: AP 1}
+  stops: [[B, 1]]
+  residence: FI
+  fares: *plus
+  costs: {"Separate tickets": 262, "Flexi 4": 195}
+  plus: {}
 
 # The cheapest route (F.routes): route_costs = tickets (the best option) + hotel_night for each night the
 # route adds, per way of doing the trip; `cheapest` = the key of the cheapest one that beats the fastest.

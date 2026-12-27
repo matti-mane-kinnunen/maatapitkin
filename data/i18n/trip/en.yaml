@@ -13,7 +13,7 @@ howto_3: "<b>Adjust the list on the right</b> if the planner got something wrong
 howto_4: "<b>Choose the nights</b> in each city with <b>+</b> and <b>–</b>. Zero nights means you only pass through, changing trains without staying."
 howto_5: "<b>Set when you leave each city.</b> A later departure sometimes brings up a night train."
 howto_6: "<b>Choose how to travel:</b> whether <b>night trains</b> are allowed, whether to avoid ferries with <b>No ferries</b> (for example to reach the Balkans over land instead of via Ancona or Bari), and whether <b>faster buses</b> may replace trains where the bus is quicker."
-howto_7: "<b>Tell us where you live</b> (<b>I live in</b>) for the Interrail prices. Under 28 or 60 and over? Choose <b>Youth</b> or <b>Senior</b> under <b>Traveller</b>."
+howto_7: "<b>Tell us where you live</b> (<b>I live in</b>) for the Interrail prices. Under 28 or 60 and over? Choose <b>Youth</b> or <b>Senior</b> under <b>Traveller</b>. Buying tickets only at the last minute? Choose <b>late</b> under <b>Tickets bought</b>."
 howto_8: '<b>Click "Plan the trip".</b> You get the route on the map, a day-by-day timetable, and an estimate of which Interrail pass is cheapest, or whether separate tickets are cheaper.'
 howto_note: "The planner gives you a sketch, not a booking: check the trains and buy tickets from the train, ferry and bus companies."
 q_ph: "e.g. From Stockholm to London via Amsterdam, Lyon and Paris and back"
@@ -145,7 +145,7 @@ how_pass: "Pass prices: Interrail Global Pass list prices 2026, {who}, 2nd class
 how_sep_simple: "Separate tickets: about {per100} per 100 km, shown from ×{low} to ×{high}. Real prices vary much more – check before you buy."
 how_sep_1: "Separate tickets: average prices per km from "
 how_sep_2: " (the cheapest train fares found on {n} of their routes, booked a month or more ahead) – inside a country its own average, across a border the two countries' average; distance: straight line × {rf}. Ferries: as a train over the same distance, plus {hotel} for each night on board. Buses: ×{bf} of the train price (long-distance buses in Germany cost about 60% of the train per km: "
-how_sep_3: "). Trains within a week of today: ×{soon} (bought late){used}. Shown from ×{low} to ×{high}, as their fares spread.{trav} Real prices vary more – check before you buy. Thank you, Greenpeace!"
+how_sep_3: "). Trains within a week of today: ×{soon} (bought a few days ahead){used}. Shown from ×{low} to ×{high}, as their fares spread.{trav} Real prices vary more – check before you buy. Thank you, Greenpeace!"
 how_sep_used: " – used above"
 how_sep_trav: " {who}: ×{x} of the adult price – our rough guess; discounts on ordinary tickets differ by country and often need a railcard."
 how_fastbus: "Faster buses (off unless ticked): buses where a train goes too but the bus is much quicker, such as Vitoria-Gasteiz – Bilbao or Tallinn – Riga – Vilnius – Warsaw. With them ticked the trip uses them when they get you there sooner."
@@ -193,3 +193,18 @@ link_copied: "Link copied"
 station_change: "In {place} you change station – the plan allows at least {min} min."
 tt_change: "Your trip goes past the yearly timetable change on {date}. The times here are from the current timetable – check the trains nearer the date."
 tt_far: "Your trip is more than two months away. Timetables still change – check the trains nearer the date."
+
+# tickets bought early or late (IDEA-34, D-85) and the Plus Pass (IDEA-33, D-84) (Matti, 27.12.2026)
+lbl_buy: "Tickets bought"
+buy_early: "early (a month or more ahead)"
+buy_late: "late (the day before or on the day)"
+when_pass: "A pass is the cheapest option whether you buy the tickets early or late."
+when_tickets: "Separate tickets are the cheapest option even when bought late (about ×{late} the cheapest fares)."
+when_break_far: "A pass would pay off only if the tickets cost more than ×{k} the cheapest fares."
+when_depends: "It depends on when you buy the tickets. Bought early: {a}, about {ea}. Bought late: {b}, about {lb}."
+when_break: "A pass pays off once the tickets cost more than ×{k} the cheapest fares."
+how_buy: "Tickets bought late (the day before or on the day): every separate ticket ×{late} of the cheapest advance fare. That is our reading of published fare samples – about ×1.2 a week ahead, ×1.7–2.2 the day before, ×3 or more on some routes – so we also work out the break-even: how much dearer than the cheapest fares the tickets must be before a pass is the cheapest option for this trip."
+how_plus: "Plus Pass (a beta product of Interrail's, 2026): a Global Pass for 5 or 7 travel days with most seat reservations included when you book them through Interrail. The dearest ones – Eurostar, TGVs across a border, the ICE between Germany and France, EuroCity trains between Switzerland and Italy, night-train seats – take one of its three credits each; after that you pay them as usual. Busy trains inside France can take a credit too; we count them as included. Not included: night-train berths, and trains Interrail cannot reserve itself (in Portugal, Norway, Croatia and Romania, among others). The row is shown only when the pass would save a reservation fee on this trip."
+plus_incl: {one: "{n} reservation included", other: "{n} reservations included"}
+plus_credits: "{used} of {of} credits used"
+plus_paid: {one: "{n} reservation to pay", other: "{n} reservations to pay"}
