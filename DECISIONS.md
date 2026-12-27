@@ -93,6 +93,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-83 | Pull requests are checked automatically, without write access | 24.12.2026 | Accepted |
 | D-84 | The Interrail Plus Pass in the ticket comparison | 27.12.2026 | Accepted |
 | D-85 | Tickets bought early or late, and the break-even | 27.12.2026 | Accepted |
+| D-86 | Saved trips in the visitor's own browser ("My trips") | 28.12.2026 | Accepted |
 
 ---
 
@@ -2026,6 +2027,39 @@ last-day fares is welcome. Eight texts × 7 languages (Claude's translations); `
 longer. Layout: the option has a row of its own under its label; a select can no longer widen the options
 block, and the ticket table's headings wrap – in Finnish and German the table was wider than a phone
 screen before. Five cases in tests/trip_cases.yaml.
+
+## D-86 Saved trips in the visitor's own browser ("My trips")
+**Date:** 28.12.2026 · **Status:** Accepted
+
+**Context.** Interrail took its web Trip Planner offline on 4.5.2026. In the thread announcing it
+(community.interrail.com, read 27.12.2026) users missed three things: the map, the link that could be
+shared without an account, and their plans – the tool kept no copy, so routes people were working on
+were lost. The trip planner has the first two. Opened from a phone's home screen it starts empty, and
+there is no address bar or bookmark to get back to a trip (IDEA-35).
+
+**Decision.**
+- *Save this trip* beside *Add to calendar* and *Share*: a name is offered (the places in order and the
+  first day) and can be changed; Enter or *Save* keeps it.
+- *My trips* under the sentence box, shown when something is saved: a click opens the trip and plans it
+  again, × removes it. Open on the start view, folded when the page opens on a trip.
+- Kept: the name, the trip's link part and the day it was saved – in `localStorage` under `mp-trip-saved`,
+  the newest first, at most 30 (the oldest falls off). Saving the same trip again renames it.
+- The explicit list, not only "the last trip" (Matti).
+- `src/trip_saved.js` holds the list's rules and is tested in Node; the page reads, writes and draws.
+  What is read back is checked – the shape, the characters a trip link can have, the lengths – and names
+  are put on the page as text, never as HTML.
+- Nothing is sent anywhere, and saving is not counted in GoatCounter.
+
+**Why.** The link already holds the whole trip, so saving is a name and a link: no new format, no
+server, no account, and "nothing you type leaves your browser" stays true. The store can be changed by
+the visitor, by another tab, or by any other page under the same github.io host, so it is read as
+untrusted text (D-47 thinking).
+
+**Consequences.** The list belongs to one browser on one device; clearing site data or a private window
+loses it, and a browser may drop the storage of a site not visited for long (Safari is said to; not checked). What is saved is the
+request, not the result: opening it plans the trip again on the current timetables. A saved trip whose
+place has left the map says so instead of opening. A second open tab follows what the first saves.
+Nine texts × 7 languages (Claude's translations). 12 tests (tests/test_trip_saved.py).
 
 ## Template for a new decision
 

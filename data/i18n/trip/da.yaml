@@ -184,3 +184,14 @@ how_plus: "Plus Pass (et betaprodukt fra Interrail, 2026): et Global Pass til 5 
 plus_incl: {one: "{n} pladsbillet inkluderet", other: "{n} pladsbilletter inkluderet"}
 plus_credits: "{used} af {of} kreditter brugt"
 plus_paid: {one: "{n} pladsbillet at betale", other: "{n} pladsbilletter at betale"}
+
+# My trips: trips saved in the visitor's own browser (IDEA-35, D-86) (Matti, 28.12.2026)
+my_trips: "Mine rejser"
+my_trips_hint: "Gemmes kun i denne browser – intet sendes nogen steder hen. Sletter du browserens webstedsdata, forsvinder de."
+save_trip: "Gem rejsen"
+save_name: "Rejsens navn"
+save_do: "Gem"
+saved_ok: "Gemt – du finder den under Mine rejser øverst på siden."
+saved_fail: "Browseren lod ikke siden gemme rejsen (måske et privat vindue)."
+saved_gone: "Denne gemte rejse kan ikke længere åbnes: et sted i den er ikke længere på vores kort."
+saved_remove: "Fjern {name}"
