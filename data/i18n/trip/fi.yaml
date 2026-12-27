@@ -184,3 +184,14 @@ how_plus: "Plus Pass (Interrailin beta-tuote, 2026): Global Pass 5 tai 7 matkap�
 plus_incl: {one: "{n} paikkavaraus sisältyy", other: "{n} paikkavarausta sisältyy"}
 plus_credits: "{used}/{of} krediittiä käytetty"
 plus_paid: {one: "{n} varaus maksettava", other: "{n} varausta maksettava"}
+
+# My trips: trips saved in the visitor's own browser (IDEA-35, D-86) (Matti, 28.12.2026)
+my_trips: "Omat matkat"
+my_trips_hint: "Tallessa vain tässä selaimessa – mitään ei lähetetä minnekään. Selaimen sivustotietojen tyhjennys poistaa ne."
+save_trip: "Tallenna matka"
+save_name: "Matkan nimi"
+save_do: "Tallenna"
+saved_ok: "Tallennettu – löydät sen sivun yläosasta kohdasta Omat matkat."
+saved_fail: "Selain ei antanut sivun tallentaa matkaa (ehkä yksityinen ikkuna)."
+saved_gone: "Tätä tallennettua matkaa ei voi enää avata: jokin sen paikoista ei ole enää kartallamme."
+saved_remove: "Poista {name}"

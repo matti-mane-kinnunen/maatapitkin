@@ -184,3 +184,14 @@ how_plus: "Plus Pass (un produit bêta d'Interrail, 2026) : un pass Global de 5 
 plus_incl: {one: "{n} réservation incluse", other: "{n} réservations incluses"}
 plus_credits: "crédits utilisés : {used} sur {of}"
 plus_paid: {one: "{n} réservation à payer", other: "{n} réservations à payer"}
+
+# My trips: trips saved in the visitor's own browser (IDEA-35, D-86) (Matti, 28.12.2026)
+my_trips: "Mes voyages"
+my_trips_hint: "Conservés uniquement dans ce navigateur – rien n'est envoyé nulle part. Effacer les données de site du navigateur les supprime."
+save_trip: "Enregistrer ce voyage"
+save_name: "Nom du voyage"
+save_do: "Enregistrer"
+saved_ok: "Enregistré – vous le trouverez sous Mes voyages, en haut de la page."
+saved_fail: "Le navigateur n'a pas laissé la page enregistrer le voyage (fenêtre privée, peut-être)."
+saved_gone: "Ce voyage enregistré ne peut plus être ouvert : un de ses lieux n'est plus sur notre carte."
+saved_remove: "Supprimer {name}"

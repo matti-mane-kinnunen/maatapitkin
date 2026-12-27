@@ -354,6 +354,12 @@ date and start time, night trains, no ferries, faster buses (D-68), country of r
 (adult, youth, senior; D-77) and whether the separate tickets are bought early or late (D-85). The address
 bar keeps the whole trip, so a trip can be shared as a link.
 
+**Saving a trip** (D-86). *Save this trip*, beside *Add to calendar* and *Share*, keeps the trip under a
+name in *My trips*, a list under the sentence box: a click opens and plans it again, × removes it. What is
+kept is the name and the trip's link, in the browser's own storage (`localStorage`, key `mp-trip-saved`,
+at most 30 trips) – nothing is sent anywhere, and the list is that browser's alone. The list's rules are in
+`src/trip_saved.js`; the page reads, writes and draws.
+
 **The result.** A day-by-day list: each train, ferry and bus with its times, hotel nights on the way,
 waits, a *Check on bahn.de* link per stretch of trains (as the maps), and under each stop and the
 destination a folded *About …* with the city's text (see *City texts*; the page loads `wiki-<lang>.json`
@@ -379,7 +385,7 @@ only when it shows a trip, so the page itself stays small). Above it, the price:
   than the fastest is suggested when it saves at least €20, counting €60 for each hotel night it adds.
 
 **Data and build.** `src/make_trip.py` (run by `build.py`, so the weekly update publishes it with the maps)
-puts the page together from `src/trip_template.html`, `router.js`, `fares.js` and `trip_parse.js`, the
+puts the page together from `src/trip_template.html`, `router.js`, `fares.js`, `trip_parse.js` and `trip_saved.js`, the
 place names (places.yaml aliases, names.yaml, nearby.yaml), data/fares.yaml with data/fares_rates.yaml and
 the texts in data/i18n/trip/; the network itself comes from `router-data.js`, shared with the maps.
 `trip.py` runs the same planner from the command line, for testing before a change reaches the page.

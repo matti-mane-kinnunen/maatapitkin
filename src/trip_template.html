@@ -100,6 +100,12 @@ table.t tr.best td { font-weight: 600; }
 details { margin: 10px 0; max-width: 760px; }
 summary { cursor: pointer; color: var(--muted); }
 .howto { margin: 4px 0 12px; font-size: 14.5px; }
+#mytrips { margin: 8px 0 4px; font-size: 14.5px; }               /* trips saved in this browser (D-86) */
+#mytrips ul { list-style: none; margin: 6px 0 2px; padding: 0; }
+#mytrips li { display: flex; gap: 8px; align-items: baseline; margin: 2px 0; }
+#mytrips li .open { border: 0; background: none; padding: 2px 0; text-align: left; text-decoration: underline; overflow-wrap: anywhere; }
+#mytrips p { margin: 4px 0 0; font-size: 13px; }
+.savename { width: min(24em, 100%); margin-top: 4px; }
 .howto ol { margin: 8px 0 4px; padding-left: 22px; }
 .howto li { margin: 3px 0; }
 h2 { font-size: 18px; margin: 22px 0 8px; }
@@ -187,6 +193,11 @@ h1 { padding-right: 120px; }
       </div>
     </div>
   </div>
+  <details id="mytrips" hidden>
+    <summary><span data-i="my_trips">My trips</span> <span id="mytripsn"></span></summary>
+    <ul id="mytripsul"></ul>
+    <p class="muted" data-i="my_trips_hint"></p>
+  </details>
   <div id="found"></div>
 </header>
 <main>
@@ -236,10 +247,14 @@ h1 { padding-right: 120px; }
 /*__COMMON__*/
 </script>
 <script>
+/*__SAVED__*/
+</script>
+<script>
 (function () {
 "use strict";
 const D = /*__DATA__*/null;
 const R = self.MPRouter, F = self.MPFares, P = self.MPTripParse, PG = self.MPPage;   // PG: shared with the maps (src/page_common.js, FIX-28)
+const SV = self.MPSaved;                                                              // "My trips" (src/trip_saved.js, D-86)
 const $ = id => document.getElementById(id);
 const SVGNS = "http://www.w3.org/2000/svg";
 const V = P.makeVocab(D.vocab);
@@ -576,6 +591,7 @@ function planNow() {
   const res = shown ? shown.res : makeOnce(F.VARIANTS[0]), router = res.router;
   const token = ++planToken;
   writeLink(date);
+  const shownLink = location.hash.replace(/^#/, ""), shownName = SV.defaultName([S.start, ...S.stops.map(s => s.place), S.end].map(LN), date);
   if (res.fail !== undefined) {
     const seq = [S.start, ...S.stops.map(s => s.place), S.end], to = seq[res.fail + 1], from = seq[res.fail];
     planned = { legs: res.steps.filter(s => s.kind === "leg") }; drawRoute(planned.legs); drawLabels();
@@ -725,7 +741,7 @@ function planNow() {
     try { await navigator.clipboard.writeText(url); shareMsg.textContent = " " + T("link_copied"); }
     catch (e) { shareMsg.textContent = " " + url; }
   };
-  const calP = el("p"); calP.append(cal, document.createTextNode(" "), share, shareMsg); box.append(calP);
+  const calP = el("p"); calP.append(cal, document.createTextNode(" "), share, shareMsg, document.createTextNode(" "), saveControl(shownLink, shownName)); box.append(calP);
   const passDays = new Map(f.days.map((d, i) => [d.day - router.startDay, i + 1]));
   let cur = null, ul = null;
   const stretches = railStretches(res.steps);
@@ -953,6 +969,49 @@ function downloadIcs(res, date) {
   PG.download(icsFor(res), `trip-${slug(S.start)}-${date}.ics`, "text/calendar;charset=utf-8");
 }
 
+// ---- My trips (IDEA-35, D-86) -----------------------------------------------------------------------
+// Trips the visitor saves: a name and the trip's link in this browser's localStorage, nothing sent anywhere.
+// The list's rules are in src/trip_saved.js (SV); what is read back is cleaned there and drawn as text here.
+const savedLoad = () => { try { return SV.parse(localStorage.getItem(SV.KEY) || "[]"); } catch (e) { return []; } };
+const savedStore = list => { try { localStorage.setItem(SV.KEY, JSON.stringify(list)); return true; } catch (e) { return false; } };   // a private window may refuse
+let SAVED = savedLoad();
+function renderSaved() {
+  const ul = $("mytripsul");
+  $("mytrips").hidden = !SAVED.length; $("mytripsn").textContent = SAVED.length ? `(${SAVED.length})` : ""; ul.textContent = "";
+  for (const t of SAVED) {
+    const li = el("li"), open = el("button", { type: "button", class: "open" }, t.name), label = T("saved_remove", { name: t.name });
+    const x = el("button", { type: "button", class: "x", title: label, "aria-label": label }, "×");
+    open.onclick = () => openSaved(t.hash);
+    x.onclick = () => { SAVED = SV.remove(savedLoad(), t.hash); savedStore(SAVED); renderSaved(); };    // from the store: another tab may have saved since
+    li.append(open, x); ul.append(li);
+  }
+}
+function openSaved(hash) {
+  const f = $("found"); f.textContent = "";
+  history.replaceState(null, "", "#" + hash);
+  if (!readLink()) { f.append(el("div", { class: "err" }, T("saved_gone"))); return; }   // a place has left the map since it was saved
+  renderList(); drawStops(); plan();
+}
+// "Save this trip", beside Add to calendar and Share: asks for a name (one is offered), then keeps the link of the trip shown
+function saveControl(link, name) {
+  const wrap = el("span"), btn = el("button", { type: "button", class: "cal" }, T("save_trip")), msg = el("span", { class: "muted", role: "status" });
+  btn.onclick = () => {
+    const old = savedLoad().find(t => t.hash === link);                 // saved already: its name, to change
+    const inp = el("input", { type: "text", class: "savename", maxlength: SV.NAME_MAX, "aria-label": T("save_name") }), ok = el("button", { type: "button", class: "cal" }, T("save_do"));
+    inp.value = old ? old.name : name;
+    const save = () => {
+      SAVED = SV.add(savedLoad(), inp.value, link, todayIso());
+      const done = savedStore(SAVED);
+      if (!done) SAVED = savedLoad();
+      renderSaved(); wrap.textContent = ""; wrap.append(btn, msg); msg.textContent = " " + T(done ? "saved_ok" : "saved_fail");
+    };
+    ok.onclick = save; inp.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); save(); } };
+    wrap.textContent = ""; wrap.append(inp, document.createTextNode(" "), ok); inp.focus(); inp.select();
+  };
+  wrap.append(btn, msg); return wrap;
+}
+window.addEventListener("storage", e => { if (e.key === SV.KEY) { SAVED = savedLoad(); renderSaved(); } });   // saved or removed in another tab
+
 // ---- link ---------------------------------------------------------------------------------------
 const slug = p => encodeURIComponent(p.toLowerCase().replace(/ /g, "_"));
 const unslug = s => { const k = decodeURIComponent(s).replace(/_/g, " "); return keys.find(p => p.toLowerCase() === k) || null; };
@@ -1015,7 +1074,7 @@ langSel.addEventListener("change", () => {
   LANG = langSel.value; plural = new Intl.PluralRules(LANG); regionNames = null; wdFmt = null;
   try { localStorage.setItem("mp-trip-lang", LANG); } catch (e) { }
   try { const u = new URL(location.href); if (LANG === "en") u.searchParams.delete("lang"); else u.searchParams.set("lang", LANG); history.replaceState(null, "", u); } catch (e) { }
-  applyLang(); fillPlaceList(); fillResidence(); fillTravellers(); renderList(); drawStops();
+  applyLang(); fillPlaceList(); fillResidence(); fillTravellers(); renderList(); drawStops(); renderSaved();
   $("found").textContent = "";                    // the list keeps the visitor's own edits
   if ($("result").childNodes.length) plan();
 });
@@ -1039,7 +1098,8 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || location.
 
 // ---- start --------------------------------------------------------------------------------------
 applyLang(); drawBase(); setVB(); renderList();
-if (readLink()) { renderList(); drawStops(); plan(); }
+renderSaved();
+if (readLink()) { renderList(); drawStops(); plan(); } else $("mytrips").open = true;     // My trips: open on the start view, folded above a trip
 })();
 </script>
 </body>

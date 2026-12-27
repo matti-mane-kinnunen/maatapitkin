@@ -184,3 +184,14 @@ how_plus: "Plus Pass (ein Beta-Produkt von Interrail, 2026): ein Global Pass fü
 plus_incl: {one: "{n} Reservierung inklusive", other: "{n} Reservierungen inklusive"}
 plus_credits: "{used} von {of} Credits genutzt"
 plus_paid: {one: "{n} Reservierung zu zahlen", other: "{n} Reservierungen zu zahlen"}
+
+# My trips: trips saved in the visitor's own browser (IDEA-35, D-86) (Matti, 28.12.2026)
+my_trips: "Meine Reisen"
+my_trips_hint: "Nur in diesem Browser gespeichert – nichts wird irgendwohin gesendet. Wer die Website-Daten des Browsers löscht, löscht auch sie."
+save_trip: "Reise speichern"
+save_name: "Name der Reise"
+save_do: "Speichern"
+saved_ok: "Gespeichert – du findest sie unter Meine Reisen oben auf der Seite."
+saved_fail: "Der Browser hat das Speichern nicht erlaubt (vielleicht ein privates Fenster)."
+saved_gone: "Diese gespeicherte Reise lässt sich nicht mehr öffnen: Ein Ort darin ist nicht mehr auf unserer Karte."
+saved_remove: "{name} entfernen"

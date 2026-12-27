@@ -184,3 +184,14 @@ how_plus: "Plus Pass (en betaprodukt från Interrail, 2026): ett Global Pass fö
 plus_incl: {one: "{n} platsbiljett ingår", other: "{n} platsbiljetter ingår"}
 plus_credits: "{used} av {of} krediter använda"
 plus_paid: {one: "{n} platsbiljett att betala", other: "{n} platsbiljetter att betala"}
+
+# My trips: trips saved in the visitor's own browser (IDEA-35, D-86) (Matti, 28.12.2026)
+my_trips: "Mina resor"
+my_trips_hint: "Sparas bara i den här webbläsaren – inget skickas någonstans. Rensar du webbläsarens webbplatsdata försvinner de."
+save_trip: "Spara resan"
+save_name: "Resans namn"
+save_do: "Spara"
+saved_ok: "Sparad – du hittar den under Mina resor högst upp på sidan."
+saved_fail: "Webbläsaren lät inte sidan spara resan (kanske ett privat fönster)."
+saved_gone: "Den här sparade resan går inte längre att öppna: en plats i den finns inte längre på vår karta."
+saved_remove: "Ta bort {name}"
