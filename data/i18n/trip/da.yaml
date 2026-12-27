@@ -10,7 +10,7 @@ howto_3: "<b>Ret listen til højre</b>, hvis planlæggeren tog fejl. Du kan tilf
 howto_4: "<b>Vælg antal nætter</b> i hver by med <b>+</b> og <b>–</b>. Nul nætter betyder, at du kun kører igennem og skifter tog uden at overnatte."
 howto_5: "<b>Angiv, hvornår du rejser videre fra hver by.</b> En senere afgang giver nogle gange et nattog."
 howto_6: "<b>Vælg, hvordan du rejser:</b> om <b>nattog</b> er tilladt, om færger skal undgås med <b>Ingen færger</b> (for eksempel til Balkan over land i stedet for via Ancona eller Bari), og om <b>hurtigere busser</b> må erstatte toget, hvor bussen er hurtigere."
-howto_7: "<b>Fortæl, hvor du bor</b> (<b>Jeg bor i</b>), for Interrail-priserne. Under 28 eller 60 og derover? Vælg <b>Ung</b> eller <b>Senior</b> under <b>Rejsende</b>."
+howto_7: "<b>Fortæl, hvor du bor</b> (<b>Jeg bor i</b>), for Interrail-priserne. Under 28 eller 60 og derover? Vælg <b>Ung</b> eller <b>Senior</b> under <b>Rejsende</b>. Køber du først billetterne i sidste øjeblik? Vælg <b>sent</b> under <b>Billetterne købes</b>."
 howto_8: '<b>Klik på "Planlæg rejsen".</b> Du får ruten på kortet, en køreplan dag for dag og et skøn over, hvilket Interrail-pas der er billigst, eller om separate billetter er billigere.'
 howto_note: "Planlæggeren giver en skitse, ikke en booking: tjek togene og køb billetter hos tog-, færge- og busselskaberne."
 q_ph: "Skriv på engelsk, f.eks. From Stockholm to London via Amsterdam, Lyon and Paris and back"
@@ -124,7 +124,7 @@ how_pass: "Paspriser: Interrail Global Pass-listepriser 2026, {who}, 2. klasse (
 how_sep_simple: "Separate billetter: ca. {per100} pr. 100 km, vist fra ×{low} til ×{high}. Virkelige priser varierer meget mere – tjek før du køber."
 how_sep_1: "Separate billetter: gennemsnitlige kilometerpriser fra "
 how_sep_2: " (de billigste togpriser fundet på {n} af deres strækninger, booket en måned eller mere i forvejen) – inden for et land landets eget gennemsnit, over en grænse de to landes gennemsnit; afstand: fugleflugt × {rf}. Færger: som et tog over samme afstand, plus {hotel} for hver nat om bord. Busser: ×{bf} af togprisen (fjernbusser i Tyskland koster ca. 60 % af toget pr. km: "
-how_sep_3: "). Tog inden for en uge fra i dag: ×{soon} (købt sent){used}. Vist fra ×{low} til ×{high}, som deres priser spreder sig.{trav} Virkelige priser varierer mere – tjek før du køber. Tak, Greenpeace!"
+how_sep_3: "). Tog inden for en uge fra i dag: ×{soon} (købt få dage i forvejen){used}. Vist fra ×{low} til ×{high}, som deres priser spreder sig.{trav} Virkelige priser varierer mere – tjek før du køber. Tak, Greenpeace!"
 how_sep_used: " – brugt ovenfor"
 how_sep_trav: " {who}: ×{x} af voksenprisen – vores grove gæt; rabatter på almindelige billetter varierer fra land til land og kræver ofte et rabatkort."
 how_fastbus: "Hurtigere busser (fra, medmindre afkrydset): busser, hvor der også kører et tog, men bussen er meget hurtigere, som Vitoria-Gasteiz – Bilbao eller Tallinn – Riga – Vilnius – Warszawa. Når de er afkrydset, bruger rejsen dem, hvis de får dig frem hurtigere."
@@ -169,3 +169,18 @@ link_copied: "Linket er kopieret"
 station_change: "I {place} skifter du station – planen giver mindst {min} min."
 tt_change: "Din rejse går over det årlige køreplansskift den {date}. Tiderne er fra den nuværende køreplan – tjek togene tættere på rejsen."
 tt_far: "Der er mere end to måneder til rejsen. Køreplanerne kan ændre sig – tjek togene tættere på rejsen."
+
+# tickets bought early or late (IDEA-34, D-85) and the Plus Pass (IDEA-33, D-84) (Matti, 27.12.2026)
+lbl_buy: "Billetterne købes"
+buy_early: "tidligt (en måned eller mere i forvejen)"
+buy_late: "sent (dagen før eller på dagen)"
+when_pass: "Et pas er den billigste mulighed, uanset om du køber billetterne tidligt eller sent."
+when_tickets: "Separate billetter er den billigste mulighed, selv når de købes sent (cirka ×{late} af de billigste priser)."
+when_break_far: "Et pas ville først kunne betale sig, hvis billetterne kostede mere end ×{k} af de billigste priser."
+when_depends: "Det afhænger af, hvornår du køber billetterne. Købt tidligt: {a}, cirka {ea}. Købt sent: {b}, cirka {lb}."
+when_break: "Et pas kan betale sig, når billetterne koster mere end ×{k} af de billigste priser."
+how_buy: "Billetter købt sent (dagen før eller på dagen): hver separat billet ×{late} af den billigste forsalgspris. Det er vores læsning af offentliggjorte prisstikprøver – cirka ×1,2 en uge i forvejen, ×1,7–2,2 dagen før, ×3 eller mere på nogle strækninger – så vi regner også nulpunktet ud: hvor meget dyrere end de billigste priser billetterne skal være, før et pas er den billigste mulighed for denne rejse."
+how_plus: "Plus Pass (et betaprodukt fra Interrail, 2026): et Global Pass til 5 eller 7 rejsedage, hvor de fleste pladsbilletter er inkluderet, når du booker dem gennem Interrail. De dyreste – Eurostar, TGV over en grænse, ICE mellem Tyskland og Frankrig, EuroCity-tog mellem Schweiz og Italien, siddepladser i nattog – bruger hver én af passets tre kreditter; derefter betaler du dem som normalt. Travle tog inden for Frankrig kan også bruge en kredit; vi regner dem som inkluderet. Ikke inkluderet: køjer i nattog og tog, som Interrail ikke selv kan reservere (bl.a. i Portugal, Norge, Kroatien og Rumænien). Rækken vises kun, når passet ville spare et pladsbilletgebyr på denne rejse."
+plus_incl: {one: "{n} pladsbillet inkluderet", other: "{n} pladsbilletter inkluderet"}
+plus_credits: "{used} af {of} kreditter brugt"
+plus_paid: {one: "{n} pladsbillet at betale", other: "{n} pladsbilletter at betale"}

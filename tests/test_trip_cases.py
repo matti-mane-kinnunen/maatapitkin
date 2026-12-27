@@ -24,7 +24,8 @@ from router_data import export  # noqa: E402
 from test_router_cases import TUESDAY, network  # noqa: E402
 
 CASES = yaml.safe_load((HERE / "trip_cases.yaml").read_text())
-FIELDS = ("arrival", "departures", "stays", "stopovers", "fail", "pass_days", "costs", "best", "separate_only", "route_costs")
+FIELDS = ("arrival", "departures", "stays", "stopovers", "fail", "pass_days", "costs", "best", "separate_only", "route_costs",
+          "verdict", "break_even", "plus")
 
 
 def answers() -> list[dict] | None:
@@ -34,7 +35,8 @@ def answers() -> list[dict] | None:
     payload = [{"data": export(network(c)), "date": str(c.get("date", TUESDAY)), "start": c.get("start", "06:00"),
                 "stops": c["stops"], "end": c.get("end", "A"), "leave": c.get("leave"),
                 "night_trains": c.get("night_trains", True), "fares": c.get("fares"),
-                "residence": c.get("residence"), "today": c.get("today"), "traveller": c.get("traveller", "adult"), "cheapest": c.get("cheapest")} for c in CASES]
+                "residence": c.get("residence"), "today": c.get("today"), "traveller": c.get("traveller", "adult"), "cheapest": c.get("cheapest"),
+                "buy": c.get("buy")} for c in CASES]
     p = subprocess.run([node, str(HERE / "trip_cases.mjs")], input=json.dumps(payload),
                        capture_output=True, text=True, timeout=120)
     if p.returncode:

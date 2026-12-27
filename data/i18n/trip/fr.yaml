@@ -10,7 +10,7 @@ howto_3: "<b>Corrigez la liste à droite</b> si le planificateur s'est trompé. 
 howto_4: "<b>Choisissez le nombre de nuits</b> dans chaque ville avec <b>+</b> et <b>–</b>. Zéro nuit signifie que vous ne faites que passer, en changeant de train sans vous arrêter."
 howto_5: "<b>Indiquez quand vous quittez chaque ville.</b> Un départ plus tardif fait parfois apparaître un train de nuit."
 howto_6: "<b>Choisissez comment voyager :</b> si les <b>trains de nuit</b> sont permis, s'il faut éviter les ferries avec <b>Pas de ferry</b> (par exemple pour rejoindre les Balkans par voie terrestre plutôt que via Ancône ou Bari), et si des <b>bus plus rapides</b> peuvent remplacer le train là où le bus est plus rapide."
-howto_7: "<b>Dites-nous où vous habitez</b> (<b>J'habite en/au</b>) pour les prix Interrail. Moins de 28 ans ou 60 ans et plus ? Choisissez <b>Jeune</b> ou <b>Senior</b> sous <b>Voyageur</b>."
+howto_7: "<b>Dites-nous où vous habitez</b> (<b>J'habite en/au</b>) pour les prix Interrail. Moins de 28 ans ou 60 ans et plus ? Choisissez <b>Jeune</b> ou <b>Senior</b> sous <b>Voyageur</b>. Vous n'achetez les billets qu'à la dernière minute ? Choisissez <b>tard</b> sous <b>Billets achetés</b>."
 howto_8: '<b>Cliquez sur « Planifier le voyage ».</b> Vous obtenez l''itinéraire sur la carte, un horaire jour par jour et une estimation du pass Interrail le moins cher – ou de l''intérêt des billets séparés.'
 howto_note: "Le planificateur donne une ébauche, pas une réservation : vérifiez les trains et achetez les billets auprès des compagnies ferroviaires, maritimes et de bus."
 q_ph: "Écrivez en anglais, p. ex. From Stockholm to London via Amsterdam, Lyon and Paris and back"
@@ -124,7 +124,7 @@ how_pass: "Prix des pass : prix catalogue du pass Interrail Global 2026, {who}, 
 how_sep_simple: "Billets séparés : environ {per100} par 100 km, affichés de ×{low} à ×{high}. Les prix réels varient bien plus – vérifiez avant d'acheter."
 how_sep_1: "Billets séparés : prix moyens au km tirés de "
 how_sep_2: " (les billets de train les moins chers trouvés sur {n} de leurs trajets, réservés un mois ou plus à l'avance) – dans un pays, sa propre moyenne ; d'un pays à l'autre, la moyenne des deux ; distance : à vol d'oiseau × {rf}. Ferries : comme un train sur la même distance, plus {hotel} par nuit à bord. Bus : ×{bf} du prix du train (en Allemagne, les bus longue distance coûtent environ 60 % du train au km : "
-how_sep_3: "). Trains dans la semaine qui vient : ×{soon} (achetés tard){used}. Affichés de ×{low} à ×{high}, selon la dispersion de leurs prix.{trav} Les prix réels varient davantage – vérifiez avant d'acheter. Merci, Greenpeace !"
+how_sep_3: "). Trains dans la semaine qui vient : ×{soon} (achetés quelques jours avant){used}. Affichés de ×{low} à ×{high}, selon la dispersion de leurs prix.{trav} Les prix réels varient davantage – vérifiez avant d'acheter. Merci, Greenpeace !"
 how_sep_used: " – appliqué ci-dessus"
 how_sep_trav: " {who} : ×{x} du prix adulte – notre estimation grossière ; les réductions sur les billets ordinaires varient selon le pays et demandent souvent une carte de réduction."
 how_fastbus: "Bus plus rapides (désactivés sauf si cochés) : des bus sur des trajets où un train circule aussi mais où le bus est bien plus rapide, comme Vitoria-Gasteiz – Bilbao ou Tallinn – Riga – Vilnius – Varsovie. Cochés, le voyage les utilise s'ils vous font arriver plus tôt."
@@ -169,3 +169,18 @@ link_copied: "Lien copié"
 station_change: "À {place}, vous changez de gare – le plan prévoit au moins {min} min."
 tt_change: "Votre voyage passe le changement d’horaires annuel du {date}. Les horaires viennent de l’horaire actuel – vérifiez les trains plus près de la date."
 tt_far: "Votre voyage est dans plus de deux mois. Les horaires peuvent encore changer – vérifiez les trains plus près de la date."
+
+# tickets bought early or late (IDEA-34, D-85) and the Plus Pass (IDEA-33, D-84) (Matti, 27.12.2026)
+lbl_buy: "Billets achetés"
+buy_early: "tôt (un mois ou plus à l'avance)"
+buy_late: "tard (la veille ou le jour même)"
+when_pass: "Un pass est l'option la moins chère, que vous achetiez les billets tôt ou tard."
+when_tickets: "Les billets séparés sont l'option la moins chère même achetés tard (environ ×{late} les prix les plus bas)."
+when_break_far: "Un pass ne deviendrait rentable que si les billets coûtaient plus de ×{k} les prix les plus bas."
+when_depends: "Cela dépend de quand vous achetez les billets. Achetés tôt : {a}, environ {ea}. Achetés tard : {b}, environ {lb}."
+when_break: "Un pass devient rentable dès que les billets coûtent plus de ×{k} les prix les plus bas."
+how_buy: "Billets achetés tard (la veille ou le jour même) : chaque billet séparé ×{late} le prix le plus bas à l'avance. C'est notre lecture de relevés de prix publiés – environ ×1,2 une semaine avant, ×1,7–2,2 la veille, ×3 ou plus sur certaines lignes – nous calculons donc aussi le seuil de rentabilité : de combien les billets doivent dépasser les prix les plus bas pour qu'un pass soit l'option la moins chère pour ce voyage."
+how_plus: "Plus Pass (un produit bêta d'Interrail, 2026) : un pass Global de 5 ou 7 jours de voyage où la plupart des réservations de place sont incluses quand vous les faites via Interrail. Les plus chères – Eurostar, TGV transfrontaliers, ICE entre l'Allemagne et la France, trains EuroCity entre la Suisse et l'Italie, places assises des trains de nuit – prennent chacune un de ses trois crédits ; ensuite vous les payez comme d'habitude. Les trains chargés à l'intérieur de la France peuvent aussi prendre un crédit ; nous les comptons comme inclus. Non inclus : les couchettes des trains de nuit et les trains qu'Interrail ne peut pas réserver lui-même (au Portugal, en Norvège, en Croatie et en Roumanie, entre autres). La ligne n'apparaît que si le pass économise des frais de réservation sur ce voyage."
+plus_incl: {one: "{n} réservation incluse", other: "{n} réservations incluses"}
+plus_credits: "crédits utilisés : {used} sur {of}"
+plus_paid: {one: "{n} réservation à payer", other: "{n} réservations à payer"}
