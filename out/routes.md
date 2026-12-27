@@ -1,6 +1,6 @@
 # Journeys from Helsinki
 
-_leave Helsinki Tue 12.1.2027 from 17:00 · generated 26.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
+_leave Helsinki Tue 12.1.2027 from 17:00 · generated 27.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -409,7 +409,7 @@ _Night trains and night buses left out; night ferries still used._
 | Thessaloniki | Sat 16.1. 12:25 | 90 h 50 min | 9 | 1 |
 | Patras | Sat 16.1. 13:00 | 91 h 25 min | 5 | 1 |
 | Pozzallo | Sat 16.1. 12:04 | 91 h 29 min | 6 | 1 |
-| Plovdiv | Sun 17.1. 05:50 | 108 h 15 min | 10 | 0 |
+| Plovdiv | Sun 17.1. 05:05 | 107 h 30 min | 10 | 0 |
 | Chania | Sun 17.1. 07:00 | 109 h 25 min | 7 | 1 |
 | Izmir | Sun 17.1. 10:01 | 111 h 26 min | 11 | 0 |
 | Santa Cruz de Tenerife | Sun 17.1. 20:00 | 124 h 25 min | 8 | 2 |

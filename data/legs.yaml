@@ -47,7 +47,7 @@ legs:
   # --- Ireland --------------------------------------------------------------
 
   # --- Balkans, Greece, Turkey ---------------------------------------------
-  - {from: Sofia, to: Istanbul, dep: "17:50", arr: "07:21", service: "493 / 12504", mode: train, night: true, checked: 2026-12-13, source: manual}
+  - {from: Sofia, to: Istanbul, dep: "18:45", arr: "07:21", service: "493 / 12504", mode: train, night: true, checked: 2026-12-27, source: manual}
   - {from: Bari, to: Patras, dep: "19:30", arr: "13:00", service: "Anek Superfast", mode: ferry, night: true, runs: "mon-sat", checked: 2026-10-31, source: manual}
   - {from: Ancona, to: Split, dep: "19:45", arr: "07:00", service: "Jadrolinija 53", mode: ferry, night: true, runs: "tue,fri", checked: 2026-10-31, source: manual}
   - {from: Bucharest, to: Chisinau,  dep: "19:20", arr: "08:10", service: "402", mode: train, night: true}
@@ -3546,7 +3546,6 @@ legs:
   - {from: Istanbul, to: Ankara, dep: "19:29", arr: "23:27", service: "YHT 81022", mode: train, checked: 2026-12-11, source: manual}
   - {from: Istanbul, to: Ankara, dep: "20:08", arr: "23:59", service: "YHT 81024", mode: train, checked: 2026-12-11, source: manual}
   - {from: Istanbul, to: Ankara, dep: "23:17", arr: "06:40", service: "Ankara Ekspresi 12002", mode: train, night: true, checked: 2026-12-11, source: manual}
-  - {from: Istanbul, to: Sofia, dep: "23:13", arr: "10:28", service: "12503", mode: train, night: true, checked: 2026-12-11, source: manual}
   - {from: Chisinau, to: Bucharest, dep: "16:50", arr: "06:38", service: "INT 401 Prietenia", mode: train, night: true, checked: 2026-12-11, source: manual}
   - {from: Ruse, to: Bucharest, dep: "14:15", arr: "16:53", service: "1094", mode: train, checked: 2026-12-11, source: manual}
   - {from: Sofia, to: Ruse, dep: "06:45", arr: "13:31", service: "E 201 / IC 462", mode: train, checked: 2026-12-11, source: manual}
@@ -5129,8 +5128,7 @@ legs:
   - {from: Kiruna, to: Boden, dep: "13:32", arr: "17:11", service: "Norrtåg 7157", mode: train, checked: 2026-12-13, source: manual}
   - {from: Kiruna, to: Boden, dep: "16:08", arr: "19:25", service: "Norrtåg 7159", mode: train, checked: 2026-12-13, source: manual}
   - {from: Kiruna, to: Boden, dep: "18:32", arr: "21:49", service: "SJ 93", mode: train, checked: 2026-12-13, source: manual}
-  - {from: Plovdiv, to: Istanbul, dep: "20:57", arr: "07:21", service: "493 / 12504", mode: train, night: true, checked: 2026-12-13, source: manual}
-  - {from: Istanbul, to: Plovdiv, dep: "23:13", arr: "05:50", service: "492 / 12503", mode: train, night: true, checked: 2026-12-13, source: manual}
+  - {from: Plovdiv, to: Istanbul, dep: "21:55", arr: "07:21", service: "493 / 12504", mode: train, night: true, checked: 2026-12-27, source: manual}
   - {from: Sofia, to: Gorna Oryahovitsa, dep: "06:45", arr: "10:17", service: "E 201", mode: train, checked: 2026-12-13, source: manual}
   - {from: Sofia, to: Gorna Oryahovitsa, dep: "09:00", arr: "12:38", service: "IC 2631", mode: train, checked: 2026-12-13, source: manual}
   - {from: Sofia, to: Gorna Oryahovitsa, dep: "15:10", arr: "18:38", service: "E 203", mode: train, checked: 2026-12-13, source: manual}
@@ -7862,3 +7860,5 @@ legs:
   - {from: Verona, to: Munich, service: "ICE", mode: train, times: ["09:01-14:27", "11:01-16:26", "13:01-18:27", "14:58-20:27"], query: "*", checked: 2026-12-21, source: transitous}
   - {from: Verona, to: Munich, service: "ICE", mode: train, runs: "fri,sat,sun", times: ["17:01-22:27"], query: "*", checked: 2026-12-21, source: transitous}
   - {from: Verona, to: Munich, service: "ICE", mode: train, runs: "mon-thu", times: ["17:01-22:28"], query: "*", checked: 2026-12-21, source: transitous}
+  - {from: Istanbul, to: Sofia, dep: "21:35", arr: "10:08", service: "12503 / 492 / 102", mode: train, night: true, checked: 2026-12-27, source: manual}
+  - {from: Istanbul, to: Plovdiv, dep: "21:35", arr: "05:05", service: "12503 / 492", mode: train, night: true, checked: 2026-12-27, source: manual}
