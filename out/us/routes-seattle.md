@@ -15,7 +15,7 @@ _leave Seattle Tue 12.1.2027 from 06:00 · generated 27.12.2026. Change 60 min (
 | Columbus | Tue 12.1. 16:55 | Fri 15.1. 03:40 | 55 h 45 min | 1 | 2 | 0 |  |
 | Nashville | Tue 12.1. 16:55 | Fri 15.1. 03:35 | 56 h 40 min | 1 | 2 | 0 |  |
 | Salt Lake City | Tue 12.1. 09:55 | Fri 15.1. 02:55 | 64 h 00 min | 1 | 2 | 0 |  |
-| Des Moines | Tue 12.1. 16:55 | Fri 15.1. 04:45 | 57 h 50 min | 1 | 2 | 0 |  |
+| Des Moines | Tue 12.1. 16:55 | Fri 15.1. 04:50 | 57 h 55 min | 1 | 2 | 0 |  |
 | Charleston | Tue 12.1. 16:55 | Fri 15.1. 08:31 | 60 h 36 min | 1 | 2 | 0 |  |
 | Phoenix | Tue 12.1. 09:55 | Fri 15.1. 07:20 | 68 h 25 min | 1 | 2 | 0 |  |
 | Jefferson City | Tue 12.1. 16:55 | Fri 15.1. 10:35 | 63 h 40 min | 2 | 1 | 1 (St. Louis) | fewest changes: 70 h 41 min, 1 ch., 1 hotel |
@@ -82,7 +82,7 @@ Not reachable without night trains: Washington, Toronto, Ottawa, Québec City, W
 | Columbus | Tue 12.1. 16:55 | Fri 15.1. 03:40 | 55 h 45 min | same arrival |
 | Nashville | Tue 12.1. 16:55 | Fri 15.1. 03:35 | 56 h 40 min | same arrival |
 | Salt Lake City | Wed 13.1. 09:55 | Sat 16.1. 02:55 | 64 h 00 min | arrives 24 h 00 min later |
-| Des Moines | Tue 12.1. 16:55 | Fri 15.1. 04:45 | 57 h 50 min | same arrival |
+| Des Moines | Tue 12.1. 16:55 | Fri 15.1. 04:50 | 57 h 55 min | same arrival |
 | Charleston | Tue 12.1. 16:55 | Fri 15.1. 08:31 | 60 h 36 min | same arrival |
 | Phoenix | Tue 12.1. 16:55 | Sat 16.1. 07:10 | 85 h 15 min | arrives 23 h 50 min later |
 | Jefferson City | Tue 12.1. 16:55 | Fri 15.1. 10:35 | 63 h 40 min | same arrival |
@@ -250,11 +250,11 @@ _Fastest: 64 h 00 min, arrive Fri 15.1. 02:55, 1 changes, 0 hotel nights_
 - Thu 14.1. 10:13 → Fri 15.1. 02:55  **Sacramento → Salt Lake City**  California Zephyr 6  (night)
 
 ### Des Moines
-_Fastest: 57 h 50 min, arrive Fri 15.1. 04:45, 1 changes, 0 hotel nights_
+_Fastest: 57 h 55 min, arrive Fri 15.1. 04:50, 1 changes, 0 hotel nights_
 
 - Tue 12.1. 16:55 → Thu 14.1. 08:33  **Seattle → Saint Paul**  Empire Builder 8  (night)
 - Wait 16 h 02 min in Saint Paul
-- Fri 15.1. 00:35 → Fri 15.1. 04:45  **Saint Paul → Des Moines**  Greyhound US0156  (night)
+- Fri 15.1. 00:35 → Fri 15.1. 04:50  **Saint Paul → Des Moines**  Greyhound US0158S  (night)
 
 ### Charleston
 _Fastest: 60 h 36 min, arrive Fri 15.1. 08:31, 1 changes, 0 hotel nights_

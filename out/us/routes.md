@@ -85,7 +85,7 @@ Not reachable without night trains: Washington, Toronto, Ottawa, Québec City, W
 |---|---|---|---|---|
 | Springfield | Tue 12.1. 14:10 | Tue 12.1. 17:26 | 3 h 16 min | arrives 7 h 16 min later |
 | Madison | Tue 12.1. 15:00 | Tue 12.1. 18:40 | 3 h 40 min | arrives 6 h 15 min later |
-| Des Moines | Tue 12.1. 15:05 | Wed 13.1. 04:45 | 13 h 40 min | arrives 14 h 10 min later |
+| Des Moines | Tue 12.1. 15:05 | Wed 13.1. 04:50 | 13 h 45 min | arrives 14 h 15 min later |
 | Nashville | Tue 12.1. 13:00 | Wed 13.1. 00:30 | 11 h 30 min | arrives 8 h 25 min later |
 | Jefferson City | Tue 12.1. 14:10 | Wed 13.1. 10:35 | 20 h 25 min | arrives 16 h 59 min later |
 | Saint Paul | Tue 12.1. 15:05 | Tue 12.1. 22:56 | 7 h 51 min | arrives 4 h 15 min later |
