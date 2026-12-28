@@ -104,6 +104,9 @@ summary { cursor: pointer; color: var(--muted); }
 #mytrips ul { list-style: none; margin: 6px 0 2px; padding: 0; }
 #mytrips li { display: flex; gap: 8px; align-items: baseline; margin: 2px 0; }
 #mytrips li .open { border: 0; background: none; padding: 2px 0; text-align: left; text-decoration: underline; overflow-wrap: anywhere; }
+#mytrips li input { flex: none; margin: 0; align-self: center; }           /* tick to combine (D-90) */
+#combine { margin: 6px 0 2px; }
+#combinemsg { font-size: 13px; overflow-wrap: anywhere; }
 #mytrips p { margin: 4px 0 0; font-size: 13px; }
 .savename { width: min(24em, 100%); margin-top: 4px; }
 .howto ol { margin: 8px 0 4px; padding-left: 22px; }
@@ -196,6 +199,7 @@ h1 { padding-right: 120px; }
   <details id="mytrips" hidden>
     <summary><span data-i="my_trips">My trips</span> <span id="mytripsn"></span></summary>
     <ul id="mytripsul"></ul>
+    <div id="combine" hidden><button type="button" id="combinebtn" class="cal" data-i="combine_do" disabled>Combine the ticked trips</button> <span id="combinemsg" class="muted" role="status"></span></div>
     <p class="muted" data-i="my_trips_hint"></p>
   </details>
   <div id="found"></div>
@@ -975,17 +979,44 @@ function downloadIcs(res, date) {
 const savedLoad = () => { try { return SV.parse(localStorage.getItem(SV.KEY) || "[]"); } catch (e) { return []; } };
 const savedStore = list => { try { localStorage.setItem(SV.KEY, JSON.stringify(list)); return true; } catch (e) { return false; } };   // a private window may refuse
 let SAVED = savedLoad();
+const PICK = new Set();                               // the trips ticked for combining (D-90): their links; forgotten when the page is reloaded
 function renderSaved() {
   const ul = $("mytripsul");
   $("mytrips").hidden = !SAVED.length; $("mytripsn").textContent = SAVED.length ? `(${SAVED.length})` : ""; ul.textContent = "";
+  for (const h of [...PICK]) if (!SAVED.some(t => t.hash === h)) PICK.delete(h);          // removed since it was ticked
   for (const t of SAVED) {
     const li = el("li"), open = el("button", { type: "button", class: "open" }, t.name), label = T("saved_remove", { name: t.name });
     const x = el("button", { type: "button", class: "x", title: label, "aria-label": label }, "×");
     open.onclick = () => openSaved(t.hash);
     x.onclick = () => { SAVED = SV.remove(savedLoad(), t.hash); savedStore(SAVED); renderSaved(); };    // from the store: another tab may have saved since
+    if (SAVED.length > 1) {                                                               // one trip alone has nothing to be combined with
+      const tick = T("combine_tick", { name: t.name }), pick = el("input", { type: "checkbox", title: tick, "aria-label": tick });
+      pick.checked = PICK.has(t.hash);
+      pick.onchange = () => { if (pick.checked) PICK.add(t.hash); else PICK.delete(t.hash); renderCombine(); };
+      li.append(pick);
+    }
     li.append(open, x); ul.append(li);
   }
+  renderCombine();
 }
+// ---- combining saved trips into one (IDEA-37, D-90) -------------------------------------------------
+// The ticked trips, the lowest in the list first (Matti): saved in the order travelled, the first part is at the bottom.
+const picked = () => SAVED.filter(t => PICK.has(t.hash)).map(t => t.hash).reverse();
+const linkPlaces = hash => { const s = SV.split(hash); return s ? [s.start, ...s.stops.map(x => x.replace(/\.\d+(?:@\d{4})?$/, "")), s.end].map(unslug) : []; };
+function renderCombine() {
+  const p = picked(), c = p.length > 1 ? SV.combine(p) : null, ok = !!c && linkPlaces(c.hash).every(Boolean);   // every place still on the map
+  $("combine").hidden = SAVED.length < 2; $("combinebtn").disabled = !ok;
+  // beside the button: what to do, or the trip the ticked ones make - its places in order and the first part's day
+  $("combinemsg").textContent = p.length < 2 ? T("combine_hint") : !ok ? T("combine_fail") : SV.defaultName(linkPlaces(c.hash).map(LN), SV.split(c.hash).rest[0]);
+}
+// The combined trip goes into the list and is not planned: the nights where the parts join are a guess to
+// check first, and a long trip takes a while to work out. The address is left alone until "Plan the trip".
+$("combinebtn").onclick = () => {
+  const c = SV.combine(picked()), f = $("found"); f.textContent = "";
+  if (!c || !readLink(c.hash)) { f.append(el("div", { class: "err" }, T("combine_fail"))); return; }   // a place has left the map since a part was saved
+  PICK.clear(); renderSaved(); renderList(); drawStops(); stale();
+  f.append(el("div", {}, T("combine_done", { places: [...new Set(c.joints)].map(x => LN(unslug(x))).join(", "), plan: T("plan") })));
+};
 function openSaved(hash) {
   const f = $("found"); f.textContent = "";
   history.replaceState(null, "", "#" + hash);
@@ -1022,8 +1053,8 @@ function writeLink(date) {
     ...(traveller() !== "adult" ? [traveller()] : []), ...(buy() === "late" ? ["late"] : []), ...($("noferry").checked ? ["noferry"] : []), ...($("fastbus").checked ? ["fastbus"] : []), ...(S.cheapest ? ["cheapest"] : [])].join("/");
   history.replaceState(null, "", "#" + h);
 }
-function readLink() {
-  const parts = location.hash.replace(/^#/, "").split("/").filter(Boolean);
+function readLink(link = location.hash) {                // the address, or a trip made from saved ones (D-90)
+  const parts = link.replace(/^#/, "").split("/").filter(Boolean);
   // start, at least one stop, end + date, time, leave, night trains, residence (+ traveller when not adult, + late, noferry, fastbus, cheapest)
   const cheapest = parts[parts.length - 1] === "cheapest" ? !!parts.pop() : false;
   const fastbus = parts[parts.length - 1] === "fastbus" ? !!parts.pop() : false;    // as the maps' links (D-68)

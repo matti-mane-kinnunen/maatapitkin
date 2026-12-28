@@ -1,7 +1,8 @@
 /* "My trips" in the trip planner (IDEA-35, D-86): trips the visitor saves in their own browser - a
    name and the trip's link, kept in localStorage and sent nowhere. Browser and Node, like fares.js.
    Only the list's own rules are here, so that they can be tested (tests/test_trip_saved.py); the page
-   (src/trip_template.html) does the reading, writing and drawing. */
+   (src/trip_template.html) does the reading, writing and drawing. Also here: how saved trips are
+   joined into one (IDEA-37, D-90). */
 (function (root) {
 "use strict";
 const KEY = "mp-trip-saved";          // one name on the whole site: every page under the same github.io host shares localStorage
@@ -43,7 +44,34 @@ function defaultName(places, iso) {
   return trim(names.join(" – ") + (m ? ` · ${+m[3]}.${+m[2]}.${m[1]}` : ""));
 }
 
-const API = { KEY, MAX, NAME_MAX, okHash, clean, parse, add, remove, defaultName };
+/* A trip link in parts: the places come before the date, the settings from the date on. The stops
+   stay as they are written ("paris.2@1100"). null when it is not a trip link. */
+function split(hash) {
+  if (!okHash(hash)) return null;
+  const p = hash.split("/").filter(Boolean), d = p.findIndex(x => /^\d{4}-\d{2}-\d{2}$/.test(x));
+  return d < 2 ? null : { start: p[0], stops: p.slice(1, d - 1), end: p[d - 1], rest: p.slice(d) };
+}
+
+/* Several saved trips as one (IDEA-37, D-90), in the order given. Where one part ends and the next
+   starts becomes a stop of one night - two stops when the places differ, and the planner finds the way
+   between them. The date and every setting are the first part's; the later parts' dates are not looked
+   at. Each stop keeps its nights and its own leaving time. `joints` are the places (as in the link)
+   that got their night here. null with fewer than two parts, a part that is not a trip link, or a
+   whole too long to be one. */
+function combine(hashes) {
+  const parts = (Array.isArray(hashes) ? hashes : []).map(split);
+  if (parts.length < 2 || parts.some(x => !x)) return null;
+  const stops = [...parts[0].stops], joints = [];
+  for (let i = 1; i < parts.length; i++) {
+    const a = parts[i - 1].end, b = parts[i].start;
+    for (const p of a === b ? [a] : [a, b]) { stops.push(p + ".1"); joints.push(p); }
+    stops.push(...parts[i].stops);
+  }
+  const hash = [parts[0].start, ...stops, parts[parts.length - 1].end, ...parts[0].rest].join("/");
+  return okHash(hash) ? { hash, joints } : null;
+}
+
+const API = { KEY, MAX, NAME_MAX, okHash, clean, parse, add, remove, defaultName, split, combine };
 if (typeof module !== "undefined" && module.exports) module.exports = API;
 else root.MPSaved = API;
 })(typeof self !== "undefined" ? self : this);

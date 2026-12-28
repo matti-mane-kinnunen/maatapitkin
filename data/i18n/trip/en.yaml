@@ -219,3 +219,10 @@ saved_ok: "Saved – you'll find it under My trips at the top of the page."
 saved_fail: "This browser did not let the page save the trip (a private window, perhaps)."
 saved_gone: "This saved trip can't be opened any more: a place in it is no longer on our map."
 saved_remove: "Remove {name}"
+
+# Combining saved trips into one (IDEA-37, D-90) (Matti, 28.12.2026)
+combine_tick: "Tick to combine: {name}"
+combine_do: "Combine the ticked trips"
+combine_hint: "Tick two or more trips to join them into one. The lowest in the list comes first."
+combine_done: 'The trips are now one trip in the list below. A night was added where they join ({places}) – change it if you like, then press "{plan}".'
+combine_fail: "These trips can't be combined: a place in one of them is no longer on our map."

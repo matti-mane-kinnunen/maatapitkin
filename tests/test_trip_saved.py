@@ -76,5 +76,39 @@ class SavedTrips(unittest.TestCase):
         self.assertEqual(self.r["nameCut"], 80)
 
 
+    # ---- combining saved trips into one (IDEA-37, D-90)
+
+    def test_a_link_in_parts(self):
+        self.assertEqual(self.r["split"][0], {"start": "stockholm", "stops": ["paris.2", "vienna.1@1100"], "end": "stockholm",
+                                              "rest": ["2027-05-03", "0600", "0900", "night", "se", "late", "fastbus"]})
+        self.assertEqual(self.r["split"][1], {"start": "berlin", "stops": [], "end": "prague",
+                                              "rest": ["2027-12-24", "0600", "0900", "night", "de"]})
+        self.assertEqual(self.r["split"][2:], [None] * 4)      # no places, one place, not a link, nothing
+
+    def test_two_trips_become_one(self):
+        # where the first ends and the second starts: a stop of one night; the stops keep their nights
+        # and leaving times; the date and the settings are the first trip's, the second's are dropped
+        self.assertEqual(self.r["join"], {
+            "hash": "helsinki/stockholm.1/rome.2@0800/palermo.1/budapest.1/tallinn.0/helsinki/2026-12-28/0600/0900/night/fi/youth",
+            "joints": ["palermo"]})
+
+    def test_parts_that_do_not_meet_get_two_stops(self):
+        self.assertEqual(self.r["joinGap"], {
+            "hash": "helsinki/stockholm.1/rome.1/palermo.1/budapest.1/tallinn.0/helsinki/2026-12-28/0600/0900/night/fi",
+            "joints": ["rome", "palermo"]})
+
+    def test_three_trips_in_the_order_given(self):
+        self.assertEqual(self.r["joinThree"], {"hash": "a/b.1/c.2@1100/b.1/d/2027-05-03/0600/0900/night/se", "joints": ["b", "b"]})
+
+    def test_combined_place_names_stay_as_the_link_has_them(self):
+        k = "k%C3%B8benhavn"
+        self.assertEqual(self.r["joinOdd"]["hash"],
+                         f"{k}/l'hospitalet.1/frankfurt_(oder).0/{k}.1/l'hospitalet.1/frankfurt_(oder).0/{k}/2027-05-03/0600/0900/no-night/dk")
+
+    def test_what_cannot_be_combined(self):
+        # nothing, one trip, a part that is no link, a part without places, not a list, and a whole too long to save
+        self.assertEqual(self.r["joinBad"], [None] * 7)
+
+
 if __name__ == "__main__":
     unittest.main()

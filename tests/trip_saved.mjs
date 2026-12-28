@@ -3,6 +3,8 @@ import { createRequire } from "node:module";
 const S = createRequire(import.meta.url)("../src/trip_saved.js");
 const link = "stockholm/paris.2/vienna.1@1100/stockholm/2027-05-03/0600/0900/night/se/late/fastbus";
 const odd = "k%C3%B8benhavn/l'hospitalet.1/frankfurt_(oder).0/k%C3%B8benhavn/2027-05-03/0600/0900/no-night/dk";
+const out = "helsinki/stockholm.1/rome.2@0800/palermo/2026-12-28/0600/0900/night/fi/youth";
+const home = "palermo/budapest.1/tallinn.0/helsinki/2027-01-13/0700/1000/no-night/se/late";
 const many = Array.from({ length: S.MAX + 5 }, (_, i) => ({ name: "Trip " + i, hash: `a/b.${i}/a/2027-05-03/0600/0900/night/se`, at: "2026-12-28" }));
 process.stdout.write(JSON.stringify({
   key: S.KEY, max: S.MAX,
@@ -27,4 +29,12 @@ process.stdout.write(JSON.stringify({
   nameLong: S.defaultName(["Helsinki", "Stockholm", "Copenhagen", "Hamburg", "Paris", "Madrid", "Lisbon", "Helsinki"], "2027-06-08"),
   nameNoDate: S.defaultName(["A", null, "B"], "soon"),
   nameCut: S.defaultName(Array(5).fill("Llanfairpwllgwyngyllgogerychwyrndrobwll"), "2027-05-03").length,
+  // combining (IDEA-37, D-90): parts in the order travelled
+  split: [link, "berlin/prague/2027-12-24/0600/0900/night/de", "2027-05-03/0600", "a/2027-05-03", "a b", null].map(S.split),
+  join: S.combine([out, home]),
+  joinGap: S.combine(["helsinki/stockholm.1/rome/2026-12-28/0600/0900/night/fi", home]),
+  joinThree: S.combine(["a/b/2027-05-03/0600/0900/night/se", "b/c.2@1100/b/2027-06-01/0700/1000/no-night/x", "b/d/2027-07-01/0600/0900/night/se/fastbus"]),
+  joinOdd: S.combine([odd, odd]),
+  joinBad: [S.combine([]), S.combine([out]), S.combine([out, "not a link!"]), S.combine([out, "2027-05-03/0600"]), S.combine("text"), S.combine(null),
+            S.combine(Array(40).fill("a/" + "b".repeat(60) + ".1/a/2027-05-03/0600/0900/night/se"))],
 }));

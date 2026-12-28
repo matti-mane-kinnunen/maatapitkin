@@ -195,3 +195,10 @@ saved_ok: "Gespeichert – du findest sie unter Meine Reisen oben auf der Seite.
 saved_fail: "Der Browser hat das Speichern nicht erlaubt (vielleicht ein privates Fenster)."
 saved_gone: "Diese gespeicherte Reise lässt sich nicht mehr öffnen: Ein Ort darin ist nicht mehr auf unserer Karte."
 saved_remove: "{name} entfernen"
+
+# Combining saved trips into one (IDEA-37, D-90) (Matti, 28.12.2026)
+combine_tick: "Zum Verbinden auswählen: {name}"
+combine_do: "Ausgewählte Reisen verbinden"
+combine_hint: "Wähle mindestens zwei Reisen aus, um sie zu einer zu verbinden. Die unterste in der Liste kommt zuerst."
+combine_done: "Die Reisen stehen jetzt als eine Reise in der Liste unten. An der Nahtstelle ({places}) wurde eine Nacht eingefügt – ändere sie, wenn du magst, und klicke dann auf „{plan}“."
+combine_fail: "Diese Reisen lassen sich nicht verbinden: Ein Ort in einer von ihnen ist nicht mehr auf unserer Karte."

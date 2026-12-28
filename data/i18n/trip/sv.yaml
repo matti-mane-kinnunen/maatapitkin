@@ -195,3 +195,10 @@ saved_ok: "Sparad – du hittar den under Mina resor högst upp på sidan."
 saved_fail: "Webbläsaren lät inte sidan spara resan (kanske ett privat fönster)."
 saved_gone: "Den här sparade resan går inte längre att öppna: en plats i den finns inte längre på vår karta."
 saved_remove: "Ta bort {name}"
+
+# Combining saved trips into one (IDEA-37, D-90) (Matti, 28.12.2026)
+combine_tick: "Välj för att slå ihop: {name}"
+combine_do: "Slå ihop de valda resorna"
+combine_hint: "Välj minst två resor för att slå ihop dem till en. Den nedersta i listan kommer först."
+combine_done: 'Resorna är nu en resa i listan nedan. En natt lades till där de möts ({places}) – ändra den om du vill och tryck sedan på "{plan}".'
+combine_fail: "De här resorna går inte att slå ihop: en plats i någon av dem finns inte längre på vår karta."
