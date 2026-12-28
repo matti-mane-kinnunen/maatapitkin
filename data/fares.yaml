@@ -93,6 +93,8 @@ passes:
 rules:
   # Morocco: not in Interrail (Matti, 12.12.2026) - trains there are "not included", priced as separate tickets
   - {countries: [MA, MA], cover: none}
+  # Iran: not in Interrail (Matti 28.12.2026) - the Van - Tehran train is "not included", priced as a separate ticket
+  - {countries: [IR, "*"], cover: none}
   # OUIGO Train Classique Paris - Brussels: not open to pass holders (interrail.com, trains in Belgium; Matti 17.12.2026)
   - {service: "^OUIGO_TC|OUIGO Train Classique", countries: [FR, BE], cover: none}
   # Eurostar (compulsory). Eurostars are "EST ..." in our data; "ES" and "ES 4xx" are European Sleeper (13.12. / 17.12.2026)
@@ -141,7 +143,7 @@ rules:
   # "LP... / ICN ...", Chopin (Warsaw - Vienna / Munich), Istanbul - Sofia 12503, Norway's F4/F5/F6 night trains.
   # Ukraine and Turkey: no fee on day trains, EUR 40 on night trains (Matti 13.12.2026).
   # Only with the night flag, so day runs of the same names stay free.
-  - {service: "Nightjet|European Sleeper|^ES( ?4\\d\\d)?$|Ankara Ekspres|^D ?40\\d|^INT ?401|^UZ|/ ?ICN|Chopin|^12503|^F[456]$|^NT$", night: true, fee: night_berth}
+  - {service: "Nightjet|European Sleeper|^ES( ?4\\d\\d)?$|Ankara Ekspres|Van Gölü|^D ?40\\d|^INT ?401|^UZ|/ ?ICN|Chopin|^12503|^F[456]$|^NT$", night: true, fee: night_berth}
   # The same night trains on a short leg in the evening or early morning (Düsseldorf - Duisburg, Brussels - Liège,
   # Innsbruck - Zürich): a seat, compulsory. Nightjet / EuroNight EUR 14 (nightjet.com, "all other Nightjets"),
   # European Sleeper EUR 11-21 (interrail.com) (check_reservations.py, 17.12.2026)

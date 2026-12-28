@@ -2061,6 +2061,17 @@ request, not the result: opening it plans the trip again on the current timetabl
 place has left the map says so instead of opening. A second open tab follows what the first saves.
 Nine texts × 7 languages (Claude's translations). 12 tests (tests/test_trip_saved.py).
 
+## D-87 Places east of the maps' Europe ("far"), and Ankara - Tehran
+**Date:** 28.12.2026 · **Status:** Accepted
+
+**Context.** Matti added the Ankara - Tatvan - Van - Tehran trains (Van Gölü Express, buses round Lake Van, the Iranian sleeper 427/426). Every map is fitted to the places it reaches; with Tehran (51.4° E) the maps would end at about 55° E instead of 36° E, a third wider, and Europe a quarter smaller on every map. The land outline also stopped at 50° E.
+
+**Decision.** A place may have `far: true` (Tatvan, Van, Tehran). The maps and the trip page leave such places out when they choose their extent (`make_map.fit`), so Europe keeps its size; the places are still projected, routed, priced and listed like any other. On the maps a line to them runs off the east edge; on the trip page the map pans and zooms to them. The land outline (data/basemap.geojson) now reaches 56° E: Kazakhstan, Russia, Iran, Azerbaijan and Saudi Arabia re-clipped from Natural Earth 1:110m, and Turkmenistan, Uzbekistan, Qatar and the UAE added; the other 58 countries are unchanged. Tehran is an ordinary place, not a capital (the maps are about European capitals), with `tz: Asia/Tehran`. Iran is not in Interrail (`cover: none`).
+
+**Why.** The trains are real and the trip planner can use them; the maps are about Europe and should not shrink for one route.
+
+**Consequences.** The Tatvan - Van buses are an estimate (every 2 h, 07:00-19:00, 2 h) until real times are found; the Lake Van ferry has no timetable. The Van Gölü Express counts as a night train with a berth fee. Separate-ticket prices in Iran use the all-Europe average rate (no Greenpeace routes there) - probably too high.
+
 ## Template for a new decision
 
 ```

@@ -1951,3 +1951,12 @@ Munich -> Milan : *
 Milan -> Munich : *
 Munich -> Rome : *
 Rome -> Munich : *
+
+# -- Ankara - Tehran (Matti 28.12.2026, from a current timetable he checked): Van Gölü Express Ankara - Tatvan, bus round Lake Van
+#    (the ferry has no timetable), Iranian sleeper Van - Tabriz - Tehran. Tatvan, Van and Tehran are far: true places (D-87).
+Ankara -> Tatvan : Van Gölü Express night 11:20-13:55+1 tue,sun   # to Tatvan Pier, arrives the next day (Wed, Mon); Kayseri 19:17
+Tatvan -> Ankara : Van Gölü Express night 10:30-11:56+1 tue,thu   # arrives the next day (Wed, Fri)
+Tatvan -> Van : Lake Van bus every 120 07:00-19:00 2:00   # ESTIMATE: daily buses, about 2 h (the timetable Matti checked); no bus times found
+Van -> Tatvan : Lake Van bus every 120 07:00-19:00 2:00   # ESTIMATE, as above
+Van -> Tehran : 427 night 20:00-18:30 mon,thu   # Iranian sleeper via Kapıköy / Razi and Tabriz, arrives the next day (Tue, Fri); local times (Tehran UTC+3:30)
+Tehran -> Van : 426 night 12:35-11:00 wed,sun   # arrives the next day (Thu, Mon)

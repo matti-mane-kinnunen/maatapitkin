@@ -185,7 +185,7 @@ def build(root: Path, site: Path, data: Path | None = None) -> Path:
     P = yaml.safe_load((data / "places.yaml").read_text())["places"]
     base = json.loads((data / "basemap.geojson").read_text())
     pts = {k: v for k, v in P.items() if v and "lat" in v and "lon" in v}
-    make_map.fit(pts, {}, tuple(base.get("extent", (-32, 25, 50, 72))))
+    make_map.fit(pts, {}, tuple(base.get("extent", (-32, 25, 50, 72))))   # far places (D-87) left out of the fit, so placed east of the map
     places = {}
     for k, v in pts.items():
         x, y = make_map.project(v["lon"], v["lat"])

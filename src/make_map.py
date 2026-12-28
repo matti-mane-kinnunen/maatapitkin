@@ -25,8 +25,9 @@ def fit(places: dict, not_covered: dict, extent=(-32, 25, 50, 72)) -> list[str]:
     """Fit BBOX to all places with data, plus nearby capitals without connections.
     Returns the names left outside the map."""
     global BBOX, LAT0
-    lons = [p["lon"] for p in places.values()]
-    lats = [p["lat"] for p in places.values()]
+    near = [p for p in places.values() if not p.get("far")]     # far: true (Tehran ...) - the map keeps Europe's size (D-87)
+    lons = [p["lon"] for p in near]
+    lats = [p["lat"] for p in near]
     w, s_, e, n = min(lons), min(lats), max(lons), max(lats)
     outside = []
     for name, p in not_covered.items():
