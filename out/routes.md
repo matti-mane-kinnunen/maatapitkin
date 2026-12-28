@@ -27,12 +27,12 @@ _leave Helsinki Tue 12.1.2027 from 17:00 · generated 28.12.2026. Change 20 min 
 | Cardiff | Tue 12.1. 17:35 | Thu 14.1. 15:36 | 48 h 01 min | 9 | 2 | 0 | fewest changes: 53 h 02 min, 5 ch., 0 hotel |
 | Rome | Tue 12.1. 17:35 | Thu 14.1. 16:45 | 48 h 10 min | 9 | 2 | 0 | fewest changes: 54 h 55 min, 4 ch., 0 hotel |
 | Vatican | Tue 12.1. 17:35 | Thu 14.1. 17:25 | 48 h 50 min | 10 | 2 | 0 | fewest changes: 55 h 35 min, 5 ch., 0 hotel |
-| Monaco | Tue 12.1. 17:35 | Thu 14.1. 18:27 | 49 h 52 min | 12 | 2 | 0 | fewest changes: 52 h 45 min, 6 ch., 0 hotel |
 | Edinburgh | Tue 12.1. 17:35 | Thu 14.1. 17:36 | 50 h 01 min | 9 | 2 | 0 | fewest changes: 56 h 01 min, 5 ch., 0 hotel |
+| Monaco | Tue 12.1. 17:35 | Thu 14.1. 18:58 | 50 h 23 min | 8 | 2 | 0 | fewest changes: 52 h 45 min, 6 ch., 0 hotel |
 | San Marino | Tue 12.1. 17:35 | Thu 14.1. 19:00 | 50 h 25 min | 7 | 2 | 0 | fewest changes: 51 h 25 min, 6 ch., 0 hotel |
 | Zagreb | Tue 12.1. 17:35 | Thu 14.1. 19:25 | 50 h 50 min | 4 | 2 | 0 |  |
 | Belgrade | Tue 12.1. 17:35 | Thu 14.1. 21:15 | 52 h 40 min | 9 | 2 | 0 | fewest changes: 64 h 40 min, 7 ch., 1 hotel |
-| Madrid | Tue 12.1. 17:35 | Thu 14.1. 22:42 | 54 h 07 min | 8 | 2 | 0 | fewest changes: 65 h 17 min, 6 ch., 1 hotel |
+| Madrid | Tue 12.1. 17:35 | Thu 14.1. 22:42 | 54 h 07 min | 8 | 2 | 0 | fewest changes: 65 h 08 min, 6 ch., 1 hotel |
 | Dublin | Tue 12.1. 17:35 | Fri 15.1. 05:00 | 61 h 25 min | 7 | 3 | 0 | fewest changes: 70 h 55 min, 6 ch., 0 hotel |
 | Bucharest | Tue 12.1. 17:35 | Fri 15.1. 07:32 | 61 h 57 min | 5 | 3 | 0 |  |
 | Sarajevo | Tue 12.1. 17:35 | Fri 15.1. 06:35 | 62 h 00 min | 10 | 3 | 0 |  |
@@ -82,13 +82,13 @@ _Night trains and night buses left out; night ferries still used._
 | Edinburgh | Thu 14.1. 19:33 | 51 h 58 min | 8 | 1 (Köln) | +1 h 57 min |
 | Rome | Thu 14.1. 20:40 | 52 h 05 min | 8 | 1 (Frankfurt) | +3 h 55 min |
 | Vatican | Thu 14.1. 21:20 | 52 h 45 min | 9 | 1 (Frankfurt) | +3 h 55 min |
-| Monaco | Thu 14.1. 21:20 | 52 h 45 min | 8 | 1 (Köln) | +2 h 53 min |
+| Monaco | Thu 14.1. 21:20 | 52 h 45 min | 8 | 1 (Köln) | +2 h 22 min |
 | Zagreb | Thu 14.1. 22:31 | 53 h 56 min | 7 | 1 (Berlin) | +3 h 06 min |
 | Ljubljana | Fri 15.1. 00:54 | 56 h 19 min | 5 | 1 (Hamburg) | +8 h 23 min |
 | Dublin | Fri 15.1. 05:00 | 61 h 25 min | 7 | 1 (Hamburg) | same |
 | Belfast | Fri 15.1. 07:58 | 64 h 23 min | 8 | 1 (Hamburg) | same |
 | San Marino | Fri 15.1. 09:00 | 64 h 25 min | 5 | 2 (Hamburg, Rimini) | +14 h 00 min |
-| Madrid | Fri 15.1. 09:52 | 65 h 17 min | 8 | 2 (Köln, Barcelona) | +11 h 10 min |
+| Madrid | Fri 15.1. 09:43 | 65 h 08 min | 8 | 2 (Köln, Barcelona) | +11 h 01 min |
 | Andorra la Vella | Fri 15.1. 10:15 | 65 h 40 min | 8 | 2 (Köln, Barcelona) | same |
 | Belgrade | Fri 15.1. 13:15 | 68 h 40 min | 7 | 2 (Hamburg, Szeged) | +16 h 00 min |
 | Kyiv | Fri 15.1. 17:35 | 72 h 00 min | 7 | 2 (Berlin, Przemyśl) | +9 h 36 min |
@@ -112,34 +112,34 @@ _Night trains and night buses left out; night ferries still used._
 
 | Capital | Leave | Arrive | Door to door | Compared with 17:00 |
 |---|---|---|---|---|
-| Stockholm | Tue 12.1. 05:32 | Tue 12.1. 18:55 | 14 h 23 min | arrives 11 h 35 min earlier |
+| Stockholm | Tue 12.1. 05:26 | Tue 12.1. 18:55 | 14 h 29 min | arrives 11 h 35 min earlier |
 | Tallinn | Tue 12.1. 07:30 | Tue 12.1. 09:30 | 2 h 00 min | arrives 24 h 00 min earlier |
-| Copenhagen | Tue 12.1. 05:32 | Wed 13.1. 07:58 | 27 h 26 min | arrives 5 h 00 min earlier |
-| Oslo | Tue 12.1. 05:32 | Wed 13.1. 11:45 | 31 h 13 min | arrives 1 h 39 min earlier |
+| Copenhagen | Tue 12.1. 05:26 | Wed 13.1. 07:58 | 27 h 32 min | arrives 5 h 00 min earlier |
+| Oslo | Tue 12.1. 05:26 | Wed 13.1. 11:45 | 31 h 19 min | arrives 1 h 39 min earlier |
 | Riga | Tue 12.1. 07:30 | Tue 12.1. 16:46 | 9 h 16 min | arrives 24 h 00 min earlier |
-| Berlin | Tue 12.1. 05:32 | Wed 13.1. 17:22 | 36 h 50 min | arrives 3 h 59 min earlier |
-| Warsaw | Tue 12.1. 05:32 | Wed 13.1. 23:02 | 42 h 30 min | arrives 7 h 22 min earlier |
-| Amsterdam | Tue 12.1. 05:32 | Wed 13.1. 22:00 | 41 h 28 min | arrives 9 h 28 min earlier |
+| Berlin | Tue 12.1. 05:26 | Wed 13.1. 17:22 | 36 h 56 min | arrives 3 h 59 min earlier |
+| Warsaw | Tue 12.1. 05:26 | Wed 13.1. 23:02 | 42 h 36 min | arrives 7 h 22 min earlier |
+| Amsterdam | Tue 12.1. 05:26 | Wed 13.1. 22:00 | 41 h 34 min | arrives 9 h 28 min earlier |
 | Bern | – | – | – | no gain: take the 17:00 journey |
-| Vienna | Tue 12.1. 05:32 | Thu 14.1. 06:03 | 49 h 31 min | arrives 3 h 15 min earlier |
-| Paris | Tue 12.1. 05:32 | Thu 14.1. 09:08 | 52 h 36 min | arrives 0 h 26 min earlier |
+| Vienna | Tue 12.1. 05:26 | Thu 14.1. 06:03 | 49 h 37 min | arrives 3 h 15 min earlier |
+| Paris | Tue 12.1. 05:26 | Thu 14.1. 09:08 | 52 h 42 min | arrives 0 h 26 min earlier |
 | Vaduz | – | – | – | no gain: take the 17:00 journey |
-| Bratislava | Tue 12.1. 05:32 | Thu 14.1. 06:02 | 49 h 30 min | arrives 4 h 42 min earlier |
-| Luxembourg | – | – | – | no gain: take the 17:00 journey |
-| Brussels | Tue 12.1. 05:32 | Wed 13.1. 23:36 | 43 h 04 min | arrives 11 h 30 min earlier |
+| Bratislava | Tue 12.1. 05:26 | Thu 14.1. 06:02 | 49 h 36 min | arrives 4 h 42 min earlier |
+| Luxembourg | Tue 12.1. 05:26 | Thu 14.1. 10:49 | 54 h 23 min | arrives 0 h 02 min earlier |
+| Brussels | Tue 12.1. 05:26 | Wed 13.1. 23:36 | 43 h 10 min | arrives 11 h 30 min earlier |
 | Vilnius | Tue 12.1. 07:30 | Wed 13.1. 12:23 | 28 h 53 min | arrives 24 h 00 min earlier |
-| Prague | Tue 12.1. 05:32 | Thu 14.1. 00:25 | 43 h 53 min | arrives 11 h 42 min earlier |
-| Budapest | Tue 12.1. 05:32 | Thu 14.1. 08:29 | 51 h 57 min | arrives 4 h 06 min earlier |
-| London | Tue 12.1. 05:32 | Thu 14.1. 08:57 | 53 h 25 min | arrives 3 h 33 min earlier |
-| Ljubljana | Tue 12.1. 05:32 | Thu 14.1. 13:54 | 57 h 22 min | arrives 2 h 37 min earlier |
-| Cardiff | Tue 12.1. 05:32 | Thu 14.1. 12:10 | 56 h 38 min | arrives 3 h 26 min earlier |
+| Prague | Tue 12.1. 05:26 | Thu 14.1. 00:25 | 43 h 59 min | arrives 11 h 42 min earlier |
+| Budapest | Tue 12.1. 05:26 | Thu 14.1. 08:29 | 52 h 03 min | arrives 4 h 06 min earlier |
+| London | Tue 12.1. 05:26 | Thu 14.1. 08:57 | 53 h 31 min | arrives 3 h 33 min earlier |
+| Ljubljana | Tue 12.1. 05:26 | Thu 14.1. 13:54 | 57 h 28 min | arrives 2 h 37 min earlier |
+| Cardiff | Tue 12.1. 05:26 | Thu 14.1. 12:10 | 56 h 44 min | arrives 3 h 26 min earlier |
 | Rome | – | – | – | no gain: take the 17:00 journey |
 | Vatican | – | – | – | no gain: take the 17:00 journey |
-| Monaco | Tue 12.1. 05:32 | Thu 14.1. 16:58 | 60 h 26 min | arrives 1 h 29 min earlier |
-| Edinburgh | Tue 12.1. 05:32 | Thu 14.1. 14:27 | 58 h 55 min | arrives 3 h 09 min earlier |
+| Edinburgh | Tue 12.1. 05:26 | Thu 14.1. 14:27 | 59 h 01 min | arrives 3 h 09 min earlier |
+| Monaco | Tue 12.1. 05:26 | Thu 14.1. 16:58 | 60 h 32 min | arrives 2 h 00 min earlier |
 | San Marino | – | – | – | no gain: take the 17:00 journey |
-| Zagreb | Tue 12.1. 05:32 | Thu 14.1. 17:29 | 60 h 57 min | arrives 1 h 56 min earlier |
-| Belgrade | Tue 12.1. 05:32 | Thu 14.1. 18:35 | 62 h 03 min | arrives 2 h 40 min earlier |
+| Zagreb | Tue 12.1. 05:26 | Thu 14.1. 17:29 | 61 h 03 min | arrives 1 h 56 min earlier |
+| Belgrade | Tue 12.1. 05:26 | Thu 14.1. 18:35 | 62 h 09 min | arrives 2 h 40 min earlier |
 | Madrid | – | – | – | no gain: take the 17:00 journey |
 | Dublin | – | – | – | no gain: take the 17:00 journey |
 | Bucharest | – | – | – | no gain: take the 17:00 journey |
@@ -147,15 +147,15 @@ _Night trains and night buses left out; night ferries still used._
 | Kyiv | – | – | – | no gain: take the 17:00 journey |
 | Belfast | – | – | – | no gain: take the 17:00 journey |
 | Andorra la Vella | – | – | – | no gain: take the 17:00 journey |
-| Pristina | Tue 12.1. 05:32 | Fri 15.1. 04:00 | 71 h 28 min | arrives 13 h 30 min earlier |
+| Pristina | Tue 12.1. 05:26 | Fri 15.1. 04:00 | 71 h 34 min | arrives 13 h 30 min earlier |
 | Lisbon | – | – | – | no gain: take the 17:00 journey |
 | Rabat | – | – | – | no gain: take the 17:00 journey |
 | Sofia | – | – | – | no gain: take the 17:00 journey |
 | Skopje | – | – | – | no gain: take the 17:00 journey |
 | Chisinau | – | – | – | no gain: take the 17:00 journey |
-| Podgorica | Tue 12.1. 05:32 | Fri 15.1. 05:44 | 73 h 12 min | arrives 24 h 00 min earlier |
+| Podgorica | Tue 12.1. 05:26 | Fri 15.1. 05:44 | 73 h 18 min | arrives 24 h 00 min earlier |
 | Ankara | – | – | – | no gain: take the 17:00 journey |
-| Tirana | Tue 12.1. 05:32 | Fri 15.1. 16:40 | 84 h 08 min | arrives 20 h 00 min earlier |
+| Tirana | Tue 12.1. 05:26 | Fri 15.1. 16:40 | 84 h 14 min | arrives 20 h 00 min earlier |
 | Athens | – | – | – | no gain: take the 17:00 journey |
 | Algiers | – | – | – | no gain: take the 17:00 journey |
 | Valletta | – | – | – | no gain: take the 17:00 journey |
@@ -218,25 +218,23 @@ _Night trains and night buses left out; night ferries still used._
 | Würzburg | Thu 14.1. 01:28 | 32 h 53 min | 6 | 0 |
 | Wroclaw | Thu 14.1. 02:53 | 34 h 18 min | 6 | 0 |
 | Bamberg | Thu 14.1. 04:06 | 35 h 31 min | 7 | 0 |
-| Munich | Thu 14.1. 05:32 | 36 h 57 min | 7 | 0 |
 | Offenburg | Thu 14.1. 05:46 | 37 h 11 min | 5 | 0 |
+| Munich | Thu 14.1. 06:02 | 37 h 27 min | 5 | 0 |
 | Krakow | Thu 14.1. 06:03 | 37 h 28 min | 6 | 0 |
 | Basel | Thu 14.1. 06:21 | 37 h 46 min | 6 | 0 |
-| Nuremberg | Thu 14.1. 06:38 | 38 h 03 min | 7 | 0 |
 | Mannheim | Thu 14.1. 06:40 | 38 h 05 min | 5 | 0 |
 | Karlsruhe | Thu 14.1. 06:41 | 38 h 06 min | 5 | 0 |
-| Augsburg | Thu 14.1. 06:46 | 38 h 11 min | 8 | 0 |
 | Freiburg | Thu 14.1. 07:01 | 38 h 26 min | 6 | 0 |
 | Strasbourg | Thu 14.1. 07:04 | 38 h 29 min | 6 | 0 |
 | Heidelberg | Thu 14.1. 07:07 | 38 h 32 min | 5 | 0 |
+| Augsburg | Thu 14.1. 07:12 | 38 h 37 min | 4 | 0 |
 | Mulhouse | Thu 14.1. 07:13 | 38 h 38 min | 7 | 0 |
+| Nuremberg | Thu 14.1. 07:33 | 38 h 58 min | 4 | 0 |
 | Kemijärvi | Thu 14.1. 08:50 | 37 h 21 min | 1 | 1 |
 | Stuttgart | Thu 14.1. 07:51 | 39 h 16 min | 5 | 0 |
 | Zürich | Thu 14.1. 07:52 | 39 h 17 min | 7 | 0 |
-| Ulm | Thu 14.1. 07:56 | 39 h 21 min | 9 | 0 |
-| Salzburg | Thu 14.1. 07:58 | 39 h 23 min | 8 | 0 |
-| Regensburg | Thu 14.1. 08:00 | 39 h 25 min | 8 | 0 |
 | Lucerne | Thu 14.1. 08:05 | 39 h 30 min | 7 | 0 |
+| Regensburg | Thu 14.1. 08:07 | 39 h 32 min | 4 | 0 |
 | Essen | Thu 14.1. 08:07 | 39 h 32 min | 7 | 1 |
 | Dresden | Thu 14.1. 08:08 | 39 h 33 min | 6 | 1 |
 | Utrecht | Thu 14.1. 08:11 | 39 h 36 min | 7 | 0 |
@@ -244,6 +242,8 @@ _Night trains and night buses left out; night ferries still used._
 | Łódź | Thu 14.1. 08:32 | 39 h 57 min | 8 | 0 |
 | The Hague | Thu 14.1. 08:34 | 39 h 59 min | 7 | 0 |
 | Duisburg | Thu 14.1. 08:36 | 40 h 01 min | 6 | 1 |
+| Ulm | Thu 14.1. 08:45 | 40 h 10 min | 5 | 0 |
+| Salzburg | Thu 14.1. 08:46 | 40 h 11 min | 4 | 0 |
 | Daugavpils | Thu 14.1. 09:47 | 26 h 17 min | 3 | 1 |
 | Böblingen | Thu 14.1. 08:50 | 40 h 15 min | 6 | 0 |
 | Dijon | Thu 14.1. 09:02 | 40 h 27 min | 8 | 0 |
@@ -255,10 +255,10 @@ _Night trains and night buses left out; night ferries still used._
 | Metz | Thu 14.1. 09:21 | 40 h 46 min | 7 | 0 |
 | Sargans | Thu 14.1. 09:27 | 40 h 52 min | 8 | 0 |
 | Interlaken | Thu 14.1. 09:28 | 40 h 53 min | 8 | 0 |
-| Linz | Thu 14.1. 09:34 | 40 h 59 min | 9 | 0 |
 | Lublin | Thu 14.1. 09:36 | 41 h 01 min | 8 | 0 |
 | Groningen | Thu 14.1. 09:43 | 41 h 08 min | 6 | 1 |
 | Gdansk | Thu 14.1. 10:05 | 41 h 30 min | 8 | 0 |
+| Linz | Thu 14.1. 10:14 | 41 h 39 min | 5 | 0 |
 | Antwerp | Thu 14.1. 10:26 | 41 h 51 min | 8 | 0 |
 | Maastricht | Thu 14.1. 10:30 | 41 h 55 min | 7 | 0 |
 | Geneve | Thu 14.1. 10:37 | 42 h 02 min | 8 | 0 |
@@ -282,13 +282,13 @@ _Night trains and night buses left out; night ferries still used._
 | Bolzano | Thu 14.1. 13:27 | 44 h 52 min | 5 | 0 |
 | Tours | Thu 14.1. 13:42 | 45 h 07 min | 6 | 0 |
 | Mockava | Thu 14.1. 14:43 | 45 h 08 min | 8 | 0 |
-| Marseille | Thu 14.1. 13:56 | 45 h 21 min | 10 | 0 |
 | Montpellier | Thu 14.1. 14:02 | 45 h 27 min | 9 | 0 |
 | Caen | Thu 14.1. 14:02 | 45 h 27 min | 6 | 0 |
 | Brescia | Thu 14.1. 14:02 | 45 h 27 min | 5 | 0 |
 | Venice | Thu 14.1. 14:25 | 45 h 50 min | 4 | 0 |
 | Aix en Provence | Thu 14.1. 14:41 | 46 h 06 min | 10 | 0 |
 | Bologna | Thu 14.1. 14:42 | 46 h 07 min | 9 | 0 |
+| Marseille | Thu 14.1. 14:47 | 46 h 12 min | 8 | 0 |
 | Hendaye | Thu 14.1. 14:47 | 46 h 12 min | 7 | 0 |
 | Torino | Thu 14.1. 14:54 | 46 h 19 min | 9 | 0 |
 | Brest | Thu 14.1. 14:54 | 46 h 19 min | 8 | 0 |
@@ -308,13 +308,13 @@ _Night trains and night buses left out; night ferries still used._
 | York | Thu 14.1. 15:16 | 47 h 41 min | 9 | 0 |
 | Szeged | Thu 14.1. 16:23 | 47 h 48 min | 7 | 0 |
 | Ancona | Thu 14.1. 16:31 | 47 h 56 min | 9 | 0 |
+| Donostia | Thu 14.1. 16:42 | 48 h 07 min | 9 | 0 |
 | Manchester | Thu 14.1. 15:44 | 48 h 09 min | 9 | 0 |
 | Sheffield | Thu 14.1. 15:44 | 48 h 09 min | 9 | 0 |
 | Pécs | Thu 14.1. 16:47 | 48 h 12 min | 7 | 0 |
 | Leeds | Thu 14.1. 15:49 | 48 h 14 min | 9 | 0 |
 | Udine | Thu 14.1. 16:51 | 48 h 16 min | 5 | 0 |
 | Košice | Thu 14.1. 16:53 | 48 h 18 min | 7 | 0 |
-| Donostia | Thu 14.1. 16:54 | 48 h 19 min | 9 | 0 |
 | Klaipėda | Thu 14.1. 18:01 | 34 h 31 min | 4 | 1 |
 | Liverpool | Thu 14.1. 16:04 | 48 h 29 min | 9 | 0 |
 | Exeter | Thu 14.1. 16:12 | 48 h 37 min | 9 | 0 |
@@ -323,10 +323,10 @@ _Night trains and night buses left out; night ferries still used._
 | Swansea | Thu 14.1. 16:29 | 48 h 54 min | 9 | 0 |
 | Bradford | Thu 14.1. 16:33 | 48 h 58 min | 10 | 0 |
 | Newcastle | Thu 14.1. 16:38 | 49 h 03 min | 10 | 0 |
-| Nice | Thu 14.1. 17:40 | 49 h 05 min | 11 | 0 |
 | Bodø | Thu 14.1. 17:42 | 49 h 07 min | 4 | 1 |
 | Livorno | Thu 14.1. 17:48 | 49 h 13 min | 7 | 0 |
 | Trieste | Thu 14.1. 17:49 | 49 h 14 min | 5 | 0 |
+| Nice | Thu 14.1. 18:06 | 49 h 31 min | 7 | 0 |
 | Naples | Thu 14.1. 18:23 | 49 h 48 min | 10 | 0 |
 | Przemyśl | Thu 14.1. 18:48 | 50 h 13 min | 6 | 1 |
 | Carmarthen | Thu 14.1. 17:51 | 50 h 16 min | 10 | 0 |
@@ -336,7 +336,6 @@ _Night trains and night buses left out; night ferries still used._
 | Barcelona | Thu 14.1. 19:23 | 50 h 48 min | 7 | 0 |
 | Pembroke | Thu 14.1. 18:45 | 51 h 10 min | 10 | 0 |
 | Bilbao | Thu 14.1. 20:17 | 51 h 42 min | 10 | 0 |
-| Foggia | Thu 14.1. 20:21 | 51 h 46 min | 10 | 0 |
 | Ayr | Thu 14.1. 19:23 | 51 h 48 min | 10 | 0 |
 | Penzance | Thu 14.1. 19:25 | 51 h 50 min | 9 | 0 |
 | Novi Sad | Thu 14.1. 20:45 | 52 h 10 min | 9 | 0 |
@@ -358,6 +357,7 @@ _Night trains and night buses left out; night ferries still used._
 | Palma | Fri 15.1. 05:30 | 60 h 55 min | 6 | 0 |
 | Brașov | Fri 15.1. 07:48 | 62 h 13 min | 5 | 0 |
 | Porto Torres | Fri 15.1. 07:30 | 62 h 55 min | 7 | 0 |
+| Foggia | Fri 15.1. 07:36 | 63 h 01 min | 7 | 1 |
 | Rosslare | Fri 15.1. 06:46 | 63 h 11 min | 9 | 0 |
 | Palermo | Fri 15.1. 07:51 | 63 h 16 min | 12 | 0 |
 | Cairnryan | Fri 15.1. 07:38 | 64 h 03 min | 12 | 1 |
@@ -366,11 +366,11 @@ _Night trains and night buses left out; night ferries still used._
 | Leon | Fri 15.1. 09:25 | 64 h 50 min | 9 | 1 |
 | Cork | Fri 15.1. 08:35 | 65 h 00 min | 8 | 0 |
 | Galway | Fri 15.1. 08:36 | 65 h 01 min | 8 | 0 |
-| Sevilla | Fri 15.1. 09:48 | 65 h 13 min | 9 | 1 |
 | Taormina | Fri 15.1. 09:52 | 65 h 17 min | 12 | 1 |
 | Sibiu | Fri 15.1. 11:11 | 65 h 36 min | 6 | 0 |
+| Sevilla | Fri 15.1. 10:14 | 65 h 39 min | 9 | 1 |
+| Malaga | Fri 15.1. 10:26 | 65 h 51 min | 9 | 1 |
 | Oviedo | Fri 15.1. 10:33 | 65 h 58 min | 9 | 1 |
-| Malaga | Fri 15.1. 10:35 | 66 h 00 min | 9 | 1 |
 | Santiago de Compostela | Fri 15.1. 11:32 | 66 h 57 min | 9 | 1 |
 | Cádiz | Fri 15.1. 11:58 | 67 h 23 min | 9 | 1 |
 | Ruse | Fri 15.1. 13:40 | 68 h 05 min | 6 | 0 |
@@ -877,37 +877,6 @@ _Fewest changes: 55 h 35 min, arrive Fri 15.1. 00:10, 5 changes, 0 hotel nights_
 - Thu 14.1. 21:02 → Thu 14.1. 23:30  **Bologna → Rome**  FR
 - Thu 14.1. 23:50 → Fri 15.1. 00:10  **Rome → Vatican**  Metro line A
 
-### Monaco
-_Fastest: 49 h 52 min, arrive Thu 14.1. 18:27, 12 changes, 0 hotel nights_
-
-- Tue 12.1. 17:35 → Tue 12.1. 20:03  **Helsinki → Turku**  IC
-- Tue 12.1. 20:55 → Wed 13.1. 06:30  **Turku → Stockholm**  Viking Line  (night)
-- Wed 13.1. 07:22 → Wed 13.1. 11:53  **Stockholm → Malmö**  X2 523
-- Wed 13.1. 12:20 → Wed 13.1. 12:58  **Malmö → Copenhagen**  6802
-- Wed 13.1. 14:13 → Wed 13.1. 19:03  **Copenhagen → Hamburg**  ECE
-- Wed 13.1. 19:29 → Wed 13.1. 23:14  **Hamburg → Frankfurt**  ICE
-- Wait 3 h 33 min in Frankfurt
-- Thu 14.1. 02:47 → Thu 14.1. 06:21  **Frankfurt → Basel**  ICE  (night)
-- Thu 14.1. 06:51 → Thu 14.1. 07:13  **Basel → Mulhouse**  TER
-- Thu 14.1. 07:52 → Thu 14.1. 10:59  **Mulhouse → Lyon**  TGV INOUI
-- Thu 14.1. 11:40 → Thu 14.1. 12:44  **Lyon → Avignon**  TGV INOUI
-- Thu 14.1. 13:20 → Thu 14.1. 13:56  **Avignon → Marseille**  TGV INOUI
-- Thu 14.1. 14:57 → Thu 14.1. 17:40  **Marseille → Nice**  TER SUD_IV15
-- Thu 14.1. 18:03 → Thu 14.1. 18:27  **Nice → Monaco**  TER C3
-
-### Monaco — fewest changes
-_Fewest changes: 52 h 45 min, arrive Thu 14.1. 21:20, 6 changes, 0 hotel nights_
-
-- Tue 12.1. 17:35 → Tue 12.1. 20:03  **Helsinki → Turku**  IC
-- Tue 12.1. 20:55 → Wed 13.1. 06:30  **Turku → Stockholm**  Viking Line  (night)
-- Wait 4 h 15 min in Stockholm
-- Wed 13.1. 10:45 → Wed 13.1. 21:55  **Stockholm → Hamburg**  IC
-- Wed 13.1. 22:29 → Thu 14.1. 06:04  **Hamburg → Munich**  ICE  (night)
-- Thu 14.1. 06:51 → Thu 14.1. 12:06  **Munich → Paris**  ICE
-- Wait 2 h 04 min in Paris
-- Thu 14.1. 14:10 → Thu 14.1. 20:06  **Paris → Nice**  TGV INOUI
-- Thu 14.1. 20:52 → Thu 14.1. 21:20  **Nice → Monaco**  TER C3
-
 ### Edinburgh
 _Fastest: 50 h 01 min, arrive Thu 14.1. 17:36, 9 changes, 0 hotel nights_
 
@@ -934,6 +903,34 @@ _Fewest changes: 56 h 01 min, arrive Thu 14.1. 23:36, 5 changes, 0 hotel nights_
 - Wait 2 h 42 min in Amsterdam
 - Thu 14.1. 14:40 → Thu 14.1. 17:47  **Amsterdam → London**  EST Eurostar
 - Thu 14.1. 19:00 → Thu 14.1. 23:36  **London → Edinburgh**  LNER
+
+### Monaco
+_Fastest: 50 h 23 min, arrive Thu 14.1. 18:58, 8 changes, 0 hotel nights_
+
+- Tue 12.1. 17:35 → Tue 12.1. 20:03  **Helsinki → Turku**  IC
+- Tue 12.1. 20:55 → Wed 13.1. 06:30  **Turku → Stockholm**  Viking Line  (night)
+- Wait 4 h 15 min in Stockholm
+- Wed 13.1. 10:45 → Wed 13.1. 21:55  **Stockholm → Hamburg**  IC
+- Wed 13.1. 22:29 → Thu 14.1. 00:00  **Hamburg → Hannover**  ICE
+- Wait 2 h 10 min in Hannover
+- Thu 14.1. 02:10 → Thu 14.1. 05:38  **Hannover → Frankfurt**  ICE  (night)
+- Thu 14.1. 06:55 → Thu 14.1. 10:37  **Frankfurt → Paris**  ICE
+- Thu 14.1. 11:38 → Thu 14.1. 14:56  **Paris → Marseille**  TGV INOUI
+- Thu 14.1. 15:27 → Thu 14.1. 18:06  **Marseille → Nice**  TER SUD_IV15
+- Thu 14.1. 18:34 → Thu 14.1. 18:58  **Nice → Monaco**  TER C3
+
+### Monaco — fewest changes
+_Fewest changes: 52 h 45 min, arrive Thu 14.1. 21:20, 6 changes, 0 hotel nights_
+
+- Tue 12.1. 17:35 → Tue 12.1. 20:03  **Helsinki → Turku**  IC
+- Tue 12.1. 20:55 → Wed 13.1. 06:30  **Turku → Stockholm**  Viking Line  (night)
+- Wait 4 h 15 min in Stockholm
+- Wed 13.1. 10:45 → Wed 13.1. 21:55  **Stockholm → Hamburg**  IC
+- Wed 13.1. 22:29 → Thu 14.1. 06:04  **Hamburg → Munich**  ICE  (night)
+- Thu 14.1. 06:51 → Thu 14.1. 12:06  **Munich → Paris**  ICE
+- Wait 2 h 04 min in Paris
+- Thu 14.1. 14:10 → Thu 14.1. 20:06  **Paris → Nice**  TGV INOUI
+- Thu 14.1. 20:52 → Thu 14.1. 21:20  **Nice → Monaco**  TER C3
 
 ### San Marino
 _Fastest: 50 h 25 min, arrive Thu 14.1. 19:00, 7 changes, 0 hotel nights_
@@ -1018,7 +1015,7 @@ _Fastest: 54 h 07 min, arrive Thu 14.1. 22:42, 8 changes, 0 hotel nights_
 - Thu 14.1. 19:40 → Thu 14.1. 22:42  **Barcelona → Madrid**  IRY 6200
 
 ### Madrid — fewest changes
-_Fewest changes: 65 h 17 min, arrive Fri 15.1. 09:52, 6 changes, 1 hotel nights_
+_Fewest changes: 65 h 08 min, arrive Fri 15.1. 09:43, 6 changes, 1 hotel nights_
 
 - Tue 12.1. 17:35 → Tue 12.1. 20:03  **Helsinki → Turku**  IC
 - Tue 12.1. 20:55 → Wed 13.1. 06:30  **Turku → Stockholm**  Viking Line  (night)
@@ -1028,8 +1025,8 @@ _Fewest changes: 65 h 17 min, arrive Fri 15.1. 09:52, 6 changes, 1 hotel nights_
 - Thu 14.1. 06:51 → Thu 14.1. 12:06  **Munich → Paris**  ICE
 - Wait 2 h 36 min in Paris
 - Thu 14.1. 14:42 → Thu 14.1. 21:35  **Paris → Barcelona**  TGV INOUI
-- 🛏 Overnight in Barcelona (Thu 14.1. 21:35 → Fri 15.1. 06:35)
-- Fri 15.1. 06:35 → Fri 15.1. 09:52  **Barcelona → Madrid**  AVE
+- 🛏 Overnight in Barcelona (Thu 14.1. 21:35 → Fri 15.1. 06:25)
+- Fri 15.1. 06:25 → Fri 15.1. 09:43  **Barcelona → Madrid**  AVE
 
 ### Dublin
 _Fastest: 61 h 25 min, arrive Fri 15.1. 05:00, 7 changes, 0 hotel nights_
