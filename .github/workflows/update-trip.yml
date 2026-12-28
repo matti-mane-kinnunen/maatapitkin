@@ -1,0 +1,129 @@
+# The trip planner alone (D-89): build trip.html, put it into the site that is published now, publish.
+# A minute or two instead of the hour the maps take - for changes to the trip planner's own code and
+# texts. The maps are not built here: they are taken, untouched, from the last published site bundle.
+#
+# What it will not do (publish_trip.py refuses, and nothing is published):
+#   - while a map update is running or waiting - that run publishes the trip page too
+#   - when the timetable data in the commit is not the published data - then the maps must be built
+#   - when the published bundle lacks a page, or building changed anything but the trip planner's files
+name: Update trip planner
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: build and check, publish nothing"
+        type: boolean
+        default: true
+  # Stage 2 - switch on (take the '# ' away) once a dry run and a real run by hand have gone well:
+  # push:
+  #   branches: [main]
+  #   # the trip planner's own files only; router.js, page_common.js and the data are the maps' too
+  #   paths:
+  #     - src/trip_template.html
+  #     - src/trip_parse.js
+  #     - src/trip_saved.js
+  #     - src/trip_sw.js
+  #     - src/fares.js
+  #     - src/make_trip.py
+  #     - data/fares.yaml
+  #     - data/fares_rates.yaml
+  #     - data/i18n/trip/**
+  #     - static/trip-*
+  #     - static/preview-trip.png
+  # # after every map update: it built the trip page from the commit it started on - if main has a
+  # # newer trip planner by now, this puts it back (and does nothing when there is no difference)
+  # workflow_run:
+  #   workflows: ["Update map"]
+  #   types: [completed]
+
+# The first job reads only (the repository, and earlier runs' artifacts); only the second may publish.
+permissions:
+  contents: read
+
+# Its own queue: a newer run waiting replaces an older one waiting (each builds main as it is then).
+# Not the map update's queue - there a trip run could push a waiting map update out. Instead a trip
+# run steps aside while a map update is running (publish_trip.py find), and both jobs are short, so
+# a trip run cannot start before a map update and finish after it.
+concurrency:
+  group: update-trip
+  cancel-in-progress: false
+
+jobs:
+  trip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read                 # find and download the site bundle of an earlier run
+    outputs:
+      publish: ${{ steps.build.outputs.publish }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+    steps:
+      # main as it is now, as the map update does (a waiting run must not build an older commit)
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements-dev.txt
+
+      - name: Tests (the trip planner's, both routers, lint)
+        run: python3 -m unittest discover -s tests -v
+
+      - name: The published site to start from
+        id: find
+        run: python3 publish_trip.py find
+
+      - name: Download it
+        if: steps.find.outputs.go == 'true'
+        env:
+          RUN_ID: ${{ steps.find.outputs.run_id }}
+        run: gh run download "$RUN_ID" --name github-pages --dir bundle
+
+      - name: Check it and build the trip page into it
+        id: build
+        if: steps.find.outputs.go == 'true'
+        run: python3 publish_trip.py build bundle out/site
+
+      # a map update that published in the last minute or two would be overwritten: look once more
+      - name: Still the newest published site?
+        if: steps.build.outputs.publish == 'true'
+        env:
+          RUN_ID: ${{ steps.find.outputs.run_id }}
+        run: python3 publish_trip.py find --expect "$RUN_ID"
+
+      - name: Dry run - nothing is published
+        if: steps.build.outputs.publish == 'true' && inputs.dry_run == true
+        run: |
+          echo "_Dry run - checked and built, **not published**. Run again with the dry run unticked to publish._" >> "$GITHUB_STEP_SUMMARY"
+
+      # kept 45 days, as the map update's: the next trip update starts from the newest published bundle
+      - name: Prepare the web page
+        if: steps.build.outputs.publish == 'true' && inputs.dry_run != true
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: out/site
+          retention-days: 45
+
+  deploy:
+    needs: trip
+    if: needs.trip.outputs.publish == 'true' && inputs.dry_run != true
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

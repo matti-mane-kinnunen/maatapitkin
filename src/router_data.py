@@ -7,6 +7,8 @@ routers see the same departures with the same numbers (`i`, the page's leg index
 """
 from __future__ import annotations
 
+import json
+
 from journeys import TZ
 
 ROUTER_KEYS = ("min_transfer", "bus_transfer", "search_days", "ferry_checkin", "eurostar_checkin", "night_point", "morning_departure",
@@ -42,3 +44,10 @@ def export(net) -> dict:
     places = {name: {k: p[k] for k in PLACE_KEYS if k in p} for name, p in net.places.items()}
     settings = {k: net.settings[k] for k in ROUTER_KEYS if k in net.settings}
     return {"places": places, "settings": settings, "tz": TZ, "legs": groups}
+
+
+def to_js(net) -> str:
+    """The text of router-data.js: a script, not JSON, so a page can load it with a <script> tag -
+    also from a local file, where fetch() is not allowed. build.py writes it; publish_trip.py
+    compares the published file with it (D-89)."""
+    return "self.MP_ROUTER_DATA=" + json.dumps(export(net), ensure_ascii=False, separators=(",", ":")) + ";\n"

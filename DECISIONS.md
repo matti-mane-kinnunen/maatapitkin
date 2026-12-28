@@ -96,6 +96,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-86 | Saved trips in the visitor's own browser ("My trips") | 28.12.2026 | Accepted |
 | D-87 | Places east of the maps' Europe ("far"), and Ankara - Tehran | 28.12.2026 | Accepted |
 | D-88 | When the pass starts: the planner does not choose the day (journey out over two days, Helsinki - Stockholm) | 28.12.2026 | Accepted |
+| D-89 | A short workflow for the trip planner alone | 28.12.2026 | Accepted |
 
 ---
 
@@ -2087,6 +2088,37 @@ Nine texts × 7 languages (Claude's translations). 12 tests (tests/test_trip_sav
 **Why.** The comparison is rough on purpose (D-75): it answers "a pass or separate tickets, and which pass", not how to use the pass to the last euro. The common case is already close: with a Flexi pass the planner puts the dearest travel days on the pass and prices the others as separate tickets, so a cheap first day such as Helsinki - Turku is bought separately whenever that is cheaper. What is missing is only the two-day journey out (always the first day on the pass) and the starting day of a continuous pass, and both are rare next to the size of the other estimates. Considered: trying both days and keeping the cheaper - more rules in fares.js for a few euros' difference.
 
 **Consequences.** For a journey out or back over two days the sum can be a little high. The note under the comparison says that the pass covers only one of the days; it does not say which is better. If visitors ask, the cheap fix is a sentence in the note or the "How is this worked out?" text ("you can also buy a ticket for the first day and start the pass later"), not a new calculation.
+
+## D-89 A short workflow for the trip planner alone
+**Date:** 28.12.2026 · **Status:** Accepted
+
+**Context.** There are two products on one site: the maps and the trip planner. The only way to publish either was the map workflow (`update-map.yml`): lookup, eight maps, publish - about 57 minutes (28.12.2026), also for a one-line fix to trip.html (Matti). trip.html does not depend on the maps: `make_trip.build` makes it in a second from `data/` and `src/`, and it was being built eight times, once in every map job. It needs the looked-up timetable data, but that is committed (`data/legs.yaml`) by every successful run, so a change to code alone needs no lookup. The obstacle is GitHub Pages: a deployment is one bundle, the whole site, so a trip-only update must publish the maps again, unchanged.
+
+**Decision.** A second workflow, `update-trip.yml` ("Update trip planner"), with the work in `publish_trip.py`:
+
+1. tests; 2. find the newest bundle that was really published (an unexpired `github-pages` artifact from `main` whose run's `deploy` job succeeded - from either workflow); 3. download and unpack it; 4. check it; 5. build the trip page into it; 6. look once more that no newer site was published meanwhile; 7. publish.
+
+It refuses, and publishes nothing, when a map update is running or waiting; when no bundle is left; when the bundle lacks a page or a page is cut short; when `router-data.js` built from the commit is not byte for byte the published one; when building changed a file that is not the trip planner's own (`trip.html`, `trip-sw.js`, `trip.webmanifest`, `wiki-*.json`, `trip-*.png`). When the trip page is already the published one it publishes nothing either.
+
+Both workflows keep their bundle 45 days (`retention-days`; the default is 1). The new workflow has a queue of its own (`update-trip`), reads the repository and earlier runs' artifacts (`actions: read`) in its first job and may publish only in its second (`pages: write`, `id-token: write`); it never writes to the repository.
+
+In two stages: first it starts only by hand, with a dry run as the default (everything except publishing; the summary lists what would change). After a dry run and a real run have gone well, the triggers in the file are switched on: a push to `main` that touches the trip planner's own files, and the end of every map update.
+
+**Why.**
+- *The bundle from an earlier run, not the live site or a `gh-pages` branch.* Fetching the live pages needs no permission, but the CDN may serve an older copy for some minutes after a publish - old maps could go back up. A `gh-pages` branch would let each workflow commit only its own files, but changes how the site is published and gives the publishing job write access to the repository.
+- *Its own queue, and stepping aside, instead of the map update's queue.* In one queue the two could never overlap, but a queue holds one waiting run: a trip run arriving would push a waiting map update (a pairs.txt push) out, and its lookup would be lost until the next one. `queue: max` (GitHub, May 2026) keeps every waiting run, but then several pairs.txt pushes in a row would each get an hour-long run instead of the newest replacing the others. So the trip run has its own queue and does nothing while a map update is running or waiting. The jobs are capped at 10 and 5 minutes and a map update takes far longer, so a trip run cannot start before a map update and finish after it; the second look (step 6) covers a map update that publishes in the last minute.
+- *A map update publishes the trip page of the commit it started from.* If the trip planner changed on `main` while it ran, the site would go back to the older trip page. Hence the second trigger of stage 2: after every map update a trip run puts the newest trip page back, or finds nothing to do.
+- *The data must be the published data.* The trip page reads `router-data.js`, and so do the map pages. Publishing new data under old map pages (or a new trip page over old data) could break either; comparing the file is cheap and exact, and when it differs the answer is always the same: the maps need building.
+- *The checks in a script with tests, the workflow thin.* A workflow file cannot be tried on a branch (it runs from `main`); a Python file can. tests/test_publish_trip.py covers every refusal.
+
+**Consequences.**
+- A change to `router.js`, `page_common.js`, `router_data.py`, `journeys.py` or the data still needs *Update map* - as before.
+- A hand edit to `places.yaml` or `legs.yaml` without a map update blocks trip updates until the maps are built (the message says so).
+- If nothing is published for 45 days, the next trip update fails with "run *Update map* once". The longest gap in sight is five weeks: in spring 2027 four holiday weeks in a row give the weekly run the same week to look up, and it then does nothing (FIX-39).
+- Bundles are about 10 MB each (28.12.2026); 45 days of them is some hundreds of MB of artifact storage.
+- Possible later, not built: publishing the previous site again from its bundle, should a bad update go out.
+- trip.html still has no browser check in either workflow (IDEA-28 step 7): the unit tests are its guard.
+- The tests take about 6 seconds longer (tests/test_publish_trip.py reads the whole network once).
 
 ## Template for a new decision
 

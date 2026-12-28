@@ -62,6 +62,7 @@ check_thin.py         '*' lines that found few or no direct trains (a change, an
 check_stale.py        legs whose times have not been checked for 6 months (mostly own times) – in the weekly issue
 check_reservations.py trains the timetable data marks 'reservation compulsory' but data/fares.yaml charges no fee for – a weekly issue; data/reservations_ok.txt: checked ones
 check_build.py        is the new map at least as good as last week's? (holds the update back if not)
+publish_trip.py       a new trip.html into the published site, without building the maps (update-trip.yml, D-89)
 whats_changed.py      which capitals got faster, slower, reachable or unreachable since last week (IDEA-08)
 routes_to_pairs.py    route lists ('Madrid – Zaragoza – Barcelona') -> pairs.txt lines
 check_timetables.py   re-checks the legs against Transitous and writes a report
@@ -87,6 +88,7 @@ src/db_stations.py    DB station numbers from Trainline's open station list (for
 .github/weekly_issue.py  one issue per week for the workflow's reports (D-49)
 .githooks/pre-commit  refuses broken YAML, malformed pairs.txt lines and failing routing tests (git config core.hooksPath .githooks)
 .github/workflows/update-map.yml  the weekly update (below)
+.github/workflows/update-trip.yml the trip planner alone, in a minute or two (below, D-89)
 .github/workflows/check-pr.yml    checks a pull request: tests, data files, one map in a browser; publishes nothing (D-83)
 .github/workflows/fetch-wiki.yml  city texts by hand (Actions → Fetch city texts), e.g. for one place
 .github/workflows/nearby-candidates.yml  the candidate lists by hand (Actions → Nearby candidates)
@@ -143,6 +145,23 @@ The run has four jobs (D-65): *lookup* (routing tests, Transitous lookup, tidy, 
 job per origin side by side (build, page check, router check), *publish* (joins the summaries with
 `build.py --merge`, compares with last week, commits the data, files issues) and *deploy*. Only
 *publish* and *deploy* can write; nothing is committed until every map has passed its checks.
+
+**The trip planner alone** (D-89). trip.html does not need the maps: it is built in a second from `data/` and
+`src/`, and works its journeys out in the visitor's browser. So a change to the trip planner's own code or
+texts has a short way to the site: Actions → *Update trip planner* → *Run workflow* (`update-trip.yml`). It
+runs the tests, takes the site that is published now (GitHub Pages is published as one bundle; each
+publishing run keeps its bundle for 45 days), puts the new trip page into it and publishes - a minute or two
+instead of an hour. With *dry run* ticked (the default) it does everything except publishing and lists what
+would change. `publish_trip.py` does the work and refuses rather than guesses; nothing is published
+- while a map update is running or waiting (that run publishes the trip page too - run this after it),
+- when no published bundle is left (none for 45 days: run *Update map* once),
+- when the bundle lacks a page or a page in it is cut short,
+- when the timetable data in the commit is not the published data (`router-data.js` differs: `legs.yaml` or
+  `places.yaml` changed, or the code that writes the file) - then the maps must be built too,
+- when building changed any file that is not the trip planner's own.
+
+A change to files the maps share (`router.js`, `page_common.js`, the data) still needs *Update map*.
+The job that builds can only read; only the *deploy* job may publish, and nothing here can write to the repository.
 
 **In a blog post** (Blogger: *HTML view*), a link that opens the map full screen works best – a blog
 column is too narrow for the map and the list side by side:

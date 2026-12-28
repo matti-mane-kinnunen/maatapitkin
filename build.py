@@ -173,11 +173,11 @@ def write_router_data(net) -> Path:
     """out/site/router-data.js: the network as src/router.js reads it (src/router_data.py). A script
     file, not JSON, so the page can load it with a <script> tag - also from a local file, where
     fetch() is not allowed. tests/check_router.mjs reads the same file."""
-    from router_data import export
+    from router_data import to_js
     site = SITE
     site.mkdir(parents=True, exist_ok=True)
     path = site / "router-data.js"
-    path.write_text("self.MP_ROUTER_DATA=" + json.dumps(export(net), ensure_ascii=False, separators=(",", ":")) + ";\n")
+    path.write_text(to_js(net))
     return path
 
 

@@ -400,6 +400,7 @@ jobs:
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: out/site
+          retention-days: 45        # kept (default: 1 day) so a trip-only update can start from it (update-trip.yml, D-89)
 
       # Only what needs a person (lines that lost their trains, impossibly fast legs, new places,
       # guessed names) - opened as an issue, so GitHub emails it. A quiet week sends nothing (D-38).
