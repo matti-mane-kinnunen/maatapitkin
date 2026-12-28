@@ -139,6 +139,7 @@
   pass_days: ["day 1", "day 2", "day 3"]
   costs: {"Separate tickets": 445, "Flexi 2": 261, "Continuous 15d": 500}
   best: Flexi 2
+  notes: []
 
 - name: fares - a trip only in the country of residence gets no pass
   legs:
@@ -151,6 +152,7 @@
   pass_days: []
   costs: {"Separate tickets": 445}
   separate_only: [[A, B], [B, C], [C, A]]
+  notes: [note_home_only]
 
 - name: fares - a night train - one pass day, a berth to pay either way
   legs:
@@ -199,6 +201,7 @@
   fares: *toy
   pass_days: ["day 1", "day 3", "day 4"]
   separate_only: [[E, C], [C, D]]
+  notes: [note_home_middle]
 
 - name: fares - over the border and back from home - the pass covers both journeys
   places: {A: {country: FI}, B: {country: SE}}
@@ -210,6 +213,38 @@
   fares: *toy
   pass_days: ["day 1", "day 4"]
   separate_only: []
+  notes: []
+
+# FIX-40 (Matti, 28.12.2026: Kuopio - Helsinki - Turku on the way out): several trains in the home country
+# on the travel day out, and several on the day back, are all part of the one journey out and the one back
+- name: fares - several trains to the border on one day, and several back - all covered, no notes
+  places: {A: {country: FI}, B: {country: FI}, C: {country: SE}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "09:00", service: T1}
+    - {from: B, to: C, dep: "09:30", arr: "11:00", service: T2}
+    - {from: C, to: B, dep: "09:00", arr: "10:30", service: T3}
+    - {from: B, to: A, dep: "11:00", arr: "12:00", service: T4}
+  stops: [[C, 1]]
+  residence: FI
+  fares: *toy
+  departures: ["day 1 08:00", "day 1 09:30", "day 2 09:00", "day 2 11:00"]
+  pass_days: ["day 1", "day 2"]
+  separate_only: []
+  notes: []
+
+- name: fares - the journey out over two days - the pass covers the first day, the second needs a ticket
+  places: {A: {country: FI}, B: {country: FI}, C: {country: SE}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "09:00", service: T1}
+    - {from: B, to: C, dep: "09:30", arr: "11:00", service: T2}
+    - {from: C, to: A, dep: "09:00", arr: "12:00", service: T5}
+  stops: [[B, 1], [C, 1]]
+  residence: FI
+  fares: *toy
+  departures: ["day 1 08:00", "day 2 09:30", "day 3 09:00"]
+  pass_days: ["day 1", "day 3"]
+  separate_only: [[B, C]]
+  notes: [note_home_long]
 
 # Separate tickets from country rates (data/fares_rates.yaml-like `rates`): domestic inside a
 # country, the mean of the two countries' cross-border rates across a border, else the region's,

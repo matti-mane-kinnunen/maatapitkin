@@ -97,8 +97,10 @@ function analyse(steps, places, cfg, startDay, residence, today = null, travelle
   });
   const notes = [], noteKeys = [];     // noteKeys: the same notes as text keys for the page (D-79)
   // the home country (Interrail Global Pass): one journey out - the trains up to the first one that
-  // arrives abroad - and one back - from the last one that leaves from abroad -, each on one day;
-  // any other train in the home country needs its own ticket
+  // arrives abroad - and one back - from the last one that leaves from abroad -, each on one travel day
+  // with as many trains as it takes (Kuopio - Helsinki - Turku); any other train in the home country
+  // needs its own ticket. interrail.com: "1 travel day to leave your country of residence ... and
+  // 1 travel day to return ..., with multiple train transfers included"
   if (residence != null) {
     const C = l => [(places[l.from] || {}).country, (places[l.to] || {}).country];
     const firstOut = legs.findIndex(l => l.cover === "pass" && C(l)[1] !== residence);
@@ -118,10 +120,14 @@ function analyse(steps, places, cfg, startDay, residence, today = null, travelle
         if (!isOut && !isIn) { l.cover = "separate"; l.why = "middle"; }
         else if (!(isOut && l.day === outDay) && !(isIn && l.day === inDay)) { l.cover = "separate"; l.why = "second day"; }
       });
-      if (legs.some(l => l.why === "middle"))
-        notes.push(`Trains in ${residence} in the middle of the trip need their own tickets: a Global Pass covers only one journey out of your country and one back.`); noteKeys.push({ k: "note_home_middle", res: residence });
-      if (legs.some(l => l.why === "second day"))
-        notes.push(`The journey out of (or back into) ${residence} takes more than one day; the pass covers only one of them.`); noteKeys.push({ k: "note_home_long", res: residence });
+      if (legs.some(l => l.why === "middle")) {
+        notes.push(`Trains in ${residence} in the middle of the trip need their own tickets: a Global Pass covers only one journey out of your country and one back.`);
+        noteKeys.push({ k: "note_home_middle", res: residence });
+      }
+      if (legs.some(l => l.why === "second day")) {
+        notes.push(`The journey out of (or back into) ${residence} takes more than one day; the pass covers only one of them.`);
+        noteKeys.push({ k: "note_home_long", res: residence });
+      }
     }
   }
   if (legs.some(l => l.unknownFee)) { notes.push("Some trains need a reservation whose fee isn't in our data yet; it is not counted."); noteKeys.push({ k: "note_unknown_fee" }); }

@@ -25,7 +25,7 @@ from test_router_cases import TUESDAY, network  # noqa: E402
 
 CASES = yaml.safe_load((HERE / "trip_cases.yaml").read_text())
 FIELDS = ("arrival", "departures", "stays", "stopovers", "fail", "pass_days", "costs", "best", "separate_only", "route_costs",
-          "verdict", "break_even", "plus")
+          "verdict", "break_even", "plus", "notes")
 
 
 def answers() -> list[dict] | None:

@@ -20,7 +20,9 @@ const out = cases.map(c => {
     const today = c.today == null ? null : r.startDay + c.today;
     const f = F.analyse(j, r.net.places, c.fares, r.startDay, c.residence ?? null, today, c.traveller, c.buy ?? "early");
     const v = F.verdict(j, r.net.places, c.fares, r.startDay, c.residence ?? null, today, c.traveller);
-    fares = { pass_days: f.days.map(d => `day ${d.day - r.startDay + 1}`), best: f.best.name,
+    // the notes as text (trip.py) and as text keys (the page, D-79) must be the same notes
+    if (f.notes.length !== f.noteKeys.length) throw new Error(`${f.notes.length} notes but ${f.noteKeys.length} note keys: ${f.noteKeys.map(n => n.k)}`);
+    fares = { pass_days: f.days.map(d => `day ${d.day - r.startDay + 1}`), best: f.best.name, notes: f.noteKeys.map(n => n.k),
               costs: Object.fromEntries(f.options.map(o => [o.name, Math.round(o.typical)])),
               separate_only: f.separateOnly.map(l => [l.from, l.to]),
               verdict: v.kind, break_even: v.breakEven,           // early or late tickets (D-85)
