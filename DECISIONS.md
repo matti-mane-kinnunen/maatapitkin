@@ -94,6 +94,8 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-84 | The Interrail Plus Pass in the ticket comparison | 27.12.2026 | Accepted |
 | D-85 | Tickets bought early or late, and the break-even | 27.12.2026 | Accepted |
 | D-86 | Saved trips in the visitor's own browser ("My trips") | 28.12.2026 | Accepted |
+| D-87 | Places east of the maps' Europe ("far"), and Ankara - Tehran | 28.12.2026 | Accepted |
+| D-88 | When the pass starts: the planner does not choose the day (journey out over two days, Helsinki - Stockholm) | 28.12.2026 | Accepted |
 
 ---
 
@@ -2071,6 +2073,20 @@ Nine texts × 7 languages (Claude's translations). 12 tests (tests/test_trip_sav
 **Why.** The trains are real and the trip planner can use them; the maps are about Europe and should not shrink for one route.
 
 **Consequences.** The Tatvan - Van buses are an estimate (every 2 h, 07:00-19:00, 2 h) until real times are found; the Lake Van ferry has no timetable. The Van Gölü Express counts as a night train with a berth fee. Separate-ticket prices in Iran use the all-Europe average rate (no Greenpeace routes there) - probably too high.
+
+## D-88 When the pass starts: the planner does not choose the day
+**Date:** 28.12.2026 · **Status:** Accepted
+
+**Context.** A Global Pass covers one travel day out of the country of residence and one back, with as many trains as it takes on each (FIX-40). Two cases came up where travellers do something cleverer than the planner (Matti, 28.12.2026):
+
+- *The journey out takes two days* (a night on the way before the border). The planner puts the first day on the pass and gives the second day's home-country trains a ticket of their own. In practice people buy a ticket for the first day and start the pass on the second.
+- *Starting from Helsinki.* Finnish travellers usually start their pass only in Stockholm: a separate ticket Helsinki - Turku costs less than a day of Interrail.
+
+**Decision.** The planner is left as it is. It does not work out the best day to start the pass, and it does not swap which of two days in the home country goes on the pass. A visitor who wants the exact sum starts the trip where the pass starts (Stockholm instead of Helsinki, or the town of the second day).
+
+**Why.** The comparison is rough on purpose (D-75): it answers "a pass or separate tickets, and which pass", not how to use the pass to the last euro. The common case is already close: with a Flexi pass the planner puts the dearest travel days on the pass and prices the others as separate tickets, so a cheap first day such as Helsinki - Turku is bought separately whenever that is cheaper. What is missing is only the two-day journey out (always the first day on the pass) and the starting day of a continuous pass, and both are rare next to the size of the other estimates. Considered: trying both days and keeping the cheaper - more rules in fares.js for a few euros' difference.
+
+**Consequences.** For a journey out or back over two days the sum can be a little high. The note under the comparison says that the pass covers only one of the days; it does not say which is better. If visitors ask, the cheap fix is a sentence in the note or the "How is this worked out?" text ("you can also buy a ticket for the first day and start the pass later"), not a new calculation.
 
 ## Template for a new decision
 
