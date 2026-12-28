@@ -2785,6 +2785,16 @@ Tarifa:
     ist hier nur 14 km breit.
   title: Tarifa
   url: https://de.wikivoyage.org/wiki/Tarifa
+Tehran:
+  checked: '2026-12-28'
+  fetched: '2026-12-28'
+  revid: 1804485
+  source: wikivoyage
+  text: Teheran ist die Hauptstadt des Irans und hat etwa 12 Millionen Einwohner in der Agglomeration, was die Stadt
+    unübersichtlich und chaotisch erscheinen lässt. Dennoch ist Teheran, auch wenn es nicht das gleiche geschichtliche
+    Erbe wie andere Städte des Irans aufweist, durchaus einen Aufenthalt wert.
+  title: Teheran
+  url: https://de.wikivoyage.org/wiki/Teheran
 The Hague:
   checked: '2026-12-15'
   fetched: '2026-11-17'
@@ -3031,6 +3041,18 @@ Valletta:
     unter Denkmalschutz.
   title: Valletta
   url: https://de.wikivoyage.org/wiki/Valletta
+Van:
+  checked: '2026-12-28'
+  fetched: '2026-12-28'
+  revid: 1764293
+  section: Hintergrund
+  source: wikivoyage
+  text: Van ist eine Stadt in Ostanatolien. Sie liegt am nach ihr benannten Van Gölü, dem größten See der Türkei.
+    Van ist die Hauptstadt der gleichnamigen Provinz mit der Nummer 65. Das alte Van wurde in den Kämpfen im und
+    nach dem Ersten Weltkrieg völlig dem Erdboden gleichgemacht, die armenische Bevölkerung vernichtet. Das neue
+    Van entstand in der Folgezeit auf dem Grund einer früheren Gartenstadt.
+  title: Van
+  url: https://de.wikivoyage.org/wiki/Van
 Varna:
   checked: '2026-12-11'
   fetched: '2026-11-13'

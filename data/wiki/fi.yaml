@@ -2588,6 +2588,16 @@ Tarifa:
     de Tarifa.
   title: Tarifa
   url: https://fi.wikipedia.org/wiki/Tarifa
+Tehran:
+  checked: '2026-12-28'
+  fetched: '2026-12-28'
+  revid: 24349851
+  source: wikipedia
+  text: 'Teheran on Iranin pääkaupunki ja Teheranin provinssin hallinnollinen keskus. Se on Etu-Aasian suurin kaupunki:
+    sen väkiluku oli 8,15 miljoonaa vuonna 2011. Koko Teheranin provinssissa asui tällöin 12,18 miljoonaa ihmistä,
+    joista oli eri kaupunkialueilla asuvia 11,31 miljoonaa.'
+  title: Teheran
+  url: https://fi.wikipedia.org/wiki/Teheran
 The Hague:
   checked: '2026-12-15'
   fetched: '2026-11-17'
@@ -2822,6 +2832,17 @@ Valletta:
     Valletta ja sen 320 historiallista muistomerkkiä ovat Unescon maailmanperintöluettelossa.
   title: Valletta
   url: https://fi.wikipedia.org/wiki/Valletta
+Van:
+  checked: '2026-12-28'
+  fetched: '2026-12-28'
+  revid: 23194549
+  source: wikipedia
+  text: Van on kaupunki Turkin itäosassa lähellä Iranin rajaa. Suurin osa kaupungin asukkaista on kurdeja. Kaupunki
+    sijaitsee Vanjärven itäisellä rannalla ja on samannimisen maakunnan pääkaupunki. Vuoden 2000 väestönlaskennassa
+    kaupungissa oli 284 464 asukasta, vuonna 2010 arvioitu kaupungin asukasluku on noin 355 000. Kaupungin tärkein
+    nähtävyys on järven rannalla sijaitseva Vanin linna.
+  title: Van (Turkki)
+  url: https://fi.wikipedia.org/wiki/Van_%28Turkki%29
 Varna:
   checked: '2026-12-11'
   fetched: '2026-11-13'

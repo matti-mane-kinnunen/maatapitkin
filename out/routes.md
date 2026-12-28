@@ -1,6 +1,6 @@
 # Journeys from Helsinki
 
-_leave Helsinki Tue 12.1.2027 from 17:00 · generated 27.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
+_leave Helsinki Tue 12.1.2027 from 17:00 · generated 28.12.2026. Change 20 min (more at some stations), ferry check-in 45 min, Eurostar 60 min. A wait past 01:00 is a hotel stay; no departures before 06:00 after a hotel night. Between 00:00 and 05:00 only night trains and ferries run. Clock times are local; door-to-door times are corrected for time zones._
 
 | Capital | Depart | Arrive | Door to door | Changes | Night trains/ferries | Hotel nights (where) | Alternatives |
 |---|---|---|---|---|---|---|---|
@@ -413,6 +413,9 @@ _Night trains and night buses left out; night ferries still used._
 | Chania | Sun 17.1. 07:00 | 109 h 25 min | 7 | 1 |
 | Izmir | Sun 17.1. 10:01 | 111 h 26 min | 11 | 0 |
 | Santa Cruz de Tenerife | Sun 17.1. 20:00 | 124 h 25 min | 8 | 2 |
+| Tatvan | Mon 18.1. 13:55 | 139 h 20 min | 11 | 0 |
+| Van | Mon 18.1. 17:00 | 142 h 25 min | 12 | 0 |
+| Tehran | Tue 19.1. 18:30 | 167 h 25 min | 13 | 0 |
 | Las Palmas | Thu 21.1. 02:30 | 202 h 55 min | 8 | 5 |
 
 ## Itineraries

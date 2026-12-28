@@ -1544,6 +1544,18 @@ Tarifa:
   km: 0.8
   label: Tarifa
   wd: Q222702
+Tatvan:
+  checked: '2026-12-28'
+  description: ''
+  km: 0.1
+  label: Tatvan Port
+  wd: Q32816983
+Tehran:
+  checked: '2026-12-28'
+  description: capital city of Iran
+  km: 3.5
+  label: Tehran
+  wd: Q3616
 The Hague:
   checked: '2026-11-17'
   description: city and municipality in South Holland, Netherlands, seat of the Dutch government
@@ -1676,6 +1688,12 @@ Valletta:
   km: 0.1
   label: Valletta
   wd: Q23800
+Van:
+  checked: '2026-12-28'
+  description: city in Turkey
+  km: 3.3
+  label: Van
+  wd: Q83061
 Varna:
   checked: '2026-11-13'
   description: city in Varna municipality, Varna oblast, Bulgaria

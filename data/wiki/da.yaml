@@ -2484,6 +2484,16 @@ Tarifa:
     Gibraltar, ud til Gibraltarstrædet med ca. 15 km til den afrikanske kyst.
   title: Tarifa
   url: https://da.wikipedia.org/wiki/Tarifa
+Tehran:
+  checked: '2026-12-28'
+  fetched: '2026-12-28'
+  revid: 12438596
+  source: wikipedia
+  text: Teheran er hovedstaden i Iran og hovedby for provinsen af samme navn. Teherans byområde har 8.693.706(2016)
+    indbyggere og metropolområdet har 13.805.000 (2016) indbyggere. Der er flere etniske aserbajdsjanere i Teheran
+    end nogen anden by i verden, og den kurdiske befolkning i Teheran er mere end 2 mio.
+  title: Teheran
+  url: https://da.wikipedia.org/wiki/Teheran
 The Hague:
   checked: '2026-12-15'
   fetched: '2026-11-17'
@@ -2713,6 +2723,16 @@ Valletta:
     nyklassicistiske og enkelte moderne bygninger.
   title: Valletta
   url: https://da.wikipedia.org/wiki/Valletta
+Van:
+  checked: '2026-12-28'
+  fetched: '2026-12-28'
+  revid: 12358817
+  source: wikipedia
+  text: Denne artikel omhandler en by i Tyrkiet. Opslagsordet har også en anden betydning, se Vaner. Van er en by
+    i det østlige Tyrkiet med 1.127.612(2023) indbyggere. Byen er hovedstad i en provins, der også hedder Van, og
+    ligger ved bredden af Tyrkiets største sø, Vansøen. Van har tidligere haft en betydelig armensk befolkning.
+  title: Van
+  url: https://da.wikipedia.org/wiki/Van
 Varna:
   checked: '2026-12-11'
   fetched: '2026-11-13'

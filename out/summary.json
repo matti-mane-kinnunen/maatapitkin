@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "dates": [
   "2027-01-12",
   "2027-01-15",
@@ -7,7 +7,7 @@
   "2027-01-17"
  ],
  "draft": false,
- "departures": 27334,
+ "departures": 27352,
  "warnings": 0,
  "capitals": {
   "2027-01-12": {
@@ -28,10 +28,10 @@
   }
  },
  "places_reached": {
-  "2027-01-12": 297,
-  "2027-01-15": 297,
-  "2027-01-16": 297,
-  "2027-01-17": 297
+  "2027-01-12": 300,
+  "2027-01-15": 300,
+  "2027-01-16": 300,
+  "2027-01-17": 300
  },
  "reached": {
   "capitals": [
@@ -389,6 +389,8 @@
    "Tanger Med",
    "Taormina",
    "Tarifa",
+   "Tatvan",
+   "Tehran",
    "The Hague",
    "Thessaloniki",
    "Timi\u0219oara",
@@ -411,6 +413,7 @@
    "Valencia",
    "Valga",
    "Valletta",
+   "Van",
    "Varna",
    "Vatican",
    "Venice",
@@ -436,7 +439,7 @@
  },
  "origins": {
   "Stockholm": {
-   "generated": "2026-12-27",
+   "generated": "2026-12-28",
    "dates": [
     "2027-01-12",
     "2027-01-15",
@@ -444,7 +447,7 @@
     "2027-01-17"
    ],
    "draft": false,
-   "departures": 27334,
+   "departures": 27352,
    "warnings": 0,
    "capitals": {
     "2027-01-12": {
@@ -465,10 +468,10 @@
     }
    },
    "places_reached": {
-    "2027-01-12": 297,
-    "2027-01-15": 297,
-    "2027-01-16": 297,
-    "2027-01-17": 297
+    "2027-01-12": 300,
+    "2027-01-15": 300,
+    "2027-01-16": 300,
+    "2027-01-17": 300
    },
    "reached": {
     "capitals": [
@@ -826,6 +829,8 @@
      "Tanger Med",
      "Taormina",
      "Tarifa",
+     "Tatvan",
+     "Tehran",
      "The Hague",
      "Thessaloniki",
      "Timi\u0219oara",
@@ -848,6 +853,7 @@
      "Valencia",
      "Valga",
      "Valletta",
+     "Van",
      "Varna",
      "Vatican",
      "Venice",
@@ -873,7 +879,7 @@
    }
   },
   "Copenhagen": {
-   "generated": "2026-12-27",
+   "generated": "2026-12-28",
    "dates": [
     "2027-01-12",
     "2027-01-15",
@@ -881,7 +887,7 @@
     "2027-01-17"
    ],
    "draft": false,
-   "departures": 27334,
+   "departures": 27352,
    "warnings": 0,
    "capitals": {
     "2027-01-12": {
@@ -902,10 +908,10 @@
     }
    },
    "places_reached": {
-    "2027-01-12": 297,
-    "2027-01-15": 297,
-    "2027-01-16": 297,
-    "2027-01-17": 297
+    "2027-01-12": 300,
+    "2027-01-15": 300,
+    "2027-01-16": 300,
+    "2027-01-17": 300
    },
    "reached": {
     "capitals": [
@@ -1263,6 +1269,8 @@
      "Tanger Med",
      "Taormina",
      "Tarifa",
+     "Tatvan",
+     "Tehran",
      "The Hague",
      "Thessaloniki",
      "Timi\u0219oara",
@@ -1285,6 +1293,7 @@
      "Valencia",
      "Valga",
      "Valletta",
+     "Van",
      "Varna",
      "Vatican",
      "Venice",
@@ -1310,7 +1319,7 @@
    }
   },
   "London": {
-   "generated": "2026-12-27",
+   "generated": "2026-12-28",
    "dates": [
     "2027-01-12",
     "2027-01-15",
@@ -1318,7 +1327,7 @@
     "2027-01-17"
    ],
    "draft": false,
-   "departures": 27334,
+   "departures": 27352,
    "warnings": 0,
    "capitals": {
     "2027-01-12": {
@@ -1339,10 +1348,10 @@
     }
    },
    "places_reached": {
-    "2027-01-12": 297,
-    "2027-01-15": 297,
-    "2027-01-16": 297,
-    "2027-01-17": 297
+    "2027-01-12": 300,
+    "2027-01-15": 300,
+    "2027-01-16": 300,
+    "2027-01-17": 300
    },
    "reached": {
     "capitals": [
@@ -1700,6 +1709,8 @@
      "Tanger Med",
      "Taormina",
      "Tarifa",
+     "Tatvan",
+     "Tehran",
      "The Hague",
      "Thessaloniki",
      "Timi\u0219oara",
@@ -1722,6 +1733,7 @@
      "Valencia",
      "Valga",
      "Valletta",
+     "Van",
      "Varna",
      "Vatican",
      "Venice",
@@ -1747,7 +1759,7 @@
    }
   },
   "Berlin": {
-   "generated": "2026-12-27",
+   "generated": "2026-12-28",
    "dates": [
     "2027-01-12",
     "2027-01-15",
@@ -1755,7 +1767,7 @@
     "2027-01-17"
    ],
    "draft": false,
-   "departures": 27334,
+   "departures": 27352,
    "warnings": 0,
    "capitals": {
     "2027-01-12": {
@@ -1776,10 +1788,10 @@
     }
    },
    "places_reached": {
-    "2027-01-12": 297,
-    "2027-01-15": 297,
-    "2027-01-16": 297,
-    "2027-01-17": 297
+    "2027-01-12": 300,
+    "2027-01-15": 300,
+    "2027-01-16": 300,
+    "2027-01-17": 300
    },
    "reached": {
     "capitals": [
@@ -2137,6 +2149,8 @@
      "Tanger Med",
      "Taormina",
      "Tarifa",
+     "Tatvan",
+     "Tehran",
      "The Hague",
      "Thessaloniki",
      "Timi\u0219oara",
@@ -2159,6 +2173,7 @@
      "Valencia",
      "Valga",
      "Valletta",
+     "Van",
      "Varna",
      "Vatican",
      "Venice",
@@ -2184,7 +2199,7 @@
    }
   },
   "Paris": {
-   "generated": "2026-12-27",
+   "generated": "2026-12-28",
    "dates": [
     "2027-01-12",
     "2027-01-15",
@@ -2192,7 +2207,7 @@
     "2027-01-17"
    ],
    "draft": false,
-   "departures": 27334,
+   "departures": 27352,
    "warnings": 0,
    "capitals": {
     "2027-01-12": {
@@ -2213,10 +2228,10 @@
     }
    },
    "places_reached": {
-    "2027-01-12": 297,
-    "2027-01-15": 297,
-    "2027-01-16": 297,
-    "2027-01-17": 297
+    "2027-01-12": 300,
+    "2027-01-15": 300,
+    "2027-01-16": 300,
+    "2027-01-17": 300
    },
    "reached": {
     "capitals": [
@@ -2574,6 +2589,8 @@
      "Tanger Med",
      "Taormina",
      "Tarifa",
+     "Tatvan",
+     "Tehran",
      "The Hague",
      "Thessaloniki",
      "Timi\u0219oara",
@@ -2596,6 +2613,7 @@
      "Valencia",
      "Valga",
      "Valletta",
+     "Van",
      "Varna",
      "Vatican",
      "Venice",
@@ -2621,7 +2639,7 @@
    }
   },
   "Rome": {
-   "generated": "2026-12-27",
+   "generated": "2026-12-28",
    "dates": [
     "2027-01-12",
     "2027-01-15",
@@ -2629,7 +2647,7 @@
     "2027-01-17"
    ],
    "draft": false,
-   "departures": 27334,
+   "departures": 27352,
    "warnings": 0,
    "capitals": {
     "2027-01-12": {
@@ -2650,10 +2668,10 @@
     }
    },
    "places_reached": {
-    "2027-01-12": 297,
-    "2027-01-15": 297,
-    "2027-01-16": 297,
-    "2027-01-17": 297
+    "2027-01-12": 300,
+    "2027-01-15": 300,
+    "2027-01-16": 300,
+    "2027-01-17": 300
    },
    "reached": {
     "capitals": [
@@ -3011,6 +3029,8 @@
      "Tanger Med",
      "Taormina",
      "Tarifa",
+     "Tatvan",
+     "Tehran",
      "The Hague",
      "Thessaloniki",
      "Timi\u0219oara",
@@ -3033,6 +3053,7 @@
      "Valencia",
      "Valga",
      "Valletta",
+     "Van",
      "Varna",
      "Vatican",
      "Venice",
@@ -3058,7 +3079,7 @@
    }
   },
   "Hamburg": {
-   "generated": "2026-12-27",
+   "generated": "2026-12-28",
    "dates": [
     "2027-01-12",
     "2027-01-15",
@@ -3066,7 +3087,7 @@
     "2027-01-17"
    ],
    "draft": false,
-   "departures": 27334,
+   "departures": 27352,
    "warnings": 0,
    "capitals": {
     "2027-01-12": {
@@ -3087,10 +3108,10 @@
     }
    },
    "places_reached": {
-    "2027-01-12": 297,
-    "2027-01-15": 297,
-    "2027-01-16": 297,
-    "2027-01-17": 297
+    "2027-01-12": 300,
+    "2027-01-15": 300,
+    "2027-01-16": 300,
+    "2027-01-17": 300
    },
    "reached": {
     "capitals": [
@@ -3450,6 +3471,8 @@
      "Tanger Med",
      "Taormina",
      "Tarifa",
+     "Tatvan",
+     "Tehran",
      "The Hague",
      "Thessaloniki",
      "Timi\u0219oara",
@@ -3472,6 +3495,7 @@
      "Valencia",
      "Valga",
      "Valletta",
+     "Van",
      "Varna",
      "Vatican",
      "Venice",

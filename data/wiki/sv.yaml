@@ -2670,6 +2670,17 @@ Tarifa:
     säte för olika former av surfing för såväl professionella som för amatörer.
   title: Tarifa
   url: https://sv.wikipedia.org/wiki/Tarifa
+Tehran:
+  checked: '2026-12-28'
+  fetched: '2026-12-28'
+  revid: 60021447
+  source: wikipedia
+  text: Teheran eller Tehran är Irans huvudstad och tillika största stad, en kosmopolitisk metropol med cirka 8,7
+    miljoner invånare. I närheten ligger ett flertal stora eller medelstora städer, bland annat miljonstaden Karaj
+    som ligger ett par mil västerut och är administrativ huvudort för Alborzprovinsen. Teheran är beläget i norra
+    delen av landet på 1 137 meters höjd över havet.
+  title: Teheran
+  url: https://sv.wikipedia.org/wiki/Teheran
 The Hague:
   checked: '2026-12-15'
   fetched: '2026-11-17'
@@ -2909,6 +2920,17 @@ Valletta:
     i klassisk stil. Smala gränder, två shoppinggator och många restauranger och kaféer.
   title: Valletta
   url: https://sv.wikivoyage.org/wiki/Valletta
+Van:
+  checked: '2026-12-28'
+  fetched: '2026-12-28'
+  revid: 54374635
+  source: wikipedia
+  text: Van är huvudstad i provinsen Van i östra Turkiet, och är belägen vid Vansjöns östra strand i ett område
+    med stor kurdisk befolkning. Folkmängden uppgick till 525 016 invånare i slutet av 2022. Staden är ett administrations-
+    och handelscentrum med flygplats och järnvägsförbindelse till Tabriz i Iran. Den har viss turism, och här finns
+    bland annat ett arkeologiskt museum.
+  title: Van, Turkiet
+  url: https://sv.wikipedia.org/wiki/Van%2C_Turkiet
 Varna:
   checked: '2026-12-11'
   fetched: '2026-11-13'

@@ -7862,3 +7862,9 @@ legs:
   - {from: Verona, to: Munich, service: "ICE", mode: train, runs: "mon-thu", times: ["17:01-22:28"], query: "*", checked: 2026-12-21, source: transitous}
   - {from: Istanbul, to: Sofia, dep: "21:35", arr: "10:08", service: "12503 / 492 / 102", mode: train, night: true, checked: 2026-12-27, source: manual}
   - {from: Istanbul, to: Plovdiv, dep: "21:35", arr: "05:05", service: "12503 / 492", mode: train, night: true, checked: 2026-12-27, source: manual}
+  - {from: Ankara, to: Tatvan, dep: "11:20", arr: "13:55", days: 1, service: "Van Gölü Express", mode: train, night: true, runs: "tue,sun", checked: 2026-12-28, source: manual}
+  - {from: Tatvan, to: Ankara, dep: "10:30", arr: "11:56", days: 1, service: "Van Gölü Express", mode: train, night: true, runs: "tue,thu", checked: 2026-12-28, source: manual}
+  - {from: Tatvan, to: Van, service: "Lake Van", mode: bus, every: 120, first: "07:00", last: "19:00", duration: "2:00", checked: 2026-12-28, source: manual}
+  - {from: Van, to: Tatvan, service: "Lake Van", mode: bus, every: 120, first: "07:00", last: "19:00", duration: "2:00", checked: 2026-12-28, source: manual}
+  - {from: Van, to: Tehran, dep: "20:00", arr: "18:30", service: "427", mode: train, night: true, runs: "mon,thu", checked: 2026-12-28, source: manual}
+  - {from: Tehran, to: Van, dep: "12:35", arr: "11:00", service: "426", mode: train, night: true, runs: "wed,sun", checked: 2026-12-28, source: manual}

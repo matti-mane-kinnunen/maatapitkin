@@ -2703,6 +2703,18 @@ Tarifa:
     dans l'année, c'est l'un des endroits le plus ensoleillé de la région.
   title: Tarifa
   url: https://fr.wikivoyage.org/wiki/Tarifa
+Tehran:
+  checked: '2026-12-28'
+  fetched: '2026-12-28'
+  revid: 651347
+  section: Comprendre
+  source: wikivoyage
+  text: 'Téhéran est la capitale de l''Iran. Une métropole de plus de 15 millions d''habitants située au pied de
+    la chaîne de l''Elbrouz. Téhéran est une ville cosmopolite, avec de grands musées, parcs, restaurants, des gens
+    chaleureux et sympathiques. Elle mérite au moins quelques jours de votre itinéraire iranien. La ville peut être
+    divisée en deux parties distinctes: le nord et le sud.'
+  title: Téhéran
+  url: https://fr.wikivoyage.org/wiki/T%C3%A9h%C3%A9ran
 The Hague:
   checked: '2026-12-15'
   fetched: '2026-11-17'
@@ -2943,6 +2955,17 @@ Valletta:
     La ville était en 2019 peuplée de 5 827 habitants, appelés en français les Valettins.
   title: La Valette
   url: https://fr.wikipedia.org/wiki/La_Valette
+Van:
+  checked: '2026-12-28'
+  fetched: '2026-12-28'
+  revid: 237609708
+  source: wikipedia
+  text: Van est une ville de Turquie orientale, située sur la rive orientale du lac de Van. Son nom vient de l'arménien
+    classique, van signifiant « village ». Préfecture de la province du même nom, Van compte 284 464 habitants en
+    2000. La population de la ville est actuellement majoritairement kurde; avant le génocide arménien de 1915,
+    elle était majoritairement arménienne.
+  title: Van (Turquie)
+  url: https://fr.wikipedia.org/wiki/Van_%28Turquie%29
 Varna:
   checked: '2026-12-11'
   fetched: '2026-11-13'
