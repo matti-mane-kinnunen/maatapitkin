@@ -195,3 +195,10 @@ saved_ok: "Salvato – lo trovi in I miei viaggi, in cima alla pagina."
 saved_fail: "Il browser non ha permesso alla pagina di salvare il viaggio (forse una finestra privata)."
 saved_gone: "Questo viaggio salvato non si può più aprire: un suo luogo non è più sulla nostra mappa."
 saved_remove: "Rimuovi {name}"
+
+# Combining saved trips into one (IDEA-37, D-90) (Matti, 28.12.2026)
+combine_tick: "Seleziona per unire: {name}"
+combine_do: "Unisci i viaggi selezionati"
+combine_hint: "Seleziona almeno due viaggi per unirli in uno solo. Quello più in basso nell'elenco viene per primo."
+combine_done: "I viaggi sono ora un unico viaggio nell'elenco qui sotto. È stata aggiunta una notte dove si uniscono ({places}) – cambiala se vuoi, poi clicca su «{plan}»."
+combine_fail: "Questi viaggi non si possono unire: un luogo di uno di essi non è più sulla nostra mappa."

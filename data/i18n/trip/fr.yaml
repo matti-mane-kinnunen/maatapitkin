@@ -195,3 +195,10 @@ saved_ok: "Enregistré – vous le trouverez sous Mes voyages, en haut de la pag
 saved_fail: "Le navigateur n'a pas laissé la page enregistrer le voyage (fenêtre privée, peut-être)."
 saved_gone: "Ce voyage enregistré ne peut plus être ouvert : un de ses lieux n'est plus sur notre carte."
 saved_remove: "Supprimer {name}"
+
+# Combining saved trips into one (IDEA-37, D-90) (Matti, 28.12.2026)
+combine_tick: "Cocher pour combiner : {name}"
+combine_do: "Combiner les voyages cochés"
+combine_hint: "Cochez au moins deux voyages pour n'en faire qu'un. Celui du bas de la liste vient en premier."
+combine_done: "Les voyages n'en font plus qu'un dans la liste ci-dessous. Une nuit a été ajoutée là où ils se rejoignent ({places}) – modifiez-la si vous le souhaitez, puis cliquez sur « {plan} »."
+combine_fail: "Ces voyages ne peuvent pas être combinés : un lieu de l'un d'eux n'est plus sur notre carte."

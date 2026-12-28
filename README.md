@@ -379,6 +379,13 @@ kept is the name and the trip's link, in the browser's own storage (`localStorag
 at most 30 trips) – nothing is sent anywhere, and the list is that browser's alone. The list's rules are in
 `src/trip_saved.js`; the page reads, writes and draws.
 
+**Combining saved trips** (D-90). A long journey is easier to plan in parts. With two or more trips saved,
+each has a checkbox in *My trips*; *Combine the ticked trips* joins the ticked ones into one trip, the
+lowest in the list first. Where two parts meet, the place becomes a stop of one night (two stops when one
+part ends somewhere else than the next starts). The date and the options are the first part's; the other
+parts' dates are not used. The trip is put into the list, not planned: check the nights, then *Plan the
+trip*. The parts stay saved.
+
 **The result.** A day-by-day list: each train, ferry and bus with its times, hotel nights on the way,
 waits, a *Check on bahn.de* link per stretch of trains (as the maps), and under each stop and the
 destination a folded *About …* with the city's text (see *City texts*; the page loads `wiki-<lang>.json`

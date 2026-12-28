@@ -97,6 +97,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-87 | Places east of the maps' Europe ("far"), and Ankara - Tehran | 28.12.2026 | Accepted |
 | D-88 | When the pass starts: the planner does not choose the day (journey out over two days, Helsinki - Stockholm) | 28.12.2026 | Accepted |
 | D-89 | A short workflow for the trip planner alone | 28.12.2026 | Accepted |
+| D-90 | Combining saved trips into one journey | 28.12.2026 | Accepted |
 
 ---
 
@@ -2119,6 +2120,53 @@ In two stages: first it starts only by hand, with a dry run as the default (ever
 - Possible later, not built: publishing the previous site again from its bundle, should a bad update go out.
 - trip.html still has no browser check in either workflow (IDEA-28 step 7): the unit tests are its guard.
 - The tests take about 6 seconds longer (tests/test_publish_trip.py reads the whole network once).
+
+## D-90 Combining saved trips into one journey
+**Date:** 28.12.2026 · **Status:** Accepted
+
+**Context.** A long journey is best planned in parts (Matti): a trip of ten or more cities takes long to
+work out and is hard to edit. With *My trips* (D-86) the parts can be saved; what was missing is a way to
+put them together (IDEA-37).
+
+**Decision.**
+- In *My trips*, when two or more trips are saved, each has a checkbox, and under the list is *Combine the
+  ticked trips*. Beside the button: what to do, or - with two or more ticked - the places of the combined
+  trip and its first day.
+- Order: the lowest ticked trip in the list comes first, the highest last (Matti). The list has the newest
+  first, so parts saved in the order travelled combine in that order.
+- Where one part ends and the next starts: a stop of one night, to be changed in the list like any other.
+  When the two places differ (one part ends in Rome, the next starts in Palermo), both become stops of one
+  night and the planner finds the way between them.
+- Dates are not looked at (Matti: people do not bother with exact dates in the parts). The date is the
+  first part's - and so are the start time, "go on at", night trains, country of residence, traveller,
+  tickets early or late, ferries, faster buses and "cheapest". Each stop keeps its nights and its own
+  leaving time.
+- The combined trip goes into the list and is *not* planned: the page says which places got a night and
+  asks for *Plan the trip*. The address changes only then, as with any edit. A result on the page greys out.
+- The parts stay in *My trips*; the combined trip is saved only with *Save this trip*.
+- `split` and `combine` in `src/trip_saved.js` work on the links alone and are tested in Node; the page
+  ticks, shows and loads. Nothing is sent or counted.
+
+**Why.**
+- *Ticks, not "all saved trips".* The list holds up to 30 trips: other journeys, and two versions of the
+  same part. Combining everything would mean removing the rest first.
+- *One night at the joint.* A saved part has no nights for its last place, and the days between two parts'
+  dates are not to be used. One night is what a "via" city gets in a sentence; 0 would read as a change of trains.
+- *Not planned at once.* The joint nights are a guess to check first, and the long trip is the slow one:
+  it is worked out once, when asked.
+- *The first part's settings.* One trip has one set of settings; the part that gives the date gives the
+  rest. The other choice was the settings on the page, which would depend on what was opened last.
+
+**Consequences.**
+- The order follows the list. Saving a part again (a new name, or after an edit) moves it to the top (D-86),
+  so it would then come last; the line beside the button shows the order before anything is combined.
+  Moving trips in the list is not built.
+- Parts that are round trips from home combine into a trip that passes home in the middle (Helsinki - … -
+  Helsinki - … - Helsinki). The home-country rule of the pass (one journey out, one in) was written for a
+  trip that leaves home once; what the ticket table says for such a trip is not checked.
+- A part whose place has left the map cannot be combined (the page says so, the button stays off).
+- A combined link over 2,000 characters - far more places than a trip has - is refused, as it could not be saved.
+- Five texts × 7 languages (Claude's translations). 6 more tests (tests/test_trip_saved.py, 18 in all).
 
 ## Template for a new decision
 

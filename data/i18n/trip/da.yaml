@@ -195,3 +195,10 @@ saved_ok: "Gemt – du finder den under Mine rejser øverst på siden."
 saved_fail: "Browseren lod ikke siden gemme rejsen (måske et privat vindue)."
 saved_gone: "Denne gemte rejse kan ikke længere åbnes: et sted i den er ikke længere på vores kort."
 saved_remove: "Fjern {name}"
+
+# Combining saved trips into one (IDEA-37, D-90) (Matti, 28.12.2026)
+combine_tick: "Vælg for at slå sammen: {name}"
+combine_do: "Slå de valgte rejser sammen"
+combine_hint: "Vælg mindst to rejser for at slå dem sammen til én. Den nederste på listen kommer først."
+combine_done: 'Rejserne er nu én rejse på listen nedenfor. Der er lagt en nat ind, hvor de mødes ({places}) – ret den, hvis du vil, og tryk så på "{plan}".'
+combine_fail: "Disse rejser kan ikke slås sammen: et sted i en af dem er ikke længere på vores kort."
