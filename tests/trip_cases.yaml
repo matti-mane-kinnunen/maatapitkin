@@ -71,6 +71,93 @@
   arrival: "day 1 11:15"
   stopovers: [[B, 0, 0, 0, "day 1 10:00", "day 1 10:30"]]
 
+# A stop of 0 nights ("change in B", "through B") is a change like any other (Gemini's review, 29.12.2026):
+# the place's own change time, the check-ins, the same train, and a night when nothing goes on that evening.
+# Before, the next train was looked for as if the trip started at B 20 minutes after arriving.
+- name: 0 nights - the place's own change time (Paris 60 min)
+  places: {B: {min_transfer: 60}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "10:30", arr: "11:15", service: T2}
+    - {from: B, to: C, dep: "11:10", arr: "12:00", service: T3}
+  stops: [[B, 0]]
+  end: C
+  arrival: "day 1 12:00"
+  stopovers: [[B, 0, 0, 0, "day 1 10:00", "day 1 11:10"]]
+
+- name: 0 nights - a shorter change time of the place's own too (Valga 10 min)
+  places: {B: {min_transfer: 10}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "10:12", arr: "11:00", service: T2}
+    - {from: B, to: C, dep: "10:30", arr: "11:15", service: T3}
+  stops: [[B, 0]]
+  end: C
+  arrival: "day 1 11:00"
+  stopovers: [[B, 0, 0, 0, "day 1 10:00", "day 1 10:12"]]
+
+- name: 0 nights - the ferry check-in
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "10:30", arr: "12:00", service: F1, mode: ferry}
+    - {from: B, to: C, dep: "11:00", arr: "12:30", service: F2, mode: ferry}
+  stops: [[B, 0]]
+  end: C
+  arrival: "day 1 12:30"
+
+- name: 0 nights - the check-in of a Eurostar to Great Britain
+  places: {C: {country: GB}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "10:45", arr: "13:00", service: EST 9010}
+    - {from: B, to: C, dep: "11:01", arr: "13:20", service: EST 9012}
+  stops: [[B, 0]]
+  end: C
+  arrival: "day 1 13:20"
+
+- name: 0 nights - staying on the same train needs no change time
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: IC 5}
+    - {from: B, to: C, dep: "10:00", arr: "11:00", service: IC 5}
+    - {from: B, to: C, dep: "10:30", arr: "11:30", service: T3}
+  stops: [[B, 0]]
+  end: C
+  arrival: "day 1 11:00"
+  stopovers: [[B, 0, 0, 0, "day 1 10:00", "day 1 10:00"]]
+
+- name: 0 nights - nothing goes on that evening - a hotel night, and no train before 06:00 after it
+  legs:
+    - {from: A, to: B, dep: "18:00", arr: "21:00", service: T1}
+    - {from: B, to: C, dep: "05:30", arr: "07:00", service: T2}
+    - {from: B, to: C, dep: "06:30", arr: "08:00", service: T3}
+  stops: [[B, 0]]
+  end: C
+  start: "17:00"
+  departures: ["day 1 18:00", "day 2 06:30"]
+  stopovers: [[B, 0, 0, 1, "day 1 21:00", "day 2 06:30"]]
+
+# FIX-22: after a stop of one or more nights, a train that only goes on a later day than wanted
+# follows the morning rule too (Rome - Valletta - Pozzallo left Valletta on the 05:00 ferry, 11.12.2026)
+- name: after a stay nothing goes that day - the next day's train not before 06:00
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "05:30", arr: "07:00", service: T2}
+    - {from: B, to: C, dep: "08:00", arr: "09:30", service: T3}
+  stops: [[B, 1]]
+  end: C
+  departures: ["day 1 08:00", "day 3 08:00"]
+  stopovers: [[B, 1, 0, 2, "day 1 10:00", "day 3 08:00"]]
+
+- name: after a stay a place's own morning departure is allowed (Budapest 05:00)
+  places: {B: {morning_departure: "05:00"}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "05:30", arr: "07:00", service: T2}
+    - {from: B, to: C, dep: "08:00", arr: "09:30", service: T3}
+  stops: [[B, 1]]
+  end: C
+  departures: ["day 1 08:00", "day 3 05:30"]
+
 - name: a night train between stops is not one of the stay's nights
   legs:
     - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}

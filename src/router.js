@@ -209,9 +209,15 @@ class Router {
   }
 
   /* Dijkstra over states (place, incoming leg), as Router.search. */
-  search(origin, start = 0, objective = "fastest", until = null) {
+  search(origin, start = 0, objective = "fastest", until = null, first = null) {
     // until (objective "fastest" only): stop once every arrival up to this time is settled - labels
     // pop in arrival order, so nothing found later can arrive by then (earlierStart, 12.12.2026)
+    // first (Router.trip, a later part of a trip): how the traveller comes to be at `origin`.
+    //   {leg}: off that train at `start`, going straight on (a stop of 0 nights) - the first train is
+    //     boarded as at any change: the place's change time, check-ins, the same train, a night's wait
+    //   {stay: true}: after a stop of one or more nights, `start` the wanted leaving time - a train
+    //     that only goes on a later day follows the morning rule (FIX-22)
+    const cameBy = (first && first.leg) || null, stayed = !!(first && first.stay);
     // a state (place, incoming leg) is known by the leg alone (the place is where it arrives); -1: home
     const key = OBJECTIVES[objective], legs = this.net.legs;
     const lab = new Map([[-1, { node: origin, inc: -1, l: [0, 0, start] }]]);
@@ -225,11 +231,13 @@ class Router {
       const [c, h, t] = lab.get(inc).l;
       if (cmp(key(c, h, t), k) < 0 || done.has(inc)) continue;
       done.add(inc);
-      const incLeg = inc >= 0 ? legs[inc] : null;
+      const incLeg = inc >= 0 ? legs[inc] : cameBy;
       for (const leg of this.out.get(node) || []) {
         if (done.has(leg.idx)) continue;           // settled: a key only grows, nothing found now can beat it
         const ct = this.changeTime(node, incLeg, leg);
-        const dep = this.board(t, t + ct, leg, incLeg === null);
+        let dep = this.board(t, t + ct, leg, incLeg === null);
+        if (dep !== null && stayed && inc < 0 && leg.timed && this.isStay(t, dep, leg) && mod(dep, DAY) < this.morningAt(node))
+          dep = this.board(t, fdiv(dep, DAY) * DAY + this.morningAt(node), leg, true);   // one more night: not before the morning
         if (dep === null) continue;
         const same = incLeg !== null && ct === 0 && dep === t;
         const nc = c + (incLeg === null || same ? 0 : 1);
@@ -312,13 +320,13 @@ class Router {
     const leaveDefault = opt.leave ?? hm("09:00"), late = opt.lateAfter ?? hm("22:00");
     const places = [...stops.map(s => s.place), end];
     const steps = [];
-    let from = start, t = startTime, pending = null;
+    let from = start, t = startTime, pending = null, first = null;   // first: see search()
     for (let i = 0; i < places.length; i++) {
       const to = places[i];
       if (to === from) return { fail: i, steps };
-      this.search(from, t, objective);
+      this.search(from, t, objective, null, first);
       let seg = this.journey(to);
-      if ((!seg || !seg.length) && opt.fallback) { opt.fallback.search(from, t, objective); seg = opt.fallback.journey(to); }
+      if ((!seg || !seg.length) && opt.fallback) { opt.fallback.search(from, t, objective, null, first); seg = opt.fallback.journey(to); }
       if (!seg || !seg.length) return { fail: i, steps };
       if (pending) { pending.to = seg[0].dep; pending.nights = this.nightsBetween(pending.from, pending.to); steps.push(pending); pending = null; }
       steps.push(...seg);
@@ -327,9 +335,11 @@ class Router {
       const asked = Math.max(0, parseInt(s.nights ?? 1, 10));
       const added = asked > 0 && (clk >= late || clk < this.nightPoint) ? 1 : 0;
       const leave = s.leave ?? leaveDefault;
-      // 0 nights: go on as soon as a change allows; else the day after `asked + added` nights
-      t = asked === 0 ? arr + this.minTransfer
+      // 0 nights: go on as soon as a change allows - a change like any other, from the train just left;
+      // else the day after `asked + added` nights
+      t = asked === 0 ? arr
         : Math.max((fdiv(arr - this.nightPoint, DAY) + asked + added) * DAY + leave, arr);
+      first = asked === 0 ? { leg: seg[seg.length - 1].leg } : { stay: true };
       pending = { kind: "stopover", place: to, from: arr, to: null, nights: 0, asked, added };
       from = to;
     }

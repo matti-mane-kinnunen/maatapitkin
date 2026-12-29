@@ -45,7 +45,7 @@ for (const s of res.steps) {
 if (res.fail !== undefined) { const p = [...a.stops.map(s => s[0]), a.end][res.fail]; console.log(`\nCannot reach ${p}.`); process.exit(1); }
 const legs = res.steps.filter(s => s.kind === "leg"), end = legs[legs.length - 1].arr;
 console.log(`\nHome ${day(end)} ${clk(end)} - ${Math.floor(end / R.DAY) + 1} days, ${legs.length} legs, ` +
-  `${res.steps.filter(s => s.kind === "stay").reduce((n, s) => n + s.nights, 0)} hotel nights on the way`);
+  `${res.steps.filter(s => s.kind === "stay" || (s.kind === "stopover" && s.asked === 0)).reduce((n, s) => n + s.nights, 0)} hotel nights on the way`);
 const F = require(process.argv[1] + "/src/fares.js");
 const today0 = Math.round(Date.parse(a.today + "T00:00:00Z") / 864e5);
 const f = F.analyse(res.steps, net.places, a.fares, r.startDay, a.residence, today0, a.traveller, a.buy);

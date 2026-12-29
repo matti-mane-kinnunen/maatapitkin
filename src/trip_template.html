@@ -541,6 +541,10 @@ function fitTo(places) {
 let wdFmt = null;
 const WDn = d => { try { wdFmt = wdFmt || new Intl.DateTimeFormat(LANG, { weekday: "short", timeZone: "UTC" }); return wdFmt.format(d).replace(/\.$/, ""); } catch (e) { return ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][d.getUTCDay()]; } };
 const dayNo = t => Math.floor(t / R.DAY);
+// A night that was not asked for: a hotel night on the way (a "stay" step), or a stop of 0 nights
+// ("change in Turin") where nothing goes on that evening. hotelBlock: also the nights of a real stop
+const onWay = s => s.kind === "stay" || (s.kind === "stopover" && s.asked === 0 && s.nights > 0);
+const hotelBlock = s => onWay(s) || (s.kind === "stopover" && s.asked !== 0);
 const clk = t => { const m = ((t % R.DAY) + R.DAY) % R.DAY; return pad(Math.floor(m / 60)) + ":" + pad(m % 60); };
 const eur = x => "€" + Math.round(x);
 function dateOf(router, t) { const d = new Date((router.startDay + dayNo(t)) * 864e5); return `${WDn(d)} ${d.getUTCDate()}.${d.getUTCMonth() + 1}.`; }
@@ -608,7 +612,7 @@ function planNow() {
   planned = { legs }; drawRoute(legs); fitTo(legs.flatMap(s => [s.leg.frm, s.leg.to])); drawLabels();
   const f = shown.f;
   const end = legs[legs.length - 1].arr, start = legs[0].dep;
-  const hotels = res.steps.filter(s => s.kind === "stay").reduce((k, s) => k + s.nights, 0);
+  const hotels = res.steps.filter(onWay).reduce((k, s) => k + s.nights, 0);
   box.append(el("p", { class: "summary" }, [T("sum_days", { n: dayNo(end) - dayNo(start) + 1 }),
     T("sum_leave", { when: `${dateOf(router, start)} ${clk(start)}` }),
     T(S.end === S.start ? "sum_back" : "sum_in", { place: LN(S.end), when: `${dateOf(router, end)} ${clk(end)}` }),
@@ -777,6 +781,7 @@ function planNow() {
       ul.append(el("li", { class: "visit" }, s.asked === 0 ? T("change_in", { place: LN(s.place) })
         : T("visit", { place: LN(s.place), nights: T("visit_nights", { n: s.nights }), arr: clk(s.from), date: dateOf(router, s.to), time: clk(s.to) }) +
           (s.added ? T("night_added") : "")));
+      if (onWay(s)) ul.append(el("li", { class: "stay" }, T("hotel_on_way", { place: LN(s.place) })));   // nothing went on that evening
       if (s.asked !== 0) ul.append(wikiSlot(s.place));
     }
   }
@@ -854,13 +859,13 @@ function timeline(res, router, passDays) {
     return out.filter(p => p[0] >= d0 && p[0] <= d1); };
   const row = d => TOP + (d - d0) * RH;
   for (const s of steps) {
-    if (s.kind === "stay" || (s.kind === "stopover" && s.asked !== 0)) {
+    if (hotelBlock(s)) {
       for (const [d, a, b] of pieces(s.from, s.to)) {
         const x = X(a), w = X(b) - X(a), y = row(d);
         const g = sv("g", { class: "stay" });
         g.append(sv("rect", { x, y: y + 6, width: Math.max(w, 1), height: RH - 12, rx: 3 }));
         if (w > 40) g.append(sv("text", { x: x + 4, y: y + RH / 2 + 4 }, LN(s.place).slice(0, Math.floor((w - 6) / 6.5))));
-        g.append(sv("title", {}, s.kind === "stay" ? T("hotel_on_way", { place: LN(s.place) }) : `${LN(s.place)} · ${T("visit_nights", { n: s.nights })}`));
+        g.append(sv("title", {}, onWay(s) ? T("hotel_on_way", { place: LN(s.place) }) : `${LN(s.place)} · ${T("visit_nights", { n: s.nights })}`));
         svg.append(g);
       }
     } else if (s.kind === "change" && s.to - s.from >= 60) {
@@ -886,7 +891,7 @@ function timeline(res, router, passDays) {
   const used = new Set(legs.map(s => { const m = s.leg.mode || "train"; return m === "ferry" || m === "bus" ? m : s.leg.night ? "night" : "train"; }));
   for (const [c, w] of [["train", T("leg_train")], ["night", T("leg_night")], ["bus", T("mode_bus")], ["ferry", T("mode_ferry")]])
     if (used.has(c)) legend.append(sw(c, w));                  // only what the trip uses
-  if (steps.some(s => s.kind === "stay" || (s.kind === "stopover" && s.asked !== 0))) legend.append(st);
+  if (steps.some(hotelBlock)) legend.append(st);
   wrap.append(svg, legend, travelSums(res));
   return wrap;
 }
@@ -961,8 +966,8 @@ function icsFor(res) {
       add(utc(s.dep, l.frm), utc(s.arr, l.to), `${l.service ? l.service + " " : ""}${LN(l.frm)} → ${LN(l.to)}`, LN(l.frm),
         `${m !== "train" ? T("mode_" + m) + " · " : ""}${clk(s.dep)} → ${clk(s.arr)}${l.night ? T("overnight") : ""}\n${note}`);
       last = s;
-    } else if (last && (s.kind === "stay" || (s.kind === "stopover" && s.asked !== 0))) {
-      add(utc(s.from, s.place), utc(s.to, s.place), s.kind === "stay" ? T("hotel_on_way", { place: LN(s.place) })
+    } else if (last && hotelBlock(s)) {
+      add(utc(s.from, s.place), utc(s.to, s.place), onWay(s) ? T("hotel_on_way", { place: LN(s.place) })
         : `${LN(s.place)} · ${T("visit_nights", { n: s.nights })}`, LN(s.place), note);
     }
   }
@@ -1045,7 +1050,8 @@ window.addEventListener("storage", e => { if (e.key === SV.KEY) { SAVED = savedL
 
 // ---- link ---------------------------------------------------------------------------------------
 const slug = p => encodeURIComponent(p.toLowerCase().replace(/ /g, "_"));
-const unslug = s => { const k = decodeURIComponent(s).replace(/_/g, " "); return keys.find(p => p.toLowerCase() === k) || null; };
+// a link cut in the middle of a %-sequence ("k%C3%B") is no place - not an error that stops the page
+const unslug = s => { let k; try { k = decodeURIComponent(s).replace(/_/g, " "); } catch (e) { return null; } return keys.find(p => p.toLowerCase() === k) || null; };
 function writeLink(date) {
   const st = S.stops.map(s => `${slug(s.place)}.${s.nights}${s.leave ? "@" + s.leave.replace(":", "") : ""}`);
   const h = [slug(S.start), ...st, slug(S.end), date, ($("time").value || "06:00").replace(":", ""), ($("leave").value || "09:00").replace(":", ""),

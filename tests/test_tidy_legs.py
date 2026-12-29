@@ -32,6 +32,7 @@ LEGS = """legs:
   - {from: A, to: B, dep: "12:00", arr: "13:00", service: Old moved}
   - {from: A, to: B, dep: "14:02", arr: "15:02", service: Old partial}
   - {from: A, to: B, dep: "14:04", arr: "15:04", service: Old weekdays, runs: mon-thu}
+  - {from: A, to: B, dep: "14:01", arr: "15:01", service: Old weekend, runs: fri-mon}
   - {from: C, to: D, dep: "09:00", arr: "10:00", service: Old expired, valid_to: 2020-01-01}
   - {from: C, to: D, dep: "09:00", arr: "10:00", service: Old no star}
   - {from: C, to: D, dep: "09:00", arr: "10:00", service: Old valid, valid_to: 2099-01-01}
@@ -54,6 +55,13 @@ class Days(unittest.TestCase):
         self.assertEqual(TL.days("sat,sun"), {"sat", "sun"})
         self.assertEqual(TL.days("mon-thu, sat"), {"mon", "tue", "wed", "thu", "sat"})
         self.assertEqual(TL.days("tue"), {"tue"})
+        # as the router reads them (journeys.parse_weekdays): a range over the weekend, capitals, full names
+        self.assertEqual(TL.days("fri-mon"), {"fri", "sat", "sun", "mon"})
+        self.assertEqual(TL.days("sun-tue,thu"), {"sun", "mon", "tue", "thu"})
+        self.assertEqual(TL.days("Mon-Fri"), {"mon", "tue", "wed", "thu", "fri"})
+        self.assertEqual(TL.days("saturday"), {"sat"})
+        for runs in ("fri-mon", "sat-sun", "sun-mon", "mon-sun", "daily", "tue,fri-sat"):
+            self.assertTrue(TL.days(runs), runs)                 # never no days: that reads as "covered"
 
 
 class Tidy(unittest.TestCase):
@@ -93,6 +101,7 @@ class Tidy(unittest.TestCase):
             "Old moved": "moved",            # the '*' line has trains, none near 12:00
             "Old partial": "partial",        # the '*' line has 14:00 only Mon-Fri, this one claims every day
             "Old weekdays": "covered",       # Mon-Thu is inside Mon-Fri
+            "Old weekend": "partial",        # Fri-Mon: the '*' line's 14:00 does not run on Sat and Sun
             "Old expired": "expired",
             "Old no star": "no-star",
             "Old valid": "no-star",          # valid_to in the future: not expired
@@ -116,7 +125,7 @@ class Tidy(unittest.TestCase):
     def test_apply_removes_only_what_is_safe(self):
         text = self.run_main("--apply")
         self.assertIn("Removed 6 entries from legs.yaml.", text)
-        self.assertEqual(self.services(), ["IC", "IC", "Old partial", "Old no star", "Old valid", "Old ferry", "IC 1 + RE 2",
+        self.assertEqual(self.services(), ["IC", "IC", "Old partial", "Old weekend", "Old no star", "Old valid", "Old ferry", "IC 1 + RE 2",
                                            "Metro", "Coach", "Boat"])
         # nothing more to remove, and what was kept is still sorted the same way
         self.assertEqual(sorted(set(self.kinds().values())), ["keep", "no-star", "partial"])

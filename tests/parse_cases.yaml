@@ -176,3 +176,53 @@
 - name: a no about something else leaves night trains on
   text: "From Stockholm to Paris and back, no buses, I like night trains"
   night: true
+
+# Gemini's review, 29.12.2026: a date the calendar does not have was passed on as it stood (the page's
+# date field then emptied itself), and "each" before the number gave the nights to the last place only
+- name: 31 April is not a date - none is set, a note says so, the nights are not touched
+  text: "From Helsinki to Berlin and back on 31.4."
+  start: Helsinki
+  stops: [[Berlin, 1]]
+  date: null
+  notes: ['"31.4." is not a day in the calendar']
+
+- name: 29 February in a year without one
+  text: "From Helsinki to Berlin and back on 29.2.2027"
+  stops: [[Berlin, 1]]
+  date: null
+  notes: ["is not a day in the calendar"]
+
+- name: 29 February in a leap year is a date
+  text: "From Helsinki to Berlin and back on 29.2.2028"
+  date: "2028-02-29"
+  notes: 0
+
+- name: an impossible date written with the month's name
+  text: "From Helsinki to Berlin and back on 31 April"
+  date: null
+  notes: ['"31 April" is not a day']
+
+- name: 30 February in ISO form
+  text: "From Helsinki to Berlin and back on 2027-02-30"
+  date: null
+  notes: ["is not a day in the calendar"]
+
+- name: each for 2 nights - "each" before the number
+  text: "From Helsinki visit Berlin, Prague and Vienna, each for 2 nights, and back"
+  stops: [[Berlin, 2], [Prague, 2], [Vienna, 2]]
+
+- name: every city 3 nights
+  text: "From Helsinki to Berlin, Prague and Vienna, every city 3 nights, and back"
+  stops: [[Berlin, 3], [Prague, 3], [Vienna, 3]]
+
+- name: each 2 nights, no comma
+  text: "From Helsinki visit Berlin, Prague and Vienna each 2 nights and back"
+  stops: [[Berlin, 2], [Prague, 2], [Vienna, 2]]
+
+- name: a number after one place is still that place's own, with "each" elsewhere
+  text: "From Helsinki visit Berlin 3, Prague and Vienna, 2 nights in each, and back"
+  stops: [[Berlin, 3], [Prague, 2], [Vienna, 2]]
+
+- name: a number without nights or days after "each" is not every stop's nights (5 nights each on 1.13.)
+  text: "Hamburg - Rome and 1 nights in Tallinn, 5 nights each on 1.13."
+  stops: [[Rome, 5], [Tallinn, 1]]

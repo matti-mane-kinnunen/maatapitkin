@@ -33,24 +33,18 @@ import yaml
 ROOT = Path(__file__).parent
 sys.path.insert(0, str(ROOT / "src"))
 import add_leg as A  # noqa: E402
-from journeys import hm  # noqa: E402
+from journeys import hm, parse_weekdays  # noqa: E402
 
 
 DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
 
 
 def days(runs) -> set:
-    out = set()
-    for part in str(runs or "daily").split(","):
-        part = part.strip()
-        if part == "daily":
-            return set(DAYS)
-        if "-" in part:
-            a, b = part.split("-")
-            out |= set(DAYS[DAYS.index(a):DAYS.index(b) + 1])
-        elif part:
-            out.add(part)
-    return out
+    """The days of a `runs` value, read as the router reads it (journeys.parse_weekdays): also a range
+    over the weekend, "fri-mon". Read apart from it, "fri-mon" came out as no days at all - and an
+    entry that runs on no days is "covered" by anything, so --apply would have removed it."""
+    w = parse_weekdays(runs)
+    return set(DAYS) if w is None else {DAYS[i] for i in w}
 
 
 def classify():

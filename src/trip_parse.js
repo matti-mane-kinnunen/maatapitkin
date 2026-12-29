@@ -65,7 +65,11 @@ function fixYear(m, d, y, today) {
   return iso(yy, m, d);
 }
 const valid = (m, d) => m >= 1 && m <= 12 && d >= 1 && d <= 31;
-// finds one date in the text; returns [iso, text with the date blanked] or [null, text]
+// a day the calendar has: not 31.4. or 29.2.2027 (the page's date field would empty itself on one)
+const real = s => { const [y, m, d] = s.split("-").map(Number), t = new Date(Date.UTC(y, m - 1, d));
+  return t.getUTCFullYear() === y && t.getUTCMonth() === m - 1 && t.getUTCDate() === d; };
+// finds one date in the text; returns [iso, text with the date blanked] or [null, text] - or, for a date
+// the calendar does not have, [null, text with it blanked, the date as written]
 function findDate(text, today) {
   const mon = Object.keys(MONTHS).join("|");
   const pats = [
@@ -78,7 +82,8 @@ function findDate(text, today) {
   ];
   for (const [re, f] of pats) {
     const m = re.exec(text);
-    if (m) { const d = f(m); if (d) return [d, text.slice(0, m.index) + " " + text.slice(m.index + m[0].length)]; }
+    if (m) { const d = f(m); if (d) { const rest = text.slice(0, m.index) + " " + text.slice(m.index + m[0].length);
+      return real(d) ? [d, rest] : [null, rest, m[0].trim()]; } }
   }
   return [null, text];
 }
@@ -199,6 +204,8 @@ function readNights(items, places) {
       if (gap && gap.length && gap.every(x => x.t === "word" && ["in", "at", "for"].includes(x.w))) { of.set(k + 2 + nextPlace, it.n); named.add(k + 2 + nextPlace); return; }
     }
     for (let j = k - 1; j >= Math.max(0, k - 3); j--) {
+      // "Berlin, Prague and Vienna, each for 2 nights", "every city 3 nights": each, not only the last place
+      if (unit && items[j].t === "word" && (items[j].w === "each" || items[j].w === "every")) { each = it.n; return; }
       if (items[j].t === "place") { if (unit || it.n <= 14) of.set(j, it.n); return; }
       if (items[j].t === "num") return;
     }
@@ -255,11 +262,12 @@ function assemble(out, items, places, nights) {
 
 function parse(text, vocab, today) {
   const V = vocab.byName ? vocab : makeVocab(vocab);
-  const [date, rest] = findDate(String(text || ""), today);
+  const [date, rest, badDate] = findDate(String(text || ""), today);
   const { items, unknown } = tokenise(rest, V);
   const places = findRoles(items);
   const nights = readNights(items, places);
-  return assemble({ start: null, end: null, stops: [], date, night: nightTrains(norm(rest)), notes: [], unknown,
+  return assemble({ start: null, end: null, stops: [], date, night: nightTrains(norm(rest)),
+                    notes: badDate ? [`"${badDate}" is not a day in the calendar - choose the date below.`] : [], unknown,
                     defaultNights: nights.each }, items, places, nights);
 }
 

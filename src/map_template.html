@@ -1404,7 +1404,9 @@ function hashFor(cap, opt) {
   return "#" + parts.join("/") + stopHash(cap);
 }
 function parseHash() {
-  const [place, ...rest] = location.hash.slice(1).split("/").map(x => decodeURIComponent(x).toLowerCase());
+  // a part that is not proper %-encoding ("#k%C3%B", a link cut short) is read as it stands: no error at start
+  const dec = x => { try { return decodeURIComponent(x); } catch (e) { return x; } };
+  const [place, ...rest] = location.hash.slice(1).split("/").map(x => dec(x).toLowerCase());
   const want = { place };
   for (const x of rest) {
     if (x === "no-night") want.night = false;
@@ -1457,7 +1459,7 @@ document.getElementById("arrivals-link").addEventListener("click", e => {   // k
   e.preventDefault();
   document.getElementById("arrivals").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
 });
-document.getElementById("guide-link").addEventListener("click", e => {   // keep the journey link in the address bar
+document.getElementById("guide-link")?.addEventListener("click", e => {   // keep the journey link in the address bar
   e.preventDefault();
   document.getElementById("user-guide").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
 });

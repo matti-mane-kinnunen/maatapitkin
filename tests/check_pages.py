@@ -14,6 +14,10 @@ For each map page (index.html, stockholm.html, ...):
     can be used without errors
 
 Needs Playwright:  pip install playwright && python3 -m playwright install chromium
+And the trip planner's page, trip.html, when it is in the folder (check_trip below): it loads, plans
+one of its own example sentences, the link opens the same trip again, the calendar file downloads, the
+trip can be saved, a damaged link does no harm, and every language has all its texts.
+
 The weekly workflow runs it after the build, next to check_build.py: a problem holds
 the update back, like a lost capital does.
 """
@@ -23,6 +27,7 @@ import sys
 import time
 from pathlib import Path
 
+import yaml
 from playwright.sync_api import sync_playwright
 
 # Runs inside the page: open every journey from its link and check what is shown.
@@ -234,6 +239,116 @@ def check_page(browser, path: Path) -> tuple[list[str], str]:
     return problems, summary
 
 
+# --- the trip planner (trip.html) --------------------------------------------------------------
+TRIP_STATIC = r"""
+() => ({
+  lang: document.documentElement.lang,
+  html: document.documentElement.outerHTML.match(/\{\{\w+\}\}|__[A-Z]{1,12}__/g) || [],
+  text: ["undefined", "NaN"].filter(w => document.body.innerText.includes(w)),
+  empty: [...document.querySelectorAll("[data-i], [data-ih]")].filter(e => !e.textContent.trim()).map(e => e.dataset.i || e.dataset.ih),
+  examples: document.querySelectorAll("#exul button").length,
+})
+"""
+TRIP_RESULT = r"""
+() => { const r = document.getElementById("result"); return {
+  legs: r.querySelectorAll("li.leg").length, table: !!r.querySelector("table.t"), timeline: !!r.querySelector(".tl svg"),
+  links: [...r.querySelectorAll("li.bahn a")].map(a => a.href),
+  text: ["undefined", "NaN"].filter(w => r.innerText.includes(w)), hash: location.hash }; }
+"""
+PLANNED = "() => document.querySelectorAll('#result li.leg').length > 0"
+BAD_LINK = "#k%C3%B/hamburg.1/k%C3%B6ln/2027-02-09/0600/0900/night/de"      # cut inside a %-sequence
+
+
+def check_trip(browser, path: Path) -> tuple[list[str], str]:
+    """trip.html in a real browser: see the top of the file."""
+    problems: list[str] = []
+    texts = yaml.safe_load((Path(__file__).resolve().parent.parent / "data" / "i18n" / "trip" / "en.yaml").read_text(encoding="utf-8"))
+    ctx = browser.new_context(viewport={"width": 1440, "height": 1000}, locale="en-GB", accept_downloads=True)
+    errors: list[str] = []
+
+    def new_page(link: str = ""):
+        pg = ctx.new_page()
+        pg.on("pageerror", lambda e: errors.append(str(e)))
+        # opened as a file, the page cannot fetch its city texts (wiki-<lang>.json): not an error of the page
+        pg.on("console", lambda m: errors.append(m.text) if m.type == "error" and "Failed to load resource" not in m.text
+              and "Fetch API cannot load file:" not in m.text else None)
+        pg.goto(path.resolve().as_uri() + link)
+        pg.wait_for_timeout(1000)
+        return pg
+
+    def button(pg, text: str):
+        return pg.locator("#result button", has_text=text).first
+
+    t0 = time.monotonic()
+    page = new_page()
+    s = page.evaluate(TRIP_STATIC)
+    if s["html"]:
+        problems.append(f"unfilled markers: {', '.join(sorted(set(s['html'])))}")
+    if s["text"]:
+        problems.append(f"page shows: {', '.join(s['text'])}")
+    missing = lambda e: sorted({k for k in e["empty"] if texts.get(k)})     # a text that is empty in English too is meant to be
+    if missing(s):
+        problems.append(f"no text for: {', '.join(missing(s))}")
+    if not s["examples"]:
+        problems.append("no example sentences")
+    legs = 0
+    try:
+        # one of the page's own examples (the fourth is a short trip), then Plan the trip
+        page.click("#exbtn")
+        page.locator("#exul button").nth(3 if s["examples"] > 3 else 0).click()
+        page.wait_for_timeout(300)
+        page.click("#plan")
+        page.wait_for_function(PLANNED, timeout=180_000)
+        page.wait_for_timeout(500)
+        r = page.evaluate(TRIP_RESULT)
+        legs = r["legs"]
+        if not r["table"]:
+            problems.append("no ticket table under the trip")
+        if not r["timeline"]:
+            problems.append("no timeline under the trip")
+        if not r["links"] or any("bahn" not in h for h in r["links"]):
+            problems.append(f"bahn.de links: {r['links'][:3] or 'none'}")
+        if r["text"]:
+            problems.append(f"the result shows: {', '.join(r['text'])}")
+        if not r["hash"].startswith("#") or r["hash"].count("/") < 6:
+            problems.append(f"no link to the trip in the address: {r['hash']!r}")
+        else:                                                # the link opens the same trip
+            again = new_page(r["hash"])
+            again.wait_for_function(PLANNED, timeout=180_000)
+            n = again.evaluate(TRIP_RESULT)["legs"]
+            if n != legs:
+                problems.append(f"the trip's link opens a trip of {n} legs, not {legs}")
+            again.close()
+        with page.expect_download(timeout=10_000) as dl:      # the calendar file
+            button(page, texts["add_calendar"]).click()
+        ics = Path(dl.value.path()).read_text(encoding="utf-8")
+        if not ics.startswith("BEGIN:VCALENDAR") or ics.count("BEGIN:VEVENT") < legs:
+            problems.append(f"calendar file: {ics.count('BEGIN:VEVENT')} events for {legs} legs")
+        button(page, texts["save_trip"]).click()             # My trips
+        page.wait_for_timeout(200)
+        page.locator("#result button", has_text=texts["save_do"]).last.click()
+        page.wait_for_timeout(300)
+        if page.locator("#mytripsul li").count() != 1:
+            problems.append(f"Save this trip: {page.locator('#mytripsul li').count()} trips in My trips, not 1")
+        langs = page.evaluate("() => [...document.querySelectorAll('#lang option')].map(o => o.value)")
+        for lang in langs:                                   # every language: all texts, no errors
+            page.select_option("#lang", lang)
+            page.wait_for_timeout(300)
+            e = page.evaluate(TRIP_STATIC)
+            if missing(e) or e["text"]:
+                problems.append(f"language {lang}: no text for {', '.join(missing(e)) or '-'}; shows {', '.join(e['text']) or '-'}")
+        bad = new_page(BAD_LINK)                             # a damaged link: the start view, no error
+        if not bad.locator("#plan").is_visible():
+            problems.append("a damaged link: the page did not start")
+        bad.close()
+    except Exception as e:  # noqa: BLE001 - whatever stopped the walk-through is the problem to report
+        problems.append(f"stopped: {str(e).splitlines()[0]}")
+        langs = []
+    problems += [f"JavaScript error: {e}" for e in dict.fromkeys(errors)]
+    ctx.close()
+    return problems, f"a trip of {legs} legs planned, its link, calendar file and My trips, {len(langs)} languages ({time.monotonic() - t0:.0f} s)"
+
+
 def main() -> int:
     site = Path(sys.argv[1] if len(sys.argv) > 1 else "out/site")
     pages = sorted(p for p in site.glob("*.html") if "const NET" in p.read_text(errors="ignore")[:4_000_000])
@@ -248,6 +363,11 @@ def main() -> int:
             bad += len(problems)
             lines.append(f"- **{p.name}**: {summary} – " + ("OK" if not problems else f"{len(problems)} problem(s)"))
             lines += [f"  - {x}" for x in problems[:20]] + ([f"  - … and {len(problems) - 20} more"] if len(problems) > 20 else [])
+        if (site / "trip.html").exists():                    # the trip planner, published in the same bundle
+            problems, summary = check_trip(browser, site / "trip.html")
+            bad += len(problems)
+            lines.append("- **trip.html**: " + summary + " – " + ("OK" if not problems else f"{len(problems)} problem(s)"))
+            lines += [f"  - {x}" for x in problems[:20]]
         browser.close()
     lines += ["", "All pages work." if not bad else f"**{bad} problem(s) – the update is held back.**"]
     print("\n".join(lines))
