@@ -24,6 +24,7 @@ sources:
   nsint-bikes:        {label: "nsinternational.com – fiets meenemen", url: "https://www.nsinternational.com/nl/voorbereiding-thuis/fiets-meenemen-in-de-trein"}
   sncb-bike:          {label: "belgiantrain.be – Supplément Vélo", url: "https://www.belgiantrain.be/fr/products/supplements/bike"}
   sncb-bike-on-train: {label: "belgiantrain.be – vélo dans le train", url: "https://www.belgiantrain.be/fr/travel-info/services-in-the-train/bike-on-train"}
+  cykelframjandet:    {label: "cykelframjandet.se – bikes on Swedish trains", url: "https://cykelframjandet.se/information-in-english/bikes-on-swedish-trains/"}
 
 countries:
   title: "By country"
@@ -524,19 +525,19 @@ countries:
       src: [ecf, seat61-bikes]
 
     Sweden:
-      operator: "SJ; VR Snabbtåg Sverige; Vy Tåg; regional operators"
-      trains: "SJ, VR Snabbtåg and Vy Tåg: no assembled bicycles on any train (ECF 2025). SJ told ECF that three new or rebuilt train types due in 2025–2027 will carry them: < to be checked >. Seat61 mentions the Copenhagen–Stockholm X2000 (unclear): < to be checked >. Regional trains: by region: < to be checked >. Also see Öresund trains and see Snälltåget"
-      night_trains: "None on SJ's night trains (ECF 2025)."
-      ticket: "< to be checked >"
-      reservation: "< to be checked >"
-      limits: "< to be checked >"
+      operator: "SJ; VR Snabbtåg Sverige; Vy Tåg; Tågab; Norrtåg; regional operators"
+      trains: "SJ, VR Snabbtåg and Vy Tåg: no assembled bicycles on any train (ECF 2025); Cykelfrämjandet says the same of SJ, Blå Tåget, MTR Express and Kustpilen. From 2026 EU rules require at least four bicycle spaces on new or rebuilt trains (Cykelfrämjandet), and SJ told ECF that its three new or rebuilt train types of 2025–2027 will carry bicycles; whether any does yet: < to be checked >. Assembled bicycles are carried by Tågab (Västra Götaland, Värmland, Dalarna; Karlstad–Stockholm on Fridays, weekends and holidays), by Norrtåg (Sundsvall–Storlien, Sundsvall–Umeå) and on most regional trains, a few per train: Pågatåg 6, Krösatåg 10. Cykelfrämjandet's page lists the operators. Also see Öresund trains and see Snälltåget"
+      night_trains: "None on SJ's night trains (ECF 2025). For the night train to the mountains see Snälltåget"
+      ticket: "Regional trains: mostly free, some charge a small fee; Norrtåg charges a fee (Cykelfrämjandet). The amounts: < to be checked >"
+      reservation: "Regional trains: no spaces can be booked; the crew decides whether there is room, and you may have to wait for the next train (Cykelfrämjandet). Tågab's Karlstad–Stockholm trains: tickets only through SJ."
+      limits: "Rush hours: no bicycles on Östgötatrafiken's trains; restricted on SL's trains in Stockholm and at Stockholm Central (Cykelfrämjandet). Other regions: < to be checked >"
       folding: "< to be checked >"
-      packed: "SJ inter-city and sleeper trains: partly dismantled, in a bag of at most 140 × 85 × 30 cm and 25 kg with the bag (Seat61)."
+      packed: "SJ: only dismantled and packed in a bag or box (Cykelfrämjandet); at most 140 × 85 × 30 cm and 25 kg with the bag (Seat61)."
       special: "< to be checked >"
       buy: "< to be checked >"
-      status: "ECF's 2025 report and Seat61. SJ's own page was looked for and not found."
+      status: "ECF's 2025 report and Seat61; Cykelfrämjandet's page (from Matti; last changed 12.5.2026) read by Claude as a summary made by its page reader. That page has more by operator and region than fits here. SJ's own page was looked for and not found."
       checked: 2026-12-29
-      src: [ecf, seat61-bikes]
+      src: [ecf, seat61-bikes, cykelframjandet]
 
     Switzerland:
       operator: "SBB"
@@ -756,16 +757,16 @@ international:
     oresund-trains:
       name: "Öresund trains"
       operator: "Öresundståg (Copenhagen – Malmö – Gothenburg)"
-      trains: "9 spaces (Seat61)."
+      trains: "9 spaces (Seat61); Cykelfrämjandet: 9 bicycles per train on the west coast."
       ticket: "An Öresund bicycle ticket. The price: < to be checked >"
       reservation: "None: DSB sells no space tickets for these trains."
       folding: "< to be checked >"
       packed: "< to be checked >"
       special: "< to be checked >"
       buy: "At the station (Seat61)."
-      status: "Seat61; DSB's terms as a search excerpt. No page of Öresundståg read."
+      status: "Seat61; Cykelfrämjandet's page read by Claude as a summary made by its page reader; DSB's terms as a search excerpt. No page of Öresundståg read."
       checked: 2026-12-29
-      src: [seat61-bikes, dsb-terms]
+      src: [seat61-bikes, cykelframjandet, dsb-terms]
 
     snalltaget:
       name: "Snälltåget"
@@ -774,9 +775,9 @@ international:
       ticket: "199 kr (ECF 2025)."
       reservation: "< to be checked >"
       folding: "< to be checked >"
-      packed: "< to be checked >"
+      packed: "On the night train from Malmö to the mountains a place for a bicycle bag or box is booked in advance (Cykelfrämjandet)."
       special: "< to be checked >"
       buy: "Online."
-      status: "ECF's 2025 report only."
+      status: "ECF's 2025 report; Cykelfrämjandet's page read by Claude as a summary made by its page reader."
       checked: 2026-12-29
-      src: [ecf]
+      src: [ecf, cykelframjandet]
