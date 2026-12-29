@@ -89,9 +89,11 @@ function loadNetwork(data) {
                 night: !!night, timed: dep != null, weekdays: g.w ? new Set(g.w) : null,
                 alternative: !!g.a, vf: g.vf ? dayNum(g.vf) : null, vt: g.vt ? dayNum(g.vt) : null,
                 highlight: g.h || null, note: g.n || null, issue: g.is || null, checked: g.c || "" });
+  const inGB = p => String((data.places[p] || {}).country || "").toUpperCase() === "GB";
   for (const l of legs) {                        // worked out once: the router asks for these all the time
     l.ns = normService(l.service);
-    l.eurostar = isEurostar(l.service);
+    // the check-in: only a Eurostar to or from Great Britain (passport control; journeys.py uk_eurostar, D-91)
+    l.ukEurostar = isEurostar(l.service) && (inGB(l.frm) || inGB(l.to));
   }
   return { places: data.places, settings: data.settings || {}, tz: data.tz || {}, legs };
 }
@@ -150,7 +152,7 @@ class Router {
     if (incoming.timed && nxt.timed && incoming.ns === nxt.ns && /\d/.test(incoming.ns) && incoming.arr === nxt.dep) return 0;
     const here = this.net.places[place] || {};
     if (nxt.mode === "ferry") return parseInt(here.ferry_checkin ?? this.ferryCheckin, 10);
-    if (nxt.eurostar) return this.eurostarCheckin;
+    if (nxt.ukEurostar) return this.eurostarCheckin;
     if ((incoming.mode === "bus" || nxt.mode === "bus") && ("bus_transfer" in here || this.busTransfer !== null))
       return parseInt(here.bus_transfer ?? this.busTransfer, 10);
     return "min_transfer" in here ? parseInt(here.min_transfer, 10) : this.minTransfer;

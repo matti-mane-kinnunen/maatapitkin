@@ -170,7 +170,7 @@ gaps_missing: "{n} capitales pas encore couvertes :"
 
 # --- footer ---
 foot_sources: "Horaires de Transitous, consultés chaque semaine, et saisis à la main depuis Seat61, la Deutsche Bahn et les compagnies, appliqués à la date de voyage ci-dessus. "
-foot_changes: "Les correspondances prennent au moins {min} min (plus là où l’on change de gare, p. ex. Paris, Londres), enregistrement ferry {ferry} min, Eurostar {eurostar} min. "
+foot_changes: "Les correspondances prennent au moins {min} min (plus là où l’on change de gare, p. ex. Paris, Londres), enregistrement ferry {ferry} min, Eurostar depuis ou vers Londres {eurostar} min. "
 foot_clock: "Les heures sont locales ; les durées tiennent compte des fuseaux horaires. Les voyages partent de {origin} à partir de {start}"
 foot_latest: " (avec le départ le plus tardif qui arrive aussi tôt ; quand il n’arrive pas plus tôt, c’est le voyage de {def} qui est affiché)"
 foot_night: ". Une attente au-delà de {night} est une nuit d’hôtel, sans départ avant {morning} le lendemain matin ; "

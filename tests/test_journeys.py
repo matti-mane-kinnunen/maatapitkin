@@ -106,10 +106,12 @@ class Changes(unittest.TestCase):
         self.assertEqual(trip(net), ("day 1 12:00", 1, 0))
 
     def test_eurostar_checkin(self):
-        # 60 min before Eurostar (service EST...): arrive 10:00, 10:45 missed, 11:01 caught
-        net = network([leg("A", "B", "08:00", "10:00"),
-                       leg("B", "C", "10:45", "13:00", "EST 9010"), leg("B", "C", "11:01", "13:20", "EST 9012")])
-        self.assertEqual(trip(net), ("day 1 13:20", 1, 0))
+        # 60 min before a Eurostar to Great Britain (service EST...): arrive 10:00, 10:45 missed, 11:01 caught
+        legs = [leg("A", "B", "08:00", "10:00"),
+                leg("B", "C", "10:45", "13:00", "EST 9010"), leg("B", "C", "11:01", "13:20", "EST 9012")]
+        self.assertEqual(trip(network(legs, places={"C": {"country": "GB"}})), ("day 1 13:20", 1, 0))
+        # a Eurostar that stays on the Continent is boarded like any train (D-91)
+        self.assertEqual(trip(network(legs, places={"C": {"country": "FR"}})), ("day 1 13:00", 1, 0))
 
 
 class HotelNights(unittest.TestCase):

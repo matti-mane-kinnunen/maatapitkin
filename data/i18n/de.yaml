@@ -174,7 +174,7 @@ gaps_missing: "{n} Hauptstädte noch ohne Verbindungen:"
 
 # --- Fußzeile ---
 foot_sources: "Fahrpläne von Transitous, wöchentlich abgefragt, und von Hand aus Seat61, der Deutschen Bahn und den Verkehrsunternehmen, angewendet auf den oben gewählten Reisetag. "
-foot_changes: "Umstiege dauern mindestens {min} min (länger bei Bahnhofswechsel, z. B. in Paris und London), Check-in für Fähren {ferry} min, Eurostar {eurostar} min. "
+foot_changes: "Umstiege dauern mindestens {min} min (länger bei Bahnhofswechsel, z. B. in Paris und London), Check-in für Fähren {ferry} min, Eurostar von oder nach London {eurostar} min. "
 foot_clock: "Uhrzeiten sind Ortszeit; die Reisezeiten berücksichtigen Zeitzonen. Die Reisen beginnen ab {origin} ab {start} Uhr"
 foot_latest: " (mit der spätesten Abfahrt, die trotzdem genauso früh ankommt; wo es nicht schneller geht, wird die Reise ab {def} Uhr gezeigt)"
 foot_night: ". Ein Aufenthalt über {night} Uhr hinaus ist eine Hotelnacht, und am nächsten Morgen geht es nicht vor {morning} Uhr weiter; "

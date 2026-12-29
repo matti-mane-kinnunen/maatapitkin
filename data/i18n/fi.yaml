@@ -176,7 +176,7 @@ gaps_missing: "Vielä ilman yhteyksiä ({n} pääkaupunkia):"
 
 # --- alatunniste ---
 foot_sources: "Aikataulut Transitous-palvelusta viikoittain sekä käsin Seat61:stä, Deutsche Bahnilta ja liikennöitsijöiltä, sovitettuna yllä valittuun matkapäivään. "
-foot_changes: "Vaihtoon varataan vähintään {min} min (enemmän, jos asema vaihtuu, esim. Pariisissa ja Lontoossa), laivan lähtöselvitykseen {ferry} min, Eurostariin {eurostar} min. "
+foot_changes: "Vaihtoon varataan vähintään {min} min (enemmän, jos asema vaihtuu, esim. Pariisissa ja Lontoossa), laivan lähtöselvitykseen {ferry} min, Lontoon Eurostar-juniin {eurostar} min. "
 foot_clock: "Kellonajat ovat paikallisia; matka-ajoissa aikavyöhykkeet on otettu huomioon. Matkat lähtevät {origin_from} klo {start} alkaen"
 foot_latest: " (myöhäisimmällä lähdöllä, joka on silti yhtä aikaisin perillä; jos aikaisempi lähtö ei nopeuta, näytetään klo {def} alkava matka)"
 foot_night: ". Odotus, joka jatkuu yli klo {night}, on hotelliyö, eikä seuraavana aamuna lähdetä ennen klo {morning}; "

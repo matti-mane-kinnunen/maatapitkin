@@ -174,7 +174,7 @@ gaps_missing: "{n} hovedstæder mangler endnu forbindelser:"
 
 # --- sidefod ---
 foot_sources: "Køreplaner fra Transitous, hentet hver uge, og i hånden fra Seat61, Deutsche Bahn og trafikselskaberne, anvendt på rejsedagen ovenfor. "
-foot_changes: "Skift tager mindst {min} min (længere hvor man skifter station, f.eks. i Paris og London), indtjekning til færge {ferry} min, Eurostar {eurostar} min. "
+foot_changes: "Skift tager mindst {min} min (længere hvor man skifter station, f.eks. i Paris og London), indtjekning til færge {ferry} min, Eurostar til eller fra London {eurostar} min. "
 foot_clock: "Klokkeslæt er lokale; rejsetiderne tager højde for tidszoner. Rejserne går fra {origin} fra kl. {start}"
 foot_latest: " (med den seneste afgang, der stadig er fremme lige så tidligt; hvor det ikke går hurtigere, vises rejsen fra kl. {def})"
 foot_night: ". En ventetid efter kl. {night} er en hotelnat, og næste morgen går intet før kl. {morning}; "

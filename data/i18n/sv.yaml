@@ -174,7 +174,7 @@ gaps_missing: "{n} huvudstäder saknar ännu förbindelser:"
 
 # --- sidfot ---
 foot_sources: "Tidtabeller från Transitous, hämtade varje vecka, och för hand från Seat61, Deutsche Bahn och trafikföretagen, tillämpade på resdagen ovan. "
-foot_changes: "Byten tar minst {min} min (längre där man byter station, t.ex. i Paris och London), incheckning till färja {ferry} min, Eurostar {eurostar} min. "
+foot_changes: "Byten tar minst {min} min (längre där man byter station, t.ex. i Paris och London), incheckning till färja {ferry} min, Eurostar till eller från London {eurostar} min. "
 foot_clock: "Klockslagen är lokala; restiderna tar hänsyn till tidszoner. Resorna avgår från {origin} från kl. {start}"
 foot_latest: " (med den senaste avgången som ändå är framme lika tidigt; där det inte går fortare visas resan från kl. {def})"
 foot_night: ". En väntan efter kl. {night} är en hotellnatt, och nästa morgon går inget före kl. {morning}; "

@@ -102,7 +102,8 @@
   avoid: [bus]
   expect: ["day 1 14:00", 0, 0]
 
-- name: Eurostar check-in 60 min
+- name: Eurostar check-in 60 min (a Eurostar to Great Britain)
+  places: {C: {country: GB}}
   legs:
     - {from: A, to: B, dep: "08:00", arr: "10:00", service: T}
     - {from: B, to: C, dep: "10:45", arr: "13:00", service: EST 9010}
@@ -126,10 +127,29 @@
   expect: ["day 1 13:00", 1, 0]
 
 - name: a train named Eurostar gets the check-in too
+  places: {B: {country: GB}}
   legs:
     - {from: A, to: B, dep: "08:00", arr: "10:00", service: T}
     - {from: B, to: C, dep: "10:45", arr: "13:00", service: Eurostar}
     - {from: B, to: C, dep: "11:01", arr: "13:20", service: EST GBSPX}
+  expect: ["day 1 13:20", 1, 0]
+
+# FIX-44 (D-91): the check-in is for the passport control of the London trains. A Eurostar that stays on
+# the Continent (Paris - Brussels - Amsterdam / Köln, the former Thalys) is boarded like any train
+- name: a Eurostar that does not go to Great Britain needs no check-in
+  places: {A: {country: DE}, B: {country: BE}, C: {country: FR}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T}
+    - {from: B, to: C, dep: "10:45", arr: "13:00", service: EST 9010}
+    - {from: B, to: C, dep: "11:01", arr: "13:20", service: EST 9012}
+  expect: ["day 1 13:00", 1, 0]
+
+- name: a Eurostar from Great Britain has the check-in too
+  places: {A: {country: GB}, B: {country: GB}, C: {country: FR}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T}
+    - {from: B, to: C, dep: "10:45", arr: "13:00", service: EST 9010}
+    - {from: B, to: C, dep: "11:01", arr: "13:20", service: EST 9012}
   expect: ["day 1 13:20", 1, 0]
 
 - name: an overnight wait is a hotel night

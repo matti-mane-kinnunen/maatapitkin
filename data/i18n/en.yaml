@@ -173,7 +173,7 @@ gaps_missing: "{n} capitals not covered yet:"
 
 # --- footer ---
 foot_sources: "Timetables from Transitous, looked up weekly, and by hand from Seat61, Deutsche Bahn and the operators, applied to the travel date above. "
-foot_changes: "Changes take at least {min} min (longer where you change station, e.g. Paris, London), ferry check-in {ferry} min, Eurostar {eurostar} min. "
+foot_changes: "Changes take at least {min} min (longer where you change station, e.g. Paris, London), ferry check-in {ferry} min, Eurostar to or from London {eurostar} min. "
 foot_clock: "Clock times are local; durations are corrected for time zones. Journeys leave {origin} from {start}"
 foot_latest: " (on the latest departure that still arrives as early; where that doesn't arrive sooner, the {def} journey is shown)"
 foot_night: ". A wait past {night} is a hotel night, with no departure before {morning} the next morning; "

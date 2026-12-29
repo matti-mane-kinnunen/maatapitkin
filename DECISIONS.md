@@ -43,7 +43,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-33 | A "direct train" must really run from A to B | 31.10.2026 | Accepted |
 | D-34 | Namesakes and impossible speeds when adding legs | 31.10.2026 | Accepted |
 | D-35 | Every leg comes from a pairs.txt line | 1.11.2026 | Accepted |
-| D-36 | More time for changes, with exceptions at small stations | 1.11.2026 | Accepted |
+| D-36 | More time for changes, with exceptions at small stations | 1.11.2026 | Accepted (which Eurostar has the check-in: D-91) |
 | D-37 | Purpose: an encouraging map, not a journey planner | 1.11.2026 | Accepted |
 | D-38 | An issue only when the lookup needs a person | 1.11.2026 | Accepted |
 | D-39 | A hotel night lasts at least 8 hours | 1.11.2026 | Accepted |
@@ -98,6 +98,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-88 | When the pass starts: the planner does not choose the day (journey out over two days, Helsinki - Stockholm) | 28.12.2026 | Accepted |
 | D-89 | A short workflow for the trip planner alone | 28.12.2026 | Accepted |
 | D-90 | Combining saved trips into one journey | 28.12.2026 | Accepted |
+| D-91 | The Eurostar check-in only for trains to or from Great Britain | 29.12.2026 | Accepted |
 
 ---
 
@@ -2167,6 +2168,39 @@ put them together (IDEA-37).
 - A part whose place has left the map cannot be combined (the page says so, the button stays off).
 - A combined link over 2,000 characters - far more places than a trip has - is refused, as it could not be saved.
 - Five texts × 7 languages (Claude's translations). 6 more tests (tests/test_trip_saved.py, 18 in all).
+
+## D-91 The Eurostar check-in only for trains to or from Great Britain
+**Date:** 29.12.2026 · **Status:** Accepted
+
+**Context.** D-36 gave every Eurostar a 60 min check-in because "Eurostar's passport control is
+unpredictable". Since the Thalys trains became Eurostar, most Eurostar entries in legs.yaml are not London
+trains: 81 of the 127 `EST` entries do not touch Great Britain (Paris - Brussels - Amsterdam / Köln), and
+they too needed 60 min before boarding (seen while checking a finding of Gemini's review, FIX-43, FIX-44).
+Eurostar's own page (eurostar.com, travel info - check-in, read 29.12.2026): passport and luggage checks
+are for journeys to and from London; between Belgium, France, the Netherlands and Germany there is no
+check-in, one should be ready to board 5 min before departure (10 at Paris Gare du Nord).
+
+**Decision.** `eurostar_checkin` (60 min) applies only to a Eurostar whose leg starts or ends in Great
+Britain (`country: GB` in places.yaml). Any other Eurostar is boarded like any train: the ordinary change
+time, or the station's own (Paris 60 min as before). The rule is `uk_eurostar()` in journeys.py and
+`ukEurostar` in router.js; the page's footer and the method text say "Eurostar to or from London".
+
+**Why.** The 60 minutes are for the border, not for the train's name (Matti, 29.12.2026: "valid").
+Without this the maps missed good connections through Köln and Brussels for no reason.
+
+**Consequences.**
+- Measured with the Python router, 8 starts x their start times on 12.1.2027: 14 of 4,530 journeys
+  change, none arrives later. 10 arrive 16 - 107 min earlier (Berlin 06:00 - Paris 46 min via Köln, and
+  Bordeaux, Toulouse, Nantes, Montpellier, Rennes, Tours behind it; Helsinki - Brussels 60 min; London -
+  Rotterdam 47 and 107 min with a change in Brussels), 4 arrive at the same time by other trains.
+- 97 of the 428 Eurostar departures in the network keep the check-in; router.js marks exactly the same ones.
+- A leg is judged by its own two places. A Eurostar leg entered between two places on the Continent is
+  boarded without a check-in also when the train itself comes from London (Lille - Brussels on a London
+  train): there the traveller does not pass the British border.
+- D-36 stays for the rest (change 20 min, ferry check-in 45 min, the 60 min for London trains).
+- The footer text changed in 7 languages (Claude's translations).
+- tests/router_cases.yaml: 2 new cases (no check-in on the Continent; from Great Britain too), the two
+  older Eurostar cases now go to Great Britain; tests/test_journeys.py likewise.
 
 ## Template for a new decision
 

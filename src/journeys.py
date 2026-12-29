@@ -63,8 +63,15 @@ EUROSTAR_RE = re.compile(r"(EST(?![A-Za-z])|EUROSTAR)", re.I)
 def is_eurostar(service) -> bool:
     """A Eurostar by its name: "EST 9010", "EST GBSPX", "Eurostar". A name that only begins with ES is
     not one: European Sleeper's trains are "ES 452", a Lapland bus "Eskelisen 11:45" (29.12.2026).
-    The same rule in router.js (isEurostar); the check-in, the CO2 figure and the method text use it."""
+    The same rule in router.js (isEurostar); the check-in and the CO2 figure use it."""
     return bool(EUROSTAR_RE.match(str(service or "").strip()))
+
+
+def uk_eurostar(service, a: dict | None, b: dict | None) -> bool:
+    """A Eurostar to or from Great Britain (a, b: the leg's two places): the one with passport and
+    luggage checks before boarding, so with the check-in. A Eurostar that stays on the Continent
+    (Paris - Brussels - Amsterdam / Köln, the former Thalys) is boarded like any train (D-91)."""
+    return is_eurostar(service) and "GB" in (str((p or {}).get("country") or "").upper() for p in (a, b))
 
 
 def overnight(dep: int, duration: int) -> bool:
@@ -114,6 +121,7 @@ class Leg:
     valid_from: dt.date | None = None
     valid_to: dt.date | None = None
     alternative: bool = False       # a faster bus where a train also goes: only when asked (D-68)
+    uk_eurostar: bool = False       # a Eurostar to or from Great Britain: check-in before boarding (D-91)
 
     @property
     def timed(self) -> bool:
@@ -186,6 +194,7 @@ def load(data_dir: Path) -> tuple[Network, list[str]]:
                       checked=str(r.get("checked", "")), weekdays=parse_weekdays(r.get("runs")),
                       valid_from=_date(r.get("valid_from")), valid_to=_date(r.get("valid_to")),
                       alternative=bool(r.get("alternative")),
+                      uk_eurostar=uk_eurostar(r.get("service"), places.get(r["from"]), places.get(r["to"])),
                       group=i, group_size=len(slots))
             if slot is None:
                 leg.duration = hm(r["duration"])
@@ -208,7 +217,7 @@ class Router:
         a cross-city transfer between stations)
       * staying on the same train (same service name with a number, dep == arr): no change time;
         a bare kind of train ("ICE" from a '*' lookup) gets the change time (29.12.2026)
-      * ferry: `ferry_checkin` before departure; Eurostar: `eurostar_checkin`
+      * ferry: `ferry_checkin` before departure; a Eurostar to or from Great Britain: `eurostar_checkin` (D-91)
       * to or from a bus: `bus_transfer` if set (place may override; US network, D-67)
       * if the wait at a place spans the night (contains `night_point`, 03:00), it is a
         hotel stay: the next departure must be at or after `morning_departure` (07:00;
@@ -278,7 +287,7 @@ class Router:
             pc = self._place_ct[place] = self._change_times_at(place)
         if nxt.mode == "ferry":                       # a port next to the station may have its own (D-36)
             return pc[0]
-        if is_eurostar(nxt.service):
+        if nxt.uk_eurostar:
             return self.eurostar_checkin
         if (incoming.mode == "bus" or nxt.mode == "bus") and pc[2] is not None:
             return pc[2]                              # Lamy, Maricopa: Amtrak's own bus waits for the train

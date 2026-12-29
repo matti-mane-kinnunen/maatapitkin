@@ -170,7 +170,7 @@ gaps_missing: "{n} capitali non ancora coperte:"
 
 # --- footer ---
 foot_sources: "Orari da Transitous, consultati ogni settimana, e inseriti a mano da Seat61, Deutsche Bahn e dalle compagnie, applicati alla data di viaggio indicata sopra. "
-foot_changes: "I cambi richiedono almeno {min} min (di più dove si cambia stazione, p. es. Parigi, Londra), check-in dei traghetti {ferry} min, Eurostar {eurostar} min. "
+foot_changes: "I cambi richiedono almeno {min} min (di più dove si cambia stazione, p. es. Parigi, Londra), check-in dei traghetti {ferry} min, Eurostar da o per Londra {eurostar} min. "
 foot_clock: "Gli orari sono locali; le durate tengono conto dei fusi orari. I viaggi partono da {origin} dalle {start}"
 foot_latest: " (con la partenza più tarda che arriva altrettanto presto; se non arriva prima, è mostrato il viaggio delle {def})"
 foot_night: ". Un’attesa oltre le {night} è una notte in albergo, senza partenze prima delle {morning} del mattino dopo; "
