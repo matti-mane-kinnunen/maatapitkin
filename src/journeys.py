@@ -196,7 +196,8 @@ class Router:
     Rules (all configurable in places.yaml `settings`, per-place overrides allowed):
       * change between trains: `min_transfer` (place may override, e.g. Paris needs
         a cross-city transfer between stations)
-      * staying on the same train (same service number, dep == arr): no change time
+      * staying on the same train (same service name with a number, dep == arr): no change time;
+        a bare kind of train ("ICE" from a '*' lookup) gets the change time (29.12.2026)
       * ferry: `ferry_checkin` before departure; Eurostar: `eurostar_checkin`
       * to or from a bus: `bus_transfer` if set (place may override; US network, D-67)
       * if the wait at a place spans the night (contains `night_point`, 03:00), it is a
@@ -259,8 +260,9 @@ class Router:
         if incoming is None:
             return 0
         if (incoming.dep is not None and nxt.dep is not None and incoming.arr == nxt.dep
-                and norm_service(incoming.service) == norm_service(nxt.service)):
-            return 0                                          # stay on the same train
+                and norm_service(incoming.service) == norm_service(nxt.service)
+                and re.search(r"\d", norm_service(incoming.service))):
+            return 0                                          # stay on the same train - a name with a number (router.js)
         pc = self._place_ct.get(place)
         if pc is None:
             pc = self._place_ct[place] = self._change_times_at(place)

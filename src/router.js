@@ -141,7 +141,10 @@ class Router {
 
   changeTime(place, incoming, nxt) {
     if (!incoming) return 0;
-    if (incoming.timed && nxt.timed && incoming.ns === nxt.ns && incoming.arr === nxt.dep) return 0;   // same train
+    // the same train: the same name WITH a number, arriving and leaving the same minute. A name without a number
+    // ("ICE", "IC" from a '*' lookup) is a kind of train, not one train: two of them meeting the same minute
+    // get the change time (Hamburg - Munich ICE 13:43 and Munich - Bologna ICE 13:43, Matti 29.12.2026)
+    if (incoming.timed && nxt.timed && incoming.ns === nxt.ns && /\d/.test(incoming.ns) && incoming.arr === nxt.dep) return 0;
     const here = this.net.places[place] || {};
     if (nxt.mode === "ferry") return parseInt(here.ferry_checkin ?? this.ferryCheckin, 10);
     if (nxt.eurostar) return this.eurostarCheckin;
