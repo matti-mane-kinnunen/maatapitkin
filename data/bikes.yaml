@@ -28,6 +28,10 @@ sources:
   sncf-bikes:         {label: "sncf-voyageurs.com – votre vélo à bord", url: "https://www.sncf-voyageurs.com/fr/voyagez-avec-nous/train-et-velo/votre-velo-a-bord/"}
   trenitalia-bikes:   {label: "trenitalia.com – bici al seguito", url: "https://www.trenitalia.com/it/servizi/bici-al-seguito.html"}
   renfe-bikes:        {label: "renfe.com – bicycles", url: "https://www.renfe.com/es/en/travel/useful-information/luggage/bicycles-and-kick-scooters-_non-electric_"}
+  oebb-bikes:         {label: "oebb.at – Fahrradmitnahme", url: "https://www.oebb.at/en/reiseplanung-services/im-zug/fahrradmitnahme"}
+  sbb-hand-luggage:   {label: "sbb.ch – bike as hand luggage", url: "https://www.sbb.ch/en/travel-information/individual-needs/travelling-with-bikes/bike-as-hand-luggage.html"}
+  sbb-europe:         {label: "sbb.ch – bikes to Europe", url: "https://www.sbb.ch/en/travel-information/individual-needs/travelling-with-bikes/to-europe.html"}
+  eurostar-bikes:     {label: "eurostar.com – bikes", url: "https://www.eurostar.com/rw-en/travel-info/travel-planning/luggage/bikes"}
 
 countries:
   title: "By country"
@@ -64,18 +68,18 @@ countries:
 
     Austria:
       operator: "ÖBB; WESTbahn"
-      trains: "ÖBB: all InterCity trains (2–16 spaces) and all Railjets (5–7 spaces); regional trains too (Seat61). WESTbahn: all trains, 18 spaces."
+      trains: "ÖBB: local trains (regional, S-Bahn, REX) as far as there is room; long-distance trains (Railjet, ICE, InterCity, Nightjet on selected routes) with a reservation. Spaces (ECF 2025): InterCity 2–16, Railjet 5–7. WESTbahn: all trains, 18 spaces."
       night_trains: "About half of ÖBB's night trains (48 %): 3 or 6 spaces, on one train 30, on 11 trains none (ECF 2025); see Nightjet"
-      ticket: "ÖBB: a share of your own fare (ECF 2025 example Vienna–Graz: €7.40 with the reservation); Seat61 gives a one-day InterCity/EuroCity bicycle ticket of about €9. Regional trains: < to be checked >. WESTbahn: €4.90, €6.90 or €9.90, by how full the train is."
-      reservation: "ÖBB Railjet, InterCity, EuroCity: €3 online, €3.50 at a machine or by phone; whether it is compulsory: < to be checked >. ÖBB regional trains: none (Seat61). WESTbahn: 2 of the 18 spaces are kept for those who have not booked; booking in the last 3 hours costs €5.10 more."
+      ticket: "ÖBB: about 10 % of the 2nd-class standard fare, at least €1.40; international by distance. WESTbahn: €4.90, €6.90 or €9.90, by how full the train is (ECF 2025)."
+      reservation: "ÖBB long-distance trains: compulsory, €3 online or in the app, €3.50 at a ticket counter. Local trains: no reservation possible; the crew may refuse a full train. WESTbahn: 2 of the 18 spaces are kept for those who have not booked; booking in the last 3 hours costs €5.10 more."
       limits: "< to be checked >"
-      folding: "< to be checked >"
+      folding: "Railjet: free up to 90 × 60 × 40 cm (SBB's page on trains to Austria). ÖBB's own page says nothing: < to be checked >"
       packed: "< to be checked >"
       special: "ÖBB carries non-standard bicycles in the luggage compartment of some trains and has pages on cargo bikes, tandems, fat bikes and trailers (ECF 2025). The rules: < to be checked >"
-      buy: "ÖBB: oebb.at, the ÖBB app, ticket offices, by phone. WESTbahn: its website and app; on the train it costs more and only 2 spaces are sold."
-      status: "ECF's 2025 report and Seat61. ÖBB's own pages not read."
+      buy: "ÖBB: Ticketshop (oebb.at), the ÖBB app, ticket counters, up to 6 months ahead. WESTbahn: its website and app; on the train it costs more and only 2 spaces are sold."
+      status: "ÖBB's page (from Matti) read by Claude as a summary made by its page reader, not the page's own text; ECF's 2025 report; Seat61, whose one-day ticket of about €9 is not on ÖBB's page."
       checked: 2026-12-29
-      src: [ecf, seat61-bikes]
+      src: [oebb-bikes, sbb-europe, ecf, seat61-bikes]
 
     Belgium:
       operator: "SNCB/NMBS"
@@ -534,11 +538,11 @@ countries:
       ticket: "Regional trains: mostly free, some charge a small fee; Norrtåg charges a fee (Cykelfrämjandet). The amounts: < to be checked >"
       reservation: "Regional trains: no spaces can be booked; the crew decides whether there is room, and you may have to wait for the next train (Cykelfrämjandet). Tågab's Karlstad–Stockholm trains: tickets only through SJ."
       limits: "Rush hours: no bicycles on Östgötatrafiken's trains; restricted on SL's trains in Stockholm and at Stockholm Central (Cykelfrämjandet). Other regions: < to be checked >"
-      folding: "< to be checked >"
-      packed: "SJ: only dismantled and packed in a bag or box (Cykelfrämjandet); at most 140 × 85 × 30 cm and 25 kg with the bag (Seat61)."
+      folding: "SJ: as a packed bicycle: folded before boarding, in a transport bag of at most 140 × 85 × 30 cm."
+      packed: "SJ: dismantled or folded before boarding, in a suitable transport bag of at most 140 × 85 × 30 cm and 25 kg for bicycle and bag together; the bag goes in the luggage space (SJ's own text, quoted by Matti; Seat61 has the same figures)."
       special: "< to be checked >"
       buy: "< to be checked >"
-      status: "ECF's 2025 report and Seat61; Cykelfrämjandet's page (from Matti; last changed 12.5.2026) read by Claude as a summary made by its page reader. That page has more by operator and region than fits here. SJ's own page was looked for and not found."
+      status: "ECF's 2025 report and Seat61; Cykelfrämjandet's page (from Matti; last changed 12.5.2026) read by Claude as a summary made by its page reader – it has more by operator and region than fits here. SJ's rule for packed and folded bicycles is SJ's own text as quoted by Matti on 29.12.2026; its page is not linked yet."
       checked: 2026-12-29
       src: [ecf, seat61-bikes, cykelframjandet]
 
@@ -549,13 +553,13 @@ countries:
       ticket: "Bicycle day pass CHF 15 (ECF 2025 and Seat61). The price since the timetable change of December 2026: < to be checked >"
       reservation: "Compulsory on some InterCity trains from March to October (Seat61). Which trains, and the fee: < to be checked >"
       limits: "< to be checked >"
-      folding: "< to be checked >"
-      packed: "< to be checked >"
+      folding: "Free as hand luggage when folded, if there is room and passages and doors stay clear. A size limit is not on SBB's page: < to be checked >"
+      packed: "A dismantled bicycle in a carrier bag is free hand luggage, if there is room. TGV Lyria takes bicycles only so, in a cover of at most 130 × 90 cm."
       special: "SBB has pages on cargo bikes, tandems, fat bikes and trailers (ECF 2025). The rules: < to be checked >"
       buy: "sbb.ch, the SBB app, ticket machines (without reservation), ticket offices, phone."
-      status: "ECF's 2025 report and Seat61. SBB's own pages not read."
+      status: "ECF's 2025 report and Seat61; SBB's pages on hand luggage and on trains abroad (from Matti) read by Claude as a summary made by its page reader, not the page's own text. SBB's main page on bicycles could not be opened on 29.12.2026."
       checked: 2026-12-29
-      src: [ecf, seat61-bikes]
+      src: [ecf, seat61-bikes, sbb-hand-luggage, sbb-europe]
 
     Türkiye:
       operator: "TCDD Taşımacılık"
@@ -606,16 +610,16 @@ international:
     eurostar-london:
       name: "Eurostar to and from London"
       operator: "Eurostar"
-      trains: "Assembled bicycles only London–Brussels, on a few trains a day: 4 per train (Seat61), 6 (ECF 2025). Not to Paris, Lille or Rotterdam. Amsterdam: no, says NS International; yes, says Seat61."
-      ticket: "£45 booked more than 48 hours ahead, £60 later (Seat61); ECF's 2025 report has €54."
-      reservation: "Compulsory. You travel on the same train and hand the bicycle in at Eurostar's luggage office before check-in."
-      folding: "Free as luggage, in a cover, at most 85 cm long."
-      packed: "Free as luggage when dismantled into a bag of at most 85 cm. Larger, up to 120 × 90 cm: London–Paris only, as a paying bicycle (Seat61)."
-      special: "< to be checked >"
-      buy: "By e-mail to travelservices@eurostar.com; then pay under \"Manage your booking\" (Seat61, NS International)."
-      status: "Seat61, ECF's 2025 report and NS International; they disagree on spaces, price and Amsterdam. Eurostar's own page not read."
+      trains: "Assembled bicycles only London–Brussels and London–Amsterdam (Eurostar; NS International says not Amsterdam). London–Paris: dismantled only. No luggage service to or from Lille or Rotterdam. Spaces per train: 4 (Seat61), 6 (ECF 2025)."
+      ticket: "£45 or €50 each way when booked more than 48 hours before departure, £60 or €70 later (Eurostar). ECF's 2025 report had €54."
+      reservation: "Compulsory. Availability is under \"Manage your booking\" > \"Add extra luggage\". The bicycle is handed in at the luggage area before departure and comes back on the arrival platform."
+      folding: "At most 85 cm long, in a sealed bag that covers the whole bicycle. Folding e-bikes too; no charging at stations or on board."
+      packed: "London–Paris and London–Brussels: dismantled, in a box or sealable bag, as a paying bicycle; Eurostar's page gives no size (Seat61: up to 120 × 90 cm). At most 85 cm: as luggage; free, says Seat61, while Eurostar's page also lists a €30 charge: < to be checked >"
+      special: "Not carried: e-scooters, hoverboards, separate lithium batteries. Tandems: < to be checked >"
+      buy: "Online under \"Manage your booking\" (Eurostar). Seat61 and NS International still give the e-mail travelservices@eurostar.com."
+      status: "Eurostar's page (from Matti) read by Claude as a summary made by its page reader, not the page's own text; Seat61; ECF's 2025 report; NS International."
       checked: 2026-12-29
-      src: [seat61-bikes, ecf, nsint-bikes]
+      src: [eurostar-bikes, seat61-bikes, ecf, nsint-bikes]
 
     eurostar-continental:
       name: "Eurostar Paris – Brussels – Amsterdam – Cologne"
@@ -627,9 +631,9 @@ international:
       packed: "Both wheels off, in a bicycle cover of at most 135 × 85 × 30 cm (NS International); Seat61 says 120 × 90 cm."
       special: "Not carried: recumbents, tricycles, tandems, cargo bikes."
       buy: "Nothing to buy."
-      status: "NS International's page read by Claude as a summary made by its page reader; Seat61; ECF's 2025 report."
+      status: "Eurostar's page (from Matti) and NS International's, read by Claude as a summary made by its page reader, not the page's own text; Seat61; ECF's 2025 report."
       checked: 2026-12-29
-      src: [nsint-bikes, seat61-bikes, ecf]
+      src: [eurostar-bikes, nsint-bikes, seat61-bikes, ecf]
 
     tgv-international:
       name: "TGV INOUI and TGV Lyria across the French border"
@@ -710,10 +714,10 @@ international:
       folding: "< to be checked >"
       packed: "On trains without bicycle spaces: dismantled and packed, at most 90 × 60 × 40 cm, free, under the seat or berth or in the rack."
       special: "E-bikes within the same sizes; no charging on board. Not carried: tandems, recumbents, tricycles."
-      buy: "Only together with your own ticket. NS International: its customer service, ticket offices or travel agents, not online. Seat61: at oebb.at."
+      buy: "Only together with your own ticket: nightjet.com or oebb.at (SBB, Seat61). From the Netherlands: NS International's customer service, ticket offices or travel agents, not online. Zurich–Amsterdam: the bicycle space at bahn.de (SBB)."
       status: "NS International's page read by Claude as a summary made by its page reader; ECF's 2025 report; Seat61."
       checked: 2026-12-29
-      src: [nsint-bikes, ecf, seat61-bikes]
+      src: [nsint-bikes, sbb-europe, ecf, seat61-bikes]
 
     european-sleeper:
       name: "European Sleeper"
