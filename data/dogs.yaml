@@ -22,6 +22,7 @@ sources:
   sncb-supplement:    {label: "belgiantrain.be – Pet Supplement", url: "https://www.belgiantrain.be/fr/products/supplements/pet"}
   dsb-animals:        {label: "dsb.dk – animals on the train", url: "https://www.dsb.dk/en/all-about-the-journey/on-the-train/animals-on-the-train"}
   dsb-ticket:         {label: "dsb.dk – ticket for a dog", url: "https://www.dsb.dk/find-produkter-og-services/billet-til-hund-bornebillet"}
+  vr:                 {label: "vr.fi – lemmikit", url: "https://www.vr.fi/palvelut-junassa/lemmikit"}
   sncf-voyageurs:     {label: "sncf-voyageurs.com", url: "https://www.sncf-voyageurs.com/fr/voyagez-avec-nous/preparez-votre-voyage/voyagez-avec-votre-animal-domestique/"}
   sncf-connect:       {label: "sncf-connect.com", url: "https://www.sncf-connect.com/fr-be/aide/voyager-en-train-avec-son-animal"}
   ter-normandie:      {label: "TER Normandie", url: "https://www.ter.sncf.com/normandie/tarifs-cartes/animal"}
@@ -109,6 +110,20 @@ countries:
       status: "Operator pages. Not covered by Seat61. DB adds: on its trains to Denmark, dogs in 2nd class only."
       checked: 2026-12-29
       src: [dsb-animals, dsb-ticket]
+
+    Finland:
+      operator: "VR"
+      trains: "All VR trains have places for pets. Pets travel only in the marked pet places and pet compartments (or the pet coach), at a wheelchair place with its user, and in the pet cabins of night trains. Not in the restaurant car."
+      small_dog: "VR makes no difference between small and large pets and gives no size or weight limit. Pets other than dogs travel in their carrier, in the legroom."
+      small_ticket: "Long-distance trains (InterCity, Pendolino, railbus, night trains): pet ticket, 4.10–8.30 € per dog depending on the distance. Commuter trains: free."
+      large_dog: "On a lead, in the legroom of a pet place; never left alone. The pet ticket does not include a seat for the dog. Muzzle: not mentioned. Whether a seat can be bought for a dog, and at what price: < to be checked >"
+      large_ticket: "The same pet ticket as a small dog: 4.10–8.30 € per dog on long-distance trains, free on commuter trains."
+      buy: "With your own ticket: VR Matkalla app, a station's ticket office or VR's customer service. Also on the vr.fi website. Without one, from the conductor on the train. Ticket machines: < to be checked >"
+      night_trains: "Pet cabins (lemmikkihytti). Pet ticket 4.10–8.30 € per dog depending on the distance, as on other long-distance trains."
+      max_per_passenger: "2 dogs"
+      status: "Operator page (link from Matti), read by Claude as a summary made by its page reader, not the page's own text; Matti read the page itself on 29.12.2026 for the night-train price, vr.fi sales, 2 dogs per passenger and the seat. Not covered by Seat61. Guide, assistance and hearing dogs: free, anywhere on the train."
+      checked: 2026-12-29
+      src: [vr]
 
     France:
       operator: "SNCF"

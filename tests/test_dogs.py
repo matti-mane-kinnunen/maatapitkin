@@ -28,7 +28,7 @@ import make_dogs  # noqa: E402
 # list too. A new entry need not be added here, but then nothing protects its anchor.
 PUBLISHED = """
 toc by-country international-trains
-austria belgium denmark france germany greece hungary italy netherlands norway poland portugal romania
+austria belgium denmark finland france germany greece hungary italy netherlands norway poland portugal romania
 spain sweden switzerland united-kingdom
 eurostar-london eurostar-continental nightjet european-sleeper tgv-inoui-international ave-internacional
 frecciarossa-paris-milan eurocity-zurich-milan db-international eurocity-amsterdam-brussels sj-euronight

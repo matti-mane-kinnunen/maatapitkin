@@ -501,7 +501,7 @@ the page sets them as plain text, never as HTML, and no workflow passes them to 
 
 ## Dogs on trains
 
-A page on the blog, not on this site: what it takes to bring a dog on trains in 17 countries and on 14
+A page on the blog, not on this site: what it takes to bring a dog on trains in 18 countries and on 14
 international trains – which trains take dogs, what counts as a small dog, what the ticket costs and where
 to buy it (IDEA-39, D-92). `data/dogs.yaml` is the master copy; the page is made from it and pasted into
 Blogger by hand. Nothing here runs by itself and nobody watches the railways' pages: the file is as good
