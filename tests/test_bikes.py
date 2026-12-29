@@ -76,16 +76,18 @@ class TheFile(unittest.TestCase):
         self.assertTrue(inside)
         self.assertEqual([h for h in inside if h not in self.seen.ids], [])
 
-    def test_links_go_only_to_the_sources_and_the_two_starting_points(self):
-        allowed = {s["url"] for s in self.data["sources"].values()} | {make_bikes.SEAT61, make_bikes.ECF}
+    def test_links_go_only_to_the_sources_and_the_pages_named_above_the_contents(self):
+        allowed = {s["url"] for s in self.data["sources"].values()} | {make_bikes.SEAT61, make_bikes.ECF, make_bikes.RAILEUROPE, make_bikes.NIGHT_TRAINS}
         self.assertEqual({h for h in self.seen.hrefs if not h.startswith("#")} - allowed, set())
 
     def test_only_the_tags_of_the_dogs_page(self):
         self.assertLessEqual(self.seen.tags, set("style div p a strong ul li h2 h3 table tr th td span br".split()))
 
-    def test_the_words_above_name_both_starting_points(self):
+    def test_the_words_above_name_the_starting_points_and_the_two_other_pages(self):
+        self.assertIn(make_bikes.NIGHT_TRAINS, self.html)
         self.assertIn(make_bikes.SEAT61, self.html)
         self.assertIn(make_bikes.ECF, self.html)
+        self.assertIn(make_bikes.RAILEUROPE, self.html)
         self.assertNotIn("guide to taking a dog", self.html)        # make_dogs' own words are not used here
 
 

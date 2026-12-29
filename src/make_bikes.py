@@ -14,6 +14,8 @@ import make_dogs
 
 SEAT61 = "https://www.seat61.com/bike-by-train.htm"
 ECF = "https://ecf.com/media/ecf%20at%20velo-city/CLT/Cyclists%20Love%20Trains%202025%20Report.pdf"
+RAILEUROPE = "https://help.raileurope.com/article/41750-taking-bikes-on-the-train"    # no entry draws on it (Matti, 29.12.2026)
+NIGHT_TRAINS = "https://night-trains.eu/en/lines/bikes/"                              # nor on this one
 
 # The words above the contents box (Claude's, 29.12.2026). {date} and {mark} as in make_dogs.INTRO.
 INTRO = (
@@ -21,10 +23,16 @@ INTRO = (
     "ticket costs, whether a space must be reserved, what holds for folding and packed bicycles, "
     "and where to buy the ticket. The first part goes country by country, the second covers "
     "international trains.</p>"
-    '<p class="dot-note">Compiled on {date}. The starting points were '
-    '<a href="' + SEAT61 + '">The Man in Seat 61&#39;s guide to taking a bike by train</a> and the '
-    'European Cyclists&#39; Federation&#39;s report <a href="' + ECF + '">Cyclists Love Trains 2025</a>, '
-    "which rates long-distance trains only; the railways&#39; own pages were read for some countries. "
+    '<p class="dot-note">Compiled on {date}. Good pages to consult on the whole subject:</p>'
+    '<ul class="dot-note">'
+    '<li><a href="' + SEAT61 + '">The Man in Seat 61&#39;s guide to taking a bike by train</a>, '
+    "one of the two starting points of this page</li>"
+    '<li>the European Cyclists&#39; Federation&#39;s report <a href="' + ECF + '">Cyclists Love Trains 2025</a>, '
+    "the other starting point; it rates long-distance trains only</li>"
+    '<li>Rail Europe&#39;s <a href="' + RAILEUROPE + '">Can you bring bikes on trains in Europe and UK?</a></li>'
+    '<li>night-trains.eu&#39;s list of <a href="' + NIGHT_TRAINS + '">night trains that take bikes in Europe</a></li>'
+    "</ul>"
+    '<p class="dot-note">The railways&#39; own pages were read for some countries. '
     "Every entry links its sources and says what it rests on. Where it says {mark}, that detail is "
     "still open. Rules and prices change, so check the operator&#39;s page before you travel.</p>"
 )
