@@ -25,6 +25,9 @@ sources:
   sncb-bike:          {label: "belgiantrain.be – Supplément Vélo", url: "https://www.belgiantrain.be/fr/products/supplements/bike"}
   sncb-bike-on-train: {label: "belgiantrain.be – vélo dans le train", url: "https://www.belgiantrain.be/fr/travel-info/services-in-the-train/bike-on-train"}
   cykelframjandet:    {label: "cykelframjandet.se – bikes on Swedish trains", url: "https://cykelframjandet.se/information-in-english/bikes-on-swedish-trains/"}
+  sncf-bikes:         {label: "sncf-voyageurs.com – votre vélo à bord", url: "https://www.sncf-voyageurs.com/fr/voyagez-avec-nous/train-et-velo/votre-velo-a-bord/"}
+  trenitalia-bikes:   {label: "trenitalia.com – bici al seguito", url: "https://www.trenitalia.com/it/servizi/bici-al-seguito.html"}
+  renfe-bikes:        {label: "renfe.com – bicycles", url: "https://www.renfe.com/es/en/travel/useful-information/luggage/bicycles-and-kick-scooters-_non-electric_"}
 
 countries:
   title: "By country"
@@ -196,18 +199,18 @@ countries:
 
     France:
       operator: "SNCF Voyageurs; OUIGO"
-      trains: "TER regional trains: nearly all (Seat61). Intercités: all, 5–6 spaces. TGV INOUI: about half of the services (51 %), 2 spaces (ECF 2025; Seat61 says up to 4), none Paris–Lyon–Marseille (Seat61). OUIGO: only its two Train Classique lines (16 spaces), not the high-speed OUIGO."
-      night_trains: "Intercités de Nuit: 71 % of the services, 4 spaces (ECF 2025); the bicycle goes with a 2nd-class couchette (Seat61)."
-      ticket: "TGV INOUI and Intercités: €10. Night trains: €10 (ECF 2025), €10–15 (Seat61). TER: free on most trains. OUIGO Train Classique: €10."
-      reservation: "TGV INOUI, Intercités, night trains: compulsory, booked with your own ticket. TER: none, but some lines want a free reservation: Calais–Paris, and Paris–Dijon–Lyon at resaterbfc.fr (Seat61)."
-      limits: "Some Paris commuter and TER lines: not in the Monday–Friday rush hours (Seat61). Which lines and hours: < to be checked >"
-      folding: "As a packed bicycle: free in a cover of at most 120 × 90 cm. OUIGO charges €5 (ECF 2025)."
-      packed: "Free as luggage on every train, TGVs included, without reservation: wheels off, in a cover of at most 120 × 90 cm, 32 kg with the cover, one per person (NS International; Seat61 has the same size). OUIGO charges €5."
-      special: "Not as luggage on TGVs: tandems, recumbents, cargo bikes, tricycles (NS International). Assembled e-bikes and special bicycles: < to be checked >"
-      buy: "sncf-connect.com or its app (add the bicycle before you search), ticket offices, by phone, travel agencies. Trainline shows the €10 option in 2nd class (Seat61)."
-      status: "ECF's 2025 report, Seat61 and NS International's page on international trains. SNCF's own pages not read."
+      trains: "TER regional trains: most, as far as there is room. Intercités: yes (5–6 spaces, ECF 2025). TGV INOUI: where the train has bicycle spaces: about half of the services, 2 spaces (ECF 2025). OUIGO: assembled bicycles only on OUIGO Train Classique. Transilien (Paris region): yes, outside the rush hours."
+      night_trains: "Intercités de Nuit: Paris–Briançon, Paris–Nice, Paris–Cerbère, Paris–Toulouse and Paris–Tarbes (SNCF); 71 % of the services, 4 spaces (ECF 2025)."
+      ticket: "TGV INOUI: €10 per bicycle and journey. Intercités: €10 (Paris–Limoges–Toulouse, Paris–Clermont-Ferrand, Bordeaux–Marseille) or €5 (Toulouse–Hendaye, Nantes–Lyon, Nantes–Bordeaux, Nancy–Lyon). Night trains: €10. OUIGO Train Classique: €10. TER and Transilien: free."
+      reservation: "TGV INOUI, Intercités, night trains: compulsory, made when you buy your own ticket. TER: often none; some regions have booking rules of their own: < to be checked >"
+      limits: "Transilien on weekdays: only before 6:30, between 9:30 and 16:30 and after 19:30; any time at weekends and on holidays. Since 13.12.2026 no bicycle over 185 cm long or with tyres over 6 cm wide. TER rush hours: < to be checked >"
+      folding: "As luggage when the folded bicycle is at most 90 × 130 × 50 cm. OUIGO: €5."
+      packed: "As luggage, without reservation: dismantled before the platform and wholly inside a cover of at most 90 × 130 × 50 cm. OUIGO: €5. NS International gives 120 × 90 cm for TGVs from the Netherlands."
+      special: "Not on TGV INOUI or Intercités: recumbents, cargo bikes, trailers, fat bikes, bicycles with more than two wheels; tandems not on Intercités. No charging of batteries on board; whether e-bikes are carried: < to be checked >"
+      buy: "With your own ticket (SNCF); ECF 2025 lists the app, the website, the phone, ticket offices and travel agencies. OUIGO: ouigo.com. TER: the region's TER site."
+      status: "Operator page (from Matti) read by Claude as a summary made by its page reader, not the page's own text; ECF's 2025 report; Seat61; NS International."
       checked: 2026-12-29
-      src: [ecf, seat61-bikes, nsint-bikes]
+      src: [sncf-bikes, ecf, seat61-bikes, nsint-bikes]
 
     Georgia:
       operator: "Georgian Railway"
@@ -286,18 +289,18 @@ countries:
 
     Italy:
       operator: "Trenitalia; Italo"
-      trains: "Most local and regional trains (Seat61). InterCity: all, 6 spaces; EuroCity: 2–4. Frecciarossa, Frecciargento and Frecciabianca: no assembled bicycles. Italo: no bicycle spaces at all."
-      night_trains: "None on Trenitalia's night trains (ECF 2025)."
-      ticket: "Regional trains: €3.50 for 24 hours (Seat61). InterCity: €3.50 (ECF 2025); Seat61 says a €5 supplement on some InterCity and EuroCity trains: < to be checked >"
-      reservation: "< to be checked >"
-      limits: "< to be checked >"
-      folding: "< to be checked >"
-      packed: "On any Trenitalia train when partly dismantled in a zipped bag of at most 120 × 90 cm (Seat61): < to be checked >. Italo: < to be checked >"
-      special: "< to be checked >"
-      buy: "Trenitalia's website and app, ticket offices, ticket machines, travel agencies. The timetable on trenitalia.com marks trains that take bicycles with a bicycle symbol (Seat61)."
-      status: "ECF's 2025 report and Seat61. Trenitalia's and Italo's own pages not read."
+      trains: "Regional trains marked with a bicycle symbol, as far as there is room. InterCity: yes, 6 spaces in carriage 3. Frecciarossa, Frecciargento, Frecciabianca: only folded or dismantled bicycles. EuroCity to Switzerland: yes. Italo: no bicycle spaces (ECF 2025)."
+      night_trains: "Trenitalia's page says nothing of Intercity Notte; ECF 2025: none. Night trains to Austria and Germany: no bicycle service."
+      ticket: "Regional trains: €3.50, valid until 23:59 on the day of the ticket (or a second single 2nd-class ticket for the route). InterCity: €3.50. EuroCity Italy–Switzerland: €12."
+      reservation: "InterCity: compulsory. EuroCity Italy–Switzerland: advised, and compulsory when leaving from Switzerland. Regional trains: none mentioned."
+      limits: "One bicycle per passenger. At most 2 m long on regional trains, 1.80 m on EuroCity trains to Switzerland."
+      folding: "Free on all trains. Regional trains: folded and closed, at most 80 × 120 × 45 cm, no bag needed. Frecce and EuroCity: in a bag of at most 80 × 110 × 45 cm."
+      packed: "Free on all Trenitalia trains: dismantled, in a bag of at most 80 × 110 × 45 cm. Italo: < to be checked >"
+      special: "Pedal-assisted e-bikes: yes on regional trains; InterCity trains have 2 charging points. Tandems, trailers, cargo bikes: < to be checked >"
+      buy: "InterCity: trenitalia.com or the app (before paying), ticket counters, ticket machines, travel agencies, the call centre. EuroCity: website, app, ticket offices. Regional trains: the region's pages on trenitalia.com."
+      status: "Operator page (from Matti) read by Claude as a summary made by its page reader, not the page's own text (its last part was not read); ECF's 2025 report; Seat61, whose bag size (120 × 90 cm) and €5 InterCity supplement differ."
       checked: 2026-12-29
-      src: [ecf, seat61-bikes]
+      src: [trenitalia-bikes, ecf, seat61-bikes]
 
     Latvia:
       operator: "Vivi"
@@ -511,18 +514,18 @@ countries:
 
     Spain:
       operator: "Renfe; iryo; OUIGO España"
-      trains: "Regional, local and suburban trains (Media Distancia, Regionales, Cercanías): assembled bicycles on some services; Media Distancia has 3 spaces. AVE, Avlo, Avant and the other long-distance trains: none. iryo and OUIGO España: none."
+      trains: "Assembled bicycles: Cercanías and Rodalies, Regional and Media Distancia trains, and Avant (as far as there is room). Not on AVE, Avlo, Alvia, Euromed or Intercity. iryo and OUIGO España: none (ECF 2025)."
       night_trains: "< to be checked >"
-      ticket: "Media Distancia: free up to 100 km, €3 beyond (ECF 2025)."
-      reservation: "< to be checked >"
-      limits: "< to be checked >"
-      folding: "Avlo charges for folded and packed bicycles (ECF 2025). How much, and the rule on other trains: < to be checked >"
-      packed: "AVE, Euromed and Intercity: in a bag of at most 140 × 90 × 40 cm, handlebars turned (Seat61): < to be checked >"
-      special: "< to be checked >"
-      buy: "Renfe's website, ticket offices, ticket machines, phone."
-      status: "ECF's 2025 report and Seat61. Renfe's own pages not read."
+      ticket: "Cercanías, Rodalies and trains without seat reservation: free. Avant, Media Distancia and Regional trains with reservation: a ticket with the bicycle add-on (Tren+bici); Renfe's page gives no price; ECF 2025: free up to 100 km, €3 beyond."
+      reservation: "On trains with seat reservation (Avant, Media Distancia, Regional) the Tren+bici add-on is needed; it gives a seat beside the bicycle. None on Cercanías and unreserved trains."
+      limits: "Space is limited and staff may refuse bicycles on full trains. Rush hours are not mentioned on Renfe's page: < to be checked >"
+      folding: "Hand luggage, free, one per person: length + width + height at most 180 cm; a cover is optional. Avlo: only with the paid extra-luggage add-on."
+      packed: "AVE, Alvia, Euromed, Intercity: dismantled in a cover (compulsory) of at most 140 × 90 × 40 cm, with a free bicycle add-on. Avlo: the paid extra-luggage add-on. Free on Avant, Media Distancia and local trains."
+      special: "Renfe's page is about non-electric bicycles. E-bikes, tandems, trailers: < to be checked >"
+      buy: "The add-ons are bought with the ticket or before travel on renfe.com; holders of a pass buy Tren+bici at a ticket office or by phone. ECF 2025 also lists ticket machines."
+      status: "Operator page (from Matti) read by Claude as a summary made by its page reader, not the page's own text (a stored copy of 29.12.2026); ECF's 2025 report, which counts no spaces on Avant; Seat61."
       checked: 2026-12-29
-      src: [ecf, seat61-bikes]
+      src: [renfe-bikes, ecf, seat61-bikes]
 
     Sweden:
       operator: "SJ; VR Snabbtåg Sverige; Vy Tåg; Tågab; Norrtåg; regional operators"
@@ -635,12 +638,12 @@ international:
       ticket: "About €10 one way where assembled bicycles are carried."
       reservation: "Compulsory there, booked together with your own ticket."
       folding: "As a packed bicycle."
-      packed: "Free as luggage, no reservation: both wheels off, a cover of at most 120 × 90 cm with a name tag, 32 kg at most, one per person."
+      packed: "Free as luggage, no reservation: both wheels off, a cover of at most 120 × 90 cm with a name tag, 32 kg at most, one per person (NS International). SNCF's own page: a cover of at most 90 × 130 × 50 cm."
       special: "Not as luggage: tandems, recumbents, cargo bikes, tricycles."
       buy: "From SNCF (sncf-connect.com) or the local railway. NS International does not sell it."
       status: "NS International's page read by Claude as a summary made by its page reader; Seat61; ECF's 2025 report."
       checked: 2026-12-29
-      src: [nsint-bikes, seat61-bikes, ecf]
+      src: [nsint-bikes, sncf-bikes, seat61-bikes, ecf]
 
     ice-international:
       name: "ICE Amsterdam / Brussels – Cologne – Frankfurt"
