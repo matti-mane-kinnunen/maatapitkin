@@ -26,3 +26,6 @@ out/*/parts/
 
 # Files Claude makes for Matti to look at (screenshots, patches) - not part of the project
 /Claude outputs/
+
+# The local Python environment (python3.12 -m venv .venv; the commit hook runs its python3)
+/.venv/

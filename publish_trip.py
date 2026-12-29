@@ -93,36 +93,13 @@ def github_get(path: str):
 def unpack(tar_path: Path, site: Path) -> None:
     """artifact.tar -> site/. Only ordinary files and folders inside site/ (tarfile's 'data' filter
     refuses links, devices and paths that lead outside), into a folder that must be new or empty."""
+    if not hasattr(tarfile, "data_filter"):     # Python 3.12, or 3.9.17 / 3.10.12 / 3.11.4 and later
+        raise RuntimeError("publish_trip.py needs a Python with tarfile's 'data' filter (3.12, or 3.11.4 / 3.10.12 / 3.9.17 or later)")
     if site.exists() and any(site.iterdir()):
         raise ValueError(f"{site} is not empty")
     site.mkdir(parents=True, exist_ok=True)
     with tarfile.open(tar_path) as t:
-        if HAS_DATA_FILTER:
-            t.extractall(site, filter="data")
-        else:                                   # Python before 3.9.17 / 3.10.12 / 3.11.4 (macOS's own 3.9)
-            t.extractall(site, members=safe_members(t, site))
-
-
-# tarfile's 'data' filter came in Python 3.12 and in 3.8.17, 3.9.17, 3.10.12, 3.11.4; older Pythons
-# (macOS's own python3 is 3.9.6) get the same rules from safe_members (Matti's commit hook, 29.12.2026)
-HAS_DATA_FILTER = hasattr(tarfile, "data_filter")
-
-
-def safe_members(t: tarfile.TarFile, site: Path) -> list[tarfile.TarInfo]:
-    """The 'data' filter's rules by hand: only ordinary files and folders, nothing that leads out of
-    site/ (absolute paths, '..'), no special permission bits. Every member is checked before anything
-    is written, so a bad archive leaves the folder empty."""
-    root = site.resolve()
-    out = []
-    for m in t.getmembers():
-        if not (m.isfile() or m.isdir()):
-            raise tarfile.TarError(f"{m.name}: not an ordinary file or folder")
-        target = (root / m.name).resolve()
-        if m.name.startswith(("/", "\\")) or (target != root and root not in target.parents):
-            raise tarfile.TarError(f"{m.name}: leads outside {site}")
-        m.mode = 0o755 if m.isdir() or m.mode & 0o100 else 0o644      # no set-uid / group / world-write bits
-        out.append(m)
-    return out
+        t.extractall(site, filter="data")
 
 
 def expected_files(root: Path) -> list[str]:

@@ -207,15 +207,6 @@ class Unpack(unittest.TestCase):
             self.assertEqual(P.hashes(d / "site"), P.hashes(site))
 
 
-class UnpackOldPython(Unpack):
-    """The same three rules on a Python without tarfile's 'data' filter (macOS's own 3.9)."""
-    def setUp(self):
-        self.had, P.HAS_DATA_FILTER = P.HAS_DATA_FILTER, False
-
-    def tearDown(self):
-        P.HAS_DATA_FILTER = self.had
-
-
 class Expected(unittest.TestCase):
     def test_pages_as_build_py_names_them(self):
         files = P.expected_files(ROOT)
