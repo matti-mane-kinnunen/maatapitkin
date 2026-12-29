@@ -6,6 +6,7 @@ request rate low and identify yourself with the User-Agent below.
 from __future__ import annotations
 
 import datetime as dt
+import http.client
 import json
 import re
 import time
@@ -16,28 +17,45 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 from geo import km_places
+from journeys import zone_name
 
 API = "https://api.transitous.org"
 UA = "maatapitkin/0.3 (https://github.com/matti-mane-kinnunen/maatapitkin)"
-TZ = {"FI": "Europe/Helsinki", "EE": "Europe/Tallinn", "LV": "Europe/Riga", "LT": "Europe/Vilnius",
-      "PL": "Europe/Warsaw", "RO": "Europe/Bucharest", "MD": "Europe/Chisinau", "BG": "Europe/Sofia",
-      "GR": "Europe/Athens", "TR": "Europe/Istanbul", "GB": "Europe/London", "IE": "Europe/Dublin",
-      "PT": "Europe/Lisbon", "UA": "Europe/Kyiv", "TN": "Africa/Tunis", "DZ": "Africa/Algiers"}                       # everything else: Central European Time
 # City transport at either end of an answer (metro to the station etc.) is trimmed off.
 URBAN = {"WALK", "BIKE", "CAR", "SUBWAY", "METRO", "TRAM", "SUBURBAN", "BUS", "CABLE_CAR",
          "FUNICULAR", "AERIAL_LIFT", "ODM", "FLEX", "RENTAL"}
 NO_GO = {"AIRPLANE", "AIR", "FLIGHT"}
 
 
+AGAIN = (429, 500, 502, 503, 504)         # a busy or briefly broken server: worth asking once more
+
+
 def tz_of(place: dict) -> ZoneInfo:
-    return ZoneInfo(place.get("tz") or TZ.get(place.get("country"), "Europe/Berlin"))
+    """The place's time zone, by the build's own rule (journeys.zone_name). This file had a table of
+    its own until 29.12.2026, and it had fallen behind: no Morocco, so Central European Time there."""
+    return ZoneInfo(zone_name(place))
 
 
-def get(path: str, params: dict) -> dict:
+def get(path: str, params: dict, tries: int = 3) -> dict:
+    """One GET, as JSON. A busy or briefly broken server (429, 500, 502-504, a timeout, a dropped
+    connection) is asked again - `tries` times in all, after the wait it names (Retry-After) or 5 s,
+    then 10 s. Any other answer is an error at once: 404 means "not this API version" to plan()."""
     url = f"{API}{path}?{urllib.parse.urlencode(params)}"
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=40) as r:
-        return json.load(r)
+    for attempt in range(tries):
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code not in AGAIN or attempt == tries - 1:
+                raise
+            named = str((e.headers or {}).get("Retry-After") or "")
+            wait = int(named) if named.isdigit() else 5 * (attempt + 1)
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException):
+            if attempt == tries - 1:
+                raise
+            wait = 5 * (attempt + 1)
+        time.sleep(min(wait, 60))
 
 
 _plan_path = None
@@ -81,7 +99,7 @@ def label(l: dict) -> str:
 
 def numbers(text: str) -> set[str]:
     """Train numbers in a service name: digit groups of 2+ digits, leading zeros dropped.
-    'EN 000345' -> {'345'}, 'ICE 228 + RE1' -> {'228'}, '20N 060471' -> {'60471'}, 'EC87' -> {'87'}."""
+    'EN 000345' -> {'345'}, 'ICE 228 + RE1' -> {'228'}, '20N 060471' -> {'20', '60471'}, 'EC87' -> {'87'}."""
     return {d.lstrip("0") for d in re.findall(r"\d+", str(text)) if len(d.lstrip("0")) >= 2}
 
 
@@ -149,9 +167,15 @@ def geocode(text: str) -> list[dict]:
     raise last
 
 
+# Letters that Unicode does not take apart into a letter and an accent, as it does ö: read as the
+# trip page's sentence reader reads them (TR in src/trip_parse.js; casefold already makes ß ss)
+PLAIN = str.maketrans({"ø": "o", "æ": "ae", "ł": "l", "đ": "d", "ı": "i", "œ": "oe", "þ": "th", "ð": "d"})
+
+
 def fold(s: str) -> str:
-    """Compare names without case or accents: 'Malmö' == 'malmo'."""
-    return "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c)).casefold().strip()
+    """Compare names without case or accents: 'Malmö' == 'malmo', 'Bodø' == 'bodo', 'Łódź' == 'lodz'."""
+    s = "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c))
+    return s.casefold().translate(PLAIN).strip()
 
 
 def day_itineraries(params: dict, day_start: dt.datetime, day_end: dt.datetime,
@@ -159,21 +183,34 @@ def day_itineraries(params: dict, day_start: dt.datetime, day_end: dt.datetime,
     """Yield itineraries departing between day_start and day_end, page by page.
 
     Uses the API's nextPageCursor when given, otherwise steps the search time forward.
-    `stop(itinerary)` may return True to end the search early."""
+    `stop(itinerary)` may return True to end the search early.
+
+    The search never goes back: `latest` is the latest start any answer has shown - the whole
+    itinerary's, walk included, as that is the order the server pages in. When a page (cursor)
+    brings nothing to use, or the same page comes again, the search goes on by time from there -
+    until 29.12.2026 it went back to two hours after the time the paging began, and read the same
+    pages again until the requests ran out."""
     seen, t, cursor = set(), day_start, None
+    latest, used = day_start, set()
     for _ in range(max_requests):
         q = dict(params)
-        if cursor:
+        paged = bool(cursor)
+        if paged:
             q["pageCursor"] = cursor
+            used.add(cursor)
         else:
             q["time"] = t.isoformat()
         res = plan(q)
         its = res.get("itineraries", [])
-        newest = None
+        newest, fresh, before = None, False, latest
         for it in its:
-            if any(l.get("mode") in NO_GO for l in it.get("legs", [])):
+            legs = it.get("legs", [])
+            began = it.get("startTime") or next((l["startTime"] for l in legs if l.get("startTime")), None)
+            if began:
+                latest = max(latest, parse_t(began))
+            if any(l.get("mode") in NO_GO for l in legs):
                 continue
-            c = core(it.get("legs", []))
+            c = core(legs)
             if not c:
                 continue
             start = parse_t(c[0]["startTime"])
@@ -182,20 +219,26 @@ def day_itineraries(params: dict, day_start: dt.datetime, day_end: dt.datetime,
             if key in seen or start > day_end:
                 continue
             seen.add(key)
+            fresh = True
             yield it
             if stop and stop(it):
                 return
-        if newest is None:                     # nothing in this window: look later in the day
+        if latest >= day_end:                  # the answers have reached the end of the day
+            return                             # (by the whole itinerary's start: a train after midnight whose
+                                               # walk began at 23:40 does not end the day for the 23:50 on the next page)
+        if newest is None:                     # nothing to use in this answer
+            # after a search by time: look later in the day; after a page: go on right after the latest start seen
+            t = max(t, latest) + dt.timedelta(minutes=1) if paged else t + dt.timedelta(hours=2)
             cursor = None
-            t = t + dt.timedelta(hours=2)
             if t > day_end:
                 return
             time.sleep(pause)
             continue
-        if newest >= day_end:
-            return
         cursor = res.get("nextPageCursor")
-        if not cursor:
+        if cursor and (cursor in used or (paged and not fresh and latest <= before)):
+            cursor = None                      # the same page again: leave the paging, go on by time
+            t = max(t, latest) + dt.timedelta(minutes=1)
+        elif not cursor:
             if newest <= t:
                 newest = t + dt.timedelta(minutes=30)
             t = newest + dt.timedelta(minutes=1)

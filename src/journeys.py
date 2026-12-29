@@ -31,9 +31,15 @@ TZ = {"FI": "Europe/Helsinki", "EE": "Europe/Tallinn", "LV": "Europe/Riga", "LT"
       "MA": "Africa/Casablanca", "TN": "Africa/Tunis", "DZ": "Africa/Algiers"}
 
 
+def zone_name(place: dict) -> str:
+    """The time zone of a place: its own `tz` first (the Canaries), else its country's in TZ, else
+    Central European Time. The one rule - the build, and the Transitous lookups (transitous.tz_of)."""
+    return place.get("tz") or TZ.get(str(place.get("country") or "").upper(), "Europe/Berlin")
+
+
 def utc_offset(place: dict, date: dt.date, clock: int) -> int:
     """Minutes ahead of UTC at a place, on a date at a local clock time (handles summer time)."""
-    z = ZoneInfo(place.get("tz") or TZ.get(str(place.get("country", "")).upper(), "Europe/Berlin"))   # a place's own tz: wins (Canaries)
+    z = ZoneInfo(zone_name(place))
     t = dt.datetime.combine(date, dt.time((clock // 60) % 24, clock % 60), z)
     return int(t.utcoffset().total_seconds() // 60)
 
@@ -161,6 +167,12 @@ def load(data_dir: Path) -> tuple[Network, list[str]]:
     places = pl["places"]
     defaults = lg.get("defaults", {})
     warnings: list[str] = []
+    for name, p in places.items():
+        # YAML reads NO without quotes as false: Norway's trains then lose their CO2 factor, their
+        # reservation fee and their ticket prices (Bodø, Moskenes, Kristiansand until 29.12.2026)
+        c = (p or {}).get("country")
+        if c not in (None, "") and not (isinstance(c, str) and re.fullmatch(r"[A-Za-z]{2}", c)):
+            warnings.append(f"place {name}: country {c!r} is not a two-letter code - write it in quotes in places.yaml (country: \"NO\")")
     legs: list[Leg] = []
     for i, raw in enumerate(lg["legs"]):
         r = {**defaults, **raw}

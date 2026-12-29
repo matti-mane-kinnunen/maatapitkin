@@ -43,6 +43,7 @@ settings:
 
 # Each place may list other names it is known by (aliases), e.g. Vienna: [Wien].
 # add_leg.py accepts them in pairs files and they never create a second city.
+# country: the two-letter code. Norway's in quotes - "NO": YAML reads a bare NO as false (the build then warns).
 places:
   Helsinki:   {lat: 60.172, lon: 24.941, capital: true, country: FI, aliases: [Helsingfors], db: 1000094}
   Tampere:    {lat: 61.498, lon: 23.773, country: FI, db: 1000038}
@@ -246,9 +247,9 @@ places:
   Luleå: {lat: 65.585, lon: 22.164, country: SE, aliases: ["Lulea"]}  # set by hand 13.12.2026 (Nordic countries, Matti)
   Karlstad: {lat: 59.378, lon: 13.499, country: SE}  # set by hand 13.12.2026 (Nordic countries, Matti)
   Visby: {lat: 57.640, lon: 18.288, country: SE, aliases: ["Gotland"]}  # set by hand 13.12.2026 (Nordic countries, Matti); the ferry terminal (Destination Gotland from Nynäshamn)
-  Bodø: {lat: 67.288, lon: 14.397, country: NO, aliases: ["Bodo", "Bodoe"], db: 7600008}  # set by hand 13.12.2026 (Nordic countries, Matti)
-  Moskenes: {lat: 67.899, lon: 13.049, country: NO, aliases: [Lofoten, "Moskenes ferjekai", Å]}  # the ferry quay, set by hand 13.12.2026 (Matti: Bodø - Moskenes ferry); Lofoten
-  Kristiansand: {lat: 58.145, lon: 7.989, country: NO, db: 7600069}  # set by hand 13.12.2026 (Nordic countries, Matti)
+  Bodø: {lat: 67.288, lon: 14.397, country: "NO", aliases: ["Bodo", "Bodoe"], db: 7600008}  # set by hand 13.12.2026 (Nordic countries, Matti)
+  Moskenes: {lat: 67.899, lon: 13.049, country: "NO", aliases: [Lofoten, "Moskenes ferjekai", Å]}  # the ferry quay, set by hand 13.12.2026 (Matti: Bodø - Moskenes ferry); Lofoten
+  Kristiansand: {lat: 58.145, lon: 7.989, country: "NO", db: 7600069}  # set by hand 13.12.2026 (Nordic countries, Matti)
   Odense: {lat: 55.402, lon: 10.386, country: DK, db: 8601770}  # set by hand 13.12.2026 (Nordic countries, Matti)
   Aalborg: {lat: 57.043, lon: 9.917, country: DK, aliases: ["Ålborg"], db: 8600004}  # set by hand 13.12.2026 (Nordic countries, Matti)
   Hirtshals: {lat: 57.591, lon: 9.963, country: DK}  # set by hand 13.12.2026 (Nordic countries, Matti); station by the ferry port (Fjord Line to Bergen)
