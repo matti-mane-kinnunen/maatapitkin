@@ -8,8 +8,12 @@ for lines with their own times.
 from __future__ import annotations
 
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
+
+import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -140,6 +144,87 @@ class OwnEntries(unittest.TestCase):
             e = A.every_entry(parse(svc), "Rome", "Naples", TODAY)
             self.assertIsInstance(e, str, svc)
             self.assertIn(word, e)
+
+
+LEGS = """legs:
+  - {from: A, to: B, dep: "08:00", arr: "09:00", service: IC 1}
+  - {from: A, to: B, service: RE, times: ["10:00-11:00", "12:00-13:00"], query: "*", source: transitous}
+  - {from: B, to: C, dep: "09:30", arr: "10:30", service: IC 2, note: "R&B: 5"}   # a comment
+"""
+
+
+def entry(**kw) -> dict:
+    return {"mode": "train", "checked": TODAY, "source": "manual", **kw}
+
+
+class WriteEntries(unittest.TestCase):
+    """legs.yaml on disk: entries are added, replaced and removed as text, and a broken file is never
+    written (FIX-41: checked without parsing all of the file slowly for every saved line)."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.legs = Path(self.tmp.name) / "legs.yaml"
+        self.legs.write_text(LEGS)
+        self.patch = mock.patch.object(A, "LEGS", self.legs)
+        self.patch.start()
+
+    def tearDown(self):
+        self.patch.stop()
+        self.tmp.cleanup()
+
+    def services(self):
+        return [e["service"] for e in yaml.safe_load(self.legs.read_text())["legs"]]
+
+    def test_a_new_entry_goes_to_the_end(self):
+        A.write_entries([entry(**{"from": "C", "to": "D", "dep": "07:00", "arr": "08:00", "service": "X 9", "mode": "bus"})], [])
+        self.assertEqual(self.services(), ["IC 1", "RE", "IC 2", "X 9"])
+        self.assertIn(A.SECTION, self.legs.read_text())
+
+    def test_an_entry_is_replaced_where_it_was(self):
+        olds = A.existing_all("A", "B", "RE", "*")
+        self.assertEqual(len(olds), 1)
+        A.write_entries([entry(**{"from": "A", "to": "B", "service": "RE", "times": ["10:05-11:05"] + ["%02d:00-%02d:50" % (h, h) for h in range(11, 20)],
+                                  "query": "*", "source": "transitous"}),          # more than six times: the entry takes two lines
+                         entry(**{"from": "A", "to": "B", "service": "RE", "times": ["14:00-15:00"], "runs": "sat", "query": "*", "source": "transitous"})], olds)
+        legs = yaml.safe_load(self.legs.read_text())["legs"]
+        self.assertEqual([e["service"] for e in legs], ["IC 1", "RE", "RE", "IC 2"])
+        self.assertEqual((legs[1]["times"][0], len(legs[1]["times"]), legs[2]["runs"]), ("10:05-11:05", 10, "sat"))
+        self.assertIn("# a comment", self.legs.read_text())            # the rest of the file is left as it was
+
+    def test_entries_are_removed(self):
+        A.write_entries([], A.existing_all("A", "B", "IC 1"))
+        self.assertEqual(self.services(), ["RE", "IC 2"])
+
+    def test_a_broken_new_entry_is_not_written(self):
+        with mock.patch.object(A, "entry_text", lambda e: "  - {from: A, to: [}"):
+            with self.assertRaises(yaml.YAMLError):
+                A.write_entries([entry(**{"from": "A", "to": "B"})], [])
+        self.assertEqual(self.legs.read_text(), LEGS)
+
+    def test_a_file_that_would_not_read_is_not_written(self):
+        broken = LEGS + "  - {from: A, to: B, service: [unclosed\n"
+        self.legs.write_text(broken)
+        with self.assertRaises(yaml.YAMLError):
+            A.write_entries([entry(**{"from": "C", "to": "D", "dep": "07:00", "arr": "08:00", "service": "X 9"})], [])
+        self.assertEqual(self.legs.read_text(), broken)
+
+    def test_the_fast_parser_is_a_safe_one(self):
+        # like yaml.safe_load: plain data only, never Python objects
+        with self.assertRaises(yaml.YAMLError):
+            yaml.load("a: !!python/object/apply:os.getcwd []", Loader=A.FAST_LOADER)
+        self.assertEqual(yaml.load(LEGS, Loader=A.FAST_LOADER), yaml.safe_load(LEGS))
+
+    def test_entries_are_read_again_after_every_save(self):
+        text = self.legs.read_text()
+        first = [(m.group(0), d) for m, d in A.parsed_blocks(text)]
+        self.assertEqual([d["service"] for _, d in first], ["IC 1", "RE", "IC 2"])
+        A.write_entries([entry(**{"from": "A", "to": "B", "dep": "08:10", "arr": "09:10", "service": "IC 1"})], A.existing_all("A", "B", "IC 1"))
+        after = A.parsed_blocks(self.legs.read_text())
+        self.assertEqual([(d["service"], d.get("dep")) for _, d in after], [("IC 1", "08:10"), ("RE", None), ("IC 2", "09:30")])
+        for m, d in after:                                             # each entry is what its own text says
+            self.assertEqual(d, yaml.safe_load(m.group(0).strip()[2:]))
+            self.assertEqual(self.legs.read_text()[m.start():m.end()], m.group(0))
+        self.assertEqual(A.existing_all("A", "B", "IC 1")[0].group(0).count("08:10"), 1)
 
 
 if __name__ == "__main__":

@@ -295,6 +295,7 @@ def resolve(name: str, auto: bool, near: dict | None = None) -> tuple[str, dict]
 
 
 # --- legs.yaml -------------------------------------------------------------------
+FAST_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)      # libyaml's parser; safe like safe_load
 BLOCK_RE = re.compile(r"(?ms)^  - \{.*?\}[ \t]*(?:#[^\n]*)?$")
 
 
@@ -303,22 +304,28 @@ def _norm(x) -> str:
 
 
 _PARSED: tuple[str, list] = ("", [])
+_BLOCKS: dict[str, dict | None] = {}      # an entry's own text -> what it says (None: not an entry)
 
 
 def parsed_blocks(text: str) -> list:
-    """legs.yaml's entries as [(match, dict)], parsed once for each version of the file. Parsing all
-    ~2,500 entries took ~0.6 s and was done for every pairs.txt line (11.12.2026: some 15 minutes a
-    run); the text is read every time, so a file written in between is parsed again."""
+    """legs.yaml's entries as [(match, dict)] - for reading only, the dicts are shared. Found again
+    for each version of the file (the text is read every time, so a file written in between is seen),
+    but each entry's text is parsed only once: saving a line changes a few entries, not 5,000.
+    History: parsing every entry for every pairs.txt line took some 15 minutes a run (11.12.2026);
+    then once per version of the file - still 1.3 s after every saved line (29.12.2026, FIX-41)."""
     global _PARSED
     if _PARSED[0] != text:
         out = []
         for m in BLOCK_RE.finditer(text):
-            try:
-                d = yaml.safe_load(m.group(0).strip()[2:])
-            except yaml.YAMLError:
-                continue
-            if isinstance(d, dict):
-                out.append((m, d))
+            block = m.group(0)
+            if block not in _BLOCKS:
+                try:
+                    d = yaml.safe_load(block.strip()[2:])
+                except yaml.YAMLError:
+                    d = None
+                _BLOCKS[block] = d if isinstance(d, dict) else None
+            if _BLOCKS[block] is not None:
+                out.append((m, _BLOCKS[block]))
         _PARSED = (text, out)
     return _PARSED[1]
 
@@ -401,7 +408,10 @@ def write_entries(entries: list[dict], olds: list) -> None:
         if SECTION not in text:
             text = text.rstrip("\n") + "\n\n" + SECTION + "\n"
         text = text.rstrip("\n") + "\n" + lines + "\n"
-    yaml.safe_load(text)                         # never write a broken file
+    # never write a broken file (FIX-41: this was one slow parse of all of legs.yaml per saved line):
+    if lines:
+        yaml.safe_load(lines)                    # the new entries, with the parser that will read the file
+    yaml.load(text, Loader=FAST_LOADER)          # the whole file, with the C parser where PyYAML has one (7x faster)
     LEGS.write_text(text)
 
 
