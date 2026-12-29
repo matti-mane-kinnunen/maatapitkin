@@ -1,0 +1,782 @@
+# How to take a bicycle on trains: by country, and on international trains.
+# The master copy (IDEA-40, D-93). src/make_bikes.py makes the page for the blog from this file:
+#     python3 src/make_bikes.py      ->  out/bikes-page.html
+#
+# Changing it by hand:
+#   - every text in double quotes;  \" for a quote mark inside a text
+#   - what nobody has checked is written  "< to be checked >"  - never a guess
+#   - `status` says what the entry rests on and who read it; `checked` is the day, as 2026-12-29
+#   - `src` lists names from `sources` below; add a page there first if it is new
+#   - don't rename an entry: its name is its address on the page (#france, #nightjet)
+#   - "see Nightjet" in a text becomes a link to that entry
+# make_bikes.py refuses to make the page if something here is missing or misspelled, and says what.
+
+sources:
+  ecf:                {label: "ECF – Cyclists Love Trains 2025 (PDF)", url: "https://ecf.com/media/ecf%20at%20velo-city/CLT/Cyclists%20Love%20Trains%202025%20Report.pdf"}
+  seat61-bikes:       {label: "seat61.com – bikes by train", url: "https://www.seat61.com/bike-by-train.htm"}
+  vr-bikes:           {label: "vr.fi – bikes on trains", url: "https://www.vr.fi/en/facilities-and-services/bikes-on-trains"}
+  dsb-bikes:          {label: "dsb.dk – cykel i toget", url: "https://www.dsb.dk/alt-om-rejsen/om-bord-paa-toget/cykel"}
+  dsb-bike-ticket:    {label: "dsb.dk – Cykelpladsbillet", url: "https://www.dsb.dk/find-produkter-og-services/cykel-pladsbillet"}
+  dsb-terms:          {label: "dsb.dk – terms for space tickets", url: "https://www.dsb.dk/om-dsb/forretningsbetingelser/vilkar-for-kob-og-brug-af-pladsbilletter-inkl.-plads-til-cykler-og-barnevogne"}
+  bahn-bikes-faq:     {label: "bahn.de – Fahrrad im Fernverkehr", url: "https://www.bahn.de/faq/pk/service/individuelle-reise/fahrrad/fahrrad-fv"}
+  bahn-fahrradkarte:  {label: "bahn.de – Fahrradkarte Fernverkehr", url: "https://www.bahn.de/angebot/zusatzticket/fahrrad/fahrradkarte-fernverkehr"}
+  ns-bikes:           {label: "ns.nl – fiets in de trein", url: "https://www.ns.nl/reisinformatie/fiets-in-de-trein.html"}
+  nsint-bikes:        {label: "nsinternational.com – fiets meenemen", url: "https://www.nsinternational.com/nl/voorbereiding-thuis/fiets-meenemen-in-de-trein"}
+  sncb-bike:          {label: "belgiantrain.be – Supplément Vélo", url: "https://www.belgiantrain.be/fr/products/supplements/bike"}
+  sncb-bike-on-train: {label: "belgiantrain.be – vélo dans le train", url: "https://www.belgiantrain.be/fr/travel-info/services-in-the-train/bike-on-train"}
+
+countries:
+  title: "By country"
+  anchor: by-country
+  fields:
+    operator: "Operator"
+    trains: "Trains that take bicycles (and which do not)"
+    night_trains: "Night trains"
+    ticket: "Bicycle ticket and price"
+    reservation: "Reservation of a bicycle space"
+    limits: "Limits: rush hours, size, weight, groups"
+    folding: "Folding bicycle"
+    packed: "Bicycle packed in a bag or box"
+    special: "E-bikes, tandems, cargo bikes, trailers"
+    buy: "Where to buy the bicycle ticket"
+    status: "Status"
+    src: "Sources"
+  entries:
+
+    Albania:
+      operator: "Hekurudha Shqiptare (HSH)"
+      trains: "Assembled bicycles are not carried on long-distance trains (ECF 2025); the service is being renewed. Other trains: < to be checked >"
+      night_trains: "< to be checked >"
+      ticket: "< to be checked >"
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "< to be checked >"
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Austria:
+      operator: "ÖBB; WESTbahn"
+      trains: "ÖBB: all InterCity trains (2–16 spaces) and all Railjets (5–7 spaces); regional trains too (Seat61). WESTbahn: all trains, 18 spaces."
+      night_trains: "About half of ÖBB's night trains (48 %): 3 or 6 spaces, on one train 30, on 11 trains none (ECF 2025); see Nightjet"
+      ticket: "ÖBB: a share of your own fare (ECF 2025 example Vienna–Graz: €7.40 with the reservation); Seat61 gives a one-day InterCity/EuroCity bicycle ticket of about €9. Regional trains: < to be checked >. WESTbahn: €4.90, €6.90 or €9.90, by how full the train is."
+      reservation: "ÖBB Railjet, InterCity, EuroCity: €3 online, €3.50 at a machine or by phone; whether it is compulsory: < to be checked >. ÖBB regional trains: none (Seat61). WESTbahn: 2 of the 18 spaces are kept for those who have not booked; booking in the last 3 hours costs €5.10 more."
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "ÖBB carries non-standard bicycles in the luggage compartment of some trains and has pages on cargo bikes, tandems, fat bikes and trailers (ECF 2025). The rules: < to be checked >"
+      buy: "ÖBB: oebb.at, the ÖBB app, ticket offices, by phone. WESTbahn: its website and app; on the train it costs more and only 2 spaces are sold."
+      status: "ECF's 2025 report and Seat61. ÖBB's own pages not read."
+      checked: 2026-12-29
+      src: [ecf, seat61-bikes]
+
+    Belgium:
+      operator: "SNCB/NMBS"
+      trains: "Nearly all domestic trains: IC, EC, L, P, S and extra trains (ECF 2025: 97 % of the services, 2–28 spaces, 10 on average). No bicycles on or off at Brussels-Central, Brussels-Congress or Brussels-Chapelle (NS International)."
+      night_trains: "ECF's report lists no night trains for this operator."
+      ticket: "Supplément Vélo (bicycle supplement) per single journey: €3 off-peak, at weekends and on holidays; €5 on a weekday between 6:01 and 8:59 or 16:01 and 17:59. ECF's 2025 report has €4, Seat61 about €5."
+      reservation: "None. The spaces are few: when they are taken, you wait for the next train."
+      limits: "One bicycle per traveller. Rush hours are not closed, only dearer."
+      folding: "Free: folded before boarding and put by your seat."
+      packed: "< to be checked >"
+      special: "E-bikes: yes. Tandems and trailers: yes; a trailer pays its own supplement. Cargo bikes: < to be checked >"
+      buy: "SNCB's app and website, ticket machines, ticket offices; on the train at the on-board fare. The BikeOnTrain planner shows trains and spaces but sells nothing."
+      status: "Operator pages as search excerpts (conditions valid from 15.10.2025); ECF's 2025 report; Seat61; NS International for the Brussels stations."
+      checked: 2026-12-29
+      src: [sncb-bike, sncb-bike-on-train, ecf, seat61-bikes, nsint-bikes]
+
+    "Bosnia and Herzegovina":
+      operator: "ŽFBH; ŽRS"
+      trains: "Assembled bicycles are not carried by either railway (ECF 2025). ŽRS has no clear rules and no spaces: it is left to the staff."
+      night_trains: "< to be checked >"
+      ticket: "< to be checked >"
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "< to be checked >"
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Bulgaria:
+      operator: "BDZ"
+      trains: "All long-distance trains; the number of spaces is not published (\"a few\", says customer service)."
+      night_trains: "All night trains, 4–8 spaces. The Sofia–Istanbul express, run with TCDD: none."
+      ticket: "2 leva (about €1) on BDZ's English pages, 3 leva on its Bulgarian pages (ECF 2025). Today's price: < to be checked >"
+      reservation: "< to be checked >"
+      limits: "Groups are carried if announced in advance."
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "Ticket offices only."
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Croatia:
+      operator: "HŽPP"
+      trains: "Fewer than half of the InterCity trains (43 %): 22 of 51 trains have 10 spaces."
+      night_trains: "All four night trains, 10 spaces each."
+      ticket: "€1.99 (ECF 2025)."
+      reservation: "< to be checked >"
+      limits: "Groups are carried if announced in advance."
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "Online, ticket offices, on the train."
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Czechia:
+      operator: "České dráhy (ČD); Leo Express; RegioJet"
+      trains: "ČD: nearly all long-distance trains (522 of 536), 7–12 spaces. Leo Express: all trains, 4 spaces. RegioJet: only its two R lines (10–12 spaces), none on its RJ trains."
+      night_trains: "ČD: 12 of 22 night trains, 6–12 spaces. Leo Express: 4 spaces. RegioJet: none."
+      ticket: "ČD: 40 Kč up to 150 km, 60 Kč beyond. Leo Express: €2. RegioJet: 50 Kč (about €2). All from ECF 2025."
+      reservation: "< to be checked >"
+      limits: "ČD: groups are carried if announced in advance. Leo Express: a strict size limit (ECF 2025 writes \"under 150/180 cm\"): < to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "ČD: app, website, ticket offices, on the train. Leo Express: website, app, phone, ticket offices. RegioJet: website, app, ticket offices."
+      status: "ECF's 2025 report only. Seat61 covers only the EuroCity from Berlin; see EuroCity Berlin – Prague – Budapest"
+      checked: 2026-12-29
+      src: [ecf]
+
+    Denmark:
+      operator: "DSB"
+      trains: "All DSB trains: InterCity and InterCityLyn (up to 6 spaces, on IR4 trains up to 10), regional trains, S-tog. Buses that replace trains: no, says DSB's page; yes, says ECF's 2025 report."
+      night_trains: "ECF's report lists no night trains for this operator."
+      ticket: "Cykelpladsbillet (ticket and space in one): 20 kr on InterCity trains. S-tog: free. Regional trains: free on weekdays 9:00–15:00 and 18:00–6:00 and all weekend (DSB calls it a trial), otherwise a Cykelpladsbillet."
+      reservation: "The Cykelpladsbillet is the reservation: it is for one train and one space. None on S-tog; none can be bought for Öresund trains."
+      limits: "Regional trains: free carriage stops in the weekday rush hours (6:00–9:00 and 15:00–18:00); then a Cykelpladsbillet is needed."
+      folding: "Free on every train when folded to hand-luggage size: at most 100 × 60 × 30 cm."
+      packed: "< to be checked >"
+      special: "E-bikes: yes. Not carried: cargo bikes, long johns, trailers, fat bikes, tandems and other large bicycles. Three-wheelers of disabled travellers have rules of their own."
+      buy: "DSB's app, dsb.dk, ticket machines, staffed ticket offices."
+      status: "Operator pages as search excerpts, 29.12.2026; ECF's 2025 report; Seat61 (same 20 kr)."
+      checked: 2026-12-29
+      src: [dsb-bikes, dsb-bike-ticket, dsb-terms, ecf, seat61-bikes]
+
+    Estonia:
+      operator: "Elron"
+      trains: "All trains: 10 spaces, shared with prams and wheelchairs, which come first."
+      night_trains: "ECF's report lists no night trains for this operator."
+      ticket: "Half of your own fare, from April to October only (Tallinn–Tartu €6.70). ECF adds that carriage was made free again in 2024 on certain trains and at certain times: < to be checked >"
+      reservation: "4 of the 10 spaces can be reserved in advance."
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "Online or on the train."
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Finland:
+      operator: "VR"
+      trains: "Nearly all long-distance and commuter trains (VR). InterCity: 4–12 spaces; Pendolino: none (ECF 2025). Buses that replace trains during track work: free, at your own risk, if there is room."
+      night_trains: "Yes, at the same price as by day; 3–8 spaces in a luggage compartment (ECF 2025)."
+      ticket: "Long-distance trains (InterCity, night trains, railcars): €4.10–8.30. Commuter trains: free."
+      reservation: "InterCity trains: the bicycle space is booked in advance. Commuter trains: no booking."
+      limits: "30 kg at most (VR's page, as a search excerpt). Sizes are on VR's separate pages: < to be checked >"
+      folding: "VR has a separate page: < to be checked >"
+      packed: "VR has a separate page on travel bags: < to be checked >"
+      special: "VR has separate pages on e-bikes, fat bikes, trailers and the bicycles it does not carry: < to be checked >"
+      buy: "With your own ticket on vr.fi or in the VR Matkalla app; with a season or multi-ticket, in the app. ECF's 2025 report also lists ticket offices, ticket machines, the phone and the conductor: < to be checked >"
+      status: "Operator page read by Claude as a summary made by its page reader, not the page's own text; ECF's 2025 report. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [vr-bikes, ecf]
+
+    France:
+      operator: "SNCF Voyageurs; OUIGO"
+      trains: "TER regional trains: nearly all (Seat61). Intercités: all, 5–6 spaces. TGV INOUI: about half of the services (51 %), 2 spaces (ECF 2025; Seat61 says up to 4), none Paris–Lyon–Marseille (Seat61). OUIGO: only its two Train Classique lines (16 spaces), not the high-speed OUIGO."
+      night_trains: "Intercités de Nuit: 71 % of the services, 4 spaces (ECF 2025); the bicycle goes with a 2nd-class couchette (Seat61)."
+      ticket: "TGV INOUI and Intercités: €10. Night trains: €10 (ECF 2025), €10–15 (Seat61). TER: free on most trains. OUIGO Train Classique: €10."
+      reservation: "TGV INOUI, Intercités, night trains: compulsory, booked with your own ticket. TER: none, but some lines want a free reservation: Calais–Paris, and Paris–Dijon–Lyon at resaterbfc.fr (Seat61)."
+      limits: "Some Paris commuter and TER lines: not in the Monday–Friday rush hours (Seat61). Which lines and hours: < to be checked >"
+      folding: "As a packed bicycle: free in a cover of at most 120 × 90 cm. OUIGO charges €5 (ECF 2025)."
+      packed: "Free as luggage on every train, TGVs included, without reservation: wheels off, in a cover of at most 120 × 90 cm, 32 kg with the cover, one per person (NS International; Seat61 has the same size). OUIGO charges €5."
+      special: "Not as luggage on TGVs: tandems, recumbents, cargo bikes, tricycles (NS International). Assembled e-bikes and special bicycles: < to be checked >"
+      buy: "sncf-connect.com or its app (add the bicycle before you search), ticket offices, by phone, travel agencies. Trainline shows the €10 option in 2nd class (Seat61)."
+      status: "ECF's 2025 report, Seat61 and NS International's page on international trains. SNCF's own pages not read."
+      checked: 2026-12-29
+      src: [ecf, seat61-bikes, nsint-bikes]
+
+    Georgia:
+      operator: "Georgian Railway"
+      trains: "Assembled bicycles are not carried; there are no bicycle spaces (ECF 2025)."
+      night_trains: "< to be checked >"
+      ticket: "< to be checked >"
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "One bicycle per carriage, front wheel off and packed, for a fee (ECF 2025). The fee: < to be checked >"
+      special: "< to be checked >"
+      buy: "< to be checked >"
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Germany:
+      operator: "Deutsche Bahn (DB); FlixTrain"
+      trains: "All InterCity and EuroCity trains (7–16 spaces). ICE: about 55 % of the services, namely ICE 4 and ICE 3neo (8 spaces) and ICE T (3); none on ICE 1, 2 and 3. Regional trains: yes, by each region's rules. FlixTrain: 1 of its 5 lines."
+      night_trains: "ECF's report lists none for DB; see Nightjet"
+      ticket: "Long-distance: Fahrradkarte with the space reservation, €7.99–14.99 within Germany (by distance, booking day and how full the train is), international from €7.99; it also covers the regional trains of the same journey. Regional trains alone: a bicycle day ticket of about €6 (Seat61): < to be checked >. Free in Sachsen-Anhalt and Thüringen, and after 9:00 on weekdays in Saarland and Rheinland-Pfalz (Seat61). FlixTrain: €12 (ECF 2025)."
+      reservation: "Long-distance: compulsory and part of the Fahrradkarte; another train needs a new reservation. Regional trains: none; groups of more than 5 bicycles must register."
+      limits: "Regional trains: some regions close the rush hours to bicycles: < to be checked >. FlixTrain: 20 kg at most (ECF 2025)."
+      folding: "Free as hand luggage when folded: no Fahrradkarte, no reservation. On the DB-ÖBB trains Munich–northern Italy only up to 90 × 60 × 40 cm; a larger one travels unfolded as a paying bicycle."
+      packed: "DB's page says nothing. On the ICEs from the Netherlands: as luggage up to 120 × 90 cm (NS International). Elsewhere: < to be checked >"
+      special: "E-bikes: yes, with assistance up to 25 km/h and 250 W; the battery stays on the bicycle, no spare battery, no charging on board. Tandems, recumbents, tricycles: on some services (ECF 2025). Across a border only ordinary bicycles with two wheels and one saddle. Trailers, cargo bikes: < to be checked >"
+      buy: "bahn.de, the DB Navigator app, DB travel centres and agencies, by phone (030 2970). Not at DB's ticket machines, not on the train. Across a border: travel centre, agency or phone; DB's page contradicts itself on whether the web shop sells it."
+      status: "Operator page read by Claude as a summary made by its page reader, not the page's own text; ECF's 2025 report; Seat61; NS International."
+      checked: 2026-12-29
+      src: [bahn-bikes-faq, bahn-fahrradkarte, ecf, seat61-bikes, nsint-bikes]
+
+    Greece:
+      operator: "Hellenic Train"
+      trains: "All InterCity trains, 5 spaces."
+      night_trains: "ECF's report lists no night trains for this operator."
+      ticket: "€5 (ECF 2025)."
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "Ticket offices, on the train."
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Hungary:
+      operator: "MÁV-START"
+      trains: "Most InterCity and express trains: 6–32 spaces by line, the most to Lake Balaton in summer; some trains have none. Also on buses that replace trains."
+      night_trains: "Only one of the seven night trains (the Retro Istria Express); the number of spaces is not published."
+      ticket: "Bicycle ticket 500 Ft (ECF 2025)."
+      reservation: "100–990 Ft (ECF 2025). On which trains it is compulsory: < to be checked >"
+      limits: "Groups are carried if announced in advance."
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "Tandems, trailers and cargo bikes are carried (ECF 2025). E-bikes: < to be checked >"
+      buy: "MÁV's app and website, ticket offices, ticket machines."
+      status: "ECF's 2025 report only, here from MÁV's website alone (MÁV did not answer ECF's survey). Seat61 has only a traveller's report on the Budapest–Berlin train."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Ireland:
+      operator: "Iarnród Éireann (Irish Rail)"
+      trains: "All InterCity trains: 12 spaces Dublin–Cork and Dublin–Belfast, 2–6 on the others."
+      night_trains: "ECF's report lists no night trains for this operator."
+      ticket: "Free (ECF 2025)."
+      reservation: "Booked online only (ECF 2025). Whether it is compulsory: < to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "Online only."
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Italy:
+      operator: "Trenitalia; Italo"
+      trains: "Most local and regional trains (Seat61). InterCity: all, 6 spaces; EuroCity: 2–4. Frecciarossa, Frecciargento and Frecciabianca: no assembled bicycles. Italo: no bicycle spaces at all."
+      night_trains: "None on Trenitalia's night trains (ECF 2025)."
+      ticket: "Regional trains: €3.50 for 24 hours (Seat61). InterCity: €3.50 (ECF 2025); Seat61 says a €5 supplement on some InterCity and EuroCity trains: < to be checked >"
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "On any Trenitalia train when partly dismantled in a zipped bag of at most 120 × 90 cm (Seat61): < to be checked >. Italo: < to be checked >"
+      special: "< to be checked >"
+      buy: "Trenitalia's website and app, ticket offices, ticket machines, travel agencies. The timetable on trenitalia.com marks trains that take bicycles with a bicycle symbol (Seat61)."
+      status: "ECF's 2025 report and Seat61. Trenitalia's and Italo's own pages not read."
+      checked: 2026-12-29
+      src: [ecf, seat61-bikes]
+
+    Latvia:
+      operator: "Vivi"
+      trains: "All trains: 5 spaces per carriage, 15–20 per train on average, 12 on the new electric trains."
+      night_trains: "ECF's report lists no night trains for this operator."
+      ticket: "About 30 % of your own fare, sold as a luggage ticket (Riga–Daugavpils €2.35, ECF 2025)."
+      reservation: "< to be checked >"
+      limits: "Groups are carried if announced in advance."
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "Online, app, ticket offices, on the train."
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Lithuania:
+      operator: "LTG Link"
+      trains: "All trains: 4, 6, 10 or 20 spaces, by the train."
+      night_trains: "ECF's report lists no night trains for this operator."
+      ticket: "45 % of your own fare (Vilnius–Klaipėda €9.14, ECF 2025)."
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "Online, app, ticket machines, on the train."
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Luxembourg:
+      operator: "CFL"
+      trains: "All trains: 11–34 spaces on domestic trains, 18 on the line to Germany."
+      night_trains: "ECF's report lists no night trains for this operator."
+      ticket: "Free within Luxembourg. €11.50 on international trains (ECF 2025); see InterCity Brussels – Luxembourg"
+      reservation: "None: no booking possible or needed (ECF 2025)."
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "CFL writes about non-standard bicycles on blogcfl.lu: < to be checked >"
+      buy: "Nothing to buy within Luxembourg."
+      status: "ECF's 2025 report; Seat61 only for the train from Brussels."
+      checked: 2026-12-29
+      src: [ecf, seat61-bikes]
+
+    Moldova:
+      operator: "CFM"
+      trains: "Chișinău–Socola (Iași): 10 spaces. Chișinău–Bucharest: none. Other lines: in the vestibule, or dismantled only."
+      night_trains: "< to be checked >"
+      ticket: "Free (ECF 2025)."
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "< to be checked >"
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Montenegro:
+      operator: "ŽPCG"
+      trains: "Some trains; the number of spaces is not known. The Belgrade–Bar trains: no spaces (ECF 2025)."
+      night_trains: "< to be checked >"
+      ticket: "€2 per journey (ECF 2025)."
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "Ticket offices."
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Netherlands:
+      operator: "NS"
+      trains: "NS trains with bicycle spaces (doors with a bicycle symbol): 3–16 spaces, by the type of train (ECF 2025). Not on domestic journeys by ICE, Eurostar or Nightjet, not on NS buses."
+      night_trains: "ECF's report lists no night trains for this operator."
+      ticket: "Fietskaart Dal, valid for the day: €8.50 on ns.nl on 29.12.2026 (a search excerpt of the same page showed €7.95, ECF's 2025 report €7.50). The price from 1.1.2027: < to be checked >. As a single-use chip card from the station: €1.60 more."
+      reservation: "None on domestic trains: first come, first served; when the spaces are taken, the next train."
+      limits: "Not on weekdays 6:30–9:00 and 16:00–18:30. All day at weekends, on public holidays (not King's Day) and in July and August. One bicycle per traveller. With an international ticket and bicycle ticket the rush hours are open (NS International)."
+      folding: "Free, all day, when fully folded and smaller than 45 × 86 × 80 cm. A larger folding bicycle needs the Fietskaart Dal."
+      packed: "A dismantled bicycle needs the Fietskaart Dal like any other."
+      special: "E-bikes, racing bikes, mountain bikes: yes. Cargo bikes, trailers, carts: no. Tandems, tricycles, recumbents: only as a mobility aid of a disabled traveller, then free."
+      buy: "ns.nl, the NS app, ticket machines, service desks."
+      status: "Operator page read by Claude as a summary made by its page reader, not the page's own text; ECF's 2025 report; Seat61 (also €8.50)."
+      checked: 2026-12-29
+      src: [ns-bikes, nsint-bikes, ecf, seat61-bikes]
+
+    "North Macedonia":
+      operator: "ŽRSM Transport"
+      trains: "Assembled bicycles are not carried (ECF 2025)."
+      night_trains: "< to be checked >"
+      ticket: "< to be checked >"
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "< to be checked >"
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Norway:
+      operator: "Vy; Go-Ahead Nordic; SJ Norge"
+      trains: "All long-distance trains of the three. Vy: 15 spaces on the Bergen line, 5 Oslo–Gothenburg. Go-Ahead Nordic (Sørlandet line): 5. SJ Norge: 5."
+      night_trains: "All night trains: Vy's Bergen line 15 spaces, Go-Ahead Nordic 5, SJ Norge 5."
+      ticket: "Vy: 255 kr. Go-Ahead Nordic: 245 kr. SJ Norge: half of your own fare, at least 50 kr and at most 250 kr. All from ECF 2025."
+      reservation: "< to be checked >"
+      limits: "A bicycle may be at most 175 cm on all three (ECF 2025)."
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "Vy carries tandems, says ECF 2025: < to be checked >"
+      buy: "Vy: website, app, ticket offices, phone. Go-Ahead Nordic: website, app, ticket machines, ticket offices, phone. SJ Norge: Entur's website and app, phone."
+      status: "ECF's 2025 report only. Seat61 names only a ferry to Oslo."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Poland:
+      operator: "PKP Intercity"
+      trains: "Most long-distance trains: 387 trains with 6–8 spaces, 40 with 4, 50 with none."
+      night_trains: "14 of 16 night trains, 16 spaces each."
+      ticket: "9.10 zł (ECF 2025)."
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "Ticket offices, website, app, ticket machines, on the train."
+      status: "ECF's 2025 report only. Seat61 covers only the EuroCity from Berlin; see EuroCity Berlin – Warsaw"
+      checked: 2026-12-29
+      src: [ecf]
+
+    Portugal:
+      operator: "CP"
+      trains: "Intercidades: all, 2 spaces per 2nd-class carriage. Alfa Pendular: none."
+      night_trains: "< to be checked >"
+      ticket: "Free (ECF 2025)."
+      reservation: "< to be checked >"
+      limits: "15 kg at most, which shuts out nearly all e-bikes (ECF 2025)."
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "CP has pages on cargo bikes, tandems, fat bikes and trailers (ECF 2025). The rules: < to be checked >"
+      buy: "< to be checked >"
+      status: "ECF's 2025 report only (it lists CP's booking channels: ticket offices, website, app, phone, travel agencies). Not in the part of Seat61's guide that was read."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Romania:
+      operator: "CFR Călători"
+      trains: "InterCity trains: no bicycle spaces (CFR confirmed it to ECF). CFR's website speaks of trains with a bicycle service; which trains: < to be checked >"
+      night_trains: "None (ECF 2025)."
+      ticket: "< to be checked >"
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "< to be checked >"
+      status: "ECF's 2025 report only. Seat61 has only a traveller's report of trouble with guards."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Serbia:
+      operator: "Srbija Voz"
+      trains: "Some trains: 8 spaces on the Soko trains, 3 on domestic electric trains, 2 on diesel trains. The Belgrade–Bar trains: none (ECF 2025)."
+      night_trains: "< to be checked >"
+      ticket: "100 dinars (ECF 2025)."
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "Ticket offices only."
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Slovakia:
+      operator: "ZSSK"
+      trains: "Most long-distance trains."
+      night_trains: "Half of the night trains; the number of spaces is not published."
+      ticket: "€2.50 (ECF 2025)."
+      reservation: "€1 or €2 on top of the ticket (ECF 2025). Whether it is compulsory: < to be checked >"
+      limits: "Groups are carried if announced in advance."
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "Online, ticket offices, ticket machines."
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Slovenia:
+      operator: "SŽ"
+      trains: "About 60 % of the connections (3 of 5 InterCity services), up to 10 spaces."
+      night_trains: "< to be checked >"
+      ticket: "€1.50; an e-bike €3 (ECF 2025)."
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "E-bikes: yes, at €3. Trailers are carried (ECF 2025)."
+      buy: "On the train, in cash only (ECF 2025)."
+      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    Spain:
+      operator: "Renfe; iryo; OUIGO España"
+      trains: "Regional, local and suburban trains (Media Distancia, Regionales, Cercanías): assembled bicycles on some services; Media Distancia has 3 spaces. AVE, Avlo, Avant and the other long-distance trains: none. iryo and OUIGO España: none."
+      night_trains: "< to be checked >"
+      ticket: "Media Distancia: free up to 100 km, €3 beyond (ECF 2025)."
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "Avlo charges for folded and packed bicycles (ECF 2025). How much, and the rule on other trains: < to be checked >"
+      packed: "AVE, Euromed and Intercity: in a bag of at most 140 × 90 × 40 cm, handlebars turned (Seat61): < to be checked >"
+      special: "< to be checked >"
+      buy: "Renfe's website, ticket offices, ticket machines, phone."
+      status: "ECF's 2025 report and Seat61. Renfe's own pages not read."
+      checked: 2026-12-29
+      src: [ecf, seat61-bikes]
+
+    Sweden:
+      operator: "SJ; VR Snabbtåg Sverige; Vy Tåg; regional operators"
+      trains: "SJ, VR Snabbtåg and Vy Tåg: no assembled bicycles on any train (ECF 2025). SJ told ECF that three new or rebuilt train types due in 2025–2027 will carry them: < to be checked >. Seat61 mentions the Copenhagen–Stockholm X2000 (unclear): < to be checked >. Regional trains: by region: < to be checked >. Also see Öresund trains and see Snälltåget"
+      night_trains: "None on SJ's night trains (ECF 2025)."
+      ticket: "< to be checked >"
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "SJ inter-city and sleeper trains: partly dismantled, in a bag of at most 140 × 85 × 30 cm and 25 kg with the bag (Seat61)."
+      special: "< to be checked >"
+      buy: "< to be checked >"
+      status: "ECF's 2025 report and Seat61. SJ's own page was looked for and not found."
+      checked: 2026-12-29
+      src: [ecf, seat61-bikes]
+
+    Switzerland:
+      operator: "SBB"
+      trains: "All InterCity trains: 13 spaces on average on domestic trains, 8 on international ones."
+      night_trains: "Most night trains (ECF 2025)."
+      ticket: "Bicycle day pass CHF 15 (ECF 2025 and Seat61). The price since the timetable change of December 2026: < to be checked >"
+      reservation: "Compulsory on some InterCity trains from March to October (Seat61). Which trains, and the fee: < to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "SBB has pages on cargo bikes, tandems, fat bikes and trailers (ECF 2025). The rules: < to be checked >"
+      buy: "sbb.ch, the SBB app, ticket machines (without reservation), ticket offices, phone."
+      status: "ECF's 2025 report and Seat61. SBB's own pages not read."
+      checked: 2026-12-29
+      src: [ecf, seat61-bikes]
+
+    Türkiye:
+      operator: "TCDD Taşımacılık"
+      trains: "Only trains with a luggage van. High-speed trains: none (ECF 2025)."
+      night_trains: "Only night trains with a luggage van."
+      ticket: "< to be checked >"
+      reservation: "< to be checked >"
+      limits: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "< to be checked >"
+      status: "ECF's 2025 report only; ECF could not get enough data to rate TCDD. Not in Seat61's guide."
+      checked: 2026-12-29
+      src: [ecf]
+
+    "United Kingdom":
+      operator: "The train operators of National Rail; Translink in Northern Ireland"
+      trains: "Most trains; each operator has its own rules (Seat61 points to nationalrail.co.uk). Usually 2–6 spaces (ECF 2025). Lumo: none. Chiltern, Southeastern, Southern: no marked spaces, at the staff's discretion."
+      night_trains: "Caledonian Sleeper: 6 spaces, not at every station. Great Western's night train: 3 spaces."
+      ticket: "Free on every operator ECF rated."
+      reservation: "Needed on some trains (Seat61). Caledonian Sleeper: required. Avanti West Coast and Grand Central: the bicycle reservation must be printed (ECF 2025). Chiltern, Southeastern, Southern, Translink: none possible or needed. The others: < to be checked >"
+      limits: "Not in the Monday–Friday rush hours around London and other big cities (Seat61); ECF names Chiltern, Great Western, East Midlands, Greater Anglia, Southeastern, Southern, Translink and Transport for Wales. At most 180 cm: Caledonian Sleeper (handlebars turned), Hull Trains, ScotRail."
+      folding: "Counts as luggage; best in a cover (Seat61)."
+      packed: "< to be checked >"
+      special: "Tandems: only on 4 or 5 of more than 20 operators (Seat61); ECF names Avanti West Coast, Greater Anglia and ScotRail."
+      buy: "< to be checked >"
+      status: "ECF's 2025 report (16 operators, one line each) and Seat61. No operator's own page read."
+      checked: 2026-12-29
+      src: [ecf, seat61-bikes]
+
+international:
+  title: "International trains"
+  anchor: international-trains
+  fields:
+    operator: "Operator"
+    trains: "Where bicycles are carried"
+    ticket: "Bicycle ticket and price"
+    reservation: "Reservation of a bicycle space"
+    folding: "Folding bicycle"
+    packed: "Bicycle packed in a bag or box"
+    special: "E-bikes and special bicycles"
+    buy: "Where to buy the bicycle ticket"
+    status: "Status"
+    src: "Sources"
+  entries:
+
+    eurostar-london:
+      name: "Eurostar to and from London"
+      operator: "Eurostar"
+      trains: "Assembled bicycles only London–Brussels, on a few trains a day: 4 per train (Seat61), 6 (ECF 2025). Not to Paris, Lille or Rotterdam. Amsterdam: no, says NS International; yes, says Seat61."
+      ticket: "£45 booked more than 48 hours ahead, £60 later (Seat61); ECF's 2025 report has €54."
+      reservation: "Compulsory. You travel on the same train and hand the bicycle in at Eurostar's luggage office before check-in."
+      folding: "Free as luggage, in a cover, at most 85 cm long."
+      packed: "Free as luggage when dismantled into a bag of at most 85 cm. Larger, up to 120 × 90 cm: London–Paris only, as a paying bicycle (Seat61)."
+      special: "< to be checked >"
+      buy: "By e-mail to travelservices@eurostar.com; then pay under \"Manage your booking\" (Seat61, NS International)."
+      status: "Seat61, ECF's 2025 report and NS International; they disagree on spaces, price and Amsterdam. Eurostar's own page not read."
+      checked: 2026-12-29
+      src: [seat61-bikes, ecf, nsint-bikes]
+
+    eurostar-continental:
+      name: "Eurostar Paris – Brussels – Amsterdam – Cologne"
+      operator: "Eurostar (the former Thalys)"
+      trains: "No assembled bicycles: no bicycle coach (NS International), no spaces on the Paris and Cologne trains (ECF 2025)."
+      ticket: "None: a packed bicycle is luggage."
+      reservation: "None."
+      folding: "Hand luggage when folded to at most 75 × 53 × 30 cm."
+      packed: "Both wheels off, in a bicycle cover of at most 135 × 85 × 30 cm (NS International); Seat61 says 120 × 90 cm."
+      special: "Not carried: recumbents, tricycles, tandems, cargo bikes."
+      buy: "Nothing to buy."
+      status: "NS International's page read by Claude as a summary made by its page reader; Seat61; ECF's 2025 report."
+      checked: 2026-12-29
+      src: [nsint-bikes, seat61-bikes, ecf]
+
+    tgv-international:
+      name: "TGV INOUI and TGV Lyria across the French border"
+      operator: "SNCF, with SBB (Lyria) and DB"
+      trains: "Assembled bicycles only on the few TGVs with bicycle spaces (a bicycle symbol in SNCF's planner). Paris–Hendaye: 2 spaces (Seat61). TGV Lyria: none since December 2017 (Seat61). Paris–Barcelona: none (Seat61). ECF 2025 counts no spaces on TGV Lyria, on the Paris–Germany trains of DB and SNCF, or on Trenitalia's trains to Paris."
+      ticket: "About €10 one way where assembled bicycles are carried."
+      reservation: "Compulsory there, booked together with your own ticket."
+      folding: "As a packed bicycle."
+      packed: "Free as luggage, no reservation: both wheels off, a cover of at most 120 × 90 cm with a name tag, 32 kg at most, one per person."
+      special: "Not as luggage: tandems, recumbents, cargo bikes, tricycles."
+      buy: "From SNCF (sncf-connect.com) or the local railway. NS International does not sell it."
+      status: "NS International's page read by Claude as a summary made by its page reader; Seat61; ECF's 2025 report."
+      checked: 2026-12-29
+      src: [nsint-bikes, seat61-bikes, ecf]
+
+    ice-international:
+      name: "ICE Amsterdam / Brussels – Cologne – Frankfurt"
+      operator: "DB, with NS and SNCB"
+      trains: "The ICE 3neo trains: 8 spaces for assembled bicycles (bookable since August 2024, Seat61)."
+      ticket: "DB's international bicycle ticket: from €7.99 (DB); about €10 (Seat61)."
+      reservation: "Compulsory; free with the bicycle ticket."
+      folding: "Folded, as luggage."
+      packed: "As luggage up to 120 × 90 cm, if it fits under the seat or in the rack."
+      special: "E-bikes only with a built-in battery of at most 250 Wh. Fat bikes if the tyres (40–60 mm) fit the rack. Not carried: recumbents, tandems, cargo bikes, trailers, speed pedelecs."
+      buy: "From Deutsche Bahn: int.bahn.de (\"Passengers, bicycles\"), a DB travel centre or agency, or by phone."
+      status: "NS International's and DB's pages read by Claude as summaries made by its page reader; Seat61; ECF's 2025 report (82 points of 100)."
+      checked: 2026-12-29
+      src: [nsint-bikes, bahn-bikes-faq, seat61-bikes, ecf]
+
+    intercity-berlin:
+      name: "Intercity Amsterdam – Berlin"
+      operator: "DB and NS"
+      trains: "A large bicycle area (Seat61). ECF's 2025 report rates it excellent (90 points of 100)."
+      ticket: "< to be checked >"
+      reservation: "Needed, for a small fee (Seat61)."
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "int.bahn.de (Seat61)."
+      status: "Seat61 and ECF's 2025 report. NS International's page does not name this train."
+      checked: 2026-12-29
+      src: [seat61-bikes, ecf]
+
+    eurocity-amsterdam-brussels:
+      name: "Eurocity Direct and EuroCity Amsterdam – Brussels"
+      operator: "NS and SNCB"
+      trains: "Eurocity Direct: 12 spaces; EuroCity: 8. One bicycle per person, no groups; bags come off the bicycle. Not at Brussels-Central, Brussels-Congress or Brussels-Chapelle."
+      ticket: "An international bicycle ticket, priced by the route (NS International gives no figure); Seat61: €12 from Brussels. On the Dutch part alone a Fietskaart Dal is enough outside the rush hours and July–August (ns.nl)."
+      reservation: "Not possible, and the ticket guarantees no space (NS International). Compulsory in the rush hours and in July and August (ns.nl). €4 in summer (Seat61). Which of these holds: < to be checked >"
+      folding: "Free, folded, as luggage."
+      packed: "< to be checked >"
+      special: "E-bikes: yes, the battery stays on. Not carried: fat bikes, speed pedelecs, cargo bikes, trailers. Tandems, tricycles, recumbents: only as mobility aids."
+      buy: "Online at NS International. In Brussels at the ticket office (Seat61)."
+      status: "NS International's and NS's pages read by Claude as summaries made by its page reader; Seat61; ECF's 2025 report."
+      checked: 2026-12-29
+      src: [nsint-bikes, ns-bikes, seat61-bikes, ecf]
+
+    intercity-brussels-luxembourg:
+      name: "InterCity Brussels – Luxembourg"
+      operator: "SNCB and CFL"
+      trains: "Bicycles go in the luggage van (Seat61)."
+      ticket: "About €9 (Seat61); CFL's international trains: €11.50 (ECF 2025). Which is today's: < to be checked >"
+      reservation: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "At the ticket office before travel (Seat61)."
+      status: "Seat61 and ECF's 2025 report."
+      checked: 2026-12-29
+      src: [seat61-bikes, ecf]
+
+    nightjet:
+      name: "Nightjet"
+      operator: "ÖBB"
+      trains: "About half of the services (48 %, ECF 2025). From Amsterdam to Vienna, Munich, Innsbruck, Basel and Zurich: 6 spaces. A bicycle may be at most 185 × 110 × 60 cm and 30 kg, with 28-inch wheels and tyres up to 4.2 cm wide."
+      ticket: "A bicycle ticket priced by the route: < to be checked >"
+      reservation: "Compulsory."
+      folding: "< to be checked >"
+      packed: "On trains without bicycle spaces: dismantled and packed, at most 90 × 60 × 40 cm, free, under the seat or berth or in the rack."
+      special: "E-bikes within the same sizes; no charging on board. Not carried: tandems, recumbents, tricycles."
+      buy: "Only together with your own ticket. NS International: its customer service, ticket offices or travel agents, not online. Seat61: at oebb.at."
+      status: "NS International's page read by Claude as a summary made by its page reader; ECF's 2025 report; Seat61."
+      checked: 2026-12-29
+      src: [nsint-bikes, ecf, seat61-bikes]
+
+    european-sleeper:
+      name: "European Sleeper"
+      operator: "European Sleeper"
+      trains: "Assembled bicycles in summer only: 26 spaces from 26 June to 1 October (ECF 2025, about the 2025 season). The 2027 season: < to be checked >"
+      ticket: "€19, ticket and reservation in one (ECF 2025)."
+      reservation: "Part of the €19 ticket."
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "europeansleeper.eu, or by e-mail."
+      status: "ECF's 2025 report and Seat61 (which only says there is a bicycle compartment)."
+      checked: 2026-12-29
+      src: [ecf, seat61-bikes]
+
+    eurocity-berlin-prague-budapest:
+      name: "EuroCity Berlin – Prague – Budapest"
+      operator: "DB, ČD, ZSSK and MÁV-START"
+      trains: "Assembled bicycles are carried Berlin–Prague and on the Hungaria to Bratislava and Budapest (Seat61)."
+      ticket: "By distance on the Budapest–Berlin train (a traveller's report on Seat61): < to be checked >"
+      reservation: "Needed, for a small fee (Seat61)."
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "int.bahn.de (Seat61)."
+      status: "Seat61 only."
+      checked: 2026-12-29
+      src: [seat61-bikes]
+
+    eurocity-berlin-warsaw:
+      name: "EuroCity Berlin – Warsaw"
+      operator: "DB and PKP Intercity"
+      trains: "Some of the trains carry assembled bicycles (Seat61). Which: < to be checked >"
+      ticket: "< to be checked >"
+      reservation: "Needed on those (Seat61)."
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "int.bahn.de, or DB by phone when the web shop fails (Seat61)."
+      status: "Seat61 only."
+      checked: 2026-12-29
+      src: [seat61-bikes]
+
+    oresund-trains:
+      name: "Öresund trains"
+      operator: "Öresundståg (Copenhagen – Malmö – Gothenburg)"
+      trains: "9 spaces (Seat61)."
+      ticket: "An Öresund bicycle ticket. The price: < to be checked >"
+      reservation: "None: DSB sells no space tickets for these trains."
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "At the station (Seat61)."
+      status: "Seat61; DSB's terms as a search excerpt. No page of Öresundståg read."
+      checked: 2026-12-29
+      src: [seat61-bikes, dsb-terms]
+
+    snalltaget:
+      name: "Snälltåget"
+      operator: "Snälltåget"
+      trains: "No assembled bicycles on the night trains or Malmö–Stockholm. Only on the Malmö–Storlien train, in summer and autumn; the number of spaces is not known."
+      ticket: "199 kr (ECF 2025)."
+      reservation: "< to be checked >"
+      folding: "< to be checked >"
+      packed: "< to be checked >"
+      special: "< to be checked >"
+      buy: "Online."
+      status: "ECF's 2025 report only."
+      checked: 2026-12-29
+      src: [ecf]

@@ -39,6 +39,7 @@ data/nearby.yaml      towns a short hop from a place on the map (Versailles, Pis
 data/fares.yaml       the trip planner's prices: Interrail passes, reservation-fee rules, separate tickets, hotel night (D-75 – D-78)
 data/fares_rates.yaml separate-ticket prices per km by country, from Greenpeace's 2025 fare survey (fares_from_greenpeace.py, D-76)
 data/dogs.yaml        taking a dog on trains: the rules by country and for international trains – the master copy of the blog page (IDEA-39, D-92)
+data/bikes.yaml       taking a bicycle on trains: the same for bicycles, 36 countries and 13 international trains (IDEA-40, D-93)
 data/us/              the USA and Canada network (D-67): its own places.yaml, legs.yaml (written by gtfs_import.py), basemap, guide
 data/i18n/trip/       the trip planner's texts per language (D-79)
 data/wiki/            city texts per language from Wikivoyage / Wikipedia (CC BY-SA, written by fetch_wiki.py), Wikidata items, overrides.yaml
@@ -74,6 +75,7 @@ src/router_data.py    the network as the browser reads it (out/site/router-data.
 src/page_common.js    what the map pages and the trip planner share: bahn.de link, calendar file, visitor count (FIX-28)
 src/make_trip.py      the trip planner page (out/site/trip.html, wiki-<lang>.json) from src/trip_template.html; build.py runs it
 src/make_dogs.py      the "dogs on trains" page for the blog (out/dogs-page.html) from data/dogs.yaml; run by hand, pasted into Blogger
+src/make_bikes.py     the "bicycles on trains" page for the blog (out/bikes-page.html) from data/bikes.yaml, with make_dogs.py's code
 src/trip_parse.js     the trip planner's sentence reader ("From Stockholm to Vienna, Trieste and Rome and back")
 src/fares.js          the trip planner's prices: pass or separate tickets, travel days, the cheapest route
 trip.py               the trip planner from the command line (python3 trip.py Stockholm Paris:2 Milan Stockholm --cheapest)
@@ -529,6 +531,22 @@ made from the entry's key in dogs.yaml, so a renamed key breaks links that peopl
 starting point was [The Man in Seat 61](https://www.seat61.com/dogs-by-train.htm), credited on the page.
 The texts are our own wording (CONTRIBUTING.md: no texts copied from other sites). They are still typed
 from outside, so the page escapes every one of them and takes only `https://` links (tests, as D-47).
+
+## Bicycles on trains
+
+The same for bicycles (IDEA-40, D-93). `data/bikes.yaml` says, for 36 countries and 13 international trains,
+which trains carry bicycles, what the bicycle ticket costs, whether a space must be reserved, the limits
+(rush hours, size, weight), what holds for folding, packed and special bicycles, and where to buy. It
+started from Seat61's guide and the European Cyclists' Federation's report *Cyclists Love Trains 2025*,
+which rates long-distance trains only; each entry's `status` says what it rests on.
+
+```
+python3 src/make_bikes.py                # checks the file, then writes out/bikes-page.html
+python3 -m unittest tests.test_bikes
+```
+
+The page is made by the code of the dogs page (`src/make_dogs.py`), so what is said above about changing
+the file, pasting into Blogger, anchors and safety holds here too.
 
 ## Licence
 

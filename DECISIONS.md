@@ -100,6 +100,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-90 | Combining saved trips into one journey | 28.12.2026 | Accepted |
 | D-91 | The Eurostar check-in only for trains to or from Great Britain | 29.12.2026 | Accepted |
 | D-92 | Dog rules as data: data/dogs.yaml, and a blog page made from it | 29.12.2026 | Accepted |
+| D-93 | Bicycle rules as data: data/bikes.yaml, its page made by the dogs page's code | 29.12.2026 | Accepted |
 
 ---
 
@@ -2241,6 +2242,45 @@ texts from other sites); the rules are the railways'.
 - The texts are typed from other people's pages: `check()` refuses a file with a missing field, an unknown
   source or a link that is not https, and the page escapes every text (25 tests; as D-47).
 - Not in the trip planner. A dog note per country there would be a new idea.
+
+## D-93 Bicycle rules as data: data/bikes.yaml, its page made by the dogs page's code
+**Date:** 29.12.2026 · **Status:** Accepted
+
+**Context.** After the dogs page (D-92) Matti asked for the same for bicycles (29.12.2026): a table by
+country – which trains take bicycles; folding, ordinary and packed bicycles; whether a ticket is needed,
+what it costs, where to buy it – as a YAML file and a script that makes a page for the blog. The starting
+points, named by Matti: Seat61's page (seat61.com/bike-by-train.htm) and the European Cyclists'
+Federation's report *Cyclists Love Trains 2025* (results by operator from p. 57). Nothing guessed: what is
+not known is `< to be checked >` (Matti).
+
+**Decision.**
+- `data/bikes.yaml` is the master copy, built as `data/dogs.yaml` is: a `sources` table, entries by
+  country and by international train, each with `status`, `checked` and `src`.
+- The fields: operator; trains that take bicycles; night trains; ticket and price; reservation of a
+  space; limits (rush hours, size, weight, groups); folding bicycle; packed bicycle; e-bikes, tandems,
+  cargo bikes and trailers; where to buy. Claude's proposal – reservation, limits, night trains and
+  special bicycles are not in Matti's list; Matti, 29.12.2026: "The fields are fine."
+- A country is in the file when one of the two starting points says something about it: 36 countries
+  and 13 international trains on 29.12.2026.
+- `src/make_bikes.py` makes `out/bikes-page.html` with the code of `src/make_dogs.py`, whose `page()` and
+  `build()` now take the words above the contents box and the file's name (Claude's proposal, committed
+  at Matti's word on 29.12.2026).
+
+**Why.** With a bicycle it is usually the space, not the ticket, that runs out, and the rush hours that
+stop you: hence the two added fields. One place checks a file and escapes its texts (D-47); two copies
+would have to be kept alike by hand. ECF's scores, and its counts of languages and booking channels, are
+left out: they rate a railway, they are not rules.
+
+**Consequences.**
+- ECF rates long-distance trains only, so regional trains are often `< to be checked >`: 224 marks on
+  29.12.2026, 176 of them whole cells.
+- Most entries rest on ECF's report (June 2025) and on Seat61 alone. The railways' own pages were read
+  for Finland, Germany and the Netherlands, and as search excerpts for Belgium and Denmark. All of it was
+  read through Claude's page reader, which answers with a summary and not the page's text; where the
+  sources disagree, the entry says so.
+- Prices change every year; nothing here watches them (as D-92).
+- A third topic would be a third small file like `src/make_bikes.py`; `make_dogs.py` would then deserve
+  a neutral name.
 
 ## Template for a new decision
 

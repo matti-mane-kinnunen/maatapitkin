@@ -69,6 +69,7 @@ The [README](README.md) explains what each file does and how journeys are built.
 | A city's description | `data/wiki/overrides.yaml` – the other files in `data/wiki/` are fetched automatically |
 | Interrail prices and reservation fees | `data/fares.yaml` |
 | Rules for taking a dog on trains (the page on the blog) | `data/dogs.yaml` – its first lines say how |
+| Rules for taking a bicycle on trains (the page on the blog) | `data/bikes.yaml` – its first lines say how |
 
 ### Good first code tasks
 
