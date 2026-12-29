@@ -11,6 +11,7 @@ Klimatsmart semester). Electric trains between two Nordic places use rail_nordic
 from __future__ import annotations
 
 from geo import km_places
+from journeys import is_eurostar
 
 
 class CO2:
@@ -31,8 +32,7 @@ class CO2:
             a, b = self.places.get(leg.frm) or {}, self.places.get(leg.to) or {}
             if a.get("country") in nordic and b.get("country") in nordic:
                 return f["rail_nordic"]
-        svc = str(leg.service or "").upper().replace(" ", "")
-        if svc.startswith(("EST", "EUROSTAR")) and "international_rail" in f:
+        if is_eurostar(leg.service) and "international_rail" in f:
             return f["international_rail"]         # Eurostar, when the source has its own figure
         if "rail_diesel" in f:                     # US: diesel, except between two places on electrified lines (D-67)
             el = set(self.cfg.get("electric_places") or [])

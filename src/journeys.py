@@ -57,6 +57,16 @@ def norm_service(s: str) -> str:
     return re.sub(r"\s+", "", str(s or "")).upper()
 
 
+EUROSTAR_RE = re.compile(r"(EST(?![A-Za-z])|EUROSTAR)", re.I)
+
+
+def is_eurostar(service) -> bool:
+    """A Eurostar by its name: "EST 9010", "EST GBSPX", "Eurostar". A name that only begins with ES is
+    not one: European Sleeper's trains are "ES 452", a Lapland bus "Eskelisen 11:45" (29.12.2026).
+    The same rule in router.js (isEurostar); the check-in, the CO2 figure and the method text use it."""
+    return bool(EUROSTAR_RE.match(str(service or "").strip()))
+
+
 def overnight(dep: int, duration: int) -> bool:
     """A departure counts as a night service when it runs through 01:00-05:00 and takes at
     least 3 hours (22:11-08:21 yes; 23:13-00:43 no; a 02:35 local train no)."""
@@ -268,7 +278,7 @@ class Router:
             pc = self._place_ct[place] = self._change_times_at(place)
         if nxt.mode == "ferry":                       # a port next to the station may have its own (D-36)
             return pc[0]
-        if norm_service(nxt.service).startswith(("EST", "ES")):
+        if is_eurostar(nxt.service):
             return self.eurostar_checkin
         if (incoming.mode == "bus" or nxt.mode == "bus") and pc[2] is not None:
             return pc[2]                              # Lamy, Maricopa: Amtrak's own bus waits for the train

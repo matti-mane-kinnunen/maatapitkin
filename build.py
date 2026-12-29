@@ -29,7 +29,7 @@ DATA = ROOT / "data"
 OUT = ROOT / "out"
 SITE = OUT / "site"
 sys.path.insert(0, str(ROOT / "src"))
-from journeys import DAY, TZ, Router, fmt_clock, fmt_dur, hm, load, utc_offset  # noqa: E402
+from journeys import DAY, TZ, Router, fmt_clock, fmt_dur, hm, is_eurostar, load, utc_offset  # noqa: E402
 from co2 import CO2  # noqa: E402
 import i18n  # noqa: E402
 
@@ -602,7 +602,7 @@ def routes_markdown(origin: str, version: str, router, routes: list, city_routes
           f"_{version}. Change {router.min_transfer} min (more at some stations)"
           + (f", to or from a bus {router.bus_transfer} min" if router.bus_transfer is not None else "")
           + (f", ferry check-in {router.ferry_checkin} min" if any(l.mode == "ferry" for l in net.legs) else "")
-          + (f", Eurostar {router.eurostar_checkin} min" if any(l.service.upper().startswith(("EST", "ES ")) for l in net.legs) else "")
+          + (f", Eurostar {router.eurostar_checkin} min" if any(is_eurostar(l.service) for l in net.legs) else "")
           + f". A wait past {fmt_clock(router.night_point)} is a hotel stay; no departures before {fmt_clock(router.morning)} after a hotel night. "
           f"Between {fmt_clock(router.quiet[0])} and {fmt_clock(router.quiet[1])} only night trains"
           + (" and ferries" if any(l.mode == "ferry" for l in net.legs) else " and night buses") + " run. "

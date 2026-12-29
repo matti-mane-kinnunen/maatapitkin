@@ -18,7 +18,7 @@ for k,v in names.items():
 pairs=collections.defaultdict(set)   # (a,b) -> kinds
 for l in open('pairs.txt',encoding='utf-8'):
     if l.lstrip().startswith('#') or '->' not in l: continue
-    m=re.match(r'\s*(.+?)\s*->\s*(.+?)\s*:\s*(.*)',l.split('  #')[0])
+    m=re.match(r'\s*(.+?)\s*->\s*(.+?)\s*:\s*(.*)',re.split(r'\s#', l)[0])
     if not m: continue
     a,b,svc=m.groups()
     A,B=key.get(f(a)),key.get(f(b))

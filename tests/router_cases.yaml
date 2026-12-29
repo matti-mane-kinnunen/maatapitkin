@@ -109,6 +109,29 @@
     - {from: B, to: C, dep: "11:01", arr: "13:20", service: EST 9012}
   expect: ["day 1 13:20", 1, 0]
 
+# Only a Eurostar gets the check-in: European Sleeper's trains are "ES 452" and a Lapland bus is
+# "Eskelisen 11:45" - a name beginning with ES is not enough (Gemini's review, 29.12.2026)
+- name: European Sleeper (ES 452) is not a Eurostar - the ordinary change time
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T}
+    - {from: B, to: C, dep: "10:45", arr: "13:00", service: ES 452}
+    - {from: B, to: C, dep: "11:01", arr: "13:20", service: EST 9012}
+  expect: ["day 1 13:00", 1, 0]
+
+- name: a bus called Eskelisen is not a Eurostar - the ordinary change time
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T}
+    - {from: B, to: C, dep: "10:45", arr: "13:00", service: "Eskelisen 10:45", mode: bus}
+    - {from: B, to: C, dep: "11:01", arr: "13:20", service: EST 9012}
+  expect: ["day 1 13:00", 1, 0]
+
+- name: a train named Eurostar gets the check-in too
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T}
+    - {from: B, to: C, dep: "10:45", arr: "13:00", service: Eurostar}
+    - {from: B, to: C, dep: "11:01", arr: "13:20", service: EST GBSPX}
+  expect: ["day 1 13:20", 1, 0]
+
 - name: an overnight wait is a hotel night
   legs:
     - {from: A, to: B, dep: "18:00", arr: "21:00", service: T}

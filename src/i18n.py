@@ -9,16 +9,21 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-LOCALES = {"en": "en-GB", "fi": "fi-FI", "sv": "sv-SE", "da": "da-DK", "de": "de-DE"}
+LOCALES = {"en": "en-GB", "fi": "fi-FI", "sv": "sv-SE", "da": "da-DK", "de": "de-DE", "fr": "fr-FR", "it": "it-IT"}
 
 
 def texts(lang: str = "en") -> dict:
     """All texts for `lang`; anything missing comes from English."""
     d = yaml.safe_load((ROOT / "data" / "i18n" / "en.yaml").read_text(encoding="utf-8")) or {}
     f = ROOT / "data" / "i18n" / f"{lang}.yaml"
-    if lang != "en" and f.exists():
-        d.update({k: v for k, v in (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).items() if v is not None})
-    d.setdefault("_locale", LOCALES.get(lang, "en-GB"))
+    if lang != "en":
+        own = {k: v for k, v in (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).items() if v is not None} if f.exists() else {}
+        d.update(own)
+        # the locale is not a text to borrow from English: a language file without `_locale` would get
+        # English plural rules (the page: Intl.PluralRules) - then the language's own (29.12.2026)
+        if f.exists() and "_locale" not in own:
+            d["_locale"] = LOCALES.get(lang, lang)
+    d.setdefault("_locale", "en-GB")
     d["_lang"] = lang
     return d
 

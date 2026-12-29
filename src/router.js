@@ -18,6 +18,9 @@ const mod = (a, b) => { const r = a % b; return r < 0 ? r + b : r; };
 const hm = s => { const [h, m] = String(s).trim().split(":"); return parseInt(h, 10) * 60 + parseInt(m, 10); };
 const clock = t => { t = mod(t, DAY); return String(fdiv(t, 60)).padStart(2, "0") + ":" + String(t % 60).padStart(2, "0"); };
 const normService = s => String(s || "").replace(/\s+/g, "").toUpperCase();
+// A Eurostar by its name ("EST 9010", "EST GBSPX", "Eurostar"). A name that only begins with ES is not one:
+// European Sleeper's trains are "ES 452", a Lapland bus "Eskelisen 11:45" (journeys.py is_eurostar)
+const isEurostar = s => /^(EST(?![A-Za-z])|EUROSTAR)/i.test(String(s || "").trim());
 const dayNum = iso => { const [y, m, d] = String(iso).split("-").map(Number); return Date.UTC(y, m - 1, d) / 864e5; };
 const isoOf = dn => new Date(dn * 864e5).toISOString().slice(0, 10);
 const weekday = dn => mod(dn + 3, 7);                     // Monday 0, as Python's date.weekday()
@@ -88,7 +91,7 @@ function loadNetwork(data) {
                 highlight: g.h || null, note: g.n || null, issue: g.is || null, checked: g.c || "" });
   for (const l of legs) {                        // worked out once: the router asks for these all the time
     l.ns = normService(l.service);
-    l.eurostar = l.ns.startsWith("EST") || l.ns.startsWith("ES");
+    l.eurostar = isEurostar(l.service);
   }
   return { places: data.places, settings: data.settings || {}, tz: data.tz || {}, legs };
 }
@@ -413,8 +416,7 @@ function co2(net, legs, origin, dest) {
       const a = P[l.frm] || {}, b = P[l.to] || {};
       if (nordic.has(a.country) && nordic.has(b.country)) return f.rail_nordic;
     }
-    const svc = String(l.service || "").toUpperCase().replace(/ /g, "");
-    if ((svc.startsWith("EST") || svc.startsWith("EUROSTAR")) && "international_rail" in f) return f.international_rail;
+    if (isEurostar(l.service) && "international_rail" in f) return f.international_rail;
     if ("rail_diesel" in f) {        // US: diesel, except between two places on electrified lines (D-67)
       const el = new Set(cfg.electric_places || []);
       if (!(el.has(l.frm) && el.has(l.to))) return f.rail_diesel;

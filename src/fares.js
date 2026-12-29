@@ -107,7 +107,9 @@ function analyse(steps, places, cfg, startDay, residence, today = null, travelle
     let lastIn = -1;
     legs.forEach((l, i) => { if (l.cover === "pass" && C(l)[0] !== residence) lastIn = i; });
     const homeLegs = legs.filter(l => l.cover === "pass" && l.home);
-    if (homeLegs.length && firstOut < 0) {
+    // no pass train with an end abroad: the whole trip is at home. (firstOut < 0 alone is also a one-way
+    // trip that ends at home, Paris - Mannheim - Berlin: that is the journey back, the branch below)
+    if (homeLegs.length && firstOut < 0 && lastIn < 0) {
       homeLegs.forEach(l => { l.cover = "separate"; });
       notes.push(`The whole trip is in your country of residence (${residence}), where an Interrail Global Pass doesn't apply.`); noteKeys.push({ k: "note_home_only", res: residence });
     } else if (homeLegs.length) {

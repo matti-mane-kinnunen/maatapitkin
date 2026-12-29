@@ -246,6 +246,51 @@
   separate_only: [[B, C]]
   notes: [note_home_long]
 
+# A one-way trip that ends in the country of residence (Gemini's review, 29.12.2026: Paris - Mannheim -
+# Berlin for someone living in Germany was called "the whole trip is in your country"): it is the
+# journey back, so the pass covers its one day; and a one-way trip out of the country likewise
+- name: fares - a one-way trip that ends at home is the journey back - covered, no notes
+  places: {A: {country: FR}, B: {country: DE}, C: {country: DE}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "10:30", arr: "12:00", service: T2}
+  stops: [[B, 0]]
+  end: C
+  residence: DE
+  fares: *toy
+  departures: ["day 1 08:00", "day 1 10:30"]
+  pass_days: ["day 1"]
+  separate_only: []
+  notes: []
+
+- name: fares - a one-way trip home over two days - the pass covers the day of crossing the border
+  places: {A: {country: FR}, B: {country: DE}, C: {country: DE}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "09:00", arr: "11:00", service: T2}
+  stops: [[B, 1]]
+  end: C
+  residence: DE
+  fares: *toy
+  departures: ["day 1 08:00", "day 2 09:00"]
+  pass_days: ["day 1"]
+  separate_only: [[B, C]]
+  notes: [note_home_long]
+
+- name: fares - a one-way trip out of the home country is the journey out - covered, no notes
+  places: {A: {country: DE}, B: {country: DE}, C: {country: FR}}
+  legs:
+    - {from: A, to: B, dep: "08:00", arr: "10:00", service: T1}
+    - {from: B, to: C, dep: "10:30", arr: "12:00", service: T2}
+  stops: [[B, 0]]
+  end: C
+  residence: DE
+  fares: *toy
+  departures: ["day 1 08:00", "day 1 10:30"]
+  pass_days: ["day 1"]
+  separate_only: []
+  notes: []
+
 # Separate tickets from country rates (data/fares_rates.yaml-like `rates`): domestic inside a
 # country, the mean of the two countries' cross-border rates across a border, else the region's,
 # else all routes'; legs leaving within soon_days of today x soon_factor.
