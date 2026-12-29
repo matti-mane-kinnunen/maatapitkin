@@ -40,6 +40,14 @@ sources:
   sj-luggage:         {label: "sj.se – bagageregler", url: "https://www.sj.se/om-sj/regler-och-villkor/bagageregler"}
   vr-bikes-fi:        {label: "vr.fi – polkupyörän kuljetus junassa", url: "https://www.vr.fi/palvelut-junassa/polkupyoran-kuljetus-junassa"}
   cp-bikes:           {label: "cp.pt – bikes and scooters", url: "https://www.cp.pt/info/en/w/bikes-and-scooters"}
+  sz-bikes:           {label: "potniski.sz.si – bike on the train", url: "https://potniski.sz.si/en/useful-information/take-your-bike-on-the-train/"}
+  hellenic-bikes:     {label: "hellenictrain.gr – bicycle transport", url: "https://www.hellenictrain.gr/en/plan-your-trip/bicycle-transport/"}
+  irishrail-bikes:    {label: "irishrail.ie – bicycles", url: "https://www.irishrail.ie/en-ie/travel-information/bicycle-information-for-rail-travel"}
+  bdz-bikes:          {label: "bdz.bg – transportation of bicycles", url: "https://www.bdz.bg/en/a/transportation-of-bicycles"}
+  hzpp-bikes-int:     {label: "hzpp.hr – bicycles, international", url: "https://www.hzpp.hr/en/international/bicycle-transport"}
+  cfl-blog:           {label: "blogcfl.lu – abroad by bike and train", url: "https://blogcfl.lu/en/discover/goodplan/how-to-travel-abroad-by-bike-and-by-train"}
+  mav-bikes:          {label: "mavcsoport.hu – domestic bicycle transport", url: "https://www.mavcsoport.hu/en/mav-szemelyszallitas/domestic-travels/domestic-bicycle-transport"}
+  nationalrail-bikes: {label: "nationalrail.co.uk – bicycles", url: "https://www.nationalrail.co.uk/on-the-train/train-travel-with-bicycles/"}
 
 countries:
   title: "By country"
@@ -123,31 +131,31 @@ countries:
       operator: "BDZ"
       trains: "All long-distance trains; the number of spaces is not published (\"a few\", says customer service)."
       night_trains: "All night trains, 4–8 spaces. The Sofia–Istanbul express, run with TCDD: none."
-      ticket: "2 leva (about €1) on BDZ's English pages, 3 leva on its Bulgarian pages (ECF 2025). Today's price: < to be checked >"
+      ticket: "3 leva (€1.53), paid when you buy your ticket at a ticket desk."
       reservation: "< to be checked >"
       limits: "Groups are carried if announced in advance."
       folding: "< to be checked >"
       packed: "< to be checked >"
       special: "< to be checked >"
       buy: "Ticket offices only."
-      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      status: "BDZ's page as quoted by Matti (29.12.2026), not read by Claude; ECF's 2025 report."
       checked: 2026-12-29
-      src: [ecf]
+      src: [bdz-bikes, ecf]
 
     Croatia:
       operator: "HŽPP"
       trains: "Fewer than half of the InterCity trains (43 %): 22 of 51 trains have 10 spaces."
       night_trains: "All four night trains, 10 spaces each."
-      ticket: "€1.99 (ECF 2025)."
-      reservation: "< to be checked >"
-      limits: "Groups are carried if announced in advance."
+      ticket: "Domestic: €1.99 (ECF 2025). To Slovenia and Hungary: bicycle ticket €5 one way (HŽPP, price as of 10.9.2026); other international routes vary."
+      reservation: "International trains: a bicycle reservation of €3.50 where seat reservation is compulsory. Domestic: < to be checked >"
+      limits: "One bicycle per passenger, on the train you travel on. International trains that take bicycles carry a bicycle symbol in the timetable. Groups are carried if announced in advance (ECF 2025)."
       folding: "< to be checked >"
       packed: "< to be checked >"
       special: "< to be checked >"
       buy: "Online, ticket offices, on the train."
-      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      status: "HŽPP's page on international trains as quoted by Matti (29.12.2026), not read by Claude; ECF's 2025 report. Its domestic page was not read."
       checked: 2026-12-29
-      src: [ecf]
+      src: [hzpp-bikes-int, ecf]
 
     Czechia:
       operator: "České dráhy (ČD); Leo Express; RegioJet"
@@ -256,48 +264,48 @@ countries:
 
     Greece:
       operator: "Hellenic Train"
-      trains: "All InterCity trains, 5 spaces."
+      trains: "InterCity trains IC50, IC51, IC56 and IC57 (Athens–Thessaloniki) and trains 520 and 521 (Athens–Lianokladi): 5 bicycles per train. Non-electric bicycles only."
       night_trains: "ECF's report lists no night trains for this operator."
-      ticket: "€5 (ECF 2025)."
+      ticket: "€5 per bicycle; you need your own ticket for the same train."
       reservation: "< to be checked >"
       limits: "< to be checked >"
       folding: "< to be checked >"
       packed: "< to be checked >"
-      special: "< to be checked >"
-      buy: "Ticket offices, on the train."
-      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      special: "E-bikes are not carried. Others: < to be checked >"
+      buy: "Station ticket offices (Hellenic Train); ECF 2025 also says on the train."
+      status: "Hellenic Train's page (from Matti) read by Claude as a summary made by its page reader, not the page's own text; ECF's 2025 report."
       checked: 2026-12-29
-      src: [ecf]
+      src: [hellenic-bikes, ecf]
 
     Hungary:
       operator: "MÁV-START"
-      trains: "Most InterCity and express trains: 6–32 spaces by line, the most to Lake Balaton in summer; some trains have none. Also on buses that replace trains."
+      trains: "Almost every train, unless a symbol in the timetable forbids it. A bicycle symbol means a bicycle carriage or area; without one, 2 bicycles each by the doors of the first and the last 2nd-class carriage. ECF 2025: 6–32 spaces by line. Also on buses that replace trains."
       night_trains: "Only one of the seven night trains (the Retro Istria Express); the number of spaces is not published."
-      ticket: "Bicycle ticket 500 Ft (ECF 2025)."
+      ticket: "Bicycle ticket 500 Ft (ECF 2025); MÁV's page gave Matti no price: < to be checked >"
       reservation: "100–990 Ft (ECF 2025). On which trains it is compulsory: < to be checked >"
       limits: "Groups are carried if announced in advance."
-      folding: "< to be checked >"
+      folding: "Free: folded bicycles of up to 20 inches, and small-wheeled bicycles under 16 inches."
       packed: "< to be checked >"
-      special: "Tandems, trailers and cargo bikes are carried (ECF 2025). E-bikes: < to be checked >"
+      special: "Tandems, trailers and cargo bikes: only on trains with a bicycle carriage. E-bikes: < to be checked >"
       buy: "MÁV's app and website, ticket offices, ticket machines."
-      status: "ECF's 2025 report only, here from MÁV's website alone (MÁV did not answer ECF's survey). Seat61 has only a traveller's report on the Budapest–Berlin train."
+      status: "MÁV's page as quoted by Matti (29.12.2026), not read by Claude; ECF's 2025 report."
       checked: 2026-12-29
-      src: [ecf]
+      src: [mav-bikes, ecf]
 
     Ireland:
       operator: "Iarnród Éireann (Irish Rail)"
-      trains: "All InterCity trains: 12 spaces Dublin–Cork and Dublin–Belfast, 2–6 on the others."
+      trains: "All InterCity trains: 12 spaces Dublin–Cork and Dublin–Belfast, 2–6 on the others (ECF 2025). DART and Commuter trains outside the rush hours."
       night_trains: "ECF's report lists no night trains for this operator."
-      ticket: "Free (ECF 2025)."
-      reservation: "Booked online only (ECF 2025). Whether it is compulsory: < to be checked >"
-      limits: "< to be checked >"
+      ticket: "DART and Commuter: free off-peak. InterCity: free, says ECF 2025; Irish Rail's page gave Matti no price: < to be checked >"
+      reservation: "InterCity: the bicycle space must be booked (online only, says ECF 2025)."
+      limits: "DART and Commuter: off-peak only. The hours: < to be checked >"
       folding: "< to be checked >"
       packed: "< to be checked >"
       special: "< to be checked >"
       buy: "Online only."
-      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      status: "Irish Rail's page as quoted by Matti (29.12.2026), not read by Claude; ECF's 2025 report."
       checked: 2026-12-29
-      src: [ecf]
+      src: [irishrail-bikes, ecf]
 
     Italy:
       operator: "Trenitalia; Italo"
@@ -353,11 +361,11 @@ countries:
       limits: "< to be checked >"
       folding: "< to be checked >"
       packed: "< to be checked >"
-      special: "CFL writes about non-standard bicycles on blogcfl.lu: < to be checked >"
+      special: "All normal bicycles, if there is room; not tandems or tricycles (CFL's blog)."
       buy: "Nothing to buy within Luxembourg."
-      status: "ECF's 2025 report; Seat61 only for the train from Brussels."
+      status: "CFL's blog on taking a bicycle abroad as quoted by Matti (29.12.2026), not read by Claude; ECF's 2025 report. Seat61 only for the train from Brussels."
       checked: 2026-12-29
-      src: [ecf, seat61-bikes]
+      src: [cfl-blog, ecf, seat61-bikes]
 
     Moldova:
       operator: "CFM"
@@ -511,18 +519,18 @@ countries:
 
     Slovenia:
       operator: "SŽ"
-      trains: "About 60 % of the connections (3 of 5 InterCity services), up to 10 spaces."
+      trains: "Trains that take bicycles are shown in SŽ's timetable search. ECF 2025: about 60 % of the connections (3 of 5 InterCity services), up to 10 spaces."
       night_trains: "< to be checked >"
       ticket: "€1.50; an e-bike €3 (ECF 2025)."
       reservation: "< to be checked >"
-      limits: "< to be checked >"
+      limits: "One bicycle or e-bike per person, on the train you travel on; you load it, watch it and unload it yourself."
       folding: "< to be checked >"
       packed: "< to be checked >"
       special: "E-bikes: yes, at €3. Trailers are carried (ECF 2025)."
       buy: "On the train, in cash only (ECF 2025)."
-      status: "ECF's 2025 report only: it rates long-distance trains, from the operator's website, its customer service and a survey. Not in Seat61's guide."
+      status: "SŽ's page as quoted by Matti (29.12.2026), not read by Claude; ECF's 2025 report."
       checked: 2026-12-29
-      src: [ecf]
+      src: [sz-bikes, ecf]
 
     Spain:
       operator: "Renfe; iryo; OUIGO España"
@@ -591,13 +599,13 @@ countries:
       ticket: "Free on every operator ECF rated."
       reservation: "Needed on some trains (Seat61). Caledonian Sleeper: required. Avanti West Coast and Grand Central: the bicycle reservation must be printed (ECF 2025). Chiltern, Southeastern, Southern, Translink: none possible or needed. The others: < to be checked >"
       limits: "Not in the Monday–Friday rush hours around London and other big cities (Seat61); ECF names Chiltern, Great Western, East Midlands, Greater Anglia, Southeastern, Southern, Translink and Transport for Wales. At most 180 cm: Caledonian Sleeper (handlebars turned), Hull Trains, ScotRail."
-      folding: "Counts as luggage; best in a cover (Seat61)."
+      folding: "Welcome on all trains at no extra cost; a few services add requirements of their own (National Rail)."
       packed: "< to be checked >"
       special: "Tandems: only on 4 or 5 of more than 20 operators (Seat61); ECF names Avanti West Coast, Greater Anglia and ScotRail."
       buy: "< to be checked >"
-      status: "ECF's 2025 report (16 operators, one line each) and Seat61. No operator's own page read."
+      status: "National Rail's page as quoted by Matti (29.12.2026), not read by Claude; ECF's 2025 report (16 operators, one line each); Seat61. No single operator's page read."
       checked: 2026-12-29
-      src: [ecf, seat61-bikes]
+      src: [nationalrail-bikes, ecf, seat61-bikes]
 
 international:
   title: "International trains"
