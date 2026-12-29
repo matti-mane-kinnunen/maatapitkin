@@ -48,6 +48,7 @@ sources:
   cfl-blog:           {label: "blogcfl.lu – abroad by bike and train", url: "https://blogcfl.lu/en/discover/goodplan/how-to-travel-abroad-by-bike-and-by-train"}
   mav-bikes:          {label: "mavcsoport.hu – domestic bicycle transport", url: "https://www.mavcsoport.hu/en/mav-szemelyszallitas/domestic-travels/domestic-bicycle-transport"}
   nationalrail-bikes: {label: "nationalrail.co.uk – bicycles", url: "https://www.nationalrail.co.uk/on-the-train/train-travel-with-bicycles/"}
+  elron-faq:          {label: "elron.ee – frequently asked questions", url: "https://elron.ee/en/uldinfo/korduma-kippuvad-kusimused"}
 
 countries:
   title: "By country"
@@ -196,11 +197,11 @@ countries:
       limits: "< to be checked >"
       folding: "No bicycle ticket for a folding bicycle that is packed."
       packed: "< to be checked >"
-      special: "< to be checked >"
+      special: "E-bikes and electric scooters: yes, in carriage C (folded, anywhere on the train); no riding and no charging on board. Tandems, trailers, cargo bikes: < to be checked >"
       buy: "Elron's website, or the staff on the train."
-      status: "Elron's page as a screenshot from Matti (29.12.2026), read by Claude from the picture; ECF's 2025 report. Elron's page is not linked yet; the citybike.ee article Matti named was not read."
+      status: "Elron's bicycle-ticket page as a screenshot from Matti (29.12.2026), read by Claude from the picture; Elron's FAQ (from Matti) read by Claude as a summary made by its page reader; ECF's 2025 report. The page of the screenshot is not linked yet; the citybike.ee article Matti named was not read."
       checked: 2026-12-29
-      src: [ecf]
+      src: [elron-faq, ecf]
 
     Finland:
       operator: "VR"
