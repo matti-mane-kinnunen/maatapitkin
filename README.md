@@ -38,6 +38,7 @@ data/names.yaml       place names in each map's language (Tukholma, Köpenhamn, 
 data/nearby.yaml      towns a short hop from a place on the map (Versailles, Pisa …): shown, searched, not routed (IDEA-24, D-64)
 data/fares.yaml       the trip planner's prices: Interrail passes, reservation-fee rules, separate tickets, hotel night (D-75 – D-78)
 data/fares_rates.yaml separate-ticket prices per km by country, from Greenpeace's 2025 fare survey (fares_from_greenpeace.py, D-76)
+data/dogs.yaml        taking a dog on trains: the rules by country and for international trains – the master copy of the blog page (IDEA-39, D-92)
 data/us/              the USA and Canada network (D-67): its own places.yaml, legs.yaml (written by gtfs_import.py), basemap, guide
 data/i18n/trip/       the trip planner's texts per language (D-79)
 data/wiki/            city texts per language from Wikivoyage / Wikipedia (CC BY-SA, written by fetch_wiki.py), Wikidata items, overrides.yaml
@@ -72,6 +73,7 @@ src/router.js         the same router in JavaScript, for the map's own settings 
 src/router_data.py    the network as the browser reads it (out/site/router-data.js)
 src/page_common.js    what the map pages and the trip planner share: bahn.de link, calendar file, visitor count (FIX-28)
 src/make_trip.py      the trip planner page (out/site/trip.html, wiki-<lang>.json) from src/trip_template.html; build.py runs it
+src/make_dogs.py      the "dogs on trains" page for the blog (out/dogs-page.html) from data/dogs.yaml; run by hand, pasted into Blogger
 src/trip_parse.js     the trip planner's sentence reader ("From Stockholm to Vienna, Trieste and Rome and back")
 src/fares.js          the trip planner's prices: pass or separate tickets, travel days, the cheapest route
 trip.py               the trip planner from the command line (python3 trip.py Stockholm Paris:2 Milan Stockholm --cheapest)
@@ -496,6 +498,37 @@ fetched one and is never overwritten.
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); each carries its article link, shown
 under the text, and `data/wiki/` is under that licence, not the repository's. They are third-party data:
 the page sets them as plain text, never as HTML, and no workflow passes them to a shell (D-47).
+
+## Dogs on trains
+
+A page on the blog, not on this site: what it takes to bring a dog on trains in 17 countries and on 14
+international trains – which trains take dogs, what counts as a small dog, what the ticket costs and where
+to buy it (IDEA-39, D-92). `data/dogs.yaml` is the master copy; the page is made from it and pasted into
+Blogger by hand. Nothing here runs by itself and nobody watches the railways' pages: the file is as good
+as its last check, and each entry says when that was.
+
+**Changing it.** Edit `data/dogs.yaml`; its first lines say how. What nobody has checked stays
+`< to be checked >` – never a guess. Say in `status` what was read, and change the entry's `checked` date. Then:
+
+```
+python3 src/make_dogs.py                 # checks the file, then writes out/dogs-page.html
+python3 -m unittest tests.test_dogs
+```
+
+**Into the blog.** In Blogger open the page, switch to *HTML view*, replace everything there with the
+contents of `out/dogs-page.html` and publish from that view. The file is one long line of plain ASCII on
+purpose: Blogger has turned line breaks in pasted HTML into blank space above tables. Going back to
+*Compose view* has been reported to break links inside a page, so click one link in the contents box after
+publishing. (Both reports are old – 2009 and 2015 – and were not tried on today's editor.)
+
+**Links to the page** end in an entry's anchor: `…/p/<the page>.html#france`, `#nightjet`. The anchor is
+made from the entry's key in dogs.yaml, so a renamed key breaks links that people have shared;
+`tests/test_dogs.py` lists the anchors that are out there and fails when one goes missing.
+
+**Sources and safety.** The rules are the railways' own, each entry linking the pages it rests on; the
+starting point was [The Man in Seat 61](https://www.seat61.com/dogs-by-train.htm), credited on the page.
+The texts are our own wording (CONTRIBUTING.md: no texts copied from other sites). They are still typed
+from outside, so the page escapes every one of them and takes only `https://` links (tests, as D-47).
 
 ## Licence
 

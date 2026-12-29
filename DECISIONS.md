@@ -99,6 +99,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-89 | A short workflow for the trip planner alone | 28.12.2026 | Accepted |
 | D-90 | Combining saved trips into one journey | 28.12.2026 | Accepted |
 | D-91 | The Eurostar check-in only for trains to or from Great Britain | 29.12.2026 | Accepted |
+| D-92 | Dog rules as data: data/dogs.yaml, and a blog page made from it | 29.12.2026 | Accepted |
 
 ---
 
@@ -2201,6 +2202,45 @@ Without this the maps missed good connections through Köln and Brussels for no 
 - The footer text changed in 7 languages (Claude's translations).
 - tests/router_cases.yaml: 2 new cases (no check-in on the Continent; from Great Britain too), the two
   older Eurostar cases now go to Great Britain; tests/test_journeys.py likewise.
+
+## D-92 Dog rules as data: data/dogs.yaml, and a blog page made from it
+**Date:** 29.12.2026 · **Status:** Accepted
+
+**Context.** What does it take to bring a dog on a train? Matti collected it with Claude on 29.12.2026 for
+17 countries and 14 international trains: which trains, small and large dogs, ticket and price, where to
+buy. The starting point was Seat61's page (seat61.com/dogs-by-train.htm), then each railway's own page;
+whatever could not be checked is marked `< to be checked >`, never guessed (Matti). It was a spreadsheet
+first, then a *page* on the blog – easy to share, and it brings readers to the blog (Matti). Where does the
+information live from now on – a Markdown file in the repository (Matti's question)?
+
+**Decision.**
+- `data/dogs.yaml` is the master copy (D-02) (Matti, 29.12.2026: "YAML is a better choice"). One entry per
+  country or train with the same fields in each, plus `status` (how it was checked), `checked` (when) and
+  `src` (which pages, from a `sources` table).
+- `src/make_dogs.py` makes the blog page from it: `out/dogs-page.html`, not committed, pasted into Blogger
+  by hand. It is not part of the site or of any workflow.
+- New information: Matti tells Claude, and Claude changes the YAML and makes the page again (Matti,
+  29.12.2026). The spreadsheet is not kept up.
+- The spreadsheet's column of what Seat61 says about each country is left behind: not stored and not on the
+  page, which credits and links Seat61 (Claude's proposal).
+
+**Why.** In a Markdown table a country is one very long line, so any change shows as the whole row; in YAML
+a price is one line, with a date beside it. The page, a readable list or a note in the trip planner can all
+be made from one file. The spreadsheet could not stay the master: its export keeps only the first link of a
+cell, so the sources would not survive (seen 29.12.2026). Seat61's wording is theirs (CONTRIBUTING.md: no
+texts from other sites); the rules are the railways'.
+
+**Consequences.**
+- The page on the blog is a copy. It changes only when the HTML is pasted again (README, *Dogs on trains*).
+- A link to the page ends in an anchor made from the entry's key (`#france`, `#nightjet`): renaming a key
+  breaks links people have shared. `tests/test_dogs.py` lists the anchors that are out there.
+- The page made from the YAML is the page made from the spreadsheet, except that two links to one address
+  now have the same words (checked 29.12.2026; 327 cells read back equal).
+- 76 details were `< to be checked >` on 29.12.2026 (all of Greece; SJ's and NS's own pages were not read).
+  Prices are those read that day – the NS one is from its 2026 list. Nothing checks the railways' pages by itself.
+- The texts are typed from other people's pages: `check()` refuses a file with a missing field, an unknown
+  source or a link that is not https, and the page escapes every text (25 tests; as D-47).
+- Not in the trip planner. A dog note per country there would be a new idea.
 
 ## Template for a new decision
 

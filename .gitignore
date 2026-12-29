@@ -12,6 +12,8 @@ check.md
 out/network-*.json
 .cache/
 out/parts/
+# the "dogs on trains" page for the blog (src/make_dogs.py): pasted into Blogger, not kept here
+out/dogs-page.html
 
 # Local experiments (timetable_kit run, venv, downloads) - not part of the project
 /Amtrak/
