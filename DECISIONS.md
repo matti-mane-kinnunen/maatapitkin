@@ -1911,6 +1911,34 @@ git: commit a45a4b9 "Lookup: count what Transitous says about bikes and seat res
 reservation field could later be used to check fares.yaml (trains marked compulsory but given no fee
 by our rules) - not done now.
 
+**Update 30.12.2026 (asked again, now with data/bikes.yaml).** Matti asked whether the rules by train
+type in `data/bikes.yaml` (D-93) could give the legs a `bicycles: yes/no` and trip.html a "bicycles
+allowed" filter. Tested without changing anything: `Claude outputs/bike_filter_test.py` sorts every train
+departure by country and train name with a draft rule table read from bikes.yaml (main `3e32640`; a quick
+reading, not checked rule by rule) and routes from Helsinki and Berlin to every capital (Monday 11.1.2027).
+- Of 27,063 train departures: yes 24 %, most trains 25 %, some trains of the type 35 %, no 11 %, not to be
+  told from the name 4.5 %. The "some" are mostly ICE (7,045 departures): bikes.yaml says about 55 % of
+  the ICE services, by the kind of ICE, and legs.yaml says only "ICE". Not to be told: Swedish trains
+  named by a number only (SJ or Norrtåg), "RJ" in Czechia (RegioJet or ČD's railjet).
+- As a filter it either breaks the planner or hardly filters. Only yes/most trains: 36 of 48 capitals are
+  reached from Helsinki, 32 of them over 12 hours slower (Helsinki - Paris 195 h, by way of Ireland). Only
+  the "no" trains removed: 44 are reached, and 40 of those journeys still ride a "some" or unknown train
+  or a bus. From Berlin: 36 and 23; 44 and 40.
+- legs.yaml holds the fastest trains; with a bicycle one often takes slower ones, and most of those are
+  not in it. bikes.yaml has no rules for ferries and buses.
+
+Matti, 30.12.2026: the bicycle data is still too patchy - "The promise is to give exact routes and times.
+With the current data we cannot really do that." The decision stands. Instead the trip planner's intro
+links to the bicycle and dog pages on the blog (D-92, D-93): a link, no filter and no promise.
+
+What would change it: "bicycles allowed" per train in the timetable feeds (the feed publishers' matter
+more than Transitous'), and slower trains in legs.yaml. For later: Transitous' answer names the operator
+(an agency name, in MOTIS's API description - not checked against a live answer) and the train number.
+The lookups never read the operator (`label()` in src/transitous.py reads the display name and the
+route's and the trip's short names), and they drop the number where an entry holds a day's departures
+(`service_type()` in add_leg.py: "ICE 27 ICE 1027" becomes "ICE"). Keeping the operator would tell SJ from
+Norrtåg and RegioJet from ČD. Which kind of ICE runs is in no field.
+
 ## D-81 The timetable lookup skips holiday weeks
 **Date:** 17.12.2026 · **Status:** Accepted
 

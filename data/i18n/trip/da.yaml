@@ -2,7 +2,7 @@
 page_title: "Rejseplanlægger for tog, færge og bus uden AI – Maata pitkin"
 lang_aria: "Sprog"
 h1: "Rejseplanlægger for tog, færge og bus uden AI"
-sub_html: 'Sig, hvor du gerne vil hen – få en togrejse gennem Europa og et groft svar på "<a href="https://interrail.eu" target="_blank" rel="noopener">Interrail-pas</a> eller separate billetter?". En skitse: tjek og book hos tog-, færge- og busselskaberne. <a href="index.html">Se også kortene til togferie</a>'
+sub_html: 'Sig, hvor du gerne vil hen – få en togrejse gennem Europa og et groft svar på "<a href="https://interrail.eu" target="_blank" rel="noopener">Interrail-pas</a> eller separate billetter?". En skitse: tjek og book hos tog-, færge- og busselskaberne. <a href="index.html">Se også kortene til togferie</a>. Læs også siderne om <a href="https://mattikinnunen.blogspot.com/p/bicycles-on-trains.html" target="_blank" rel="noopener">cykler i tog</a> og <a href="https://mattikinnunen.blogspot.com/p/dogs-on-trains.html" target="_blank" rel="noopener">hunde i tog</a>.'
 howto: "Sådan gør du"
 howto_1: '<b>Beskriv din rejse</b> i feltet på engelsk, for eksempel "From Stockholm to London via Amsterdam and Paris and back". Planlæggeren læser den og viser dine byer til højre. Åbn <b>Eksempler</b> for flere idéer.'
 howto_2: "<b>Eller klik på kortet.</b> Dit første klik vælger start- og slutby, og hvert nyt klik tilføjer et stop undervejs."

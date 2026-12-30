@@ -5,7 +5,7 @@
 page_title: "Overland train, ferry and bus trip planner without AI – Maata pitkin"
 lang_aria: "Language"
 h1: "Overland train, ferry and bus trip planner without AI"
-sub_html: 'Say where you''d like to go – get a train trip across Europe, and a rough answer to "<a href="https://interrail.eu" target="_blank" rel="noopener">Interrail pass</a> or separate tickets?". A sketch: check and book with the train, ferry and bus companies. <a href="index.html">See also train holiday maps</a>'
+sub_html: 'Say where you''d like to go – get a train trip across Europe, and a rough answer to "<a href="https://interrail.eu" target="_blank" rel="noopener">Interrail pass</a> or separate tickets?". A sketch: check and book with the train, ferry and bus companies. <a href="index.html">See also train holiday maps</a>. Check also the <a href="https://mattikinnunen.blogspot.com/p/bicycles-on-trains.html" target="_blank" rel="noopener">bikes on trains</a> and <a href="https://mattikinnunen.blogspot.com/p/dogs-on-trains.html" target="_blank" rel="noopener">dogs on trains</a> pages.'
 howto: "How to use"
 howto_1: '<b>Describe your trip</b> in the box, for example "From Stockholm to London via Amsterdam and Paris and back". The planner reads it and lists your cities on the right. Open <b>Examples</b> for more ideas.'
 howto_2: "<b>Or click the map.</b> Your first click sets the start and end city, and each further click adds a stop on the way."
