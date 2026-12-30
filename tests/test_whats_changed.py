@@ -3,6 +3,8 @@ import sys
 import unittest
 from pathlib import Path
 
+import yaml
+
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from whats_changed import compare, parse  # noqa: E402
 
@@ -66,6 +68,16 @@ class TestWhatsChanged(unittest.TestCase):
         new = parse(NEW.replace("from 05:00 instead", "from 06:00 instead"))
         self.assertIn("- from 06:00: start time changed (was from 05:00) – not compared",
                       compare(parse(OLD), new, 30))
+
+
+class Workflow(unittest.TestCase):
+    def test_a_map_job_hands_over_its_own_table_only(self):
+        """The checkout holds every city's table of an earlier week; they must go before the build (FIX-60)."""
+        workflow = Path(__file__).resolve().parent.parent / ".github" / "workflows" / "update-map.yml"
+        steps = yaml.safe_load(workflow.read_text(encoding="utf-8"))["jobs"]["map"]["steps"]
+        build = next(s["run"] for s in steps if s.get("name") == "Build the map")
+        self.assertIn("rm -f out/routes*.md", build)
+        self.assertLess(build.index("rm -f out/routes*.md"), build.index("python3 build.py"))
 
 
 if __name__ == "__main__":

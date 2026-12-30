@@ -170,6 +170,9 @@ jobs:
       - name: Build the map
         run: |
           mkdir -p out/parts
+          # The checkout brings every city's route table from an earlier week. Without this each map job
+          # handed all eight to the publish job, and old copies overwrote the fresh ones (FIX-60).
+          rm -f out/routes*.md
           slug=$(echo "$ORIGIN" | tr 'A-Z' 'a-z')
           python3 build.py "only=$ORIGIN" "date=${{ needs.lookup.outputs.tue }}" "dates=${{ needs.lookup.outputs.dates }}" | tee "out/parts/build-$slug.log"
 
