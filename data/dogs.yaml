@@ -51,6 +51,24 @@ sources:
   european-sleeper:   {label: "europeansleeper.eu", url: "https://europeansleeper.eu/travel-with-dogs-by-night-train"}
   nsint-ic-berlin:    {label: "NS International", url: "https://support-en.nsinternational.com/app/answers/detail/a_id/14871"}
   snalltaget:         {label: "snalltaget.se", url: "https://www.snalltaget.se/en/pets"}
+  oebb-en:            {label: "oebb.at – travelling with pets", url: "https://www.oebb.at/en/reiseplanung-services/vor-ihrer-reise/mit-haustieren-verreisen"}
+  sncb-pets-en:       {label: "belgiantrain.be – luggage and pets (English)", url: "https://www.belgiantrain.be/en/travel-info/services-in-the-train/luggage-and-pets"}
+  bdz-faq:            {label: "bdz.bg – FAQ", url: "https://www.bdz.bg/en/a/faq"}
+  cd-dogs:            {label: "cd.cz – dogs, bicycles and other luggage", url: "https://www.cd.cz/en/dalsi-sluzby/psi-kola-a-jina-zavazadla/-27974/"}
+  elron-conduct:      {label: "elron.ee – good practice on trains", url: "https://elron.ee/en/elronist/hea-tava-rongides"}
+  hellenic-pets:      {label: "hellenictrain.gr – pet transport", url: "https://www.hellenictrain.gr/en/plan-your-trip/pet-transport/"}
+  mav-faq:            {label: "mavcsoport.hu – FAQ, domestic travel", url: "https://www.mavcsoport.hu/en/mav-szemelyszallitas/domestic-travels/faq-domestic-travel"}
+  irishrail-animals:  {label: "irishrail.ie – travelling with animals", url: "https://www.irishrail.ie/en-ie/travel-information/travelling-with-animals"}
+  vivi-pets:          {label: "vivi.lv – transportation of pets", url: "https://www.vivi.lv/en/information-for-passengers/transportation-of-pets/"}
+  ltg-pets:           {label: "ltglink.lt – pets transportation", url: "https://ltglink.lt/en/pets-transportation"}
+  cfl-blog-pets:      {label: "blogcfl.lu – by train with your pet", url: "https://blogcfl.lu/en/simply-explained/how-do-you-travel-by-train-with-your-pet"}
+  ns-day-ticket-dog:  {label: "ns.nl – Day Ticket Dog", url: "https://www.ns.nl/en/tickets/day-ticket-dog"}
+  pkp-intercity-en:   {label: "intercity.pl – transport of animals (English)", url: "https://www.intercity.pl/en/site/for-passengers/offers/special-offers-for-domestic-transport/przewoz-zwierzat-en/"}
+  sz-animals:         {label: "potniski.sz.si – transport of domestic animals", url: "https://potniski.sz.si/en/useful-information/transport-of-domestic-animals/"}
+  renfe-en:           {label: "renfe.com – pets (English)", url: "https://www.renfe.com/es/en/travel/useful-information/mascotas"}
+  sj-pets:            {label: "sj.se – travelling with pets", url: "https://www.sj.se/en/about-the-journey/travelling-with-pets"}
+  sbb-travelling-dogs: {label: "sbb.ch – travelling with dogs", url: "https://www.sbb.ch/en/travel-information/individual-needs/travelling-with-dogs.html"}
+  eurostar-pets:      {label: "eurostar.com – travel with pets", url: "https://www.eurostar.com/rw-en/travel-info/travel-planning/travel-with-pets"}
 
 countries:
   title: "By country"
@@ -74,14 +92,14 @@ countries:
       trains: "Most ÖBB trains. Exceptions: < to be checked >"
       small_dog: "Small, harmless animal in a suitable transport container. No size limit given for day trains."
       small_ticket: "Free"
-      large_dog: "Muzzle and lead; sits on the floor. No container needed."
+      large_dog: "Muzzle and lead; sits on the floor, supervised by its owner. No container needed. Assistance dogs entered in a disability certificate: free, no muzzle."
       large_ticket: "Ticket: 10% of the full (standard) fare, at least €2. Cross-border journeys: < to be checked >"
       buy: "ÖBB online ticket shop (linked from the page). Other channels: < to be checked >"
       night_trains: "Nightjet: only if you book a whole compartment, not in the Mini Cabin; dog ticket €29 (see International trains)."
       max_per_passenger: "< to be checked >"
-      status: "Operator page (stored copy of 11.10.2026). Differs from Seat61: 10% of the standard fare, not a child ticket."
-      checked: 2026-12-29
-      src: [oebb, nightjet]
+      status: "Operator page (stored copy of 11.10.2026); its English page: text copied by Matti on 30.12.2026 (Claude did not open the page). Differs from Seat61: 10% of the standard fare, not a child ticket."
+      checked: 2026-12-30
+      src: [oebb, oebb-en, nightjet]
 
     Belgium:
       operator: "SNCB / NMBS"
@@ -93,9 +111,37 @@ countries:
       buy: "sncb.be, SNCB app, ticket machines, ticket offices. On the train: < to be checked >"
       night_trains: "< to be checked >"
       max_per_passenger: "< to be checked >"
-      status: "Operator pages (excerpts). Not covered by Seat61."
-      checked: 2026-12-29
-      src: [sncb-pets, sncb-supplement]
+      status: "Operator pages (excerpts); the English page: text copied by Matti on 30.12.2026 (Claude did not open the page), which agrees. Guide and assistance dogs: free. Not covered by Seat61."
+      checked: 2026-12-30
+      src: [sncb-pets, sncb-pets-en, sncb-supplement]
+
+    Bulgaria:
+      operator: "BDZ"
+      trains: "2nd class seating coaches only. Not in sleeping cars, couchette cars or dining cars. If other passengers object to an animal in the compartment, owner and animal travel in the entry lobby of the coach."
+      small_dog: "One small dog (or one small cat, or up to 3 small rabbits) in a waterproof container, on your lap or on the floor, as long as smell or noise disturbs nobody. No size given."
+      small_ticket: "Carried as hand luggage; the page names no charge."
+      large_dog: "Large domestic, hunting and service dogs: only in the entry lobby of the last coach of the train. Muzzle and a veterinary certificate. Lead: not mentioned."
+      large_ticket: "Half a 2nd class ticket for the train's category."
+      buy: "< to be checked >"
+      night_trains: "No animals in sleeping or couchette cars. Only dogs accompanying visually impaired passengers may travel there: half a 2nd class ticket, muzzle, veterinary certificate, ID card and a non-flexible leash."
+      max_per_passenger: "1 small dog as hand luggage. Large dogs: < to be checked >"
+      status: "Operator's FAQ page: text copied by Matti on 30.12.2026 (Claude did not open the page)."
+      checked: 2026-12-30
+      src: [bdz-faq]
+
+    Czechia:
+      operator: "České dráhy (ČD)"
+      trains: "Almost all trains, in 2nd class. A dog outside a carrier: not in 1st class, dining and bistro cars, coaches or compartments reserved for passengers with children under 10, family compartments or quiet compartments. RegioJet and Leo Express: < to be checked >"
+      small_dog: "In a fully enclosed carrier with an impermeable bottom, at most 90 × 60 × 40 cm; the carrier may not take a seat of its own."
+      small_ticket: "Free, as hand luggage."
+      large_dog: "Always muzzled and on a short lead."
+      large_ticket: "Dog travel document by distance: 30 CZK for 1–150 km, 50 CZK for 151 km or more. No reservation fee for the dog on trains with compulsory reservation (e.g. SC Pendolino). Guide, assistance and service dogs: free."
+      buy: "< to be checked >"
+      night_trains: "< to be checked >"
+      max_per_passenger: "< to be checked >"
+      status: "Operator page: text copied by Matti on 30.12.2026 (Claude did not open the page). Not covered by Seat61."
+      checked: 2026-12-30
+      src: [cd-dogs]
 
     Denmark:
       operator: "DSB"
@@ -107,9 +153,23 @@ countries:
       buy: "< to be checked >"
       night_trains: "< to be checked >"
       max_per_passenger: "Several small dogs if they share one box or bag. Otherwise: < to be checked >"
-      status: "Operator pages. Not covered by Seat61. DB adds: on its trains to Denmark, dogs in 2nd class only."
-      checked: 2026-12-29
+      status: "Operator pages; the animals page again as text copied by Matti on 30.12.2026 (Claude did not open the page). Service and guide dogs: free, and allowed in the animal-free part of DSB 1st class, but not in its Quiet Zone. Not covered by Seat61. DB adds: on its trains to Denmark, dogs in 2nd class only."
+      checked: 2026-12-30
       src: [dsb-animals, dsb-ticket]
+
+    Estonia:
+      operator: "Elron"
+      trains: "Only in the train's C car (a pet sticker above its doors). Not in 1st class or business class."
+      small_dog: "Elron's page makes no difference between small and large pets."
+      small_ticket: "Free: no ticket needed for a pet."
+      large_dog: "Lead, muzzle, carrier: < to be checked >"
+      large_ticket: "Free: no ticket needed for a pet."
+      buy: "No ticket needed."
+      night_trains: "< to be checked >"
+      max_per_passenger: "< to be checked >"
+      status: "Operator page: text copied by Matti on 30.12.2026 (Claude did not open the page). Not covered by Seat61."
+      checked: 2026-12-30
+      src: [elron-conduct]
 
     Finland:
       operator: "VR"
@@ -155,7 +215,7 @@ countries:
 
     Greece:
       operator: "Hellenic Train"
-      trains: "< to be checked >"
+      trains: "Hellenic Train takes pets on its trains and buses: dogs, cats and birds, not reptiles, with their owner or handler. Not in on-board catering areas (assistance dogs excepted). Which trains and classes: < to be checked >"
       small_dog: "< to be checked >"
       small_ticket: "< to be checked >"
       large_dog: "< to be checked >"
@@ -163,23 +223,37 @@ countries:
       buy: "< to be checked >"
       night_trains: "< to be checked >"
       max_per_passenger: "< to be checked >"
-      status: "Not checked."
-      checked: 2026-12-29
-      src: [seat61]
+      status: "Operator page: Matti's notes of 30.12.2026, which read like a summary of the page, not its own words (Claude did not open the page). Carrier, ticket, lead and muzzle are not in the notes."
+      checked: 2026-12-30
+      src: [hellenic-pets]
 
     Hungary:
       operator: "MÁV"
-      trains: "Trains with and without seat reservation. On seat-reservation trains (InterCity etc.): only dogs up to 20 kg, 2nd class. 1st class: only in a closed carrier. Not in dining cars."
+      trains: "Trains with and without seat reservation. On seat-reservation trains (InterCity etc.): only dogs up to 20 kg, 2nd class. 1st class: only in a closed carrier. Not in dining cars. MÁV's English FAQ says instead that a dog without a container travels only in surcharge-free 2nd class cars: < to be checked >"
       small_dog: "In a closed carrier (basket, cage, box) within the hand-luggage limits."
       small_ticket: "Free, in 1st and 2nd class."
-      large_dog: "On a lead with a muzzle; rabies vaccination certificate not older than a year. Over 20 kg: only in the vestibule or multipurpose area of trains without seat reservation. In a compartment: with the other passengers' consent."
+      large_dog: "On a lead with a muzzle; rabies vaccination certificate not older than a year (the English FAQ: medical certificate and vaccination pass, except for puppies under 3 months). Over 20 kg: only in the vestibule or multipurpose area of trains without seat reservation. In a compartment: with the other passengers' consent. Never on a seat."
       large_ticket: "Trains without seat reservation: dog ticket 500 Ft, or dog country pass 1,890 Ft. Seat-reservation trains: fee not on the page < to be checked >. Within Budapest: free for one dog with certain passes."
       buy: "< to be checked >"
       night_trains: "No animals in MÁV sleeping or couchette cars."
-      max_per_passenger: "2 dogs on trains without seat reservation; 1 on seat-reservation trains."
-      status: "Operator pages. Agree with Seat61 and add prices."
-      checked: 2026-12-29
-      src: [mav-domestic, mav-international]
+      max_per_passenger: "2 dogs or containers per person (English FAQ). The Hungarian page: 2 dogs on trains without seat reservation; 1 on seat-reservation trains."
+      status: "Operator pages; the English FAQ: text copied by Matti on 30.12.2026 (Claude did not open the page). Agree with Seat61 and add prices. Guide and assistance dogs need no dog ticket."
+      checked: 2026-12-30
+      src: [mav-domestic, mav-international, mav-faq]
+
+    Ireland:
+      operator: "Iarnród Éireann (Irish Rail)"
+      trains: "All services for small lap dogs and for guide and assistance dogs. Other dogs: only in the guard's van (a non-passenger area), which only the Dublin–Cork and Dublin–Belfast Intercity trains have; a train without one does not take them. Not in restaurant cars. If a passenger objects to a dog, its owner is asked to move to another part of the train."
+      small_dog: "Small enough to travel on its owner's lap; on a lead unless in a basket or other container. No size given."
+      small_ticket: "Free"
+      large_dog: "In the guard's van: collar, chain and a muzzle, or in a ventilated case, cage, basket or hamper big enough to stand up and lie down in; labelled with the owner's name, address and destination. Dogs on the restricted breeds list: muzzled on board."
+      large_ticket: "A charge applies in the guard's van. Amount: < to be checked >"
+      buy: "< to be checked >"
+      night_trains: "< to be checked >"
+      max_per_passenger: "Guide or assistance dogs: 1 per passenger. Other dogs: < to be checked >"
+      status: "Operator page: text copied by Matti on 30.12.2026 (Claude did not open the page)."
+      checked: 2026-12-30
+      src: [irishrail-animals]
 
     Italy:
       operator: "Trenitalia; Italo"
@@ -195,19 +269,61 @@ countries:
       checked: 2026-12-29
       src: [trenitalia, italo]
 
+    Latvia:
+      operator: "Vivi"
+      trains: "Vivi trains. At most 10 dogs in a carriage, and at most 2 dogs with one owner in a seating compartment. Never on a seat."
+      small_dog: "No size classes. A dog in a bag, container or cage made for animals needs no muzzle."
+      small_ticket: "Charged as one piece of baggage, also for several animals in the same cage, container or bag. Price: < to be checked >"
+      large_dog: "Muzzled and on a short lead."
+      large_ticket: "Charged as one piece of baggage. Price: < to be checked >"
+      buy: "< to be checked >"
+      night_trains: "< to be checked >"
+      max_per_passenger: "2 dogs with one owner in a seating compartment."
+      status: "Operator page: text copied by Matti on 30.12.2026 (Claude did not open the page). Guide and assistance dogs: free, no muzzle, marked as such and with a certificate. Not covered by Seat61."
+      checked: 2026-12-30
+      src: [vivi-pets]
+
+    Lithuania:
+      operator: "LTG Link"
+      trains: "< to be checked >"
+      small_dog: "Up to 8 kg, in a basket, cage or bag made for carrying pets."
+      small_ticket: "Free in its container. Up to 8 kg but not in a container: 50% of the ticket price."
+      large_dog: "Over 8 kg. A muzzle, unless the dog has passed the socialisation test “Dog in the city”. Lead: < to be checked >"
+      large_ticket: "50% of the full ticket price."
+      buy: "< to be checked >"
+      night_trains: "< to be checked >"
+      max_per_passenger: "< to be checked >"
+      status: "Operator page: text copied by Matti on 30.12.2026 (Claude did not open the page). Not covered by Seat61."
+      checked: 2026-12-30
+      src: [ltg-pets]
+
+    Luxembourg:
+      operator: "CFL"
+      trains: "CFL trains, 1st class too. CFL asks you to avoid rush hours as far as possible. Cross-border trains: < to be checked >"
+      small_dog: "Small animals in a suitable container (bag, carrier): on your lap, under your seat or on a luggage rack, not on the tray table."
+      small_ticket: "Free: no ticket since public transport became free in Luxembourg in 2020, and nothing to tell the train staff. 1st class is free for animals too."
+      large_dog: "On a lead, lying on the floor in front of you, never on a seat. Muzzle: the notes say “not mandatory, but must be worn during the journey” < to be checked >"
+      large_ticket: "Free, as for small animals."
+      buy: "No ticket needed."
+      night_trains: "< to be checked >"
+      max_per_passenger: "< to be checked >"
+      status: "CFL's blog: text copied by Matti on 30.12.2026 (Claude did not open the page). Not covered by Seat61."
+      checked: 2026-12-30
+      src: [cfl-blog-pets]
+
     Netherlands:
       operator: "NS"
-      trains: "Domestic trains (Seat61). NS's own rules page not read: < to be checked >"
-      small_dog: "In a cage, bag or basket of at most 30 × 30 × 55 cm, on your lap if the train is crowded (NS International's page)."
+      trains: "NS trains and other carriers' trains within the Netherlands, also Intercity direct and the domestic stretches of ICE, Eurocity Direct and EuroCity (no surcharge for the dog). The dog day ticket is not valid on international trains that need a reservation, such as Nightjet and Eurostar."
+      small_dog: "Small pets in a bag, basket or on your lap (NS). NS International's page: a cage, bag or basket of at most 30 × 30 × 55 cm, on your lap if the train is crowded."
       small_ticket: "Free"
       large_dog: "On a lead (Seat61). Muzzle: < to be checked >"
-      large_ticket: "Dagkaart Hond (dog day ticket): €3.70 in NS's 2026 price list. 2027 price: < to be checked >"
+      large_ticket: "Dagkaart Hond (Day Ticket Dog): €3.70 (NS's page on 30.12.2026 and its 2026 price list). Valid all day, until 04:00 the next morning, and only together with your own ticket. 2027 price: < to be checked >"
       buy: "NS ticket machines (NS International's page). Online at ns.nl (Seat61): < to be checked >"
       night_trains: "< to be checked >"
       max_per_passenger: "< to be checked >"
-      status: "Price: operator's price list. Rules: Seat61 and NS International's pages; NS's own rules page not read."
-      checked: 2026-12-29
-      src: [ns-prices, nsint-pets-nl]
+      status: "NS's Day Ticket Dog page: text copied by Matti on 30.12.2026 (Claude did not open the page). Price list read earlier. Lead and machines: Seat61 and NS International's pages. Assistance dogs that can be recognised as such: free."
+      checked: 2026-12-30
+      src: [ns-day-ticket-dog, ns-prices, nsint-pets-nl]
 
     Norway:
       operator: "Vy (SJ Norge: similar rules)"
@@ -225,30 +341,30 @@ countries:
 
     Poland:
       operator: "PKP Intercity"
-      trains: "PKP Intercity trains. Not in dining cars. In a compartment you must move if fellow passengers object."
+      trains: "PKP Intercity trains. Not in dining cars (guide and assistance dogs excepted); never on a seat. In a compartment you must move if fellow passengers object."
       small_dog: "A small pet, dogs included, in a suitable carrier (cage, container, basket), on your knees or in the hand-luggage space."
       small_ticket: "Free"
       large_dog: "Lead and muzzle for the whole trip; valid rabies vaccination certificate."
       large_ticket: "Dog ticket: flat 11.90 zł."
       buy: "Before travel: channels < to be checked >. From the conductor: plus an on-board fee of 20 zł."
-      night_trains: "< to be checked >"
+      night_trains: "The page says only that an animal may not be on a bed in a sleeping car (WL) or on a berth in a couchette car (Bc). Other conditions: < to be checked >"
       max_per_passenger: "< to be checked >"
-      status: "Operator page (stored copy of 27.12.2026). Polish domestic rules are not on Seat61."
-      checked: 2026-12-29
-      src: [pkp-intercity]
+      status: "Operator page (stored copy of 27.12.2026); its English page: text copied by Matti on 30.12.2026 (Claude did not open the page). Polish domestic rules are not on Seat61."
+      checked: 2026-12-30
+      src: [pkp-intercity, pkp-intercity-en]
 
     Portugal:
       operator: "CP"
       trains: "Alfa Pendular, Intercidades, InterRegional, Regional and urban trains. Dangerous and potentially dangerous breeds are banned."
       small_dog: "A non-dangerous pet shut in a container that can be carried as hand luggage. Celta: 10 kg at most, carrier of 60 × 35 × 35 cm."
       small_ticket: "Free"
-      large_dog: "Muzzled, on a short lead, never on a seat. Up-to-date vaccination record with the chip code, shown when buying the ticket."
+      large_dog: "Muzzled, on a short lead, never on a seat. Up-to-date vaccination record with the chip code, shown when buying the ticket. Visitors from the EU or a Council of Europe country (e.g. Switzerland): the pet passport. Assistance dogs: free, no muzzle."
       large_ticket: "Alfa Pendular and Intercidades: full fare in the class travelled. Regional and InterRegional: half fare. Urban trains (Lisbon, Porto, Coimbra): free."
       buy: "Ticket offices (returns and Regional / InterRegional tickets only there). Other channels: < to be checked >"
       night_trains: "< to be checked >"
       max_per_passenger: "1 container per passenger. Dogs not in a container: < to be checked >"
-      status: "Operator page (stored copy of 28.12.2026). Not covered by Seat61."
-      checked: 2026-12-29
+      status: "Operator page (stored copy of 28.12.2026); again as text copied by Matti on 30.12.2026 (Claude did not open the page). Not covered by Seat61."
+      checked: 2026-12-30
       src: [cp]
 
     Romania:
@@ -265,33 +381,47 @@ countries:
       checked: 2026-12-29
       src: [cfr]
 
+    Slovenia:
+      operator: "SŽ (Slovenske železnice)"
+      trains: "All trains for small animals, ICS included. Large dogs: not on ICS trains (guide dogs excepted). No animals in buffet cars or on replacement buses. With a large dog you need your fellow passengers' consent; without it, turn to the conductor."
+      small_dog: "In a cage or basket that goes as hand luggage; a small dog may also be held on your lap. Large means over 30 cm in height."
+      small_ticket: "Free"
+      large_dog: "Over 30 cm: muzzle, short lead, sitting or lying on the floor."
+      large_ticket: "Half the 2nd class fare on domestic trains; half fare by the international tariff on international routes."
+      buy: "< to be checked >"
+      night_trains: "Sleeping and couchette cars: only if you book the whole compartment."
+      max_per_passenger: "< to be checked >"
+      status: "Operator page: text copied by Matti on 30.12.2026 (Claude did not open the page). Not covered by Seat61."
+      checked: 2026-12-30
+      src: [sz-animals]
+
     Spain:
       operator: "Renfe"
       trains: "Small pets: AVE, Avlo, Larga Distancia, Avant, Media Distancia. Dogs up to 40 kg: the same trains since 21.7.2026 (Spanish press), not on journeys with a connection. Cercanías and metre-gauge trains: any size. Ouigo and Iryo: < to be checked >"
       small_dog: "Up to 10 kg, in a carrier of at most 60 × 35 × 35 cm."
       small_ticket: "Ticket: on AVE and Larga Distancia free with a Premium fare, €10 with Básico or Elige. Avlo: €10. Avant and Media Distancia: 25% of the general fare. Cercanías and metre-gauge: free, no ticket."
-      large_dog: "Up to 40 kg, no carrier: muzzle and lead (non-extendable, 1.5 m at most) in the station and when boarding; tied at its window seat on board. Vaccination card or EU pet passport. Excluded: potentially dangerous breeds, dogs under a year old, females in heat."
+      large_dog: "Up to 40 kg, no carrier: muzzle and lead (non-extendable, 1.5 m at most) in the station and when boarding; on board on a lead at its window seat, no muzzle needed. On Avant and Media Distancia the dog may not be on a seat. Vaccination card or EU pet passport. Bring your own cleaning kit. Excluded: potentially dangerous breeds, dogs under a year old, females in heat."
       large_ticket: "€40 extra on AVE, Avlo and Larga Distancia (on AVE and Larga Distancia with the Elige Estándar fare only). Avant and Media Distancia: the price of a general-fare ticket. Cercanías: free."
       buy: "renfe.com, the Renfe app, travel agencies. For a large dog: up to 24 hours before departure, no choice of seat."
       night_trains: "< to be checked >"
       max_per_passenger: "1 pet per person. Large dogs: 1 per person, 2 per train."
-      status: "Operator page (stored copy of 29.12.2026). Agrees with Seat61 and adds small-pet prices. Check-in time, Ouigo, Iryo: Seat61 only; a Spanish site says Ouigo does take pets."
-      checked: 2026-12-29
-      src: [renfe]
+      status: "Operator page (stored copy of 29.12.2026); its English page: text copied by Matti on 30.12.2026 (Claude did not open the page). Agrees with Seat61 and adds small-pet prices. Check-in time, Ouigo, Iryo: Seat61 only; a Spanish site says Ouigo does take pets."
+      checked: 2026-12-30
+      src: [renfe, renfe-en]
 
     Sweden:
       operator: "SJ"
-      trains: "SJ trains, only in the pets-allowed section, 2nd class (Rail Europe, Seat61). SJ's own page not read: < to be checked >"
-      small_dog: "< to be checked >"
-      small_ticket: "Free: two pets, with a seat reserved in the pets-allowed area (NS International's page)."
-      large_dog: "On the floor, never on a seat (DB's page on the Swedish night train). Lead and muzzle: < to be checked >"
-      large_ticket: "< to be checked > (other sites: an extra ticket at the youth price if the pet needs more floor space)"
+      trains: "SJ day and night trains, 2nd class only, in the Animals Permitted zone: book a seat there. On trains without seat booking: the carriage marked with a dog symbol on the outside."
+      small_dog: "No size classes. Small pets such as birds, rabbits and guinea pigs: in a secured cage no larger than hand luggage, one animal per cage, at most two cages; the cage may stand on a seat on a protective cover."
+      small_ticket: "Free: two pets, if both fit on the floor by your seat."
+      large_dog: "On the floor: never on a seat or in your lap, even if you have booked an extra seat. Lead and muzzle: not mentioned on SJ's page."
+      large_ticket: "Free if it fits on the floor by your seat. If the animals need more room: an extra seat, booked as a youth ticket (16–25 years)."
       buy: "sj.se: say that you travel with a pet when booking, to get a seat in the pet section (Seat61, Rail Europe)."
-      night_trains: "Stockholm–Hamburg night train: some seating compartments and couchette coaches, on the floor (DB's page). Seat61: seat or couchette, not the sleeping car."
-      max_per_passenger: "2 (NS International's page, Rail Europe)"
-      status: "SJ's own page not read. From Seat61 and other railways' pages (NS International, DB, Rail Europe)."
-      checked: 2026-12-29
-      src: [nsint-sweden, bahn-sj-night, raileurope-sj]
+      night_trains: "SJ night trains: the same rules as on day trains. Couchettes: a shared or a private compartment (private: at least two passengers); animals on the floor, not on the beds. Stockholm–Hamburg night train: some seating compartments and couchette coaches, on the floor (DB's page). Seat61: seat or couchette, not the sleeping car."
+      max_per_passenger: "2"
+      status: "SJ's page: text copied by Matti on 30.12.2026 (Claude did not open the page). Booking: Seat61 and Rail Europe. NS International and Rail Europe agree on two pets."
+      checked: 2026-12-30
+      src: [sj-pets, nsint-sweden, bahn-sj-night, raileurope-sj]
 
     Switzerland:
       operator: "SBB"
@@ -303,9 +433,9 @@ countries:
       buy: "SBB.ch, SBB Mobile app, ticket machines, staffed ticket offices."
       night_trains: "< to be checked >"
       max_per_passenger: "< to be checked >"
-      status: "Operator pages (day-pass page: stored copy of 28.12.2026). Agree with Seat61 and add prices."
-      checked: 2026-12-29
-      src: [sbb-dogs, sbb-day-pass]
+      status: "Operator pages (day-pass page: stored copy of 28.12.2026); the page on travelling with dogs: text copied by Matti on 30.12.2026 (Claude did not open the page). Agree with Seat61 and add prices. Matti's notes of 30.12.2026 have the day pass at CHF 25, the price before 13.12.2026."
+      checked: 2026-12-30
+      src: [sbb-dogs, sbb-day-pass, sbb-travelling-dogs]
 
     United Kingdom:
       operator: "National Rail (all train companies)"
@@ -340,30 +470,30 @@ international:
     eurostar-london:
       name: "Eurostar to and from London"
       operator: "Eurostar"
-      trains: "No pets. Only registered guide and assistance dogs, free, announced at least 24 hours ahead."
+      trains: "No pets. Only guide and assistance dogs and cats, free: contact Eurostar at least 24 hours before the journey."
       small_dog: "Not carried"
       small_ticket: "Not carried"
       large_dog: "Not carried"
       large_ticket: "Not carried"
       buy: "Not carried"
       max_per_passenger: "Not carried"
-      status: "Other railways' pages (NS International, SNCF Connect); eurostar.com could not be opened. Agrees with Seat61."
-      checked: 2026-12-29
-      src: [nsint-pets, sncf-connect]
+      status: "Eurostar's page: text copied by Matti on 30.12.2026 (Claude did not open the page). Agrees with NS International, SNCF Connect and Seat61."
+      checked: 2026-12-30
+      src: [eurostar-pets, nsint-pets, sncf-connect]
 
     eurostar-continental:
       name: "Eurostar Paris – Brussels – Amsterdam / Cologne (the former Thalys)"
       operator: "Eurostar"
-      trains: "1st and 2nd class. Not on Eurostar Snow and Sun."
-      small_dog: "In a carrier of at most 55 × 30 × 30 cm. Weight limit: under 6 kg (NS International) or 5 kg (SNCF Connect) < to be checked >"
+      trains: "Between Belgium, France, Germany and the Netherlands, 1st and 2nd class. Not between Brussels or the Netherlands and Lille, and not on Eurostar Snow and Sun. Check that the passengers around you are happy with the pet; the train manager finds you another seat if not."
+      small_dog: "Under 6 kg, in a carrier of at most 45 × 30 × 25 cm (Eurostar's page). NS International's page has 55 × 30 × 30 cm, SNCF Connect 5 kg."
       small_ticket: "Free"
-      large_dog: "On your lap, or on the floor on a lead and muzzled."
-      large_ticket: "Dog ticket €30."
-      buy: "On board, from the train manager (cash or card)."
+      large_dog: "A dog that does not fit in a carrier: on your lap or on the floor, on a lead and muzzled."
+      large_ticket: "Dog fare: €30, one price."
+      buy: "On board, from the train manager (cash or card: NS International)."
       max_per_passenger: "2 small pets or 1 larger dog."
-      status: "Other railways' pages (NS International: stored copy of 28.12.2026; SNCF Connect); eurostar.com could not be opened. Agree with Seat61."
-      checked: 2026-12-29
-      src: [nsint-pets, sncf-connect]
+      status: "Eurostar's page: text copied by Matti on 30.12.2026 (Claude did not open the page); NS International (stored copy of 28.12.2026) and SNCF Connect. Agree with Seat61. Guide and assistance dogs and cats: free."
+      checked: 2026-12-30
+      src: [eurostar-pets, nsint-pets, sncf-connect]
 
     nightjet:
       name: "Nightjet"
