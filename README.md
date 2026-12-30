@@ -39,6 +39,7 @@ data/nearby.yaml      towns a short hop from a place on the map (Versailles, Pis
 data/fares.yaml       the trip planner's prices: Interrail passes, reservation-fee rules, separate tickets, hotel night (D-75 – D-78)
 data/fares_rates.yaml separate-ticket prices per km by country, from Greenpeace's 2025 fare survey (fares_from_greenpeace.py, D-76)
 data/dogs.yaml        taking a dog on trains: the rules by country and for international trains – the master copy of the blog page (IDEA-39, D-92)
+data/dogs_coding.txt  what the sentences of dogs.yaml say, as values that can be counted, each with the words of its cell (IDEA-42, D-95)
 data/bikes.yaml       taking a bicycle on trains: the same for bicycles, 36 countries and 13 international trains (IDEA-40, D-93)
 data/bikes_coding.txt what the sentences of bikes.yaml say, as values that can be counted, each with the words of its cell (IDEA-41, D-94)
 data/us/              the USA and Canada network (D-67): its own places.yaml, legs.yaml (written by gtfs_import.py), basemap, guide
@@ -76,8 +77,10 @@ src/router_data.py    the network as the browser reads it (out/site/router-data.
 src/page_common.js    what the map pages and the trip planner share: bahn.de link, calendar file, visitor count (FIX-28)
 src/make_trip.py      the trip planner page (out/site/trip.html, wiki-<lang>.json) from src/trip_template.html; build.py runs it
 src/make_dogs.py      the "dogs on trains" page for the blog (out/dogs-page.html) from data/dogs.yaml; run by hand, pasted into Blogger
+src/dogs_stats.py     the numbers of that page: checks data/dogs_coding.txt against dogs.yaml, counts, makes the part "In numbers" (D-95)
 src/make_bikes.py     the "bicycles on trains" page for the blog (out/bikes-page.html) from data/bikes.yaml, with make_dogs.py's code
-src/bikes_stats.py    the numbers of that page: checks data/bikes_coding.txt against bikes.yaml, counts, makes the part "In numbers" (D-94)
+src/bikes_stats.py    the numbers of that page: checks data/bikes_coding.txt against bikes.yaml, counts, makes the part "In numbers" (D-94);
+                      its reading, checking and writing code is also what dogs_stats.py runs on
 src/trip_parse.js     the trip planner's sentence reader ("From Stockholm to Vienna, Trieste and Rome and back")
 src/fares.js          the trip planner's prices: pass or separate tickets, travel days, the cheapest route
 trip.py               the trip planner from the command line (python3 trip.py Stockholm Paris:2 Milan Stockholm --cheapest)
@@ -515,9 +518,20 @@ as its last check, and each entry says when that was.
 `< to be checked >` – never a guess. Say in `status` what was read, and change the entry's `checked` date. Then:
 
 ```
-python3 src/make_dogs.py                 # checks the file, then writes out/dogs-page.html
-python3 -m unittest tests.test_dogs
+python3 src/make_dogs.py                 # checks both files, then writes out/dogs-page.html
+python3 -m unittest tests.test_dogs tests.test_dogs_stats
 ```
+
+**In numbers.** The page ends with a part of its own, *In numbers* (IDEA-42, D-95): in how many countries a
+small dog travels free, what a large dog's ticket costs, where a muzzle is required, how much is still to
+be checked. It is made as the same part of the bicycles page is (see below, D-94): `data/dogs_coding.txt`
+says what the sentences of dogs.yaml say as values, one per line, each with the exact words of the cell it
+rests on, and `src/dogs_stats.py` checks the lines against the file and counts. "Small" means a dog in its
+carrier, "large" a dog outside one. So a change to a cell needs a second look here too: `make_dogs.py`
+refuses to make the page while a line of dogs_coding.txt, or a note under *How these numbers were made*,
+quotes words that are no longer in the cell, and names the line. `python3 src/make_dogs.py --without-numbers`
+makes the page without the part meanwhile; `python3 src/dogs_stats.py` writes the numbers to
+`out/dogs-stats.json` and a text to read to `out/dogs-stats.md`.
 
 **Into the blog.** In Blogger open the page, switch to *HTML view*, replace everything there with the
 contents of `out/dogs-page.html` and publish from that view. The file is one long line of plain ASCII on

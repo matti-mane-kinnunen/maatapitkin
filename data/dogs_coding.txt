@@ -1,0 +1,395 @@
+# What the sentences of data/dogs.yaml say, as values that can be counted (IDEA-42, D-95).
+#
+# One value per line:
+#
+#     entry | variable | value | field | words
+#
+# entry     the entry's key in dogs.yaml: a country's name, or the key of an international train
+# variable  what is said: see CODEBOOK and OTHER in src/dogs_stats.py
+# value     one of the codebook's values; for the other variables a number, a price ("3 EUR", "30-50 CZK"),
+#           a span ("1-2") or a few words
+# field     the field of the entry that says it (trains, small_dog, small_ticket, large_dog, ...)
+# words     the exact words of that cell which the value rests on
+#
+# src/dogs_stats.py refuses a line whose words are not in its cell. So when a cell of dogs.yaml changes, read
+# the entry's lines here again and correct them: the page is not made until they fit
+# (python3 src/make_dogs.py --without-numbers makes it without its numbers meanwhile).
+# What has no line counts as "not known". Nothing is guessed: no words in the cell, no line.
+# "Small" means a dog that travels in its carrier, "large" a dog outside one. A country is coded by its
+# first-named operator unless the words name another.
+
+# --- By country ---
+
+Austria | small_ticket | free | small_ticket | Free
+Austria | small_def | carrier | small_dog | in a suitable transport container. No size limit given for day trains.
+Austria | large_ticket | share | large_ticket | 10% of the full (standard) fare, at least €2
+Austria | muzzle | always | large_dog | Muzzle and lead
+Austria | lead | yes | large_dog | Muzzle and lead
+Austria | night | private | night_trains | only if you book a whole compartment
+Austria | buy_online | yes | buy | ÖBB online ticket shop
+
+Belgium | small_ticket | free | small_ticket | Free
+Belgium | small_def | size | small_dog | In a basket, cage or crate of at most 30 × 55 × 30 cm.
+Belgium | large_ticket | flat | large_ticket | Pet Supplement: €3 per single journey, flat
+Belgium | price | 3 EUR | large_ticket | €3 per single journey
+Belgium | muzzle | recommended | large_dog | Muzzle not compulsory but recommended
+Belgium | lead | yes | large_dog | On a lead.
+Belgium | first | yes | large_ticket | whatever the distance or class
+Belgium | no_seat | yes | large_dog | Not on seats or tables.
+Belgium | buy_online | yes | buy | sncb.be, SNCB app
+
+Bulgaria | small_ticket | luggage | small_ticket | Carried as hand luggage; the page names no charge.
+Bulgaria | small_def | carrier | small_dog | in a waterproof container
+Bulgaria | large_ticket | share | large_ticket | Half a 2nd class ticket for the train's category.
+Bulgaria | muzzle | always | large_dog | Muzzle and a veterinary certificate.
+Bulgaria | lead | not_mentioned | large_dog | Lead: not mentioned.
+Bulgaria | papers | a veterinary certificate | large_dog | Muzzle and a veterinary certificate.
+Bulgaria | first | no | trains | 2nd class seating coaches only.
+Bulgaria | zone | apart | large_dog | only in the entry lobby of the last coach of the train
+Bulgaria | no_dining | yes | trains | Not in sleeping cars, couchette cars or dining cars.
+Bulgaria | consent | yes | trains | If other passengers object to an animal in the compartment
+Bulgaria | night | no | night_trains | No animals in sleeping or couchette cars.
+Bulgaria | max | 1 | max_per_passenger | 1 small dog as hand luggage.
+
+Czechia | small_ticket | free | small_ticket | Free, as hand luggage.
+Czechia | small_def | size | small_dog | at most 90 × 60 × 40 cm
+Czechia | large_ticket | range | large_ticket | Dog travel document by distance: 30 CZK for 1–150 km, 50 CZK for 151 km or more.
+Czechia | price | 30-50 CZK | large_ticket | 30 CZK for 1–150 km, 50 CZK for 151 km or more
+Czechia | muzzle | always | large_dog | Always muzzled and on a short lead.
+Czechia | lead | yes | large_dog | Always muzzled and on a short lead.
+Czechia | first | no | trains | A dog outside a carrier: not in 1st class
+Czechia | no_dining | yes | trains | dining and bistro cars
+
+Denmark | small_ticket | free | small_ticket | Free
+Denmark | small_def | carrier | small_dog | Any pet that stays in a bag, transport box or cage for the whole journey.
+Denmark | large_ticket | child | large_ticket | Child ticket (12–15 years).
+Denmark | muzzle | not_mentioned | large_dog | Muzzle: not mentioned.
+Denmark | lead | yes | large_dog | On a lead; never on a seat.
+Denmark | no_seat | yes | large_dog | never on a seat
+Denmark | first | no | trains | Never in Quiet zones, Family zones or DSB 1
+Denmark | zone | marked | trains | signs in the train show where animals may be
+
+Estonia | small_ticket | free | small_ticket | Free: no ticket needed for a pet.
+Estonia | small_def | none | small_dog | makes no difference between small and large pets
+Estonia | large_ticket | free | large_ticket | Free: no ticket needed for a pet.
+Estonia | first | no | trains | Not in 1st class or business class.
+Estonia | zone | marked | trains | C car (a pet sticker above its doors)
+Estonia | buy_online | not_needed | buy | No ticket needed.
+
+Finland | small_ticket | paid | small_ticket | pet ticket, 4.10–8.30 € per dog depending on the distance
+Finland | small_price | 4.10-8.30 EUR | small_ticket | 4.10–8.30 € per dog depending on the distance
+Finland | small_def | none | small_dog | VR makes no difference between small and large pets and gives no size or weight limit.
+Finland | large_ticket | range | large_ticket | 4.10–8.30 € per dog on long-distance trains
+Finland | price | 4.10-8.30 EUR | large_ticket | 4.10–8.30 € per dog on long-distance trains
+Finland | muzzle | not_mentioned | large_dog | Muzzle: not mentioned.
+Finland | lead | yes | large_dog | On a lead, in the legroom of a pet place
+Finland | zone | marked | trains | Pets travel only in the marked pet places and pet compartments
+Finland | no_dining | yes | trains | Not in the restaurant car.
+Finland | night | yes | night_trains | Pet cabins (lemmikkihytti).
+Finland | max | 2 | max_per_passenger | 2 dogs
+Finland | buy_online | yes | buy | Also on the vr.fi website.
+Finland | onboard | same | buy | Without one, from the conductor on the train.
+
+France | small_ticket | paid | small_ticket | Ticket: €10 per train on TGV INOUI and Intercités
+France | small_price | 10 EUR | small_ticket | €10 per train on TGV INOUI and Intercités
+France | small_def | size | small_dog | In a closed bag or basket of at most 45 × 30 × 25 cm
+France | large_ticket | flat | large_ticket | Same ticket: €10 per train on TGV INOUI and Intercités
+France | price | 10 EUR | large_ticket | €10 per train on TGV INOUI and Intercités
+France | muzzle | always | large_dog | On a lead at your feet, muzzled for the whole journey.
+France | lead | yes | large_dog | On a lead at your feet, muzzled for the whole journey.
+France | night | private | night_trains | free in a private compartment
+France | max | 2 | max_per_passenger | 2
+France | buy_online | yes | buy | SNCF Connect (site or app)
+France | onboard | dearer | large_ticket | From the conductor: €20, or €35 if not declared before the ticket check.
+
+Germany | small_ticket | free | small_ticket | Free
+Germany | small_def | carrier | small_dog | Up to the size of a domestic cat, in a closed carrier that fits under the seat or on the luggage rack.
+Germany | large_ticket | share | large_ticket | Ticket at half price
+Germany | muzzle | always | large_dog | On a lead and muzzled.
+Germany | lead | yes | large_dog | On a lead and muzzled.
+Germany | no_dining | yes | trains | Not in the bistro or restaurant car.
+Germany | buy_online | yes | buy | bahn.de or the DB app
+
+Greece | no_dining | yes | trains | Not in on-board catering areas
+
+Hungary | small_ticket | free | small_ticket | Free, in 1st and 2nd class.
+Hungary | small_def | carrier | small_dog | In a closed carrier (basket, cage, box) within the hand-luggage limits.
+Hungary | large_ticket | flat | large_ticket | Trains without seat reservation: dog ticket 500 Ft
+Hungary | price | 500 HUF | large_ticket | dog ticket 500 Ft
+Hungary | large_kg | 20 | trains | On seat-reservation trains (InterCity etc.): only dogs up to 20 kg
+Hungary | muzzle | always | large_dog | On a lead with a muzzle
+Hungary | lead | yes | large_dog | On a lead with a muzzle
+Hungary | papers | a rabies vaccination certificate | large_dog | rabies vaccination certificate not older than a year
+Hungary | first | no | trains | 1st class: only in a closed carrier.
+Hungary | no_dining | yes | trains | Not in dining cars.
+Hungary | consent | yes | large_dog | In a compartment: with the other passengers
+Hungary | no_seat | yes | large_dog | Never on a seat.
+Hungary | night | no | night_trains | No animals in MÁV sleeping or couchette cars.
+Hungary | max | 1-2 | max_per_passenger | 2 dogs on trains without seat reservation; 1 on seat-reservation trains.
+
+Ireland | small_ticket | free | small_ticket | Free
+Ireland | small_def | lap | small_dog | Small enough to travel on its owner
+Ireland | large_ticket | charge | large_ticket | A charge applies in the guard
+Ireland | muzzle | part | large_dog | collar, chain and a muzzle, or in a ventilated case
+Ireland | lead | yes | large_dog | collar, chain and a muzzle
+Ireland | zone | apart | trains | Other dogs: only in the guard
+Ireland | no_dining | yes | trains | Not in restaurant cars.
+Ireland | consent | yes | trains | If a passenger objects to a dog, its owner is asked to move to another part of the train.
+Ireland | breeds | muzzled on board | large_dog | Dogs on the restricted breeds list: muzzled on board.
+
+Italy | small_ticket | free | small_ticket | Free (both).
+Italy | small_def | size | small_dog | Trenitalia: in a carrier of at most 70 × 30 × 50 cm.
+Italy | large_ticket | flat | large_ticket | Trenitalia: dog ticket €5 Sunday to Friday, €1 on Saturday
+Italy | price | 1-5 EUR | large_ticket | €5 Sunday to Friday, €1 on Saturday
+Italy | muzzle | always | large_dog | On a lead and muzzled.
+Italy | lead | yes | large_dog | On a lead and muzzled.
+Italy | papers | registration certificate and health booklet | large_dog | registration certificate and health booklet
+Italy | no_dining | yes | trains | not in the restaurant car
+Italy | night | private | night_trains | only if you buy the whole compartment
+Italy | max | 1 | max_per_passenger | Trenitalia: 1 dog per passenger.
+Italy | buy_online | yes | buy | Trenitalia: site or app
+
+Latvia | small_ticket | paid | small_ticket | Charged as one piece of baggage
+Latvia | small_def | none | small_dog | No size classes.
+Latvia | large_ticket | charge | large_ticket | Charged as one piece of baggage.
+Latvia | muzzle | always | large_dog | Muzzled and on a short lead.
+Latvia | lead | yes | large_dog | Muzzled and on a short lead.
+Latvia | no_seat | yes | trains | Never on a seat.
+Latvia | max | 2 | max_per_passenger | 2 dogs with one owner in a seating compartment.
+
+Lithuania | small_ticket | free | small_ticket | Free in its container.
+Lithuania | small_def | weight | small_dog | Up to 8 kg, in a basket, cage or bag made for carrying pets.
+Lithuania | small_kg | 8 | small_dog | Up to 8 kg
+Lithuania | large_ticket | share | large_ticket | 50% of the full ticket price.
+Lithuania | muzzle | part | large_dog | A muzzle, unless the dog has passed the socialisation test
+
+Luxembourg | small_ticket | free | small_ticket | Free: no ticket since public transport became free in Luxembourg in 2020
+Luxembourg | small_def | carrier | small_dog | Small animals in a suitable container (bag, carrier)
+Luxembourg | large_ticket | free | large_ticket | Free, as for small animals.
+Luxembourg | lead | yes | large_dog | On a lead, lying on the floor in front of you, never on a seat.
+Luxembourg | no_seat | yes | large_dog | never on a seat
+Luxembourg | first | yes | trains | CFL trains, 1st class too.
+Luxembourg | buy_online | not_needed | buy | No ticket needed.
+
+Netherlands | small_ticket | free | small_ticket | Free
+Netherlands | small_def | carrier | small_dog | Small pets in a bag, basket or on your lap (NS).
+Netherlands | large_ticket | day | large_ticket | Dagkaart Hond (Day Ticket Dog): €3.70
+Netherlands | price | 3.70 EUR | large_ticket | Dagkaart Hond (Day Ticket Dog): €3.70
+Netherlands | lead | yes | large_dog | On a lead (Seat61).
+
+Norway | small_ticket | free | small_ticket | Free; on the floor at your feet, no extra seat.
+Norway | small_def | height | small_dog | Shoulder height under 40 cm.
+Norway | small_cm | 40 | small_dog | Shoulder height under 40 cm.
+Norway | large_ticket | share | large_ticket | Pet ticket: 50% of an ordinary adult ticket.
+Norway | muzzle | not_mentioned | large_dog | Muzzle: not mentioned.
+Norway | lead | yes | large_dog | On a lead; on the floor, never on a seat.
+Norway | no_seat | yes | large_dog | never on a seat
+Norway | first | no | trains | Not in Sove (sleeper), Pluss
+Norway | zone | marked | trains | in pet-friendly coaches (sign on the door)
+Norway | no_dining | yes | trains | the café
+Norway | night | no | night_trains | Not in sleeping compartments
+Norway | max | 1-2 | max_per_passenger | 1 pet per traveller when booking; up to 2 smaller pets on local and regional trains without seat reservation.
+
+Poland | small_ticket | free | small_ticket | Free
+Poland | small_def | carrier | small_dog | in a suitable carrier (cage, container, basket)
+Poland | large_ticket | flat | large_ticket | Dog ticket: flat 11.90 zł.
+Poland | price | 11.90 PLN | large_ticket | Dog ticket: flat 11.90 zł.
+Poland | muzzle | always | large_dog | Lead and muzzle for the whole trip
+Poland | lead | yes | large_dog | Lead and muzzle for the whole trip
+Poland | papers | a valid rabies vaccination certificate | large_dog | valid rabies vaccination certificate
+Poland | no_dining | yes | trains | Not in dining cars
+Poland | no_seat | yes | trains | never on a seat
+Poland | consent | yes | trains | In a compartment you must move if fellow passengers object.
+Poland | onboard | dearer | buy | From the conductor: plus an on-board fee of 20 zł.
+
+Portugal | small_ticket | free | small_ticket | Free
+Portugal | small_def | carrier | small_dog | shut in a container that can be carried as hand luggage
+Portugal | large_ticket | share | large_ticket | Alfa Pendular and Intercidades: full fare in the class travelled. Regional and InterRegional: half fare.
+Portugal | muzzle | always | large_dog | Muzzled, on a short lead, never on a seat.
+Portugal | lead | yes | large_dog | Muzzled, on a short lead, never on a seat.
+Portugal | no_seat | yes | large_dog | never on a seat
+Portugal | papers | vaccination record with the chip code | large_dog | Up-to-date vaccination record with the chip code
+Portugal | breeds | banned | trains | Dangerous and potentially dangerous breeds are banned.
+Portugal | max | 1 | max_per_passenger | 1 container per passenger.
+
+Romania | small_ticket | free | small_ticket | Free
+Romania | small_def | lap | small_dog | carried in arms (CFR)
+Romania | large_ticket | share | large_ticket | Ticket at 50% of the Regio 2nd class adult fare for the same route.
+Romania | muzzle | always | large_dog | Cage muzzle, on a lead, on the compartment floor.
+Romania | lead | yes | large_dog | Cage muzzle, on a lead, on the compartment floor.
+Romania | breeds | banned | large_dog | Fighting breeds banned
+Romania | first | no | trains | 2nd class only
+Romania | consent | yes | trains | only if no passenger objects
+Romania | no_dining | yes | trains | Not in coaches with restaurant facilities.
+Romania | night | private | night_trains | if you book the whole compartment
+Romania | onboard | dearer | large_ticket | Without a ticket: full price, charged on the train.
+
+Slovenia | small_ticket | free | small_ticket | Free
+Slovenia | small_def | height | small_dog | Large means over 30 cm in height.
+Slovenia | small_cm | 30 | small_dog | Large means over 30 cm in height.
+Slovenia | large_ticket | share | large_ticket | Half the 2nd class fare on domestic trains
+Slovenia | muzzle | always | large_dog | Over 30 cm: muzzle, short lead, sitting or lying on the floor.
+Slovenia | lead | yes | large_dog | Over 30 cm: muzzle, short lead, sitting or lying on the floor.
+Slovenia | no_dining | yes | trains | No animals in buffet cars or on replacement buses.
+Slovenia | consent | yes | trains | With a large dog you need your fellow passengers
+Slovenia | night | private | night_trains | only if you book the whole compartment
+
+Spain | small_ticket | paid | small_ticket | €10 with Básico or Elige
+Spain | small_price | 10 EUR | small_ticket | €10 with Básico or Elige
+Spain | small_def | weight_size | small_dog | Up to 10 kg, in a carrier of at most 60 × 35 × 35 cm.
+Spain | small_kg | 10 | small_dog | Up to 10 kg
+Spain | large_ticket | flat | large_ticket | €40 extra on AVE, Avlo and Larga Distancia
+Spain | price | 40 EUR | large_ticket | €40 extra on AVE, Avlo and Larga Distancia
+Spain | large_kg | 40 | large_dog | Up to 40 kg, no carrier
+Spain | muzzle | part | large_dog | on board on a lead at its window seat, no muzzle needed
+Spain | lead | yes | large_dog | muzzle and lead (non-extendable, 1.5 m at most) in the station and when boarding
+Spain | papers | vaccination card or EU pet passport | large_dog | Vaccination card or EU pet passport.
+Spain | breeds | banned | large_dog | Excluded: potentially dangerous breeds
+Spain | max | 1 | max_per_passenger | 1 pet per person.
+Spain | buy_online | yes | buy | renfe.com, the Renfe app, travel agencies.
+
+Sweden | small_ticket | free | small_ticket | Free: two pets, if both fit on the floor by your seat.
+Sweden | small_def | none | small_dog | No size classes.
+Sweden | large_ticket | free | large_ticket | Free if it fits on the floor by your seat.
+Sweden | muzzle | not_mentioned | large_dog | Lead and muzzle: not mentioned on SJ
+Sweden | lead | not_mentioned | large_dog | Lead and muzzle: not mentioned on SJ
+Sweden | no_seat | yes | large_dog | never on a seat or in your lap
+Sweden | first | no | trains | 2nd class only
+Sweden | zone | marked | trains | in the Animals Permitted zone
+Sweden | night | yes | night_trains | SJ night trains: the same rules as on day trains.
+Sweden | max | 2 | max_per_passenger | 2
+Sweden | buy_online | yes | buy | sj.se: say that you travel with a pet when booking
+
+Switzerland | small_ticket | free | small_ticket | Free as hand luggage
+Switzerland | small_def | height | small_dog | Up to 30 cm at the withers
+Switzerland | small_cm | 30 | small_dog | Up to 30 cm at the withers
+Switzerland | large_ticket | share | large_ticket | 2nd class half fare for a dog of any size
+Switzerland | daypass | 27 CHF | large_ticket | Day Pass Dogs CHF 27
+Switzerland | first | yes | large_ticket | Valid in 1st and 2nd class.
+Switzerland | buy_online | yes | buy | SBB.ch, SBB Mobile app
+
+United Kingdom | small_ticket | free | small_ticket | Free, no ticket (up to 2 animals).
+United Kingdom | small_def | none | small_dog | No size classes.
+United Kingdom | large_ticket | free | large_ticket | Free, no ticket (up to 2 animals).
+United Kingdom | lead | yes | large_dog | On a lead on the train and in stations; never on a seat.
+United Kingdom | no_seat | yes | large_dog | never on a seat
+United Kingdom | first | yes | trains | All National Rail trains, Standard and First Class.
+United Kingdom | no_dining | yes | trains | Not in restaurant cars.
+United Kingdom | night | private | night_trains | only in a room your party has to itself
+United Kingdom | max | 2 | max_per_passenger | 2 free
+United Kingdom | buy_online | not_needed | buy | No ticket needed.
+
+# --- International trains ---
+
+eurostar-london | carried | no | trains | No pets.
+
+eurostar-continental | carried | yes | trains | Between Belgium, France, Germany and the Netherlands, 1st and 2nd class.
+eurostar-continental | small_ticket | free | small_ticket | Free
+eurostar-continental | small_def | weight_size | small_dog | Under 6 kg, in a carrier of at most 45 × 30 × 25 cm
+eurostar-continental | small_kg | 6 | small_dog | Under 6 kg
+eurostar-continental | large_ticket | flat | large_ticket | Dog fare: €30, one price.
+eurostar-continental | price | 30 EUR | large_ticket | Dog fare: €30, one price.
+eurostar-continental | muzzle | always | large_dog | on a lead and muzzled
+eurostar-continental | lead | yes | large_dog | on a lead and muzzled
+eurostar-continental | first | yes | trains | 1st and 2nd class
+eurostar-continental | consent | yes | trains | Check that the passengers around you are happy with the pet
+eurostar-continental | max | 1-2 | max_per_passenger | 2 small pets or 1 larger dog.
+eurostar-continental | buy_online | no | buy | On board, from the train manager
+
+nightjet | carried | private | trains | Only if you book a whole compartment.
+nightjet | small_ticket | free | small_ticket | Free, also only with a whole compartment.
+nightjet | small_def | size | small_dog | in a closed container of at most 90 × 60 × 40 cm
+nightjet | large_ticket | flat | large_ticket | Dog ticket €29
+nightjet | price | 29 EUR | large_ticket | Dog ticket €29
+nightjet | muzzle | part | large_dog | Lead and muzzle when boarding and getting off
+nightjet | lead | yes | large_dog | Lead and muzzle when boarding and getting off
+nightjet | buy_online | no | buy | On the train, by phone from ÖBB customer service, or at ÖBB ticket counters.
+
+european-sleeper | carried | private | trains | Only with a private compartment.
+european-sleeper | small_ticket | free | small_ticket | Free
+european-sleeper | small_def | none | small_dog | No size classes for the fare
+european-sleeper | large_ticket | free | large_ticket | Free
+european-sleeper | muzzle | part | large_dog | Large dogs muzzled in the corridor.
+european-sleeper | max | 1-2 | max_per_passenger | 2 small dogs or 1 large dog
+european-sleeper | buy_online | not_needed | buy | No pet ticket; book a private compartment.
+
+tgv-inoui-international | carried | yes | trains | Pets accepted.
+tgv-inoui-international | small_ticket | paid | small_ticket | Ticket €10
+tgv-inoui-international | small_price | 10 EUR | small_ticket | Ticket €10
+tgv-inoui-international | small_def | weight_size | small_dog | In a container of at most 45 × 30 × 25 cm, 10 kg at most.
+tgv-inoui-international | small_kg | 10 | small_dog | 10 kg at most
+tgv-inoui-international | large_ticket | flat | large_ticket | Ticket €20.
+tgv-inoui-international | price | 20 EUR | large_ticket | Ticket €20.
+tgv-inoui-international | muzzle | always | large_dog | On a lead and muzzled.
+tgv-inoui-international | lead | yes | large_dog | On a lead and muzzled.
+tgv-inoui-international | papers | a chip and a vaccination certificate | large_dog | The animal must be identified (chip) and have a vaccination certificate.
+tgv-inoui-international | max | 1 | max_per_passenger | 1
+tgv-inoui-international | buy_online | yes | buy | With your own ticket on SNCF Connect (site or app).
+
+ave-internacional | carried | yes | trains | Small pets on the whole route.
+ave-internacional | small_ticket | paid | small_ticket | Ticket €10
+ave-internacional | small_price | 10 EUR | small_ticket | Ticket €10
+ave-internacional | small_def | weight_size | small_dog | Up to 10 kg, in a carrier of at most 60 × 35 × 35 cm.
+ave-internacional | small_kg | 10 | small_dog | Up to 10 kg
+ave-internacional | large_ticket | flat | large_ticket | €40 extra, Spanish section only.
+ave-internacional | price | 40 EUR | large_ticket | €40 extra, Spanish section only.
+ave-internacional | large_kg | 40 | trains | Dogs up to 40 kg: on the Spanish section only.
+ave-internacional | max | 1 | max_per_passenger | 1
+ave-internacional | buy_online | yes | buy | renfe.com, the Renfe app, travel agencies.
+
+frecciarossa-paris-milan | carried | yes | trains | Standard or Business Allegro cars (Seat61).
+frecciarossa-paris-milan | small_ticket | free | small_ticket | Free (Seat61).
+frecciarossa-paris-milan | small_def | weight | small_dog | Under 5 kg (Seat61).
+frecciarossa-paris-milan | small_kg | 5 | small_dog | Under 5 kg (Seat61).
+frecciarossa-paris-milan | large_ticket | flat | large_ticket | €30 (Seat61).
+frecciarossa-paris-milan | price | 30 EUR | large_ticket | €30 (Seat61).
+frecciarossa-paris-milan | large_kg | 50 | large_dog | 5–50 kg (Seat61).
+
+eurocity-zurich-milan | carried | yes | small_dog | Under 30 cm at the shoulder, in a carrier (Seat61).
+eurocity-zurich-milan | small_ticket | free | small_ticket | Free (Seat61).
+eurocity-zurich-milan | small_def | height | small_dog | Under 30 cm at the shoulder
+eurocity-zurich-milan | small_cm | 30 | small_dog | Under 30 cm at the shoulder
+eurocity-zurich-milan | large_ticket | share | large_ticket | About half the 2nd class fare (Seat61).
+eurocity-zurich-milan | buy_online | no | buy | Zurich station (Seat61).
+
+db-international | carried | yes | trains | Most countries.
+db-international | small_ticket | free | small_ticket | Free
+db-international | small_def | size | small_dog | at most 70 × 30 × 50 cm
+db-international | large_ticket | share | large_ticket | 50% of the adult Flexpreis or Sparpreis (long-distance)
+db-international | muzzle | always | large_dog | On a lead and muzzled.
+db-international | lead | yes | large_dog | On a lead and muzzled.
+db-international | no_dining | yes | trains | Not in the bistro car.
+db-international | buy_online | yes | buy | bahn.de or the DB app
+
+eurocity-amsterdam-brussels | carried | yes | trains | 1st and 2nd class.
+eurocity-amsterdam-brussels | small_ticket | free | small_ticket | Free
+eurocity-amsterdam-brussels | small_def | size | small_dog | In a cage, bag or basket of at most 55 × 30 × 30 cm.
+eurocity-amsterdam-brussels | large_ticket | flat | large_ticket | €6 per single trip, whatever the destination or class.
+eurocity-amsterdam-brussels | price | 6 EUR | large_ticket | €6 per single trip
+eurocity-amsterdam-brussels | muzzle | always | large_dog | On a lead and muzzled.
+eurocity-amsterdam-brussels | lead | yes | large_dog | On a lead and muzzled.
+eurocity-amsterdam-brussels | first | yes | trains | 1st and 2nd class.
+eurocity-amsterdam-brussels | buy_online | no | buy | Not online.
+
+sj-euronight | carried | yes | trains | Some seating compartments and couchette coaches
+sj-euronight | no_seat | yes | large_dog | On the floor, never on a seat
+sj-euronight | buy_online | yes | buy | sj.se: add the dog when booking (Seat61).
+
+snalltaget | carried | private | trains | private compartments on the night trains to Germany and to the mountains
+snalltaget | max | 1 | max_per_passenger | 1
+snalltaget | buy_online | yes | buy | Only at snalltaget.se, not through resellers.
+
+mav-international | carried | yes | large_dog | On a lead with a muzzle.
+mav-international | small_ticket | free | small_ticket | Free
+mav-international | small_def | carrier | small_dog | Small, non-dangerous animal in a closable carrier.
+mav-international | large_ticket | share | large_ticket | About half the 2nd class Europa Flex fare.
+mav-international | muzzle | always | large_dog | On a lead with a muzzle.
+mav-international | lead | yes | large_dog | On a lead with a muzzle.
+mav-international | first | no | trains | 1st class in Hungary: only in a closed carrier.
+mav-international | no_dining | yes | trains | nor in dining cars
+
+euskotren | carried | yes | large_dog | Any size, muzzled and on a lead (Seat61).
+euskotren | small_def | carrier | small_dog | In a carrier (Seat61).
+euskotren | muzzle | always | large_dog | muzzled and on a lead
+euskotren | lead | yes | large_dog | muzzled and on a lead
+euskotren | buy_online | no | buy | At Hendaye (Seat61).

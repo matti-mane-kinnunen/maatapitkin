@@ -102,6 +102,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-92 | Dog rules as data: data/dogs.yaml, and a blog page made from it | 29.12.2026 | Accepted |
 | D-93 | Bicycle rules as data: data/bikes.yaml, its page made by the dogs page's code | 29.12.2026 | Accepted |
 | D-94 | The bicycles page in numbers: values coded by hand, each with the words of its cell | 30.12.2026 | Accepted |
+| D-95 | The dogs page in numbers: the same method, on the bicycles page's code | 30.12.2026 | Accepted |
 
 ---
 
@@ -2368,6 +2369,57 @@ the same answer every time (as the trip planner's sentence reader, D-75).
 - A blog post was written from the same numbers on 30.12.2026, in English and in Finnish. It is a text of its
   day and is not made by the build; the script that made it is kept outside the repository, in Matti's
   `Claude outputs/bikes-stats/make_bikes_post.py`, and works from a copy of `out/bikes-stats.json`.
+
+## D-95 The dogs page in numbers: the same method, on the bicycles page's code
+**Date:** 30.12.2026 · **Status:** Accepted
+
+**Context.** The same day that the bicycles page got its numbers (D-94), Matti asked for the dogs: "prepare
+comprehensive statistics on dogs and trains as well. In similar manner as you did with bikes." dogs.yaml is
+sentences too: 26 countries, 14 international trains, 53 sources.
+
+**Decision.**
+- The method of D-94, unchanged: `data/dogs_coding.txt` holds one value per line with the exact words of the
+  cell it rests on (332 lines on 30.12.2026), `src/dogs_stats.py` checks every line and counts, and the dogs
+  page ends with the part *In numbers* (nine cards). What has no line counts as *not known*.
+- No second copy of the machinery. Reading and checking the coding, the tallies and the writing of the part
+  stay in `src/bikes_stats.py`, which now takes another page's "book" (what may be coded) and its blocks.
+  `dogs_stats.py` brings the dogs' own codebook, counts, sentences and notes. The bicycles page comes out
+  byte for byte as before.
+- "Small" means a dog that travels in its carrier, "large" a dog outside one. That is where the railways draw
+  their line, each in its own way: by the carrier's size, by weight, by height, or not at all. A railway
+  without size classes is counted alike on both sides.
+- Counted as one of a few values: the small dog's ticket, what counts as small, how the large dog's ticket
+  is priced, muzzle, lead, first class, a place of their own, sleeping cars, booking online; for an
+  international train whether it takes dogs at all. Listed rather than tallied, because an entry either
+  says it or says nothing: not in the restaurant car, never on a seat, fellow passengers' consent, papers,
+  breeds, buying from the conductor.
+- A train that takes no dogs (Eurostar to and from London) is left out of the other counts. Snälltåget's entry
+  is about its night trains and names private compartments on them: it is counted with Nightjet and European
+  Sleeper as "only with a compartment to yourself", though the entry also speaks of marked pet areas. The note
+  under *How these numbers were made* says so.
+- The notes on readings are held to their entries (`READINGS_REST_ON`), as in D-94; a note may now rest on the
+  cell of an international train too.
+- Seat61's guide is counted as a source where an entry lists it (3 international trains rest on it alone), and
+  the entries that only name it beside a detail are listed apart (4 countries).
+- Matti read the readings that decide most - small and large, Snälltåget's night trains, first class (Norway and
+  Hungary "not allowed", Belgium "allowed"), France's night trains as "only with a compartment to yourself" -
+  and found them OK (30.12.2026).
+
+**Why.** One method for both pages: a reader, and whoever changes a file, meets the same rule twice. Keeping
+the machinery in one place means that a fault is mended once.
+
+**Consequences.**
+- As in D-94: a change to a cell of dogs.yaml whose words are quoted stops `make_dogs.py` until that entry's
+  lines in dogs_coding.txt have been read again. `python3 src/make_dogs.py --without-numbers` makes the page
+  without the part meanwhile.
+- The page grows from about 77 KB to about 130 KB.
+- The machinery lives in a module named for the bicycles. It works and it reads oddly: to be moved to a
+  module of its own if a third page comes.
+- Run as a script, make_dogs.py is loaded twice - once as the script and once as the module that
+  dogs_stats.py asks for. Harmless: nothing in it keeps state.
+- The price figures rest on the 9 countries whose entry has an amount; 12 more charge a share of the fare, a
+  child's ticket or a charge without an amount. Exchange rates as in D-94.
+- tests/test_dogs_stats.py (27 tests). `in-numbers` joined the anchors of the dogs page that must stay.
 
 ## Template for a new decision
 

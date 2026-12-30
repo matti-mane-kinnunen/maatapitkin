@@ -14,6 +14,9 @@ made of a-z, 0-9 and "-" only, and a link can only start with https:// (as D-47 
 
     python3 src/make_dogs.py            # checks data/dogs.yaml, then writes out/dogs-page.html
 
+The page ends with a part of its own, "In numbers": counts made from the entries (src/dogs_stats.py and
+data/dogs_coding.txt, D-95). `python3 src/make_dogs.py --without-numbers` leaves it out.
+
 src/make_bikes.py makes the "bicycles on trains" page from data/bikes.yaml with this same code (D-93):
 it has its own words above the contents box and calls build() here. It also hands over one more part,
 "In numbers", which page() puts after the entries and into the contents box (`more`, D-94).
@@ -252,10 +255,19 @@ def page(data, intro: str = INTRO, more: dict | None = None) -> str:
     return "".join(c if ord(c) < 128 else f"&#{ord(c)};" for c in out)
 
 
+def numbers(data, root: Path) -> dict:
+    """The part "In numbers" of the dogs page (D-95), as page() takes it. Stops with what is wrong in dogs_coding.txt."""
+    import dogs_stats                            # here and not at the top: dogs_stats needs this module
+    return dogs_stats.section(dogs_stats.stats(data, root / "data" / dogs_stats.CODING))
+
+
 def build(root: Path, out: Path | None = None, quiet: bool = False, name: str = "dogs", intro: str = INTRO,
-          more=None) -> Path:
+          more=None, with_numbers: bool = True) -> Path:
     """data/<name>.yaml -> out/<name>-page.html (or `out`). Stops with what is wrong if the file does not pass check().
-    `more`: a function that makes page()'s `more` from the checked data."""
+    `more`: a function that makes page()'s `more` from the checked data. The dogs page gets its own part
+    "In numbers" unless `with_numbers` is off; another page (bicycles) hands over its own `more`."""
+    if more is None and name == "dogs" and with_numbers:
+        more = lambda data: numbers(data, root)
     data = load(root / "data" / f"{name}.yaml")
     bad = check(data)
     if bad:
@@ -272,4 +284,6 @@ def build(root: Path, out: Path | None = None, quiet: bool = False, name: str = 
 
 
 if __name__ == "__main__":                   # python3 src/make_dogs.py -> out/dogs-page.html, to paste into the blog page
-    build(Path(__file__).resolve().parent.parent, Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else None)
+    args = [a for a in sys.argv[1:] if a != "--without-numbers"]
+    build(Path(__file__).resolve().parent.parent, Path(args[0]).resolve() if args else None,
+          with_numbers="--without-numbers" not in sys.argv[1:])

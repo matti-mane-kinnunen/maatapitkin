@@ -19,6 +19,9 @@ out/bikes-page.html
 # the bicycles page's numbers as data and as a text to read (src/bikes_stats.py, D-94)
 out/bikes-stats.json
 out/bikes-stats.md
+# the same for the dogs page (src/dogs_stats.py, D-95)
+out/dogs-stats.json
+out/dogs-stats.md
 
 # Local experiments (timetable_kit run, venv, downloads) - not part of the project
 /Amtrak/

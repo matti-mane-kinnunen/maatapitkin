@@ -3,7 +3,8 @@
 
 The file is edited by hand and its texts are typed from other people's pages. So: the file must be
 whole, check() must catch what a hand edit gets wrong, and nothing in a text may become HTML (as
-tests/test_page_safety.py for the timetable data, D-47).
+tests/test_page_safety.py for the timetable data, D-47). The page's last part, "In numbers", has its
+own tests (tests/test_dogs_stats.py, D-95); here it is only seen to be there.
 
     python3 -m unittest tests.test_dogs
 """
@@ -33,7 +34,8 @@ spain sweden switzerland united-kingdom
 eurostar-london eurostar-continental nightjet european-sleeper tgv-inoui-international ave-internacional
 frecciarossa-paris-milan eurocity-zurich-milan db-international eurocity-amsterdam-brussels sj-euronight
 snalltaget mav-international euskotren
-""".split()
+in-numbers
+""".split()                                    # in-numbers: the part added on 30.12.2026 (D-95)
 
 SMALL = """
 sources:
@@ -89,7 +91,7 @@ class TheFile(unittest.TestCase):
         self.assertEqual(make_dogs.check(self.data), [])
 
     def test_no_anchor_that_is_out_there_is_gone(self):
-        ids = set(Seen(make_dogs.page(self.data)).ids)
+        ids = set(Seen(make_dogs.page(self.data, more=make_dogs.numbers(self.data, ROOT))).ids)      # the page as it is published
         gone = [a for a in PUBLISHED if a not in ids]
         self.assertEqual(gone, [], "links to these parts of the blog page would break (see PUBLISHED above)")
 
@@ -246,7 +248,7 @@ class Build(unittest.TestCase):
             root = Path(tmp)
             (root / "data").mkdir()
             (root / "data" / "dogs.yaml").write_text(SMALL, encoding="utf-8")
-            out = make_dogs.build(root, quiet=True)
+            out = make_dogs.build(root, quiet=True, with_numbers=False)        # this small file has no dogs_coding.txt
             self.assertEqual(out, root / "out" / "dogs-page.html")
             self.assertEqual(out.read_bytes().decode("ascii"), make_dogs.page(small()))
             broken = copy.deepcopy(small())
@@ -254,7 +256,7 @@ class Build(unittest.TestCase):
             (root / "data" / "dogs.yaml").write_text(yaml.safe_dump(broken), encoding="utf-8")
             out.unlink()
             with self.assertRaises(SystemExit) as stop:
-                make_dogs.build(root, quiet=True)
+                make_dogs.build(root, quiet=True, with_numbers=False)
             self.assertIn("'nobody' is not in sources", str(stop.exception))
             self.assertFalse(out.exists())
 

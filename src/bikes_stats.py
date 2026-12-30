@@ -228,11 +228,15 @@ def _spaces(value: str):
 
 PARSE = {"price": money, "resfee": money, "spaces": _spaces, "maxlen": float, "maxkg": float,
          "price_then_now": then_now, "excluded": str}
+# What may be coded for this page. Another page brings a book of its own (src/dogs_stats.py, D-95).
+BOOK = {"name": "bikes", "codebook": CODEBOOK, "other": OTHER, "many": MANY, "only": ONLY, "parse": PARSE}
 
 
-def read_coding(text: str, data: dict):
+def read_coding(text: str, data: dict, book: dict | None = None):
     """({entry: {variable: [{value, field, words, marked}]}}, what is wrong as sentences, lines read).
-    `data` must have passed make_dogs.check()."""
+    `data` must have passed make_dogs.check(). `book`: what may be coded; this page's BOOK if not given."""
+    book = book or BOOK
+    CODEBOOK, OTHER, MANY, ONLY, PARSE = (book[k] for k in ("codebook", "other", "many", "only", "parse"))
     section_of = {}
     for sec in SECTIONS:
         for name in data[sec]["entries"]:
@@ -250,9 +254,9 @@ def read_coding(text: str, data: dict):
         name, var, value, field, words = parts
         sec = section_of.get(name)
         if sec is None:
-            bad.append(f"{at}: bikes.yaml has no entry {name!r}")
+            bad.append(f"{at}: {book['name']}.yaml has no entry {name!r}")
         elif var not in CODEBOOK and var not in OTHER:
-            bad.append(f"{at}: {var!r} is not a variable (see CODEBOOK and OTHER in src/bikes_stats.py)")
+            bad.append(f"{at}: {var!r} is not a variable (see CODEBOOK and OTHER in src/{book['name']}_stats.py)")
         elif var in CODEBOOK and value not in CODEBOOK[var][1]:
             bad.append(f"{at}: {var} cannot be {value!r} - one of: {', '.join(CODEBOOK[var][1])}")
         elif ONLY.get(var, sec) != sec:
@@ -286,11 +290,11 @@ def _first(coding, name, var):
     return v[0] if v else None
 
 
-def _tally(coding, names, var):
+def _tally(coding, names, var, codebook=None):
     """[{value, label, n, entries}] in the codebook's order, then the entries with no value: 'not known'."""
     got = {n: coding[n][var][0]["value"] for n in names if coding[n].get(var)}
     rows = [{"value": v, "label": label, "entries": [n for n in names if got.get(n) == v]}
-            for v, label in CODEBOOK[var][1].items()]
+            for v, label in (codebook or CODEBOOK)[var][1].items()]
     rows.append({"value": "unknown", "label": "not known", "entries": [n for n in names if n not in got]})
     for r in rows:
         r["n"] = len(r["entries"])
@@ -424,12 +428,14 @@ def compute(data: dict, coding, coded: int = 0) -> dict:
     return st
 
 
-def check_readings(data: dict, rest_on=None) -> list:
+def check_readings(data: dict, rest_on=None, where: str = "src/bikes_stats.py") -> list:
     """What is wrong with the notes on readings: words of a cell that a note rests on and that are no longer there."""
     bad = []
     for entry, field, words in READINGS_REST_ON if rest_on is None else rest_on:
-        if words not in str(data["countries"]["entries"].get(entry, {}).get(field, "")):
-            bad.append(f"the notes on readings (READINGS in src/bikes_stats.py) rest on {entry} / {field}: '{words}' - "
+        cells = next((data[sec]["entries"][entry] for sec in ("countries", "international")      # a country or an international train
+                      if entry in data.get(sec, {}).get("entries", {})), {})
+        if words not in str(cells.get(field, "")):
+            bad.append(f"the notes on readings (READINGS in {where}) rest on {entry} / {field}: '{words}' - "
                        "these words are no longer in the cell: read the note again, then put the cell's new words in READINGS_REST_ON")
     return bad
 
@@ -647,9 +653,10 @@ def _refs(keys) -> list:
     return out
 
 
-def section(st: dict) -> dict:
+def section(st: dict, the_blocks: list | None = None) -> dict:
     """The part "In numbers" for make_dogs.page(): its title and anchor, its lines in the contents box, its
-    HTML (one line; every text escaped; the tags are those of the page) and its CSS."""
+    HTML (one line; every text escaped; the tags are those of the page) and its CSS.
+    `the_blocks`: another page's blocks, in the form of blocks() here; this page's if not given."""
     esc = lambda x: html.escape(str(x), quote=True)
     mark = '<span class="dot-tbc">' + esc(MARK) + "</span>"
 
@@ -662,7 +669,7 @@ def section(st: dict) -> dict:
 
     top = '<p class="dot-top"><a href="#toc">&uarr; Contents</a></p></div>'
     out, parts, open_ = [], [], False
-    for b in blocks(st):
+    for b in blocks(st) if the_blocks is None else the_blocks:
         if b[0] == "part":
             out.append((top if open_ else "") + f'<div class="dot-card"><h3 id="{b[2]}">{esc(b[1])}</h3>')
             parts.append((b[1], b[2]))
@@ -689,8 +696,8 @@ def section(st: dict) -> dict:
     return {"title": TITLE, "anchor": ANCHOR, "contents": parts, "html": "".join(out) + (top if open_ else ""), "css": CSS}
 
 
-def markdown(st: dict) -> str:
-    """The same blocks as a text to read."""
+def markdown(st: dict, the_blocks: list | None = None, head: list | None = None) -> str:
+    """The same blocks as a text to read. `the_blocks` and `head` (its first lines): another page's, as in section()."""
     def cell(c, sep=", "):
         if isinstance(c, Ref):
             return st["names"][c]
@@ -699,11 +706,12 @@ def markdown(st: dict) -> str:
         return str(c).replace("|", "/")
 
     m = st["meta"]
-    L = ["# Bicycles on trains in numbers", "",
+    L = head or ["# Bicycles on trains in numbers", "",
          f"From `data/bikes.yaml` (newest check {m['newest_check']}): {m['countries']} countries, {m['international_trains']} "
          f"international trains, {m['sources']} sources; {m['coded_values']} values coded in `data/{CODING}`, each with the "
          "words of the cell it rests on. The same numbers are the part *In numbers* of the bicycles page.", ""]
-    for b in blocks(st):
+    L = list(L)
+    for b in blocks(st) if the_blocks is None else the_blocks:
         if b[0] == "part":
             L += [f"## {b[1]}", ""]
         elif b[0] == "list":
