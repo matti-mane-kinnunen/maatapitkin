@@ -1,0 +1,1 @@
+{"title": "Places on the way", "description": "Per place: how many of the shortest capital-to-capital journeys pass through, spend a night or wait there.", "source": {"kind": "file", "url": "/_blob/9354d902a4069291fb8a39bb4ba2c9bf", "name": "places.json", "format": "json"}, "updated": {"at": "2026-12-30T23:51:43Z", "by": "Claude"}, "fixed": true}

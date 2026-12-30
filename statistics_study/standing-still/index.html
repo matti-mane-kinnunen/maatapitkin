@@ -1,0 +1,73 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<link rel="stylesheet" href="style.css">
+<article class="va">
+  <header class="va-head" id="top" data-embeddable>
+    <h1 class="va-title">Standing still</h1>
+    <p class="va-big"><span data-draw="v" data-source="va_total" data-field="still_pct" data-row="0" data-fmt="0">—</span><span class="va-unit"> %</span></p>
+    <p class="va-lead">of the time it takes to cross Europe by train and ferry is spent not moving: waiting for the next train, or asleep in a hotel on the way.</p>
+    <p class="va-note">Counted over the shortest journeys between all the capitals on the Maata pitkin maps, leaving on Tuesday 12.1.2027, night trains allowed. The network is a curated backbone, so a connection missing from the data can add waiting that a real timetable would not.</p>
+  </header>
+
+  <section class="va-sec" id="average" data-embeddable>
+    <h2 class="va-h">The average journey stands still for <span data-draw="v" data-source="va_total" data-field="still_h" data-row="0" data-fmt="1">—</span> hours</h2>
+    <p>Door to door it takes <b data-draw="v" data-source="va_total" data-field="all_h" data-row="0" data-fmt="1">—</b> hours. More of the still time is waiting at changes than nights in a hotel.</p>
+    <div class="va-chart is-strip dash-skeleton" data-draw="strip" data-source="budget"></div>
+  </section>
+
+  <section class="va-sec" id="length" data-embeddable>
+    <h2 class="va-h">Waiting is a flat tax; hotels come with distance</h2>
+    <p>From eight hours up, waiting takes between <b data-draw="v" data-source="va_range" data-field="low" data-row="0" data-fmt="0">—</b> and <b data-draw="v" data-source="va_range" data-field="high" data-row="0" data-fmt="0">—</b> % of the journey, however long it is. The hotel share climbs instead, to <b data-draw="v" data-source="va_length" data-field="hotel_pct" data-where="from_h=72" data-fmt="0">—</b> % on journeys of three days or more.</p>
+    <ul class="va-legend"><li><i class="va-sw is-wait"></i>waiting at changes</li><li><i class="va-sw is-hotel"></i>hotel nights</li></ul>
+    <div class="va-chart is-cols dash-skeleton" data-draw="length" data-source="va_length"></div>
+    <p class="va-cap">Share of all hours, by length of the journey with night trains allowed.</p>
+  </section>
+
+  <section class="va-sec" id="nights" data-embeddable>
+    <h2 class="va-h">Night trains trade hotel hours for a longer wait</h2>
+    <p>Without them, <b data-draw="v" data-source="va_total" data-field="still_pct_without" data-row="0" data-fmt="0">—</b> % of the time would be spent standing still. With them the hotel nights shrink to about a third, while waiting at changes grows by some two hours a journey.</p>
+    <ul class="va-legend"><li><i class="va-sw is-wait"></i>waiting at changes</li><li><i class="va-sw is-hotel"></i>hotel nights</li></ul>
+    <div class="va-chart is-pair dash-skeleton" data-draw="nights" data-source="budget"></div>
+    <p class="va-cap">Hours a journey. The two rows cover slightly different sets of journeys: every pair reached without night trains, and every pair reached with them.</p>
+  </section>
+
+  <section class="va-sec is-wide" id="places" data-embeddable>
+    <h2 class="va-h">Half of it happens in <span data-draw="v" data-source="va_half" data-field="places" data-row="0" data-fmt="0">—</span> places</h2>
+    <p>Out of <b data-draw="v" data-source="va_half" data-field="all_places" data-row="0" data-fmt="0">—</b> places where journeys stop for an hour or more. <b data-draw="v" data-source="va_places" data-field="place" data-row="0">—</b> leads, and not all of them are big cities: ferry ports and border towns such as Holyhead, Pozzallo and Szeged are on the list too.</p>
+    <ul class="va-legend"><li><i class="va-sw is-wait"></i>waits of an hour or more</li><li><i class="va-sw is-hotel"></i>hotel nights</li></ul>
+    <div class="va-two">
+      <div class="va-chart is-map dash-skeleton" data-draw="map" data-source="va_places basemap"></div>
+      <div class="va-chart is-places dash-skeleton" data-draw="places" data-source="va_places"></div>
+    </div>
+    <p class="va-cap">Hours spent there, summed over all journeys between capitals. On the map a circle's size is the two together and its color the larger of them.</p>
+  </section>
+
+  <section class="va-sec is-wide" id="cities" data-embeddable>
+    <h2 class="va-h">From <span data-draw="v" data-source="va_cities" data-field="origin" data-row="0">—</span> it is a fifth of the trip, from <span data-draw="v" data-source="va_worst" data-field="origin" data-row="0">—</span> nearly half</h2>
+    <p>Each dot is a starting city. The lowest shares are mostly in the north and east. The highest are on the Iberian peninsula, in Morocco and in Ireland, and there more of it is hotel nights than elsewhere.</p>
+    <div class="va-chart is-swarm dash-skeleton" data-draw="cities" data-source="va_cities"></div>
+    <details class="va-details"><summary>Every starting city, as a table</summary>
+      <div class="va-table-wrap"><table class="va-table" data-source="va_cities" data-row-key="origin">
+        <thead><tr><th data-field="origin">From</th><th class="is-num" data-field="still_pct">Standing still, %</th><th class="is-num" data-field="wait_pct">Waiting, %</th><th class="is-num" data-field="hotel_pct">Hotel nights, %</th></tr></thead>
+        <tbody data-draw="city-table"></tbody>
+      </table></div>
+    </details>
+  </section>
+
+  <section class="va-sec" id="cure" data-embeddable>
+    <h2 class="va-h">What would help most is more sailings to North Africa</h2>
+    <p>The thin connections people wait for were run again with more departures: hourly for trains and buses, two a day for ferries. The biggest gain is <b data-draw="v" data-source="va_more" data-field="label" data-row="0">—</b>, <b data-draw="v" data-source="va_more" data-field="effect_h" data-row="0" data-fmt="0">—</b> hours over all pairs of capitals, then <b data-draw="v" data-source="va_more" data-field="label" data-row="1">—</b> with <b data-draw="v" data-source="va_more" data-field="effect_h" data-row="1" data-fmt="0">—</b>.</p>
+    <div class="va-chart is-more dash-skeleton" data-draw="more" data-source="va_more"></div>
+    <p class="va-cap">Hours of earlier arrival over all pairs of capitals. The extra departures are assumptions, so the hours rank the connections; they are not a forecast. They also count the wait for a first departure, which the shares above do not.</p>
+  </section>
+
+  <details class="va-details" id="method"><summary>How these numbers were made</summary>
+    <ul>
+      <li>The project's own routing rules on data/legs.yaml as it stood on 30.12.2026. For each pair of capitals: the shortest journey of the day from first departure to arrival, so waiting at home before leaving is not counted.</li>
+      <li>A wait through the night counts as a hotel night in full. Any other gap between two trains is waiting, the minimum change time included.</li>
+      <li>The place figures count only waits of an hour or more, so they add up to less than all the waiting.</li>
+      <li>One winter Tuesday. Weekly ferries make some places and cities look slower than they are on their sailing day.</li>
+    </ul>
+  </details>
+</article>
+<script src="app.js"></script>

@@ -1,0 +1,43 @@
+/* Maata pitkin, the visual analysis. Every selector is on a class of the page's own. */
+.va { container-type: inline-size; color: var(--color-fg); font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body); line-height: 1.55; }
+.va-head, .va-sec, .va > .va-details { max-width: 720px; margin: 0 auto; }
+.va-sec.is-wide { max-width: 1040px; }
+.va-sec.is-wide > .va-h, .va-sec.is-wide > p { max-width: 720px; }
+.va-title { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-lg) 0 0; }
+.va-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: clamp(88px, 24cqw, 190px); line-height: 1; margin: 0; font-variant-numeric: tabular-nums; }
+.va-unit { font-size: 0.5em; }
+.va-lead { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); line-height: 1.3; margin: 0 0 var(--cds-gap-md); text-wrap: balance; }
+.va-note, .va-cap { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0; }
+.va-sec { margin-top: calc(var(--cds-gap-xl) * 2); }
+.va-h { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); line-height: 1.25; margin: 0 0 var(--cds-gap-sm); text-wrap: balance; }
+.va-sec p { margin: 0 0 var(--cds-gap-md); }
+.va b { font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+.va-sec .va-cap { margin: var(--cds-gap-sm) 0 0; }
+.va-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs) var(--cds-gap-md); list-style: none; padding: 0; margin: 0 0 var(--cds-gap-sm); color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.va-legend li { display: inline-flex; align-items: center; gap: var(--cds-gap-xs); }
+.va-sw { width: 11px; height: 11px; border-radius: 3px; }
+.va-two { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--cds-gap-lg); }
+@container (min-width: 820px) { .va-two { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); } }
+.va-chart { position: relative; min-width: 0; }
+.va-chart svg { display: block; width: 100%; height: 100%; }
+.is-strip { height: 96px; } .is-cols { height: 280px; } .is-pair { height: 176px; } .is-map { height: 420px; } .is-places { height: 420px; } .is-swarm { height: 220px; } .is-more { height: 340px; }
+.va-chart text { font-family: var(--font-anthropic-sans); font-size: 12px; fill: var(--cds-text-secondary); font-variant-numeric: tabular-nums; }
+.va-chart text.is-strong { fill: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.va-chart text.is-halo { paint-order: stroke; stroke: var(--color-bg); stroke-width: 3.5px; stroke-linejoin: round; }
+.va-line { stroke: var(--cds-chart-grid); }
+.va-ref { stroke: var(--cds-chart-reference); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.va-land { fill: var(--color-panel); stroke: var(--cds-chart-axis); stroke-width: 0.6; }
+.va-msg { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.va-tip { position: absolute; z-index: 5; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 8px 10px; font-size: var(--cds-font-size-caption); max-width: 240px; color: var(--cds-text-secondary); }
+.va-tip-title { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.va-tip-row { display: flex; justify-content: space-between; gap: 12px; }
+.va-tip-row span:last-child { color: var(--color-fg); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.va-details { margin-top: var(--cds-gap-md); }
+.va > .va-details { margin-top: calc(var(--cds-gap-xl) * 2); }
+.va-details summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+.va-table-wrap { overflow-x: auto; max-width: 720px; }
+.va-table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); }
+.va-table th { text-align: left; vertical-align: bottom; color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+.va-table th, .va-table td { padding: 4px 10px 4px 0; border-bottom: 1px solid var(--color-border-line); }
+.va-table .is-num { text-align: right; font-variant-numeric: tabular-nums; }
+@media print { .va-sec { break-before: page; margin-top: 0; } }
