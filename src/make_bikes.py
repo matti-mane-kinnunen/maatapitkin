@@ -1,17 +1,23 @@
 """out/bikes-page.html: the "bicycles on trains" page for the blog, from data/bikes.yaml (IDEA-40, D-93).
 
 Made exactly as the dogs page is: the checks of the file, the escaping of every text, the anchors and
-the layout are src/make_dogs.py's (D-92). This file has only the words above the contents box.
+the layout are src/make_dogs.py's (D-92). This file has the words above the contents box, and adds the part
+"In numbers" after the entries: counts made by src/bikes_stats.py from the file and from the values coded
+in data/bikes_coding.txt (IDEA-41, D-94).
 
-    python3 src/make_bikes.py           # checks data/bikes.yaml, then writes out/bikes-page.html
+    python3 src/make_bikes.py                      # checks both files, then writes out/bikes-page.html
+    python3 src/make_bikes.py --without-numbers    # the page without "In numbers": when bikes.yaml has
+                                                   # changed and bikes_coding.txt has not caught up yet
 """
 from __future__ import annotations
 
 import sys
 from pathlib import Path
 
+import bikes_stats
 import make_dogs
 
+ROOT = Path(__file__).resolve().parent.parent
 SEAT61 = "https://www.seat61.com/bike-by-train.htm"
 ECF = "https://ecf.com/media/ecf%20at%20velo-city/CLT/Cyclists%20Love%20Trains%202025%20Report.pdf"
 RAILEUROPE = "https://help.raileurope.com/article/41750-taking-bikes-on-the-train"    # no entry draws on it (Matti, 29.12.2026)
@@ -38,9 +44,21 @@ INTRO = (
 )
 
 
-def build(root: Path, out: Path | None = None, quiet: bool = False) -> Path:
-    return make_dogs.build(root, out, quiet, name="bikes", intro=INTRO)
+def numbers(data, root: Path = ROOT) -> dict:
+    """The part "In numbers" (D-94), as make_dogs.page() takes it. Stops with what is wrong in bikes_coding.txt."""
+    return bikes_stats.section(bikes_stats.stats(data, root / "data" / bikes_stats.CODING))
+
+
+def page(data, root: Path = ROOT, with_numbers: bool = True) -> str:
+    """The whole piece of HTML; `data` must have passed make_dogs.check()."""
+    return make_dogs.page(data, INTRO, numbers(data, root) if with_numbers else None)
+
+
+def build(root: Path, out: Path | None = None, quiet: bool = False, with_numbers: bool = True) -> Path:
+    more = (lambda data: numbers(data, root)) if with_numbers else None
+    return make_dogs.build(root, out, quiet, name="bikes", intro=INTRO, more=more)
 
 
 if __name__ == "__main__":                   # python3 src/make_bikes.py -> out/bikes-page.html, to paste into the blog page
-    build(Path(__file__).resolve().parent.parent, Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else None)
+    args = [a for a in sys.argv[1:] if a != "--without-numbers"]
+    build(ROOT, Path(args[0]).resolve() if args else None, with_numbers="--without-numbers" not in sys.argv[1:])

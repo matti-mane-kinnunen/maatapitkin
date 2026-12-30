@@ -1,0 +1,367 @@
+# What the cells of data/bikes.yaml say, as values that can be counted (IDEA-41, D-94). One value per line:
+#
+#     entry | variable | value | field of the entry | the exact words of the cell that the value rests on
+#
+# src/bikes_stats.py reads this file, checks every line against bikes.yaml and counts; the part "In numbers"
+# at the end of the bicycles page is made from it. What has no line here counts as "not known".
+#
+# Changing it by hand:
+#   - when a cell of bikes.yaml changes, find the entry's lines here and read them again: do the value and
+#     the words still hold? make_bikes.py refuses to make the page while a line's words are not in its cell,
+#     and names the line (python3 src/make_bikes.py --without-numbers makes the page without its numbers)
+#   - copy the words from the cell letter for letter, dashes and the sign in "90 x 60" included
+#   - a country is coded by its first-named operator unless the words name another one
+#   - the variables, their values and what each means: CODEBOOK and OTHER in src/bikes_stats.py
+#   - a price is "3-5 EUR", "8.50 EUR" or "7.99-? EUR"; spaces are "2-16" or "?-10"; a new currency needs
+#     its rate in RATES there
+#   - never code from a cell that is "< to be checked >", and never guess: no line means "not known"
+#
+# First written by Claude on 30.12.2026; Matti went through the readings listed in READINGS the same day.
+
+# --- By country -----------------------------------------------------------------------------------------
+Albania | ld | none | trains | Assembled bicycles are not carried on long-distance trains
+Austria | ld | yes_unspecified | trains | long-distance trains (Railjet, ICE, InterCity, Nightjet on selected routes) with a reservation
+Austria | night | some | night_trains | About half of ÖBB's night trains (48 %)
+Austria | folding | free | folding | Railjet: free up to 90 × 60 × 40 cm
+Austria | res | compulsory | reservation | ÖBB long-distance trains: compulsory
+Austria | resfee | 3-3.50 EUR | reservation | €3 online or in the app, €3.50 at a ticket counter
+Austria | price_model | share | ticket | ÖBB: about 10 % of the 2nd-class standard fare, at least €1.40
+Austria | spaces | 2-16 | trains | InterCity 2–16, Railjet 5–7
+Austria | buy_online | yes | buy | ÖBB: Ticketshop (oebb.at), the ÖBB app
+Austria | maxlen | 185 | limits | WESTbahn: one bicycle per passenger, at most 1.85 m long
+Belgium | ld | all | trains | Nearly all domestic trains
+Belgium | night | no_night_trains | night_trains | ECF's report lists no night trains for this operator.
+Belgium | folding | free | folding | Free: folded before boarding and put by your seat.
+Belgium | ebike | yes | special | E-bikes: yes.
+Belgium | tandem | yes | special | Tandems and trailers: yes
+Belgium | trailer | yes | special | Tandems and trailers: yes
+Belgium | res | none | reservation | None. The spaces are few
+Belgium | rush | dearer | limits | Rush hours are not closed, only dearer.
+Belgium | price_model | flat | ticket | €3 off-peak, at weekends and on holidays; €5 on a weekday between 6:01 and 8:59 or 16:01 and 17:59
+Belgium | price | 3-5 EUR | ticket | €3 off-peak, at weekends and on holidays; €5 on a weekday between 6:01 and 8:59 or 16:01 and 17:59
+Belgium | price_then_now | 4 > 3-5 EUR | ticket | ECF's 2025 report has €4
+Belgium | spaces | 2-28 | trains | 2–28 spaces, 10 on average
+Belgium | buy_online | yes | buy | SNCB's app and website
+Bosnia and Herzegovina | ordinary | no | trains | Assembled bicycles are not carried by either railway
+Bosnia and Herzegovina | ld | none | trains | Assembled bicycles are not carried by either railway
+Bulgaria | ld | all | trains | All long-distance trains
+Bulgaria | night | most | night_trains | All night trains, 4–8 spaces. The Sofia–Istanbul express, run with TCDD: none.
+Bulgaria | excluded | the Sofia–Istanbul express | night_trains | The Sofia–Istanbul express, run with TCDD: none.
+Bulgaria | price_model | flat | ticket | 3 leva (€1.53)
+Bulgaria | price | 1.53 EUR | ticket | 3 leva (€1.53)
+Bulgaria | buy_online | no | buy | Ticket offices only.
+Croatia | ld | some | trains | Fewer than half of the InterCity trains (43 %)
+Croatia | night | all | night_trains | All four night trains
+Croatia | price_model | flat | ticket | Domestic: €1.99 (ECF 2025)
+Croatia | price | 1.99 EUR | ticket | Domestic: €1.99 (ECF 2025)
+Croatia | spaces | 10-10 | trains | 22 of 51 trains have 10 spaces
+Croatia | buy_online | yes | buy | Online, ticket offices, on the train.
+Czechia | ld | all | trains | 522 of 536 long-distance trains
+Czechia | night | some | night_trains | ČD: 12 of 22 night trains
+Czechia | excluded | RegioJet's RJ trains | trains | RegioJet: none on its RJ trains
+Czechia | res | some | reservation | ČD: free when made in the e-shop; on which trains it is compulsory
+Czechia | price_model | range | ticket | ČD: from 40 Kč (up to 150 km), by the route; an all-day bicycle ticket 99 Kč
+Czechia | price | 40-99 CZK | ticket | ČD: from 40 Kč (up to 150 km), by the route; an all-day bicycle ticket 99 Kč
+Czechia | spaces | 7-12 | trains | 522 of 536 long-distance trains, 7–12 spaces
+Czechia | buy_online | yes | buy | ČD: app, website
+Denmark | ld | all | trains | All DSB trains
+Denmark | night | no_night_trains | night_trains | ECF's report lists no night trains for this operator.
+Denmark | folding | free | folding | Free on every train when folded to hand-luggage size
+Denmark | ebike | yes | special | E-bikes: yes.
+Denmark | tandem | no | special | Not carried: cargo bikes, long johns, trailers, fat bikes, tandems and other large bicycles.
+Denmark | cargo | no | special | Not carried: cargo bikes, long johns, trailers, fat bikes, tandems and other large bicycles.
+Denmark | trailer | no | special | Not carried: cargo bikes, long johns, trailers, fat bikes, tandems and other large bicycles.
+Denmark | res | compulsory | reservation | The Cykelpladsbillet is the reservation
+Denmark | rush | dearer | limits | free carriage stops in the weekday rush hours (6:00–9:00 and 15:00–18:00); then a Cykelpladsbillet is needed
+Denmark | price_model | flat | ticket | 20 kr on InterCity trains
+Denmark | price | 20 DKK | ticket | 20 kr on InterCity trains
+Denmark | spaces | ?-10 | trains | up to 6 spaces, on IR4 trains up to 10
+Denmark | buy_online | yes | buy | DSB's app, dsb.dk
+Estonia | ld | all | trains | All trains (Matti)
+Estonia | night | no_night_trains | night_trains | ECF's report lists no night trains for this operator.
+Estonia | folding | free | folding | No bicycle ticket for a folding bicycle that is packed.
+Estonia | ebike | yes | special | E-bikes and electric scooters: yes
+Estonia | res | optional | reservation | A bicycle ticket bought on Elron's website guarantees the place; one bought from the staff on the train does not.
+Estonia | price_model | share | ticket | half of the full fare of the journey, at least €1
+Estonia | spaces | 10-10 | trains | ECF 2025: 10 spaces
+Estonia | buy_online | yes | buy | Elron's website
+Finland | ld | most | trains | Pendolino: none (ECF 2025)
+Finland | excluded | Pendolino | trains | Pendolino: none (ECF 2025)
+Finland | night | yes_unspecified | night_trains | Yes, at the same price as by day
+Finland | res | compulsory | reservation | InterCity trains: the bicycle space is booked in advance.
+Finland | price_model | range | ticket | Long-distance trains (InterCity, night trains, railcars): €4.10–8.30
+Finland | price | 4.10-8.30 EUR | ticket | Long-distance trains (InterCity, night trains, railcars): €4.10–8.30
+Finland | spaces | 4-12 | trains | InterCity: 4–12 spaces
+Finland | buy_online | yes | buy | in the VR Matkalla app or on vr.fi
+Finland | maxkg | 30 | limits | 30 kg at most
+France | ld | some | trains | TGV INOUI: where the train has bicycle spaces: about half of the services
+France | excluded | OUIGO's high-speed trains | trains | OUIGO: assembled bicycles only on OUIGO Train Classique
+France | night | some | night_trains | 71 % of the services, 4 spaces (ECF 2025)
+France | folding | luggage | folding | As luggage when the folded bicycle is at most 90 × 130 × 50 cm
+France | packed | luggage | packed | As luggage, without reservation
+France | tandem | restricted | special | tandems not on Intercités
+France | cargo | no | special | Not on TGV INOUI or Intercités: recumbents, cargo bikes, trailers
+France | trailer | no | special | Not on TGV INOUI or Intercités: recumbents, cargo bikes, trailers
+France | res | compulsory | reservation | TGV INOUI, Intercités, night trains: compulsory
+France | rush | closed | limits | Transilien on weekdays: only before 6:30, between 9:30 and 16:30 and after 19:30
+France | price_model | flat | ticket | TGV INOUI: €10 per bicycle and journey. Intercités: €10 (Paris–Limoges–Toulouse, Paris–Clermont-Ferrand, Bordeaux–Marseille) or €5
+France | price | 5-10 EUR | ticket | TGV INOUI: €10 per bicycle and journey. Intercités: €10 (Paris–Limoges–Toulouse, Paris–Clermont-Ferrand, Bordeaux–Marseille) or €5
+France | spaces | 2-6 | trains | Intercités: yes (5–6 spaces, ECF 2025). TGV INOUI: where the train has bicycle spaces: about half of the services, 2 spaces
+France | buy_online | yes | buy | ECF 2025 lists the app, the website
+France | maxlen | 185 | limits | no bicycle over 185 cm long
+Georgia | ordinary | no | trains | Assembled bicycles are not carried; there are no bicycle spaces
+Georgia | ld | none | trains | Assembled bicycles are not carried; there are no bicycle spaces
+Georgia | packed | paid | packed | One bicycle per carriage, front wheel off and packed, for a fee
+Germany | ld | some | trains | ICE: about 55 % of the services
+Germany | excluded | ICE 1, 2 and 3 | trains | none on ICE 1, 2 and 3
+Germany | night | no_night_trains | night_trains | ECF's report lists none for DB
+Germany | folding | free | folding | Free as hand luggage when folded: no Fahrradkarte, no reservation.
+Germany | ebike | yes | special | E-bikes: yes, with assistance up to 25 km/h and 250 W
+Germany | tandem | restricted | special | Tandems, recumbents, tricycles: on some services (ECF 2025)
+Germany | res | compulsory | reservation | Long-distance: compulsory and part of the Fahrradkarte
+Germany | price_model | range | ticket | €7.99–14.99 within Germany
+Germany | price | 7.99-14.99 EUR | ticket | €7.99–14.99 within Germany
+Germany | spaces | 3-16 | trains | All InterCity and EuroCity trains (7–16 spaces). ICE: about 55 % of the services, namely ICE 4 and ICE 3neo (8 spaces) and ICE T (3)
+Germany | buy_online | yes | buy | bahn.de, the DB Navigator app
+Greece | ld | some | trains | InterCity trains IC50, IC51, IC56 and IC57 (Athens–Thessaloniki) and trains 520 and 521 (Athens–Lianokladi): 5 bicycles per train
+Greece | night | no_night_trains | night_trains | ECF's report lists no night trains for this operator.
+Greece | ebike | no | special | E-bikes are not carried.
+Greece | price_model | flat | ticket | €5 per bicycle
+Greece | price | 5 EUR | ticket | €5 per bicycle
+Greece | spaces | 5-5 | trains | 5 bicycles per train
+Greece | buy_online | no | buy | Station ticket offices (Hellenic Train); ECF 2025 also says on the train.
+Hungary | ld | all | trains | Almost every train, unless a symbol in the timetable forbids it.
+Hungary | night | some | night_trains | Only one of the seven night trains
+Hungary | folding | free | folding | Free: folded bicycles of up to 20 inches
+Hungary | tandem | restricted | special | Tandems, trailers and cargo bikes: only on trains with a bicycle carriage.
+Hungary | cargo | restricted | special | Tandems, trailers and cargo bikes: only on trains with a bicycle carriage.
+Hungary | trailer | restricted | special | Tandems, trailers and cargo bikes: only on trains with a bicycle carriage.
+Hungary | res | some | reservation | On which trains it is compulsory
+Hungary | resfee | 100-990 HUF | reservation | 100–990 Ft (ECF 2025)
+Hungary | price_model | flat | ticket | Bicycle ticket 500 Ft (ECF 2025)
+Hungary | price | 500 HUF | ticket | Bicycle ticket 500 Ft (ECF 2025)
+Hungary | spaces | 6-32 | trains | ECF 2025: 6–32 spaces by line
+Hungary | buy_online | yes | buy | MÁV's app and website
+Ireland | ld | all | trains | All InterCity trains
+Ireland | night | no_night_trains | night_trains | ECF's report lists no night trains for this operator.
+Ireland | res | compulsory | reservation | InterCity: the bicycle space must be booked
+Ireland | rush | closed | limits | DART and Commuter: off-peak only.
+Ireland | price_model | free | ticket | InterCity: free, says ECF 2025
+Ireland | spaces | 2-12 | trains | 12 spaces Dublin–Cork and Dublin–Belfast, 2–6 on the others
+Ireland | buy_online | yes | buy | Online only.
+Italy | ld | some | trains | InterCity: yes, 6 spaces in carriage 3. Frecciarossa, Frecciargento, Frecciabianca: only folded or dismantled bicycles.
+Italy | excluded | Frecciarossa, Frecciargento and Frecciabianca | trains | Frecciarossa, Frecciargento, Frecciabianca: only folded or dismantled bicycles.
+Italy | excluded | Italo | trains | Italo: no assembled bicycles
+Italy | night | none | night_trains | ECF 2025: none. Night trains to Austria and Germany: no bicycle service.
+Italy | folding | free | folding | Free on all trains.
+Italy | packed | free | packed | Free on all Trenitalia trains: dismantled, in a bag of at most 80 × 110 × 45 cm.
+Italy | ebike | yes | special | Pedal-assisted e-bikes: yes on regional trains
+Italy | res | compulsory | reservation | InterCity: compulsory.
+Italy | price_model | flat | ticket | InterCity: €3.50.
+Italy | price | 3.50 EUR | ticket | InterCity: €3.50.
+Italy | spaces | 6-6 | trains | InterCity: yes, 6 spaces in carriage 3
+Italy | buy_online | yes | buy | trenitalia.com or the app
+Italy | maxlen | 200 | limits | At most 2 m long on regional trains, 1.80 m on EuroCity trains to Switzerland.
+Latvia | ld | all | trains | ECF 2025: all trains
+Latvia | night | no_night_trains | night_trains | ECF's report lists no night trains for this operator.
+Latvia | price_model | share | ticket | about 30 % of your own fare
+Latvia | buy_online | yes | buy | Online, app, ticket offices, on the train.
+Lithuania | ld | all | trains | All trains, in 2nd and 3rd class only
+Lithuania | night | no_night_trains | night_trains | ECF's report lists no night trains for this operator.
+Lithuania | price_model | share | ticket | 45 % of the price of a 2nd- or 3rd-class ticket
+Lithuania | spaces | 4-20 | trains | 4, 6, 10 or 20 spaces, by the train
+Lithuania | buy_online | yes | buy | Online, app, ticket machines, on the train.
+Luxembourg | ld | all | trains | All trains: 11–34 spaces on domestic trains
+Luxembourg | night | no_night_trains | night_trains | ECF's report lists no night trains for this operator.
+Luxembourg | tandem | no | special | not tandems or tricycles
+Luxembourg | res | none | reservation | None: no booking possible or needed (ECF 2025).
+Luxembourg | price_model | free | ticket | Free within Luxembourg.
+Luxembourg | spaces | 11-34 | trains | 11–34 spaces on domestic trains
+Luxembourg | buy_online | not_needed | buy | Nothing to buy within Luxembourg.
+Moldova | ld | some | trains | Chișinău–Socola (Iași): 10 spaces. Chișinău–Bucharest: none. Other lines: in the vestibule, or dismantled only.
+Moldova | excluded | the Chișinău–Bucharest train | trains | Chișinău–Bucharest: none
+Moldova | price_model | free | ticket | Free (ECF 2025).
+Moldova | spaces | 10-10 | trains | Chișinău–Socola (Iași): 10 spaces
+Montenegro | ld | some | trains | Some trains; the number of spaces is not known.
+Montenegro | excluded | the Belgrade–Bar trains | trains | The Belgrade–Bar trains: no spaces (ECF 2025).
+Montenegro | price_model | flat | ticket | €2 per journey (ECF 2025).
+Montenegro | price | 2 EUR | ticket | €2 per journey (ECF 2025).
+Montenegro | buy_online | no | buy | Ticket offices.
+Netherlands | ld | yes_unspecified | trains | NS trains with bicycle spaces (doors with a bicycle symbol)
+Netherlands | excluded | ICE, Eurostar and Nightjet on journeys within the country | trains | Not on domestic journeys by ICE, Eurostar or Nightjet
+Netherlands | night | no_night_trains | night_trains | ECF's report lists no night trains for this operator.
+Netherlands | folding | free | folding | Free, all day, when fully folded and smaller than 45 × 86 × 80 cm.
+Netherlands | packed | paid | packed | A dismantled bicycle needs the Fietskaart Dal like any other.
+Netherlands | ebike | yes | special | E-bikes, racing bikes, mountain bikes: yes.
+Netherlands | tandem | no | special | Tandems, tricycles, recumbents: only as a mobility aid of a disabled traveller, then free.
+Netherlands | cargo | no | special | Cargo bikes, trailers, carts: no.
+Netherlands | trailer | no | special | Cargo bikes, trailers, carts: no.
+Netherlands | res | none | reservation | None on domestic trains: first come, first served
+Netherlands | rush | closed | limits | Not on weekdays 6:30–9:00 and 16:00–18:30.
+Netherlands | price_model | day | ticket | Fietskaart Dal, valid for the day: €8.50 on ns.nl on 29.12.2026
+Netherlands | price | 8.50 EUR | ticket | Fietskaart Dal, valid for the day: €8.50 on ns.nl on 29.12.2026
+Netherlands | price_then_now | 7.50 > 8.50 EUR | ticket | ECF's 2025 report €7.50
+Netherlands | spaces | 3-16 | trains | 3–16 spaces, by the type of train (ECF 2025)
+Netherlands | buy_online | yes | buy | ns.nl, the NS app
+North Macedonia | ordinary | no | trains | Assembled bicycles are not carried (ECF 2025).
+North Macedonia | ld | none | trains | Assembled bicycles are not carried (ECF 2025).
+Norway | ld | all | trains | All long-distance trains of the three (ECF 2025).
+Norway | night | all | night_trains | All night trains
+Norway | res | some | reservation | Vy: compulsory on the Bergen line and the Flåm Railway; advised on the Gjøvik line and Oslo S–Halden–Gothenburg; none on its other trains.
+Norway | price_model | share | ticket | Vy: generally 50 % of an adult single ticket, at least 27 kr and at most 275 kr
+Norway | price | 27-275 NOK | ticket | Vy: generally 50 % of an adult single ticket, at least 27 kr and at most 275 kr
+Norway | price_then_now | 255 > 275 NOK | ticket | a fixed 275 kr, whatever the distance (ECF 2025 had 255 kr)
+Norway | spaces | 2-17 | trains | Bergen line 15; Gjøvik line 17; Flåm Railway 15, only in the summer season, when Rallarvegen is open between Myrdal and Flåm; Oslo S–Halden–Gothenburg 2 on a single train set
+Norway | buy_online | yes | buy | Vy: website, app
+Norway | maxlen | 175 | limits | A bicycle may be at most 175 cm on all three (ECF 2025).
+Poland | ld | most | trains | ECF 2025: 387 trains with 6–8 spaces, 40 with 4, 50 with none.
+Poland | night | most | night_trains | 14 of 16 night trains
+Poland | price_model | flat | ticket | 11.90 zł, whatever the distance
+Poland | price | 11.90 PLN | ticket | 11.90 zł, whatever the distance
+Poland | price_then_now | 9.10 > 11.90 PLN | ticket | ECF's 2025 report had 9.10 zł
+Poland | spaces | 4-8 | trains | 387 trains with 6–8 spaces, 40 with 4
+Poland | buy_online | yes | buy | ECF 2025 lists ticket offices, the website, the app
+Portugal | ld | some | trains | Intercidades: assembled bicycles of up to 15 kg, on hooks, with a booked seat beside them. Alfa Pendular: only folded or dismantled, as hand luggage.
+Portugal | excluded | Alfa Pendular | trains | Alfa Pendular: only folded or dismantled, as hand luggage.
+Portugal | folding | luggage | folding | Hand luggage; on Alfa Pendular the only way.
+Portugal | packed | luggage | packed | Dismantled, as hand luggage (Alfa Pendular).
+Portugal | ebike | yes | special | E-bikes: up to 0.25 kW and about the size of an ordinary bicycle.
+Portugal | res | compulsory | trains | with a booked seat beside them
+Portugal | rush | closed | limits | Tomar line: not towards Lisbon 6:00–9:00 nor from Lisbon 16:00–19:00 on working days.
+Portugal | price_model | free | ticket | Free. One bicycle per passenger.
+Portugal | buy_online | yes | buy | ticket offices, online, the CP app
+Portugal | maxkg | 15 | limits | 15 kg on Intercidades.
+Romania | ld | some | trains | a bicycle that does not fold travels in fitted spaces in coaches meant for it
+Romania | excluded | InterCity | trains | InterCity trains: no bicycle spaces (CFR confirmed it to ECF).
+Romania | night | none | night_trains | None (ECF 2025).
+Romania | folding | luggage | folding | Hand luggage on all CFR Călători trains
+Serbia | ld | some | trains | Some trains: 8 spaces on the Soko trains, 3 on domestic electric trains, 2 on diesel trains.
+Serbia | excluded | the Belgrade–Bar trains | trains | The Belgrade–Bar trains: none (ECF 2025).
+Serbia | price_model | flat | ticket | 100 dinars (ECF 2025).
+Serbia | price | 100 RSD | ticket | 100 dinars (ECF 2025).
+Serbia | spaces | 2-8 | trains | 8 spaces on the Soko trains, 3 on domestic electric trains, 2 on diesel trains
+Serbia | buy_online | no | buy | Ticket offices only.
+Slovakia | ld | most | trains | Most long-distance trains.
+Slovakia | night | some | night_trains | Half of the night trains
+Slovakia | res | some | reservation | Not compulsory on Os, REX and Zr trains and on R trains
+Slovakia | price_model | flat | ticket | A one-way single ticket with reservation for a bicycle: €2.50
+Slovakia | price | 2.50 EUR | ticket | A one-way single ticket with reservation for a bicycle: €2.50
+Slovakia | buy_online | yes | buy | Online, ticket offices, ticket machines.
+Slovenia | ld | some | trains | about 60 % of the connections (3 of 5 InterCity services)
+Slovenia | ebike | yes | special | E-bikes: yes, at €3.
+Slovenia | trailer | yes | special | Trailers are carried (ECF 2025).
+Slovenia | price_model | flat | ticket | €1.50; an e-bike €3 (ECF 2025).
+Slovenia | price | 1.50 EUR | ticket | €1.50; an e-bike €3 (ECF 2025).
+Slovenia | spaces | ?-10 | trains | up to 10 spaces
+Slovenia | buy_online | no | buy | On the train, in cash only (ECF 2025).
+Spain | ordinary | yes | trains | Assembled bicycles: Cercanías and Rodalies, Regional and Media Distancia trains, and Avant (as far as there is room).
+Spain | ld | none | trains | Not on AVE, Avlo, Alvia, Euromed or Intercity.
+Spain | excluded | AVE, Avlo, Alvia, Euromed and Intercity | trains | Not on AVE, Avlo, Alvia, Euromed or Intercity.
+Spain | excluded | iryo and OUIGO España | trains | iryo and OUIGO España: no assembled bicycles (ECF 2025), only packed ones.
+Spain | folding | free | folding | Hand luggage, free, one per person
+Spain | packed | free | packed | dismantled in a cover (compulsory) of at most 140 × 90 × 40 cm, with a free bicycle add-on
+Spain | res | some | reservation | On trains with seat reservation (Avant, Media Distancia, Regional) the Tren+bici add-on is needed
+Spain | price_model | range | ticket | ECF 2025: free up to 100 km, €3 beyond
+Spain | price | 0-3 EUR | ticket | ECF 2025: free up to 100 km, €3 beyond
+Spain | buy_online | yes | buy | on renfe.com
+Sweden | ordinary | yes | trains | Assembled bicycles are carried by Tågab
+Sweden | ld | none | trains | SJ, VR Snabbtåg and Vy Tåg: no assembled bicycles on any train
+Sweden | excluded | SJ, VR Snabbtåg and Vy Tåg | trains | SJ, VR Snabbtåg and Vy Tåg: no assembled bicycles on any train
+Sweden | night | none | night_trains | None on SJ's night trains (ECF 2025).
+Sweden | folding | luggage | folding | a small folding bicycle goes folded in the luggage area or under your seat
+Sweden | packed | luggage | packed | in a suitable transport bag of at most 140 × 85 × 30 cm and 25 kg for bicycle and bag together; the bag goes in the luggage space
+Sweden | res | none | reservation | Regional trains: no spaces can be booked
+Sweden | rush | closed | limits | Rush hours: no bicycles on Östgötatrafiken's trains; restricted on SL's trains in Stockholm and at Stockholm Central
+Sweden | spaces | 2-10 | trains | Mälartåg 6, Pågatåg 6, Krösatåg 10, Tåg i Bergslagen 2, X-Tåg 2
+Switzerland | ld | most | trains | Most trains; connections that take no bicycles show a crossed-out bicycle in the online timetable.
+Switzerland | night | most | night_trains | Most night trains (ECF 2025).
+Switzerland | folding | free | folding | Free as hand luggage, without a ticket, when folded up.
+Switzerland | packed | free | packed | Free as hand luggage, without a ticket: packed in a transport bag with the front wheel off.
+Switzerland | ebike | yes | special | E-bikes up to 25 km/h and S-pedelecs up to 45 km/h (yellow number plate): on all trains.
+Switzerland | tandem | restricted | special | Tandems, recumbents, single-seat tricycles and cargo bikes: only on SBB's RE, S and R trains
+Switzerland | cargo | restricted | special | Tandems, recumbents, single-seat tricycles and cargo bikes: only on SBB's RE, S and R trains
+Switzerland | trailer | yes | special | Trailers: hand luggage, no ticket
+Switzerland | res | some | reservation | Compulsory on InterCity trains from 21 March to 31 October
+Switzerland | rush | closed | limits | Zurich S-Bahn: only to a limited extent Monday–Friday 6–8 and 16–19.
+Switzerland | price_model | day | ticket | Bike Day Pass CHF 16
+Switzerland | price | 16 CHF | ticket | Bike Day Pass CHF 16
+Switzerland | price_then_now | 15 > 16 CHF | ticket | ECF's 2025 report and Seat61 have CHF 15
+Switzerland | buy_online | yes | buy | sbb.ch, the SBB app
+Switzerland | maxlen | 200 | limits | A bicycle over 2 m long, or one that does not fit the rack, counts as a special cycle.
+Türkiye | ld | some | trains | Other trains: only those with a luggage van (ECF 2025).
+Türkiye | excluded | the high-speed trains (YHT) | trains | High-speed trains (YHT): no bicycles that do not fold.
+Türkiye | night | some | night_trains | Only night trains with a luggage van.
+Türkiye | folding | free | folding | High-speed trains: free as small hand luggage
+Türkiye | rush | closed | limits | Marmaray: no bicycles that do not fold in the peak hours
+United Kingdom | ld | most | trains | Most trains; each operator has its own rules
+United Kingdom | excluded | Lumo | trains | Lumo: none.
+United Kingdom | night | yes_unspecified | night_trains | Caledonian Sleeper: 6 spaces, not at every station. Great Western's night train: 3 spaces.
+United Kingdom | folding | free | folding | Welcome on all trains at no extra cost
+United Kingdom | tandem | restricted | special | Tandems: only on 4 or 5 of more than 20 operators (Seat61)
+United Kingdom | res | some | reservation | Needed on some trains (Seat61).
+United Kingdom | rush | closed | limits | Not in the Monday–Friday rush hours around London and other big cities (Seat61)
+United Kingdom | price_model | free | ticket | Free on every operator ECF rated.
+United Kingdom | spaces | 2-6 | trains | Usually 2–6 spaces (ECF 2025).
+United Kingdom | maxlen | 180 | limits | At most 180 cm: Caledonian Sleeper (handlebars turned), Hull Trains, ScotRail.
+
+# --- International trains -------------------------------------------------------------------------------
+eurostar-london | carried | some | trains | Assembled bicycles only London–Brussels and London–Amsterdam
+eurostar-london | res | compulsory | reservation | Compulsory.
+eurostar-london | price | 50-70 EUR | ticket | £45 or €50 each way when booked more than 48 hours before departure, £60 or €70 later (Eurostar)
+eurostar-london | price_then_now | 54 > 50-70 EUR | ticket | ECF's 2025 report had €54
+eurostar-london | spaces | 4-6 | trains | Spaces per train: 4 (Seat61), 6 (ECF 2025).
+eurostar-london | folding | luggage | folding | At most 85 cm long, in a sealed bag that covers the whole bicycle.
+eurostar-continental | carried | no | trains | No assembled bicycles
+eurostar-continental | res | none | reservation | None.
+eurostar-continental | folding | luggage | folding | Hand luggage when folded to at most 75 × 53 × 30 cm.
+eurostar-continental | packed | luggage | packed | Both wheels off, in a bicycle cover of at most 135 × 85 × 30 cm
+eurostar-continental | tandem | no | special | Not carried: recumbents, tricycles, tandems, cargo bikes.
+eurostar-continental | cargo | no | special | Not carried: recumbents, tricycles, tandems, cargo bikes.
+tgv-international | carried | some | trains | Assembled bicycles only on the few TGVs with bicycle spaces
+tgv-international | res | compulsory | reservation | Compulsory there, booked together with your own ticket.
+tgv-international | price | 10 EUR | ticket | About €10 one way where assembled bicycles are carried.
+tgv-international | spaces | 2-2 | trains | Paris–Hendaye: 2 spaces (Seat61)
+tgv-international | folding | luggage | folding | As a packed bicycle.
+tgv-international | packed | free | packed | Free as luggage, no reservation
+ice-international | carried | some | trains | The ICE 3neo trains: 8 spaces for assembled bicycles
+ice-international | res | compulsory | reservation | Compulsory; free with the bicycle ticket.
+ice-international | price | 7.99-? EUR | ticket | DB's international bicycle ticket: from €7.99 (DB)
+ice-international | spaces | 8-8 | trains | The ICE 3neo trains: 8 spaces for assembled bicycles
+ice-international | folding | luggage | folding | Folded, as luggage.
+ice-international | packed | luggage | packed | As luggage up to 120 × 90 cm
+ice-international | ebike | yes | special | E-bikes only with a built-in battery of at most 250 Wh.
+ice-international | tandem | no | special | Not carried: recumbents, tandems, cargo bikes, trailers, speed pedelecs.
+ice-international | cargo | no | special | Not carried: recumbents, tandems, cargo bikes, trailers, speed pedelecs.
+ice-international | trailer | no | special | Not carried: recumbents, tandems, cargo bikes, trailers, speed pedelecs.
+intercity-berlin | carried | yes | trains | A large bicycle area (Seat61).
+intercity-berlin | res | compulsory | reservation | Needed, for a small fee (Seat61).
+eurocity-amsterdam-brussels | carried | yes | trains | Eurocity Direct: 12 spaces; EuroCity: 8.
+eurocity-amsterdam-brussels | price | 12 EUR | ticket | Seat61: €12 from Brussels
+eurocity-amsterdam-brussels | spaces | 8-12 | trains | Eurocity Direct: 12 spaces; EuroCity: 8.
+eurocity-amsterdam-brussels | folding | free | folding | Free, folded, as luggage.
+eurocity-amsterdam-brussels | ebike | yes | special | E-bikes: yes, the battery stays on.
+eurocity-amsterdam-brussels | tandem | no | special | Tandems, tricycles, recumbents: only as mobility aids.
+eurocity-amsterdam-brussels | cargo | no | special | Not carried: fat bikes, speed pedelecs, cargo bikes, trailers.
+eurocity-amsterdam-brussels | trailer | no | special | Not carried: fat bikes, speed pedelecs, cargo bikes, trailers.
+intercity-brussels-luxembourg | carried | yes | trains | Bicycles go in the luggage van (Seat61).
+intercity-brussels-luxembourg | price | 9-11.50 EUR | ticket | About €9 (Seat61); CFL's international trains: €11.50 (ECF 2025).
+nightjet | carried | some | trains | Only on the routes ÖBB lists.
+nightjet | res | compulsory | reservation | Compulsory.
+nightjet | spaces | 3-6 | trains | 3 spaces: NJ 464/465 or 1464/1465 Graz–Zurich, NJ 468/469 Vienna–Brussels.
+nightjet | packed | free | packed | dismantled and packed, at most 90 × 60 × 40 cm, free
+nightjet | ebike | yes | special | E-bikes within the same sizes; no charging on board.
+nightjet | tandem | no | special | Not carried: tandems, recumbents, tricycles.
+nightjet | maxlen | 185 | trains | A bicycle may be at most 185 × 110 × 60 cm and 30 kg
+european-sleeper | carried | no | trains | No bicycles at present
+eurocity-berlin-prague-budapest | carried | yes | trains | Assembled bicycles are carried Berlin–Prague and on the Hungaria to Bratislava and Budapest (Seat61).
+eurocity-berlin-prague-budapest | res | compulsory | reservation | Needed, for a small fee (Seat61).
+eurocity-berlin-warsaw | carried | some | trains | Some of the trains carry assembled bicycles (Seat61).
+eurocity-berlin-warsaw | res | compulsory | reservation | Needed on those (Seat61).
+oresund-trains | carried | yes | trains | One ordinary two-wheeled bicycle per person, if there is room
+oresund-trains | res | none | reservation | Not possible.
+oresund-trains | spaces | 6-9 | trains | at most 6 bicycles per train
+oresund-trains | folding | free | folding | Free, as hand luggage.
+snalltaget | carried | some | trains | Only on the mountain trains 24 and 25, which run in summer and autumn
+snalltaget | res | compulsory | reservation | Booked in advance
+snalltaget | price | 199 SEK | ticket | 199 kr per direction
+snalltaget | folding | luggage | folding | Carried folded, if it fits within the hand-luggage size of 55 × 45 × 25 cm.

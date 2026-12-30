@@ -40,6 +40,7 @@ data/fares.yaml       the trip planner's prices: Interrail passes, reservation-f
 data/fares_rates.yaml separate-ticket prices per km by country, from Greenpeace's 2025 fare survey (fares_from_greenpeace.py, D-76)
 data/dogs.yaml        taking a dog on trains: the rules by country and for international trains – the master copy of the blog page (IDEA-39, D-92)
 data/bikes.yaml       taking a bicycle on trains: the same for bicycles, 36 countries and 13 international trains (IDEA-40, D-93)
+data/bikes_coding.txt what the sentences of bikes.yaml say, as values that can be counted, each with the words of its cell (IDEA-41, D-94)
 data/us/              the USA and Canada network (D-67): its own places.yaml, legs.yaml (written by gtfs_import.py), basemap, guide
 data/i18n/trip/       the trip planner's texts per language (D-79)
 data/wiki/            city texts per language from Wikivoyage / Wikipedia (CC BY-SA, written by fetch_wiki.py), Wikidata items, overrides.yaml
@@ -76,6 +77,7 @@ src/page_common.js    what the map pages and the trip planner share: bahn.de lin
 src/make_trip.py      the trip planner page (out/site/trip.html, wiki-<lang>.json) from src/trip_template.html; build.py runs it
 src/make_dogs.py      the "dogs on trains" page for the blog (out/dogs-page.html) from data/dogs.yaml; run by hand, pasted into Blogger
 src/make_bikes.py     the "bicycles on trains" page for the blog (out/bikes-page.html) from data/bikes.yaml, with make_dogs.py's code
+src/bikes_stats.py    the numbers of that page: checks data/bikes_coding.txt against bikes.yaml, counts, makes the part "In numbers" (D-94)
 src/trip_parse.js     the trip planner's sentence reader ("From Stockholm to Vienna, Trieste and Rome and back")
 src/fares.js          the trip planner's prices: pass or separate tickets, travel days, the cheapest route
 trip.py               the trip planner from the command line (python3 trip.py Stockholm Paris:2 Milan Stockholm --cheapest)
@@ -541,12 +543,26 @@ started from Seat61's guide and the European Cyclists' Federation's report *Cycl
 which rates long-distance trains only; each entry's `status` says what it rests on.
 
 ```
-python3 src/make_bikes.py                # checks the file, then writes out/bikes-page.html
-python3 -m unittest tests.test_bikes
+python3 src/make_bikes.py                # checks both files, then writes out/bikes-page.html
+python3 -m unittest tests.test_bikes tests.test_bikes_stats
 ```
 
 The page is made by the code of the dogs page (`src/make_dogs.py`), so what is said above about changing
 the file, pasting into Blogger, anchors and safety holds here too.
+
+**In numbers.** The page ends with a part of its own, *In numbers* (IDEA-41, D-94): in how many countries
+which bicycles travel, what the ticket costs, where a space must be reserved, how much is still to be
+checked. bikes.yaml is sentences, so nothing can be counted from it as it is: `data/bikes_coding.txt` says
+what the sentences say as values, one per line, each with the exact words of the cell it rests on, and
+`src/bikes_stats.py` checks the lines against the file and counts. What has no line counts as *not known*.
+
+So a change to a cell needs a second look: read that entry's lines in bikes_coding.txt again. `make_bikes.py`
+refuses to make the page while a line's words are not in its cell, and names the line; the first lines of
+bikes_coding.txt say how to write one. The notes under *How these numbers were made* are held to their
+entries in the same way (`READINGS` and `READINGS_REST_ON` in bikes_stats.py). Until then `python3 src/make_bikes.py --without-numbers` makes the page
+without the part. `python3 src/bikes_stats.py` writes the numbers to `out/bikes-stats.json` and a text to read
+to `out/bikes-stats.md`. Amounts in other currencies become euros at one day's reference rates (`RATES` in
+bikes_stats.py): look at them when prices are read again.
 
 ## Licence
 

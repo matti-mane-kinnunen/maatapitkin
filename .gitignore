@@ -16,6 +16,9 @@ out/parts/
 # pasted into Blogger, not kept here
 out/dogs-page.html
 out/bikes-page.html
+# the bicycles page's numbers as data and as a text to read (src/bikes_stats.py, D-94)
+out/bikes-stats.json
+out/bikes-stats.md
 
 # Local experiments (timetable_kit run, venv, downloads) - not part of the project
 /Amtrak/

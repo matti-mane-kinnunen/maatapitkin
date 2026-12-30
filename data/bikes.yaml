@@ -9,6 +9,8 @@
 #   - `src` lists names from `sources` below; add a page there first if it is new
 #   - don't rename an entry: its name is its address on the page (#france, #nightjet)
 #   - "see Nightjet" in a text becomes a link to that entry
+#   - after changing a cell, read that entry's lines in data/bikes_coding.txt again: the page's last part,
+#     "In numbers", is counted from them, and each line quotes the words of its cell (D-94)
 # make_bikes.py refuses to make the page if something here is missing or misspelled, and says what.
 
 sources:

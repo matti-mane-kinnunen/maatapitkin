@@ -15,7 +15,8 @@ made of a-z, 0-9 and "-" only, and a link can only start with https:// (as D-47 
     python3 src/make_dogs.py            # checks data/dogs.yaml, then writes out/dogs-page.html
 
 src/make_bikes.py makes the "bicycles on trains" page from data/bikes.yaml with this same code (D-93):
-it has its own words above the contents box and calls build() here.
+it has its own words above the contents box and calls build() here. It also hands over one more part,
+"In numbers", which page() puts after the entries and into the contents box (`more`, D-94).
 """
 from __future__ import annotations
 
@@ -181,8 +182,11 @@ def entries(data):
             yield data[sec], sec, key, e, anchor(key), e.get("name", key)
 
 
-def page(data, intro: str = INTRO) -> str:
-    """The whole piece of HTML. `data` must have passed check(). `intro`: the words above the contents box."""
+def page(data, intro: str = INTRO, more: dict | None = None) -> str:
+    """The whole piece of HTML. `data` must have passed check(). `intro`: the words above the contents box.
+    `more`: one more part after the entries, with a line of its own in the contents box (D-94) -
+    {title, anchor, contents: [(title, anchor)], html, css}. Its html is taken as it is: whoever makes it
+    escapes its texts (src/bikes_stats.py does, and tests/test_bikes_stats.py checks it)."""
     def esc(s):
         return html.escape(str(s), quote=True)
 
@@ -204,7 +208,13 @@ def page(data, intro: str = INTRO) -> str:
         return " &middot; ".join(f'<a href="{esc(data["sources"][s]["url"])}">{esc(data["sources"][s]["label"])}</a>' for s in ids)
 
     newest = max(e["checked"] for _, _, _, e, _, _ in rows)
-    p = [f"<style>{CSS}</style>", '<div class="dot">', intro.format(date=day(newest), mark=mark),
+    if more:                                   # its anchors must be new ones, or links would land in the wrong place
+        taken = {"toc"} | {data[sec]["anchor"] for sec in SECTIONS} | {a for _, _, _, _, a, _ in rows}
+        own = [more["anchor"]] + [a for _, a in more["contents"]]
+        wrong = sorted({a for a in own if a in taken or not ANCHOR.match(a) or own.count(a) > 1})
+        if wrong:
+            raise SystemExit(f"the part {more['title']!r}: these anchors are taken or not anchors: {', '.join(wrong)}")
+    p = [f"<style>{CSS}{more['css'] if more else ''}</style>", '<div class="dot">', intro.format(date=day(newest), mark=mark),
          '<div class="dot-toc" id="toc"><p><strong>Contents</strong></p>']
     for sec in SECTIONS:
         S = data[sec]
@@ -214,6 +224,9 @@ def page(data, intro: str = INTRO) -> str:
             p.append(f"<p>{head}: " + " &middot; ".join(items) + "</p>")
         else:
             p.append(f"<p>{head}</p><ul>" + "".join(f"<li>{i}</li>" for i in items) + "</ul>")
+    if more:
+        p.append(f'<p><a href="#{more["anchor"]}"><strong>{esc(more["title"])}</strong></a>: '
+                 + " &middot; ".join(f'<a href="#{a}">{esc(t)}</a>' for t, a in more["contents"]) + "</p>")
     p.append("</div>")
     for sec in SECTIONS:
         S = data[sec]
@@ -231,21 +244,25 @@ def page(data, intro: str = INTRO) -> str:
                     label = f'{label} (read {day(e["checked"])})'
                 p.append(f'<tr><th scope="row">{esc(label)}</th><td>{value}</td></tr>')
             p.append('</table><p class="dot-top"><a href="#toc">&uarr; Contents</a></p></div>')
+    if more:
+        p.append(f'<h2 id="{more["anchor"]}">{esc(more["title"])}</h2>' + more["html"])
     p.append("</div>")
     out = "".join(p)
     assert "\n" not in out and "\r" not in out
     return "".join(c if ord(c) < 128 else f"&#{ord(c)};" for c in out)
 
 
-def build(root: Path, out: Path | None = None, quiet: bool = False, name: str = "dogs", intro: str = INTRO) -> Path:
-    """data/<name>.yaml -> out/<name>-page.html (or `out`). Stops with what is wrong if the file does not pass check()."""
+def build(root: Path, out: Path | None = None, quiet: bool = False, name: str = "dogs", intro: str = INTRO,
+          more=None) -> Path:
+    """data/<name>.yaml -> out/<name>-page.html (or `out`). Stops with what is wrong if the file does not pass check().
+    `more`: a function that makes page()'s `more` from the checked data."""
     data = load(root / "data" / f"{name}.yaml")
     bad = check(data)
     if bad:
         raise SystemExit(f"data/{name}.yaml - fix these first:\n  " + "\n  ".join(bad))
     out = out or root / "out" / f"{name}-page.html"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(page(data, intro), encoding="ascii", newline="")
+    out.write_text(page(data, intro, more(data) if more else None), encoding="ascii", newline="")
     if not quiet:
         rows = list(entries(data))
         marks = sum(str(v).count(MARK) for _, _, _, e, _, _ in rows for v in e.values())

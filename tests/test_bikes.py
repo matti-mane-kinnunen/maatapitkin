@@ -3,7 +3,8 @@
 
 The page is made by the code of the dogs page (src/make_dogs.py), which tests/test_dogs.py tests:
 what check() catches, and that no text becomes HTML. Here: this file is whole, its page comes out
-as one line of ASCII with every link landing, and the anchors that are out there stay.
+as one line of ASCII with every link landing, and the anchors that are out there stay. The page is
+tested as it is published: with its last part, "In numbers" (tests/test_bikes_stats.py, D-94).
 
     python3 -m unittest tests.test_bikes
 """
@@ -30,7 +31,8 @@ united-kingdom
 eurostar-london eurostar-continental tgv-international ice-international intercity-berlin
 eurocity-amsterdam-brussels intercity-brussels-luxembourg nightjet european-sleeper
 eurocity-berlin-prague-budapest eurocity-berlin-warsaw oresund-trains snalltaget
-""".split()
+in-numbers
+""".split()                                    # in-numbers: the part added on 30.12.2026 (D-94)
 
 
 class Seen(HTMLParser):
@@ -55,7 +57,7 @@ class TheFile(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.data = make_dogs.load(ROOT / "data" / "bikes.yaml")
-        cls.html = make_dogs.page(cls.data, make_bikes.INTRO)
+        cls.html = make_bikes.page(cls.data)
         cls.seen = Seen(cls.html)
 
     def test_the_file_is_whole(self):
@@ -95,7 +97,7 @@ class Build(unittest.TestCase):
     def test_it_writes_the_page(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = make_bikes.build(ROOT, Path(tmp) / "bikes.html", quiet=True)
-            self.assertEqual(out.read_text(encoding="ascii"), make_dogs.page(make_dogs.load(ROOT / "data" / "bikes.yaml"), make_bikes.INTRO))
+            self.assertEqual(out.read_text(encoding="ascii"), make_bikes.page(make_dogs.load(ROOT / "data" / "bikes.yaml")))
 
     def test_the_dogs_page_is_still_made_from_its_own_file(self):
         with tempfile.TemporaryDirectory() as tmp:

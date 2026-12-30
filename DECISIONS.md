@@ -101,6 +101,7 @@ add a new one and mark the old one **Superseded by D-xx**.
 | D-91 | The Eurostar check-in only for trains to or from Great Britain | 29.12.2026 | Accepted |
 | D-92 | Dog rules as data: data/dogs.yaml, and a blog page made from it | 29.12.2026 | Accepted |
 | D-93 | Bicycle rules as data: data/bikes.yaml, its page made by the dogs page's code | 29.12.2026 | Accepted |
+| D-94 | The bicycles page in numbers: values coded by hand, each with the words of its cell | 30.12.2026 | Accepted |
 
 ---
 
@@ -2309,6 +2310,64 @@ left out: they rate a railway, they are not rules.
 - Prices change every year; nothing here watches them (as D-92).
 - A third topic would be a third small file like `src/make_bikes.py`; `make_dogs.py` would then deserve
   a neutral name.
+
+## D-94 The bicycles page in numbers: values coded by hand, each with the words of its cell
+**Date:** 30.12.2026 · **Status:** Accepted
+
+**Context.** bikes.yaml had grown to 36 countries, 13 international trains and 58 sources, and Matti saw
+material in it for statistics and a blog post (30.12.2026): in how many countries which kind of bicycle
+travels, what the ticket costs, "and many more". But the file is written for people. A cell is a sentence
+("ICE: about 55 % of the services, namely ICE 4 and ICE 3neo ..."), not a value, so nothing can be counted
+from it as it is. After reading the first counts Matti asked for them at the end of the page itself, from
+"In short" on, as a part of their own in the contents box.
+
+**Decision.**
+- `data/bikes_coding.txt` says what the sentences say as values: one per line, `entry | variable | value |
+  field | words`, the words being the exact words of the cell that the value rests on. 344 lines on
+  30.12.2026. What has no line counts as *not known* - never a guess, as in bikes.yaml itself.
+- `src/bikes_stats.py` checks every line against bikes.yaml - the words must be in the cell, a cell that is
+  wholly `< to be checked >` cannot be coded, a value must be one the codebook has - and counts. Counted
+  without coding: entries, sources, marks, and sizes such as "90 × 60 × 40 cm".
+- It makes the part *In numbers*: nine cards, from *In short* to *How these numbers were made*. Every
+  sentence of *In short* is made from the counts; none is typed. `make_bikes.py` hands the part to
+  `make_dogs.page()` (`more`), which puts it after the entries and gives it a line in the contents box. The
+  dogs page comes out as before, byte for byte.
+- In the tables a country's name is a link to its entry. The entry's own words are repeated only where a
+  limit or a size cannot be read without them.
+- A country is counted by its first-named operator. Where a value is a reading and not the entry's own word
+  - Germany "only some" because of the ICE, Spain "none" on long-distance trains, reservation "compulsory" in
+  Denmark, Finland and Portugal, the upper price in Czechia - `READINGS` says so, and the page shows it.
+  Matti went through them on 30.12.2026 ("your thinking makes sense"). The notes are typed by hand too, so
+  what they say of single entries is held to those entries in the same way: `READINGS_REST_ON` lists the
+  words of the cells, and the page is not made when one of them is gone. (Reading the cells again for the
+  blog post the same day found two notes that said more than their entries - Switzerland "not a ticket per
+  journey", Norway "half your own fare" - and one that was missing: the operators that do charge for a folded
+  bicycle. They were put right.)
+- Amounts in other currencies become euros at the ECB's reference rates of 29.12.2026 (the dinar: the
+  National Bank of Serbia's middle rate), kept in the script as `RATES`.
+
+**Why.** Coding by hand is the only way to count sentences without guessing; the quoted words let anyone
+check a value, and keep it from outliving its cell. On the page rather than in a file beside it: the
+numbers are then always those of the entries above them, and a reader gets from a number to its entry in
+one click. Not considered: a language model reading the cells when the page is made - the build must give
+the same answer every time (as the trip planner's sentence reader, D-75).
+
+**Consequences.**
+- A change to a cell whose words are quoted stops `make_bikes.py` until that entry's lines in
+  bikes_coding.txt have been read again and corrected. That is the point, and it is work: about seven lines
+  an entry. `python3 src/make_bikes.py --without-numbers` makes the page without the part meanwhile.
+- A new entry has no lines and counts as *not known* throughout until it is coded. Nothing warns of that.
+- The page grows from about 130 KB to about 188 KB, and by about a third in length on a phone.
+- The price figures rest on 20 countries and on one day's exchange rates; four countries that charge a share
+  of the fare have no amount. The part says so. `RATES`, and "December 2026" in the comparison with ECF's
+  report, are fixed in the script: to be looked at when prices are read again.
+- tests/test_bikes_stats.py (26 tests): every line and every note rests on its cell, the counts add up, what
+  is all mark is *not known*, what read_coding refuses, and that nothing typed by hand becomes HTML. The
+  page's own tests (tests/test_bikes.py) now run on the page with the part; `in-numbers` joined the anchors
+  that must stay.
+- A blog post was written from the same numbers on 30.12.2026, in English and in Finnish. It is a text of its
+  day and is not made by the build; the script that made it is kept outside the repository, in Matti's
+  `Claude outputs/bikes-stats/make_bikes_post.py`, and works from a copy of `out/bikes-stats.json`.
 
 ## Template for a new decision
 
