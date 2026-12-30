@@ -1,0 +1,99 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<link rel="stylesheet" href="style.css">
+<div class="st">
+  <header class="st-head" id="top">
+    <h1 class="st-title">A night train is a hotel night that moves</h1>
+    <p class="st-lead">Between the capitals on the Maata pitkin maps, night trains shorten <b data-draw="v" data-source="summary" data-field="helped_pct" data-row="0" data-fmt="0">—</b> % of the journeys by half an hour or more, and by <b data-draw="v" data-source="summary" data-field="saved_mean_helped_h" data-row="0" data-fmt="1">—</b> hours on average where they do. Scroll to see where the hours come from, and what is still missing.</p>
+    <p class="st-note">Each journey is the shortest one that leaves on Tuesday 12.1.2027, door to door, by the project's own routing rules. The network is a curated backbone, not every train in Europe: a connection missing from the data shows up here as a slow journey.</p>
+  </header>
+
+  <div class="st-story">
+    <div class="st-stage-col">
+      <div class="st-stage" id="stage" data-embeddable data-draw="stage" data-source="od origins budget whatif basemap story_pairs"></div>
+    </div>
+    <div class="st-steps">
+      <section class="st-step" id="ch-all">
+        <h2 class="st-h">Every journey, without a night train</h2>
+        <p>Each dot is a journey from one capital to another: <b data-draw="v" data-source="story_pairs" data-field="pairs" data-row="0" data-fmt="0">—</b> of them, lined up by how long they take when night trains and night buses are not allowed. Night ferries stay.</p>
+        <p>The middle one takes <b data-draw="v" data-source="story_pairs" data-field="median_without" data-row="0" data-fmt="1">—</b> hours.</p>
+        <div class="st-still" data-draw="still" data-step="0" data-source="od story_pairs" hidden></div>
+      </section>
+      <section class="st-step" id="ch-slide">
+        <h2 class="st-h">Now let the night trains run</h2>
+        <p>The same dots move to their new travel times. Blue ones got at least half an hour shorter; grey ones did not.</p>
+        <p>The middle journey drops to <b data-draw="v" data-source="story_pairs" data-field="median_with" data-row="0" data-fmt="1">—</b> hours, and the far end of the crowd comes in.</p>
+        <div class="st-still" data-draw="still" data-step="1" data-source="od story_pairs" hidden></div>
+      </section>
+      <section class="st-step" id="ch-length">
+        <h2 class="st-h">Short trips gain almost nothing</h2>
+        <p>Here height is the hours saved. Of the <b data-draw="v" data-source="story_short" data-field="pairs" data-row="0" data-fmt="0">—</b> journeys under 16 hours, night trains help <b data-draw="v" data-source="story_short" data-field="helped" data-row="0" data-fmt="0">—</b>: a day is enough.</p>
+        <p>Past 72 hours they help <b data-draw="v" data-source="length" data-field="helped_pct" data-where="from_h=72" data-fmt="0">—</b> % of the time.</p>
+        <div class="st-still" data-draw="still" data-step="2" data-source="od" hidden></div>
+      </section>
+      <section class="st-step" id="ch-city">
+        <h2 class="st-h">Take one city</h2>
+        <p><label class="st-pick">Journeys from <select class="dash-select" data-draw="origin-select" data-source="origins" aria-label="Starting city"></select></label></p>
+        <p data-when="both">Night trains shorten <span data-draw="o-helped">—</span> of its <span data-draw="o-reached">—</span> journeys. The mean saving is <span data-draw="o-saved">—</span> hours, <span data-draw="o-pct">—</span> % of all the hours travelled.</p>
+        <p data-when="none" hidden>From here nothing is reached without a night train or a night bus in this data, so there is nothing to compare.</p>
+        <p>Point at a blue dot to see which journey it is.</p>
+        <div class="st-still" data-draw="still" data-step="3" data-source="od" hidden></div>
+      </section>
+      <section class="st-step" id="ch-map">
+        <h2 class="st-h">The edges gain most</h2>
+        <p>Every dot flies home to its starting city. The bigger the circle, the more hours night trains save on the way out.</p>
+        <p><b data-draw="v" data-source="story_most" data-field="origin" data-row="0">—</b> leads with <b data-draw="v" data-source="story_most" data-field="saved_mean_h" data-row="0" data-fmt="1">—</b> hours a journey, then <b data-draw="v" data-source="story_most" data-field="origin" data-row="1">—</b> (<b data-draw="v" data-source="story_most" data-field="saved_mean_h" data-row="1" data-fmt="1">—</b>) and <b data-draw="v" data-source="story_most" data-field="origin" data-row="2">—</b> (<b data-draw="v" data-source="story_most" data-field="saved_mean_h" data-row="2" data-fmt="1">—</b>). <b data-draw="v" data-source="summary" data-field="low_saving_origin" data-row="0">—</b> gains least: <b data-draw="v" data-source="summary" data-field="low_saving_h" data-row="0" data-fmt="1">—</b> hours.</p>
+        <div class="st-still" data-draw="still" data-step="4" data-source="origins basemap" hidden></div>
+      </section>
+      <section class="st-step" id="ch-hotel">
+        <h2 class="st-h">The hours come out of the hotel</h2>
+        <p>Take the average journey apart. Without night trains it spends <b data-draw="v" data-source="budget" data-field="hours_per_journey" data-where="origin=All capitals&amp;mode=without night trains&amp;kind=Hotel nights" data-fmt="1">—</b> hours in hotels along the way. With them, <b data-draw="v" data-source="budget" data-field="hours_per_journey" data-where="origin=All capitals&amp;mode=with night trains&amp;kind=Hotel nights" data-fmt="1">—</b>.</p>
+        <p>In exchange come <b data-draw="v" data-source="budget" data-field="hours_per_journey" data-where="origin=All capitals&amp;mode=with night trains&amp;kind=Night trains" data-fmt="1">—</b> hours in a berth or a seat, and more waiting at changes: <b data-draw="v" data-source="budget" data-field="hours_per_journey" data-where="origin=All capitals&amp;mode=with night trains&amp;kind=Waiting at changes" data-fmt="1">—</b> hours, up from <b data-draw="v" data-source="budget" data-field="hours_per_journey" data-where="origin=All capitals&amp;mode=without night trains&amp;kind=Waiting at changes" data-fmt="1">—</b>.</p>
+        <div class="st-still" data-draw="still" data-step="5" data-source="budget" hidden></div>
+      </section>
+      <section class="st-step" id="ch-lean">
+        <h2 class="st-h">It all hangs on a few lines</h2>
+        <p>Take one connection out of the data, work every journey out again, and add up how much later people arrive. The thicker the line, the bigger the loss.</p>
+        <p>Worst is <b data-draw="v" data-source="story_lean" data-field="label" data-row="0">—</b>: <b data-draw="v" data-source="story_lean" data-field="effect_h" data-row="0" data-fmt="0">—</b> hours over all pairs of capitals. Then <b data-draw="v" data-source="story_lean" data-field="label" data-row="1">—</b> and <b data-draw="v" data-source="story_lean" data-field="label" data-row="2">—</b>, with <b data-draw="v" data-source="story_lean" data-field="effect_h" data-row="1" data-fmt="0">—</b> and <b data-draw="v" data-source="story_lean" data-field="effect_h" data-row="2" data-fmt="0">—</b>.</p>
+        <div class="st-still" data-draw="still" data-step="6" data-source="whatif basemap" hidden></div>
+      </section>
+      <section class="st-step" id="ch-gap">
+        <h2 class="st-h">The gap in the middle</h2>
+        <p>Now the other way round. About four thousand pairs of places with no direct link were screened, and the best 45 put in as an assumed train every two hours at 90 km/h.</p>
+        <p>The best is <b data-draw="v" data-source="story_links" data-field="label" data-row="0">—</b>, <b data-draw="v" data-source="story_links" data-field="effect_h" data-row="0" data-fmt="0">—</b> hours saved, and those next to it on the list lie along the same line: Vienna – Budapest – Belgrade. It is the direct route that the Szeged detour (orange) stands in for.</p>
+        <p class="st-small">Direct trains there are planned but were deferred again in December 2026, according to <a href="https://seat61.com/trains-and-routes/budapest-to-belgrade-by-train.htm" target="_blank" rel="noopener">Seat61</a> (looked up 30.12.2026).</p>
+        <div class="st-still" data-draw="still" data-step="7" data-source="whatif basemap" hidden></div>
+      </section>
+      <section class="st-step" id="ch-named">
+        <h2 class="st-h">What would change the most</h2>
+        <p>Six named projects and wishes, put into the router one at a time. <b data-draw="v" data-source="story_named" data-field="short" data-row="0">—</b> comes first by far: <b data-draw="v" data-source="story_named" data-field="effect_h" data-row="0" data-fmt="0">—</b> hours, with <b data-draw="v" data-source="story_named" data-field="pairs30" data-row="0" data-fmt="0">—</b> pairs of capitals at least half an hour closer.</p>
+        <p class="st-small">Travel times are the projects' published targets where there are any. How often the trains run is mostly assumed, and the Helsinki – Tallinn tunnel and the Lisbon – Madrid train are wishes with no source. The hours rank the candidates; they are not a forecast.</p>
+        <div class="st-still" data-draw="still" data-step="8" data-source="whatif" hidden></div>
+      </section>
+    </div>
+  </div>
+
+  <section class="st-foot" id="cities">
+    <h2 class="st-h">Look up your city</h2>
+    <p class="st-note">Journeys from each city to the other capitals, most hours saved first. Hamburg is a map city, not a capital. A dash means nothing is reached without night trains.</p>
+    <div class="st-table-wrap">
+      <table class="st-table" data-source="origins" data-row-key="origin">
+        <thead><tr><th data-field="origin">From</th><th class="is-num" data-field="saved_mean_h">Hours saved, mean</th><th class="is-num" data-field="saved_pct">Of the time, %</th><th class="is-num" data-field="helped">Capitals helped</th><th class="is-num" data-field="median_h_with">Median journey, h</th><th class="is-num" data-field="median_h_without">Without night trains, h</th></tr></thead>
+        <tbody data-draw="city-table"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details class="st-foot" id="method">
+    <summary>How these numbers were made, and what they do not say</summary>
+    <ul>
+      <li><b>The router.</b> The project's own rules (src/journeys.py and src/router.js) on data/legs.yaml as it stood on 30.12.2026. The faster search written for this study was compared with both and gave the same journeys.</li>
+      <li><b>One day.</b> The shortest journey that leaves on Tuesday 12.1.2027, whatever the hour of leaving. Seasonal trains and ferries are as that week has them; for a few weekly ferries the first journey after Tuesday is used.</li>
+      <li><b>The dots</b> are the pairs reached both with and without night trains, so their middle values can differ a little from figures counted over all pairs. The two columns of the average journey also cover slightly different sets: every pair reached with night trains, and every pair reached without.</li>
+      <li><b>Waiting and hotels.</b> A wait through the night counts as hotel time in full; any other gap between two trains is waiting, the minimum change time included.</li>
+      <li><b>Hours later and earlier</b> are summed over all pairs of capitals, for travellers ready at 06:00 and at 17:00, and are the mean of the two. The forty most-ridden connections were taken out in turn. A few of them cut capitals off altogether, and those pairs are not in the hours.</li>
+      <li><b>Not comprehensive.</b> Some of the links the data lacks exist in reality and are only missing from the project's list.</li>
+    </ul>
+  </details>
+</div>
+<script src="app.js"></script>

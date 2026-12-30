@@ -87,6 +87,7 @@ made by `batch.cjs` (three cities) and by `batch2.cjs` with lists of cities, whi
 | `exp_sweep.cjs`, `time_js.cjs`, `dbg1.cjs` | Small experiments from the way there (exact sweep against a 30-minute grid; timing; one journey looked at). Kept for the record. |
 | `web/index.html`, `style.css`, `app.js` | The dashboard's page, as published. |
 | `web/harness.cjs`, `shot.cjs`, `text.cjs`, `tiles.cjs`, `dbg.cjs` | A local stand-in for the dashboard, to look at the page: builds `test.html`, screenshots it, gives its content as HTML, cuts a tall screenshot into tiles, looks for empty drawings. |
+| `story/` | The same findings as a page read by scrolling, a second Claude artifact. It has its own `README.md`. |
 | `make_docs.py` | The dashboard's documents (`out/docs/`) from the page, the list of data sets and `out/urls.json`. |
 | `compare_page.py`, `inspect_page.py` | The dashboard writes down what it has shown; these compare that, word for word and drawing for drawing, with the local test page. |
 
