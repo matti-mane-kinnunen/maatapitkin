@@ -22,7 +22,7 @@ from pathlib import Path
 
 import bikes_stats as engine
 import make_dogs
-from bikes_stats import Keep, Num, Ref, _amt, _eur, _euros, _given, _refs, _summary, money, span
+from bikes_stats import Keep, Num, Ref, _eur, _euros, _given, _refs, _summary, money, span
 from make_dogs import MARK
 
 CODING = "dogs_coding.txt"                     # in data/
