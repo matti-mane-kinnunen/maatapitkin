@@ -1,0 +1,6 @@
+# made again by the commands in README.md
+web/node_modules/
+web/test*.html
+*.png
+pagecheck/
+out/docs/_files.json

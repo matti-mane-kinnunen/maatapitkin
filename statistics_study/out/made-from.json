@@ -1,0 +1,15 @@
+{
+ "commit": "4dd6407f07c61c36750051f806091a4b9f979042",
+ "legs_yaml_sha256": "972757a1f7ede7e24bcd462fc318a6b39da2bb5c4b7d59e45a5600774f6ccd01",
+ "places_yaml_sha256": "c4ff889917ada39226006e143caf3fc90af6568e8150c8a87618461096863c6b",
+ "data_generated": "2026-12-29",
+ "travel_dates": [
+  "2027-01-12",
+  "2027-01-15",
+  "2027-01-16",
+  "2027-01-17"
+ ],
+ "departures": 27573,
+ "places": 303,
+ "capitals": 49
+}

@@ -1,0 +1,1 @@
+{"title": "Country outlines", "description": "Country outlines for the maps on the page, from the repository's data/basemap.geojson (Natural Earth, public domain).", "source": {"kind": "file", "url": "/_blob/8d5d64a025cbc319689417cb1c58aa99", "name": "basemap.json", "format": "json"}, "updated": {"at": "2026-12-30T20:31:25Z", "by": "Claude"}, "fixed": true}

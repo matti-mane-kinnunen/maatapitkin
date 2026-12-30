@@ -1,0 +1,1 @@
+{"title": "Day of travel", "description": "Mean hours from being ready (06:00, 17:00) until arrival on Tue, Fri, Sat and Sun, per starting city.", "source": {"kind": "file", "url": "/_blob/1be91e61098223bf6d282b2917553a71", "name": "weekday.json", "format": "json"}, "updated": {"at": "2026-12-30T20:31:25Z", "by": "Claude"}, "fixed": true}

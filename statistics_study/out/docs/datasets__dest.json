@@ -1,0 +1,1 @@
+{"title": "Destinations", "description": "One row per destination capital: journeys from the other 48 capitals summed up, with its coordinates.", "source": {"kind": "file", "url": "/_blob/9267b1b9a8b8c88876d0c12fdfafc721", "name": "dest.json", "format": "json"}, "updated": {"at": "2026-12-30T20:31:25Z", "by": "Claude"}, "fixed": true}

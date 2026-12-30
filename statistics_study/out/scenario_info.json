@@ -1,0 +1,4192 @@
+{
+ "R1|Bucharest|Budapest": {
+  "kind": "night train removed",
+  "a": "Bucharest",
+  "b": "Budapest",
+  "km": 638,
+  "journeys_using": 372
+ },
+ "R1|Zagreb|Zürich": {
+  "kind": "night train removed",
+  "a": "Zagreb",
+  "b": "Zürich",
+  "km": 595,
+  "journeys_using": 216
+ },
+ "R1|Köln|Munich": {
+  "kind": "night train removed",
+  "a": "Köln",
+  "b": "Munich",
+  "km": 455,
+  "journeys_using": 197
+ },
+ "R1|Rome|Vienna": {
+  "kind": "night train removed",
+  "a": "Rome",
+  "b": "Vienna",
+  "km": 762,
+  "journeys_using": 191
+ },
+ "R1|Belgrade|Podgorica": {
+  "kind": "night train removed",
+  "a": "Belgrade",
+  "b": "Podgorica",
+  "km": 282,
+  "journeys_using": 189
+ },
+ "R1|Istanbul|Sofia": {
+  "kind": "night train removed",
+  "a": "Istanbul",
+  "b": "Sofia",
+  "km": 505,
+  "journeys_using": 188
+ },
+ "R1|Belgrade|Skopje": {
+  "kind": "night train removed",
+  "a": "Belgrade",
+  "b": "Skopje",
+  "km": 323,
+  "journeys_using": 172
+ },
+ "R1|Hamburg|Munich": {
+  "kind": "night train removed",
+  "a": "Hamburg",
+  "b": "Munich",
+  "km": 612,
+  "journeys_using": 131
+ },
+ "R1|Belgrade|Pristina": {
+  "kind": "night train removed",
+  "a": "Belgrade",
+  "b": "Pristina",
+  "km": 246,
+  "journeys_using": 124
+ },
+ "R1|Marseille|Paris": {
+  "kind": "night train removed",
+  "a": "Marseille",
+  "b": "Paris",
+  "km": 662,
+  "journeys_using": 104
+ },
+ "R1|Budapest|Warsaw": {
+  "kind": "night train removed",
+  "a": "Budapest",
+  "b": "Warsaw",
+  "km": 543,
+  "journeys_using": 99
+ },
+ "R1|Rome|Syracuse": {
+  "kind": "night train removed",
+  "a": "Rome",
+  "b": "Syracuse",
+  "km": 588,
+  "journeys_using": 96
+ },
+ "R1|Palermo|Rome": {
+  "kind": "night train removed",
+  "a": "Palermo",
+  "b": "Rome",
+  "km": 428,
+  "journeys_using": 95
+ },
+ "R1|Munich|Vienna": {
+  "kind": "night train removed",
+  "a": "Munich",
+  "b": "Vienna",
+  "km": 357,
+  "journeys_using": 93
+ },
+ "R1|Budapest|Zürich": {
+  "kind": "night train removed",
+  "a": "Budapest",
+  "b": "Zürich",
+  "km": 793,
+  "journeys_using": 93
+ },
+ "R1|Hamburg|Stockholm": {
+  "kind": "night train removed",
+  "a": "Hamburg",
+  "b": "Stockholm",
+  "km": 810,
+  "journeys_using": 88
+ },
+ "R1|Berlin|Frankfurt": {
+  "kind": "night train removed",
+  "a": "Berlin",
+  "b": "Frankfurt",
+  "km": 423,
+  "journeys_using": 81
+ },
+ "R1|Kyiv|Warsaw": {
+  "kind": "night train removed",
+  "a": "Kyiv",
+  "b": "Warsaw",
+  "km": 688,
+  "journeys_using": 79
+ },
+ "R1|Florence|Vienna": {
+  "kind": "night train removed",
+  "a": "Florence",
+  "b": "Vienna",
+  "km": 630,
+  "journeys_using": 73
+ },
+ "R1|Berlin|Budapest": {
+  "kind": "night train removed",
+  "a": "Berlin",
+  "b": "Budapest",
+  "km": 692,
+  "journeys_using": 66
+ },
+ "R1|Glasgow|London": {
+  "kind": "night train removed",
+  "a": "Glasgow",
+  "b": "London",
+  "km": 553,
+  "journeys_using": 65
+ },
+ "R1|Belgrade|Sarajevo": {
+  "kind": "night train removed",
+  "a": "Belgrade",
+  "b": "Sarajevo",
+  "km": 195,
+  "journeys_using": 63
+ },
+ "R1|Basel|Frankfurt": {
+  "kind": "night train removed",
+  "a": "Basel",
+  "b": "Frankfurt",
+  "km": 295,
+  "journeys_using": 61
+ },
+ "R1|Hamburg|Offenburg": {
+  "kind": "night train removed",
+  "a": "Hamburg",
+  "b": "Offenburg",
+  "km": 583,
+  "journeys_using": 60
+ },
+ "R1|Vienna|Warsaw": {
+  "kind": "night train removed",
+  "a": "Vienna",
+  "b": "Warsaw",
+  "km": 557,
+  "journeys_using": 60
+ },
+ "R1|Munich|Rome": {
+  "kind": "night train removed",
+  "a": "Munich",
+  "b": "Rome",
+  "km": 698,
+  "journeys_using": 52
+ },
+ "R1|Ankara|Istanbul": {
+  "kind": "night train removed",
+  "a": "Ankara",
+  "b": "Istanbul",
+  "km": 348,
+  "journeys_using": 52
+ },
+ "R1|Sarajevo|Zagreb": {
+  "kind": "night train removed",
+  "a": "Sarajevo",
+  "b": "Zagreb",
+  "km": 288,
+  "journeys_using": 48
+ },
+ "R1|Amsterdam|Berlin": {
+  "kind": "night train removed",
+  "a": "Amsterdam",
+  "b": "Berlin",
+  "km": 574,
+  "journeys_using": 47
+ },
+ "R1|Malmö|Stockholm": {
+  "kind": "night train removed",
+  "a": "Malmö",
+  "b": "Stockholm",
+  "km": 512,
+  "journeys_using": 45
+ },
+ "R1|Bari|Milan": {
+  "kind": "night train removed",
+  "a": "Bari",
+  "b": "Milan",
+  "km": 787,
+  "journeys_using": 42
+ },
+ "R1|Copenhagen|Göteborg": {
+  "kind": "night train removed",
+  "a": "Copenhagen",
+  "b": "Göteborg",
+  "km": 231,
+  "journeys_using": 41
+ },
+ "R1|Chisinau|Kyiv": {
+  "kind": "night train removed",
+  "a": "Chisinau",
+  "b": "Kyiv",
+  "km": 400,
+  "journeys_using": 41
+ },
+ "R1|Berlin|Munich": {
+  "kind": "night train removed",
+  "a": "Berlin",
+  "b": "Munich",
+  "km": 504,
+  "journeys_using": 41
+ },
+ "R1|Prague|Przemyśl": {
+  "kind": "night train removed",
+  "a": "Prague",
+  "b": "Przemyśl",
+  "km": 597,
+  "journeys_using": 36
+ },
+ "R1|Kyiv|Lviv": {
+  "kind": "night train removed",
+  "a": "Kyiv",
+  "b": "Lviv",
+  "km": 467,
+  "journeys_using": 35
+ },
+ "R1|Nice|Paris": {
+  "kind": "night train removed",
+  "a": "Nice",
+  "b": "Paris",
+  "km": 687,
+  "journeys_using": 35
+ },
+ "R1|Stockholm|Umeå": {
+  "kind": "night train removed",
+  "a": "Stockholm",
+  "b": "Umeå",
+  "km": 514,
+  "journeys_using": 32
+ },
+ "R1|Budapest|Kyiv": {
+  "kind": "night train removed",
+  "a": "Budapest",
+  "b": "Kyiv",
+  "km": 893,
+  "journeys_using": 32
+ },
+ "R1|Frankfurt|Hamburg": {
+  "kind": "night train removed",
+  "a": "Frankfurt",
+  "b": "Hamburg",
+  "km": 394,
+  "journeys_using": 31
+ },
+ "R1|Bologna|Munich": {
+  "kind": "night train removed",
+  "a": "Bologna",
+  "b": "Munich",
+  "km": 404,
+  "journeys_using": 29
+ },
+ "R1|Hamburg|Vienna": {
+  "kind": "night train removed",
+  "a": "Hamburg",
+  "b": "Vienna",
+  "km": 745,
+  "journeys_using": 28
+ },
+ "R1|Poznań|Warsaw": {
+  "kind": "night train removed",
+  "a": "Poznań",
+  "b": "Warsaw",
+  "km": 279,
+  "journeys_using": 27
+ },
+ "R1|Basel|Berlin": {
+  "kind": "night train removed",
+  "a": "Basel",
+  "b": "Berlin",
+  "km": 690,
+  "journeys_using": 27
+ },
+ "R1|Amsterdam|Vienna": {
+  "kind": "night train removed",
+  "a": "Amsterdam",
+  "b": "Vienna",
+  "km": 938,
+  "journeys_using": 27
+ },
+ "R1|Bucharest|Chisinau": {
+  "kind": "night train removed",
+  "a": "Bucharest",
+  "b": "Chisinau",
+  "km": 357,
+  "journeys_using": 26
+ },
+ "R1|Berlin|Przemyśl": {
+  "kind": "night train removed",
+  "a": "Berlin",
+  "b": "Przemyśl",
+  "km": 722,
+  "journeys_using": 25
+ },
+ "R1|Vienna|Zürich": {
+  "kind": "night train removed",
+  "a": "Vienna",
+  "b": "Zürich",
+  "km": 592,
+  "journeys_using": 22
+ },
+ "R1|Berlin|Brussels": {
+  "kind": "night train removed",
+  "a": "Berlin",
+  "b": "Brussels",
+  "km": 650,
+  "journeys_using": 20
+ },
+ "R1|Frankfurt|Hannover": {
+  "kind": "night train removed",
+  "a": "Frankfurt",
+  "b": "Hannover",
+  "km": 264,
+  "journeys_using": 19
+ },
+ "R1|Munich|Warsaw": {
+  "kind": "night train removed",
+  "a": "Munich",
+  "b": "Warsaw",
+  "km": 811,
+  "journeys_using": 19
+ },
+ "R1|Krakow|Warsaw": {
+  "kind": "night train removed",
+  "a": "Krakow",
+  "b": "Warsaw",
+  "km": 251,
+  "journeys_using": 19
+ },
+ "R1|Amsterdam|Zürich": {
+  "kind": "night train removed",
+  "a": "Amsterdam",
+  "b": "Zürich",
+  "km": 614,
+  "journeys_using": 18
+ },
+ "R1|Helsinki|Vaasa": {
+  "kind": "night train removed",
+  "a": "Helsinki",
+  "b": "Vaasa",
+  "km": 369,
+  "journeys_using": 17
+ },
+ "R1|Genoa|Rome": {
+  "kind": "night train removed",
+  "a": "Genoa",
+  "b": "Rome",
+  "km": 403,
+  "journeys_using": 17
+ },
+ "R1|Hamburg|Köln": {
+  "kind": "night train removed",
+  "a": "Hamburg",
+  "b": "Köln",
+  "km": 357,
+  "journeys_using": 16
+ },
+ "R1|Rome|Venice": {
+  "kind": "night train removed",
+  "a": "Rome",
+  "b": "Venice",
+  "km": 394,
+  "journeys_using": 15
+ },
+ "R1|Basel|Hamburg": {
+  "kind": "night train removed",
+  "a": "Basel",
+  "b": "Hamburg",
+  "km": 689,
+  "journeys_using": 14
+ },
+ "R1|Brussels|Milan": {
+  "kind": "night train removed",
+  "a": "Brussels",
+  "b": "Milan",
+  "km": 696,
+  "journeys_using": 14
+ },
+ "R1|Rome|Trieste": {
+  "kind": "night train removed",
+  "a": "Rome",
+  "b": "Trieste",
+  "km": 430,
+  "journeys_using": 14
+ },
+ "R1|Rome|Verona": {
+  "kind": "night train removed",
+  "a": "Rome",
+  "b": "Verona",
+  "km": 411,
+  "journeys_using": 14
+ },
+ "R1|Berlin|Wroclaw": {
+  "kind": "night train removed",
+  "a": "Berlin",
+  "b": "Wroclaw",
+  "km": 298,
+  "journeys_using": 12
+ },
+ "R1|Budapest|Prague": {
+  "kind": "night train removed",
+  "a": "Budapest",
+  "b": "Prague",
+  "km": 445,
+  "journeys_using": 11
+ },
+ "R1|Prague|Vienna": {
+  "kind": "night train removed",
+  "a": "Prague",
+  "b": "Vienna",
+  "km": 254,
+  "journeys_using": 11
+ },
+ "R1|Berlin|Vienna": {
+  "kind": "night train removed",
+  "a": "Berlin",
+  "b": "Vienna",
+  "km": 528,
+  "journeys_using": 10
+ },
+ "R1|Köln|Lugano": {
+  "kind": "night train removed",
+  "a": "Köln",
+  "b": "Lugano",
+  "km": 568,
+  "journeys_using": 9
+ },
+ "R1|Prague|Zürich": {
+  "kind": "night train removed",
+  "a": "Prague",
+  "b": "Zürich",
+  "km": 527,
+  "journeys_using": 8
+ },
+ "R1|Frankfurt|Offenburg": {
+  "kind": "night train removed",
+  "a": "Frankfurt",
+  "b": "Offenburg",
+  "km": 189,
+  "journeys_using": 8
+ },
+ "R1|Amsterdam|Prague": {
+  "kind": "night train removed",
+  "a": "Amsterdam",
+  "b": "Prague",
+  "km": 711,
+  "journeys_using": 7
+ },
+ "R1|Munich|Zagreb": {
+  "kind": "night train removed",
+  "a": "Munich",
+  "b": "Zagreb",
+  "km": 424,
+  "journeys_using": 7
+ },
+ "R1|Bologna|Rome": {
+  "kind": "night train removed",
+  "a": "Bologna",
+  "b": "Rome",
+  "km": 304,
+  "journeys_using": 7
+ },
+ "R1|Berlin|Bratislava": {
+  "kind": "night train removed",
+  "a": "Berlin",
+  "b": "Bratislava",
+  "km": 553,
+  "journeys_using": 6
+ },
+ "R1|Copenhagen|Stockholm": {
+  "kind": "night train removed",
+  "a": "Copenhagen",
+  "b": "Stockholm",
+  "km": 522,
+  "journeys_using": 6
+ },
+ "R1|Munich|Plzeň": {
+  "kind": "night train removed",
+  "a": "Munich",
+  "b": "Plzeň",
+  "km": 223,
+  "journeys_using": 6
+ },
+ "R1|Krakow|Prague": {
+  "kind": "night train removed",
+  "a": "Krakow",
+  "b": "Prague",
+  "km": 393,
+  "journeys_using": 6
+ },
+ "R1|Brussels|Prague": {
+  "kind": "night train removed",
+  "a": "Brussels",
+  "b": "Prague",
+  "km": 719,
+  "journeys_using": 6
+ },
+ "R1|Bonn|Hamburg": {
+  "kind": "night train removed",
+  "a": "Bonn",
+  "b": "Hamburg",
+  "km": 371,
+  "journeys_using": 5
+ },
+ "R1|Bonn|Brussels": {
+  "kind": "night train removed",
+  "a": "Bonn",
+  "b": "Brussels",
+  "km": 194,
+  "journeys_using": 5
+ },
+ "R1|Trieste|Venice": {
+  "kind": "night train removed",
+  "a": "Trieste",
+  "b": "Venice",
+  "km": 115,
+  "journeys_using": 5
+ },
+ "R1|Bari|Rome": {
+  "kind": "night train removed",
+  "a": "Bari",
+  "b": "Rome",
+  "km": 374,
+  "journeys_using": 4
+ },
+ "R1|Köln|Milan": {
+  "kind": "night train removed",
+  "a": "Köln",
+  "b": "Milan",
+  "km": 629,
+  "journeys_using": 3
+ },
+ "R1|Berlin|Prague": {
+  "kind": "night train removed",
+  "a": "Berlin",
+  "b": "Prague",
+  "km": 281,
+  "journeys_using": 3
+ },
+ "R1|Innsbruck|Munich": {
+  "kind": "night train removed",
+  "a": "Innsbruck",
+  "b": "Munich",
+  "km": 98,
+  "journeys_using": 3
+ },
+ "R1|Athens|Thessaloniki": {
+  "kind": "night train removed",
+  "a": "Athens",
+  "b": "Thessaloniki",
+  "km": 300,
+  "journeys_using": 3
+ },
+ "R1|L'Hospitalet|Paris": {
+  "kind": "night train removed",
+  "a": "L'Hospitalet",
+  "b": "Paris",
+  "km": 700,
+  "journeys_using": 2
+ },
+ "R1|Gdansk|Warsaw": {
+  "kind": "night train removed",
+  "a": "Gdansk",
+  "b": "Warsaw",
+  "km": 291,
+  "journeys_using": 1
+ },
+ "R1|Edinburgh|Inverness": {
+  "kind": "night train removed",
+  "a": "Edinburgh",
+  "b": "Inverness",
+  "km": 181,
+  "journeys_using": 1
+ },
+ "R1|Helsinki|Oulu": {
+  "kind": "night train removed",
+  "a": "Helsinki",
+  "b": "Oulu",
+  "km": 539,
+  "journeys_using": 1
+ },
+ "R1|Berlin|Krakow": {
+  "kind": "night train removed",
+  "a": "Berlin",
+  "b": "Krakow",
+  "km": 532,
+  "journeys_using": 1
+ },
+ "R1|Berlin|Rotterdam": {
+  "kind": "night train removed",
+  "a": "Berlin",
+  "b": "Rotterdam",
+  "km": 609,
+  "journeys_using": 1
+ },
+ "R1|Rome|Villa San Giovanni": {
+  "kind": "night train removed",
+  "a": "Rome",
+  "b": "Villa San Giovanni",
+  "km": 489,
+  "journeys_using": 1
+ },
+ "R1|Messina|Palermo": {
+  "kind": "night train removed",
+  "a": "Messina",
+  "b": "Palermo",
+  "km": 192,
+  "journeys_using": 1
+ },
+ "R1|Kyiv|Przemyśl": {
+  "kind": "night train removed",
+  "a": "Kyiv",
+  "b": "Przemyśl",
+  "km": 554,
+  "journeys_using": 1
+ },
+ "R1|Livorno|Rome": {
+  "kind": "night train removed",
+  "a": "Livorno",
+  "b": "Rome",
+  "km": 255,
+  "journeys_using": 1
+ },
+ "R1|Bologna|Trieste": {
+  "kind": "night train removed",
+  "a": "Bologna",
+  "b": "Trieste",
+  "km": 230,
+  "journeys_using": 1
+ },
+ "R2|Budapest|Szeged": {
+  "kind": "connection removed",
+  "a": "Budapest",
+  "b": "Szeged",
+  "km": 162,
+  "journeys_using": 613,
+  "modes": "train"
+ },
+ "R2|Subotica|Szeged": {
+  "kind": "connection removed",
+  "a": "Subotica",
+  "b": "Szeged",
+  "km": 39,
+  "journeys_using": 613,
+  "modes": "train"
+ },
+ "R2|Belgrade|Subotica": {
+  "kind": "connection removed",
+  "a": "Belgrade",
+  "b": "Subotica",
+  "km": 155,
+  "journeys_using": 600,
+  "modes": "train"
+ },
+ "R2|Barcelona|Madrid": {
+  "kind": "connection removed",
+  "a": "Barcelona",
+  "b": "Madrid",
+  "km": 502,
+  "journeys_using": 552,
+  "modes": "train"
+ },
+ "R2|London|Paris": {
+  "kind": "connection removed",
+  "a": "London",
+  "b": "Paris",
+  "km": 344,
+  "journeys_using": 508,
+  "modes": "train"
+ },
+ "R2|Mockava|Warsaw": {
+  "kind": "connection removed",
+  "a": "Mockava",
+  "b": "Warsaw",
+  "km": 281,
+  "journeys_using": 406,
+  "modes": "train"
+ },
+ "R2|Bucharest|Budapest": {
+  "kind": "connection removed",
+  "a": "Bucharest",
+  "b": "Budapest",
+  "km": 638,
+  "journeys_using": 405,
+  "modes": "train"
+ },
+ "R2|Copenhagen|Hamburg": {
+  "kind": "connection removed",
+  "a": "Copenhagen",
+  "b": "Hamburg",
+  "km": 288,
+  "journeys_using": 394,
+  "modes": "train"
+ },
+ "R2|Barcelona|Paris": {
+  "kind": "connection removed",
+  "a": "Barcelona",
+  "b": "Paris",
+  "km": 834,
+  "journeys_using": 387,
+  "modes": "train"
+ },
+ "R2|Budapest|Vienna": {
+  "kind": "connection removed",
+  "a": "Budapest",
+  "b": "Vienna",
+  "km": 216,
+  "journeys_using": 350,
+  "modes": "train"
+ },
+ "R2|Milan|Rome": {
+  "kind": "connection removed",
+  "a": "Milan",
+  "b": "Rome",
+  "km": 479,
+  "journeys_using": 335,
+  "modes": "train"
+ },
+ "R2|Budapest|Munich": {
+  "kind": "connection removed",
+  "a": "Budapest",
+  "b": "Munich",
+  "km": 566,
+  "journeys_using": 322,
+  "modes": "train"
+ },
+ "R2|Belgrade|Skopje": {
+  "kind": "connection removed",
+  "a": "Belgrade",
+  "b": "Skopje",
+  "km": 323,
+  "journeys_using": 321,
+  "modes": "bus"
+ },
+ "R2|Belgrade|Zagreb": {
+  "kind": "connection removed",
+  "a": "Belgrade",
+  "b": "Zagreb",
+  "km": 367,
+  "journeys_using": 307,
+  "modes": "bus"
+ },
+ "R2|Mockava|Vilnius": {
+  "kind": "connection removed",
+  "a": "Mockava",
+  "b": "Vilnius",
+  "km": 130,
+  "journeys_using": 293,
+  "modes": "train"
+ },
+ "R2|Paris|Zürich": {
+  "kind": "connection removed",
+  "a": "Paris",
+  "b": "Zürich",
+  "km": 488,
+  "journeys_using": 276,
+  "modes": "train"
+ },
+ "R2|Berlin|Warsaw": {
+  "kind": "connection removed",
+  "a": "Berlin",
+  "b": "Warsaw",
+  "km": 519,
+  "journeys_using": 270,
+  "modes": "train"
+ },
+ "R2|Holyhead|London": {
+  "kind": "connection removed",
+  "a": "Holyhead",
+  "b": "London",
+  "km": 364,
+  "journeys_using": 265,
+  "modes": "train"
+ },
+ "R2|Dublin|Holyhead": {
+  "kind": "connection removed",
+  "a": "Dublin",
+  "b": "Holyhead",
+  "km": 107,
+  "journeys_using": 265,
+  "modes": "ferry"
+ },
+ "R2|Copenhagen|Malmö": {
+  "kind": "connection removed",
+  "a": "Copenhagen",
+  "b": "Malmö",
+  "km": 28,
+  "journeys_using": 256,
+  "modes": "train"
+ },
+ "R2|Munich|Stuttgart": {
+  "kind": "connection removed",
+  "a": "Munich",
+  "b": "Stuttgart",
+  "km": 189,
+  "journeys_using": 245,
+  "modes": "train"
+ },
+ "R2|Hamburg|Munich": {
+  "kind": "connection removed",
+  "a": "Hamburg",
+  "b": "Munich",
+  "km": 612,
+  "journeys_using": 234,
+  "modes": "train"
+ },
+ "R2|Brussels|Köln": {
+  "kind": "connection removed",
+  "a": "Brussels",
+  "b": "Köln",
+  "km": 184,
+  "journeys_using": 231,
+  "modes": "train"
+ },
+ "R2|Malmö|Stockholm": {
+  "kind": "connection removed",
+  "a": "Malmö",
+  "b": "Stockholm",
+  "km": 512,
+  "journeys_using": 222,
+  "modes": "train"
+ },
+ "R2|Zagreb|Zürich": {
+  "kind": "connection removed",
+  "a": "Zagreb",
+  "b": "Zürich",
+  "km": 595,
+  "journeys_using": 216,
+  "modes": "train"
+ },
+ "R2|Köln|Munich": {
+  "kind": "connection removed",
+  "a": "Köln",
+  "b": "Munich",
+  "km": 455,
+  "journeys_using": 216,
+  "modes": "train"
+ },
+ "R2|Brussels|London": {
+  "kind": "connection removed",
+  "a": "Brussels",
+  "b": "London",
+  "km": 320,
+  "journeys_using": 213,
+  "modes": "train"
+ },
+ "R2|Marseille|Paris": {
+  "kind": "connection removed",
+  "a": "Marseille",
+  "b": "Paris",
+  "km": 662,
+  "journeys_using": 207,
+  "modes": "train"
+ },
+ "R2|Bari|Rome": {
+  "kind": "connection removed",
+  "a": "Bari",
+  "b": "Rome",
+  "km": 374,
+  "journeys_using": 204,
+  "modes": "train"
+ },
+ "R2|Frankfurt|Paris": {
+  "kind": "connection removed",
+  "a": "Frankfurt",
+  "b": "Paris",
+  "km": 475,
+  "journeys_using": 201,
+  "modes": "train"
+ },
+ "R2|Munich|Vienna": {
+  "kind": "connection removed",
+  "a": "Munich",
+  "b": "Vienna",
+  "km": 357,
+  "journeys_using": 196,
+  "modes": "train"
+ },
+ "R2|Milan|Paris": {
+  "kind": "connection removed",
+  "a": "Milan",
+  "b": "Paris",
+  "km": 640,
+  "journeys_using": 196,
+  "modes": "train"
+ },
+ "R2|Hamburg|Stockholm": {
+  "kind": "connection removed",
+  "a": "Hamburg",
+  "b": "Stockholm",
+  "km": 810,
+  "journeys_using": 192,
+  "modes": "train"
+ },
+ "R2|Rome|Vatican": {
+  "kind": "connection removed",
+  "a": "Rome",
+  "b": "Vatican",
+  "km": 4,
+  "journeys_using": 192,
+  "modes": "local"
+ },
+ "R2|Rome|Syracuse": {
+  "kind": "connection removed",
+  "a": "Rome",
+  "b": "Syracuse",
+  "km": 588,
+  "journeys_using": 192,
+  "modes": "train"
+ },
+ "R2|Pozzallo|Syracuse": {
+  "kind": "connection removed",
+  "a": "Pozzallo",
+  "b": "Syracuse",
+  "km": 54,
+  "journeys_using": 192,
+  "modes": "train"
+ },
+ "R2|Pozzallo|Valletta": {
+  "kind": "connection removed",
+  "a": "Pozzallo",
+  "b": "Valletta",
+  "km": 97,
+  "journeys_using": 192,
+  "modes": "ferry"
+ },
+ "R2|Istanbul|Sofia": {
+  "kind": "connection removed",
+  "a": "Istanbul",
+  "b": "Sofia",
+  "km": 505,
+  "journeys_using": 192,
+  "modes": "bus, train"
+ },
+ "R2|Ankara|Istanbul": {
+  "kind": "connection removed",
+  "a": "Ankara",
+  "b": "Istanbul",
+  "km": 348,
+  "journeys_using": 192,
+  "modes": "train"
+ },
+ "R2|Monaco|Nice": {
+  "kind": "connection removed",
+  "a": "Monaco",
+  "b": "Nice",
+  "km": 13,
+  "journeys_using": 192,
+  "modes": "train"
+ },
+ "A2|Palermo|Tunis": {
+  "kind": "more departures",
+  "a": "Palermo",
+  "b": "Tunis",
+  "km": 316,
+  "waited_hours_today": 3540,
+  "detail": {
+   "Palermo->Tunis": {
+    "minutes": 720,
+    "departures_now": 2,
+    "assumed_per_day": 2,
+    "mode": "ferry"
+   },
+   "Tunis->Palermo": {
+    "minutes": 780,
+    "departures_now": 2,
+    "assumed_per_day": 2,
+    "mode": "ferry"
+   }
+  },
+  "mode": "ferry",
+  "departures_now": "2/2",
+  "assumed_minutes": 720
+ },
+ "A2|Algiers|Marseille": {
+  "kind": "more departures",
+  "a": "Algiers",
+  "b": "Marseille",
+  "km": 752,
+  "waited_hours_today": 2767,
+  "detail": {
+   "Algiers->Marseille": {
+    "minutes": 1800,
+    "departures_now": 1,
+    "assumed_per_day": 2,
+    "mode": "ferry"
+   },
+   "Marseille->Algiers": {
+    "minutes": 1260,
+    "departures_now": 3,
+    "assumed_per_day": 2,
+    "mode": "ferry"
+   }
+  },
+  "mode": "ferry",
+  "departures_now": "1/3",
+  "assumed_minutes": 1260
+ },
+ "A2|Barcelona|Paris": {
+  "kind": "more departures",
+  "a": "Barcelona",
+  "b": "Paris",
+  "km": 834,
+  "waited_hours_today": 2729,
+  "detail": {
+   "Barcelona->Paris": {
+    "minutes": 412,
+    "departures_now": 2,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Paris->Barcelona": {
+    "minutes": 413,
+    "departures_now": 2,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "2/2",
+  "assumed_minutes": 412
+ },
+ "A2|Mockava|Warsaw": {
+  "kind": "more departures",
+  "a": "Mockava",
+  "b": "Warsaw",
+  "km": 281,
+  "waited_hours_today": 2089,
+  "detail": {
+   "Mockava->Warsaw": {
+    "minutes": 238,
+    "departures_now": 2,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Warsaw->Mockava": {
+    "minutes": 348,
+    "departures_now": 2,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "2/2",
+  "assumed_minutes": 238
+ },
+ "A2|Algeciras|Madrid": {
+  "kind": "more departures",
+  "a": "Algeciras",
+  "b": "Madrid",
+  "km": 499,
+  "waited_hours_today": 2020,
+  "detail": {
+   "Algeciras->Madrid": {
+    "minutes": 350,
+    "departures_now": 2,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Madrid->Algeciras": {
+    "minutes": 329,
+    "departures_now": 1,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "2/1",
+  "assumed_minutes": 329
+ },
+ "A2|Pozzallo|Syracuse": {
+  "kind": "more departures",
+  "a": "Pozzallo",
+  "b": "Syracuse",
+  "km": 54,
+  "waited_hours_today": 1468,
+  "detail": {
+   "Pozzallo->Syracuse": {
+    "minutes": 68,
+    "departures_now": 6,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Syracuse->Pozzallo": {
+    "minutes": 63,
+    "departures_now": 7,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "6/7",
+  "assumed_minutes": 63
+ },
+ "A2|Badajoz|Madrid": {
+  "kind": "more departures",
+  "a": "Badajoz",
+  "b": "Madrid",
+  "km": 327,
+  "waited_hours_today": 1423,
+  "detail": {
+   "Badajoz->Madrid": {
+    "minutes": 257,
+    "departures_now": 3,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Madrid->Badajoz": {
+    "minutes": 287,
+    "departures_now": 3,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "3/3",
+  "assumed_minutes": 257
+ },
+ "A2|Istanbul|Sofia": {
+  "kind": "more departures",
+  "a": "Istanbul",
+  "b": "Sofia",
+  "km": 505,
+  "waited_hours_today": 1350,
+  "detail": {
+   "Istanbul->Sofia": {
+    "minutes": 753,
+    "departures_now": 1,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Sofia->Istanbul": {
+    "minutes": 570,
+    "departures_now": 3,
+    "assumed_per_day": 19,
+    "mode": "bus"
+   }
+  },
+  "mode": "bus/train",
+  "departures_now": "1/3",
+  "assumed_minutes": 570
+ },
+ "A2|Subotica|Szeged": {
+  "kind": "more departures",
+  "a": "Subotica",
+  "b": "Szeged",
+  "km": 39,
+  "waited_hours_today": 1346,
+  "detail": {
+   "Subotica->Szeged": {
+    "minutes": 74,
+    "departures_now": 6,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Szeged->Subotica": {
+    "minutes": 76,
+    "departures_now": 6,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "6/6",
+  "assumed_minutes": 74
+ },
+ "A2|Holyhead|London": {
+  "kind": "more departures",
+  "a": "Holyhead",
+  "b": "London",
+  "km": 364,
+  "waited_hours_today": 1340,
+  "detail": {
+   "Holyhead->London": {
+    "minutes": 224,
+    "departures_now": 2,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "London->Holyhead": {
+    "minutes": 233,
+    "departures_now": 1,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "2/1",
+  "assumed_minutes": 224
+ },
+ "A2|Belgrade|Zagreb": {
+  "kind": "more departures",
+  "a": "Belgrade",
+  "b": "Zagreb",
+  "km": 367,
+  "waited_hours_today": 1313,
+  "detail": {
+   "Belgrade->Zagreb": {
+    "minutes": 330,
+    "departures_now": 3,
+    "assumed_per_day": 19,
+    "mode": "bus"
+   },
+   "Zagreb->Belgrade": {
+    "minutes": 330,
+    "departures_now": 3,
+    "assumed_per_day": 19,
+    "mode": "bus"
+   }
+  },
+  "mode": "bus",
+  "departures_now": "3/3",
+  "assumed_minutes": 330
+ },
+ "A2|Milan|Paris": {
+  "kind": "more departures",
+  "a": "Milan",
+  "b": "Paris",
+  "km": 640,
+  "waited_hours_today": 1219,
+  "detail": {
+   "Milan->Paris": {
+    "minutes": 407,
+    "departures_now": 3,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Paris->Milan": {
+    "minutes": 401,
+    "departures_now": 4,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "3/4",
+  "assumed_minutes": 401
+ },
+ "A2|Bari|Durrës": {
+  "kind": "more departures",
+  "a": "Bari",
+  "b": "Durrës",
+  "km": 217,
+  "waited_hours_today": 1166,
+  "detail": {
+   "Bari->Durrës": {
+    "minutes": 540,
+    "departures_now": 2,
+    "assumed_per_day": 2,
+    "mode": "ferry"
+   },
+   "Durrës->Bari": {
+    "minutes": 540,
+    "departures_now": 2,
+    "assumed_per_day": 2,
+    "mode": "ferry"
+   }
+  },
+  "mode": "ferry",
+  "departures_now": "2/2",
+  "assumed_minutes": 540
+ },
+ "A2|Bari|Patras": {
+  "kind": "more departures",
+  "a": "Bari",
+  "b": "Patras",
+  "km": 524,
+  "waited_hours_today": 1086,
+  "detail": {
+   "Bari->Patras": {
+    "minutes": 1050,
+    "departures_now": 1,
+    "assumed_per_day": 2,
+    "mode": "ferry"
+   },
+   "Patras->Bari": {
+    "minutes": 1020,
+    "departures_now": 1,
+    "assumed_per_day": 2,
+    "mode": "ferry"
+   }
+  },
+  "mode": "ferry",
+  "departures_now": "1/1",
+  "assumed_minutes": 1020
+ },
+ "A2|Zagreb|Zürich": {
+  "kind": "more departures",
+  "a": "Zagreb",
+  "b": "Zürich",
+  "km": 595,
+  "waited_hours_today": 1081,
+  "detail": {
+   "Zagreb->Zürich": {
+    "minutes": 838,
+    "departures_now": 1,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Zürich->Zagreb": {
+    "minutes": 830,
+    "departures_now": 1,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "1/1",
+  "assumed_minutes": 830
+ },
+ "A2|Riga|Vilnius": {
+  "kind": "more departures",
+  "a": "Riga",
+  "b": "Vilnius",
+  "km": 263,
+  "waited_hours_today": 953,
+  "detail": {
+   "Riga->Vilnius": {
+    "minutes": 264,
+    "departures_now": 2,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Vilnius->Riga": {
+    "minutes": 262,
+    "departures_now": 2,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "2/2",
+  "assumed_minutes": 262
+ },
+ "A2|Bucharest|Budapest": {
+  "kind": "more departures",
+  "a": "Bucharest",
+  "b": "Budapest",
+  "km": 638,
+  "waited_hours_today": 940,
+  "detail": {
+   "Bucharest->Budapest": {
+    "minutes": 831,
+    "departures_now": 3,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Budapest->Bucharest": {
+    "minutes": 962,
+    "departures_now": 5,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "3/5",
+  "assumed_minutes": 831
+ },
+ "A2|Rome|Vienna": {
+  "kind": "more departures",
+  "a": "Rome",
+  "b": "Vienna",
+  "km": 762,
+  "waited_hours_today": 913,
+  "detail": {
+   "Rome->Vienna": {
+    "minutes": 896,
+    "departures_now": 1,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Vienna->Rome": {
+    "minutes": 840,
+    "departures_now": 1,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "1/1",
+  "assumed_minutes": 840
+ },
+ "A2|Rome|Syracuse": {
+  "kind": "more departures",
+  "a": "Rome",
+  "b": "Syracuse",
+  "km": 588,
+  "waited_hours_today": 850,
+  "detail": {
+   "Rome->Syracuse": {
+    "minutes": 776,
+    "departures_now": 3,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Syracuse->Rome": {
+    "minutes": 815,
+    "departures_now": 3,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "3/3",
+  "assumed_minutes": 776
+ },
+ "A2|Dublin|Holyhead": {
+  "kind": "more departures",
+  "a": "Dublin",
+  "b": "Holyhead",
+  "km": 107,
+  "waited_hours_today": 806,
+  "detail": {
+   "Dublin->Holyhead": {
+    "minutes": 210,
+    "departures_now": 4,
+    "assumed_per_day": 2,
+    "mode": "ferry"
+   },
+   "Holyhead->Dublin": {
+    "minutes": 210,
+    "departures_now": 4,
+    "assumed_per_day": 2,
+    "mode": "ferry"
+   }
+  },
+  "mode": "ferry",
+  "departures_now": "4/4",
+  "assumed_minutes": 210
+ },
+ "A2|Belgrade|Skopje": {
+  "kind": "more departures",
+  "a": "Belgrade",
+  "b": "Skopje",
+  "km": 323,
+  "waited_hours_today": 805,
+  "detail": {
+   "Belgrade->Skopje": {
+    "minutes": 375,
+    "departures_now": 1,
+    "assumed_per_day": 19,
+    "mode": "bus"
+   },
+   "Skopje->Belgrade": {
+    "minutes": 440,
+    "departures_now": 5,
+    "assumed_per_day": 19,
+    "mode": "bus"
+   }
+  },
+  "mode": "bus",
+  "departures_now": "1/5",
+  "assumed_minutes": 375
+ },
+ "A2|Skopje|Sofia": {
+  "kind": "more departures",
+  "a": "Skopje",
+  "b": "Sofia",
+  "km": 175,
+  "waited_hours_today": 796,
+  "detail": {
+   "Skopje->Sofia": {
+    "minutes": 340,
+    "departures_now": 2,
+    "assumed_per_day": 19,
+    "mode": "bus"
+   },
+   "Sofia->Skopje": {
+    "minutes": 240,
+    "departures_now": 2,
+    "assumed_per_day": 19,
+    "mode": "bus"
+   }
+  },
+  "mode": "bus",
+  "departures_now": "2/2",
+  "assumed_minutes": 240
+ },
+ "A2|Paris|Zürich": {
+  "kind": "more departures",
+  "a": "Paris",
+  "b": "Zürich",
+  "km": 488,
+  "waited_hours_today": 720,
+  "detail": {
+   "Paris->Zürich": {
+    "minutes": 244,
+    "departures_now": 5,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Zürich->Paris": {
+    "minutes": 244,
+    "departures_now": 6,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "5/6",
+  "assumed_minutes": 244
+ },
+ "A2|Budapest|Zürich": {
+  "kind": "more departures",
+  "a": "Budapest",
+  "b": "Zürich",
+  "km": 793,
+  "waited_hours_today": 686,
+  "detail": {
+   "Budapest->Zürich": {
+    "minutes": 630,
+    "departures_now": 4,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Zürich->Budapest": {
+    "minutes": 655,
+    "departures_now": 2,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "4/2",
+  "assumed_minutes": 630
+ },
+ "A2|Belgrade|Sofia": {
+  "kind": "more departures",
+  "a": "Belgrade",
+  "b": "Sofia",
+  "km": 328,
+  "waited_hours_today": 684,
+  "detail": {
+   "Belgrade->Sofia": {
+    "minutes": 450,
+    "departures_now": 1,
+    "assumed_per_day": 19,
+    "mode": "bus"
+   },
+   "Sofia->Belgrade": {
+    "minutes": 300,
+    "departures_now": 1,
+    "assumed_per_day": 19,
+    "mode": "bus"
+   }
+  },
+  "mode": "bus",
+  "departures_now": "1/1",
+  "assumed_minutes": 300
+ },
+ "A2|Palermo|Rome": {
+  "kind": "more departures",
+  "a": "Palermo",
+  "b": "Rome",
+  "km": 428,
+  "waited_hours_today": 653,
+  "detail": {
+   "Palermo->Rome": {
+    "minutes": 679,
+    "departures_now": 5,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Rome->Palermo": {
+    "minutes": 691,
+    "departures_now": 6,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "5/6",
+  "assumed_minutes": 679
+ },
+ "A2|Pozzallo|Valletta": {
+  "kind": "more departures",
+  "a": "Pozzallo",
+  "b": "Valletta",
+  "km": 97,
+  "waited_hours_today": 644,
+  "detail": {
+   "Pozzallo->Valletta": {
+    "minutes": 105,
+    "departures_now": 4,
+    "assumed_per_day": 2,
+    "mode": "ferry"
+   },
+   "Valletta->Pozzallo": {
+    "minutes": 105,
+    "departures_now": 4,
+    "assumed_per_day": 2,
+    "mode": "ferry"
+   }
+  },
+  "mode": "ferry",
+  "departures_now": "4/4",
+  "assumed_minutes": 105
+ },
+ "A2|Frankfurt|Paris": {
+  "kind": "more departures",
+  "a": "Frankfurt",
+  "b": "Paris",
+  "km": 475,
+  "waited_hours_today": 641,
+  "detail": {
+   "Frankfurt->Paris": {
+    "minutes": 222,
+    "departures_now": 7,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Paris->Frankfurt": {
+    "minutes": 221,
+    "departures_now": 7,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "7/7",
+  "assumed_minutes": 221
+ },
+ "A2|Hamburg|Stockholm": {
+  "kind": "more departures",
+  "a": "Hamburg",
+  "b": "Stockholm",
+  "km": 810,
+  "waited_hours_today": 575,
+  "detail": {
+   "Hamburg->Stockholm": {
+    "minutes": 689,
+    "departures_now": 2,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Stockholm->Hamburg": {
+    "minutes": 670,
+    "departures_now": 3,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "2/3",
+  "assumed_minutes": 670
+ },
+ "A2|Paris|Stuttgart": {
+  "kind": "more departures",
+  "a": "Paris",
+  "b": "Stuttgart",
+  "km": 499,
+  "waited_hours_today": 573,
+  "detail": {
+   "Paris->Stuttgart": {
+    "minutes": 190,
+    "departures_now": 7,
+    "assumed_per_day": 19,
+    "mode": "train"
+   },
+   "Stuttgart->Paris": {
+    "minutes": 191,
+    "departures_now": 7,
+    "assumed_per_day": 19,
+    "mode": "train"
+   }
+  },
+  "mode": "train",
+  "departures_now": "7/7",
+  "assumed_minutes": 190
+ },
+ "_screen_A1": [
+  {
+   "a": "Vienna",
+   "b": "Belgrade",
+   "km": 487,
+   "sea_share": 0.0,
+   "rough_hours": 6344
+  },
+  {
+   "a": "Vienna",
+   "b": "Subotica",
+   "km": 340,
+   "sea_share": 0.0,
+   "rough_hours": 5939
+  },
+  {
+   "a": "Budapest",
+   "b": "Belgrade",
+   "km": 316,
+   "sea_share": 0.0,
+   "rough_hours": 5848
+  },
+  {
+   "a": "Budapest",
+   "b": "Subotica",
+   "km": 162,
+   "sea_share": 0.0,
+   "rough_hours": 5815
+  },
+  {
+   "a": "Vienna",
+   "b": "Novi Sad",
+   "km": 418,
+   "sea_share": 0.0,
+   "rough_hours": 5755
+  },
+  {
+   "a": "Montpellier",
+   "b": "Avignon",
+   "km": 81,
+   "sea_share": 0.0,
+   "rough_hours": 5668
+  },
+  {
+   "a": "Belgrade",
+   "b": "Szeged",
+   "km": 160,
+   "sea_share": 0.0,
+   "rough_hours": 5344
+  },
+  {
+   "a": "Budapest",
+   "b": "Novi Sad",
+   "km": 255,
+   "sea_share": 0.0,
+   "rough_hours": 5270
+  },
+  {
+   "a": "Marseille",
+   "b": "Torino",
+   "km": 269,
+   "sea_share": 0.0,
+   "rough_hours": 5187
+  },
+  {
+   "a": "Bratislava",
+   "b": "Belgrade",
+   "km": 451,
+   "sea_share": 0.0,
+   "rough_hours": 5178
+  },
+  {
+   "a": "Marseille",
+   "b": "Milan",
+   "km": 389,
+   "sea_share": 0.0,
+   "rough_hours": 5074
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Zürich",
+   "km": 147,
+   "sea_share": 0.0,
+   "rough_hours": 5013
+  },
+  {
+   "a": "Montpellier",
+   "b": "Aix en Provence",
+   "km": 117,
+   "sea_share": 0.0,
+   "rough_hours": 4968
+  },
+  {
+   "a": "Bratislava",
+   "b": "Subotica",
+   "km": 300,
+   "sea_share": 0.0,
+   "rough_hours": 4786
+  },
+  {
+   "a": "Szeged",
+   "b": "Novi Sad",
+   "km": 111,
+   "sea_share": 0.0,
+   "rough_hours": 4747
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Böblingen",
+   "km": 94,
+   "sea_share": 0.0,
+   "rough_hours": 4705
+  },
+  {
+   "a": "Torino",
+   "b": "Montpellier",
+   "km": 344,
+   "sea_share": 0.0,
+   "rough_hours": 4691
+  },
+  {
+   "a": "Vienna",
+   "b": "Szeged",
+   "km": 357,
+   "sea_share": 0.0,
+   "rough_hours": 4666
+  },
+  {
+   "a": "Bratislava",
+   "b": "Novi Sad",
+   "km": 383,
+   "sea_share": 0.0,
+   "rough_hours": 4598
+  },
+  {
+   "a": "Belgrade",
+   "b": "Graz",
+   "km": 463,
+   "sea_share": 0.0,
+   "rough_hours": 4590
+  },
+  {
+   "a": "Milan",
+   "b": "Montpellier",
+   "km": 471,
+   "sea_share": 0.0,
+   "rough_hours": 4584
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Freiburg",
+   "km": 66,
+   "sea_share": 0.0,
+   "rough_hours": 4561
+  },
+  {
+   "a": "Subotica",
+   "b": "Linz",
+   "km": 474,
+   "sea_share": 0.0,
+   "rough_hours": 4401
+  },
+  {
+   "a": "Marseille",
+   "b": "Genoa",
+   "km": 310,
+   "sea_share": 0.0,
+   "rough_hours": 4380
+  },
+  {
+   "a": "Marseille",
+   "b": "Lugano",
+   "km": 412,
+   "sea_share": 0.0,
+   "rough_hours": 4335
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Milan",
+   "km": 362,
+   "sea_share": 0.0,
+   "rough_hours": 4194
+  },
+  {
+   "a": "Bratislava",
+   "b": "Budapest",
+   "km": 165,
+   "sea_share": 0.0,
+   "rough_hours": 4163
+  },
+  {
+   "a": "Marseille",
+   "b": "Brescia",
+   "km": 457,
+   "sea_share": 0.0,
+   "rough_hours": 4116
+  },
+  {
+   "a": "Nice",
+   "b": "Torino",
+   "km": 156,
+   "sea_share": 0.0,
+   "rough_hours": 4111
+  },
+  {
+   "a": "Nice",
+   "b": "Milan",
+   "km": 251,
+   "sea_share": 0.0,
+   "rough_hours": 4109
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Lucerne",
+   "km": 176,
+   "sea_share": 0.0,
+   "rough_hours": 4086
+  },
+  {
+   "a": "Torino",
+   "b": "Avignon",
+   "km": 263,
+   "sea_share": 0.0,
+   "rough_hours": 4074
+  },
+  {
+   "a": "Belgrade",
+   "b": "Maribor",
+   "km": 420,
+   "sea_share": 0.0,
+   "rough_hours": 4070
+  },
+  {
+   "a": "Graz",
+   "b": "Novi Sad",
+   "km": 395,
+   "sea_share": 0.0,
+   "rough_hours": 4036
+  },
+  {
+   "a": "Zagreb",
+   "b": "Salzburg",
+   "km": 316,
+   "sea_share": 0.0,
+   "rough_hours": 4012
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Heidelberg",
+   "km": 114,
+   "sea_share": 0.0,
+   "rough_hours": 4009
+  },
+  {
+   "a": "Nice",
+   "b": "Montpellier",
+   "km": 272,
+   "sea_share": 0.0,
+   "rough_hours": 3990
+  },
+  {
+   "a": "Subotica",
+   "b": "Graz",
+   "km": 342,
+   "sea_share": 0.0,
+   "rough_hours": 3974
+  },
+  {
+   "a": "Montpellier",
+   "b": "Lugano",
+   "km": 480,
+   "sea_share": 0.0,
+   "rough_hours": 3970
+  },
+  {
+   "a": "Torino",
+   "b": "Aix en Provence",
+   "km": 261,
+   "sea_share": 0.0,
+   "rough_hours": 3955
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Würzburg",
+   "km": 209,
+   "sea_share": 0.0,
+   "rough_hours": 3947
+  },
+  {
+   "a": "Sofia",
+   "b": "Szeged",
+   "km": 466,
+   "sea_share": 0.0,
+   "rough_hours": 3941
+  },
+  {
+   "a": "Milan",
+   "b": "Avignon",
+   "km": 390,
+   "sea_share": 0.0,
+   "rough_hours": 3938
+  },
+  {
+   "a": "Belgrade",
+   "b": "Pécs",
+   "km": 223,
+   "sea_share": 0.0,
+   "rough_hours": 3871
+  },
+  {
+   "a": "Milan",
+   "b": "Aix en Provence",
+   "km": 382,
+   "sea_share": 0.0,
+   "rough_hours": 3868
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Innsbruck",
+   "km": 310,
+   "sea_share": 0.0,
+   "rough_hours": 3864
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Linz",
+   "km": 485,
+   "sea_share": 0.0,
+   "rough_hours": 3827
+  },
+  {
+   "a": "Genoa",
+   "b": "Montpellier",
+   "km": 413,
+   "sea_share": 0.0,
+   "rough_hours": 3819
+  },
+  {
+   "a": "Milan",
+   "b": "Lucerne",
+   "km": 187,
+   "sea_share": 0.0,
+   "rough_hours": 3807
+  },
+  {
+   "a": "Böblingen",
+   "b": "Karlsruhe",
+   "km": 56,
+   "sea_share": 0.0,
+   "rough_hours": 3778
+  },
+  {
+   "a": "Zagreb",
+   "b": "Augsburg",
+   "km": 479,
+   "sea_share": 0.0,
+   "rough_hours": 3771
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Lugano",
+   "km": 301,
+   "sea_share": 0.0,
+   "rough_hours": 3766
+  },
+  {
+   "a": "Marseille",
+   "b": "Ventimiglia",
+   "km": 187,
+   "sea_share": 0.0,
+   "rough_hours": 3752
+  },
+  {
+   "a": "Zürich",
+   "b": "Freiburg",
+   "km": 86,
+   "sea_share": 0.0,
+   "rough_hours": 3739
+  },
+  {
+   "a": "Krakow",
+   "b": "Subotica",
+   "km": 441,
+   "sea_share": 0.0,
+   "rough_hours": 3737
+  },
+  {
+   "a": "Nice",
+   "b": "Avignon",
+   "km": 200,
+   "sea_share": 0.0,
+   "rough_hours": 3702
+  },
+  {
+   "a": "Marseille",
+   "b": "Lucerne",
+   "km": 476,
+   "sea_share": 0.0,
+   "rough_hours": 3679
+  },
+  {
+   "a": "Nice",
+   "b": "Aix en Provence",
+   "km": 159,
+   "sea_share": 0.0,
+   "rough_hours": 3679
+  },
+  {
+   "a": "Offenburg",
+   "b": "Zürich",
+   "km": 130,
+   "sea_share": 0.0,
+   "rough_hours": 3676
+  },
+  {
+   "a": "Bern",
+   "b": "Montpellier",
+   "km": 464,
+   "sea_share": 0.0,
+   "rough_hours": 3638
+  },
+  {
+   "a": "Bratislava",
+   "b": "Szeged",
+   "km": 313,
+   "sea_share": 0.0,
+   "rough_hours": 3614
+  },
+  {
+   "a": "Zagreb",
+   "b": "Linz",
+   "km": 304,
+   "sea_share": 0.0,
+   "rough_hours": 3598
+  },
+  {
+   "a": "Marseille",
+   "b": "Bern",
+   "km": 436,
+   "sea_share": 0.0,
+   "rough_hours": 3589
+  },
+  {
+   "a": "Zürich",
+   "b": "Lugano",
+   "km": 156,
+   "sea_share": 0.0,
+   "rough_hours": 3569
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Verona",
+   "km": 429,
+   "sea_share": 0.0,
+   "rough_hours": 3527
+  },
+  {
+   "a": "Maribor",
+   "b": "Novi Sad",
+   "km": 354,
+   "sea_share": 0.0,
+   "rough_hours": 3523
+  },
+  {
+   "a": "Subotica",
+   "b": "Brno",
+   "km": 413,
+   "sea_share": 0.0,
+   "rough_hours": 3521
+  },
+  {
+   "a": "Trieste",
+   "b": "Novi Sad",
+   "km": 474,
+   "sea_share": 0.0,
+   "rough_hours": 3506
+  },
+  {
+   "a": "Innsbruck",
+   "b": "Zagreb",
+   "km": 386,
+   "sea_share": 0.0,
+   "rough_hours": 3502
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Nuremberg",
+   "km": 262,
+   "sea_share": 0.0,
+   "rough_hours": 3480
+  },
+  {
+   "a": "Montpellier",
+   "b": "Geneve",
+   "km": 341,
+   "sea_share": 0.0,
+   "rough_hours": 3477
+  },
+  {
+   "a": "Nice",
+   "b": "Verona",
+   "km": 352,
+   "sea_share": 0.0,
+   "rough_hours": 3463
+  },
+  {
+   "a": "Belgrade",
+   "b": "Eger",
+   "km": 342,
+   "sea_share": 0.0,
+   "rough_hours": 3452
+  },
+  {
+   "a": "Würzburg",
+   "b": "Stuttgart",
+   "km": 126,
+   "sea_share": 0.0,
+   "rough_hours": 3436
+  },
+  {
+   "a": "Marseille",
+   "b": "Geneve",
+   "km": 331,
+   "sea_share": 0.0,
+   "rough_hours": 3430
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Venice",
+   "km": 493,
+   "sea_share": 0.0,
+   "rough_hours": 3423
+  },
+  {
+   "a": "Milan",
+   "b": "Mulhouse",
+   "km": 288,
+   "sea_share": 0.0,
+   "rough_hours": 3412
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Regensburg",
+   "km": 323,
+   "sea_share": 0.0,
+   "rough_hours": 3393
+  },
+  {
+   "a": "Munich",
+   "b": "Milan",
+   "km": 345,
+   "sea_share": 0.0,
+   "rough_hours": 3375
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Brescia",
+   "km": 388,
+   "sea_share": 0.0,
+   "rough_hours": 3368
+  },
+  {
+   "a": "Subotica",
+   "b": "Maribor",
+   "km": 312,
+   "sea_share": 0.0,
+   "rough_hours": 3364
+  },
+  {
+   "a": "Nice",
+   "b": "Lugano",
+   "km": 288,
+   "sea_share": 0.0,
+   "rough_hours": 3362
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Bolzano",
+   "km": 358,
+   "sea_share": 0.0,
+   "rough_hours": 3360
+  },
+  {
+   "a": "Brno",
+   "b": "Novi Sad",
+   "km": 499,
+   "sea_share": 0.0,
+   "rough_hours": 3357
+  },
+  {
+   "a": "Pécs",
+   "b": "Novi Sad",
+   "km": 153,
+   "sea_share": 0.0,
+   "rough_hours": 3337
+  },
+  {
+   "a": "Bern",
+   "b": "Milan",
+   "km": 212,
+   "sea_share": 0.0,
+   "rough_hours": 3337
+  },
+  {
+   "a": "Genoa",
+   "b": "Aix en Provence",
+   "km": 308,
+   "sea_share": 0.0,
+   "rough_hours": 3317
+  },
+  {
+   "a": "Ljubljana",
+   "b": "Belgrade",
+   "km": 484,
+   "sea_share": 0.0,
+   "rough_hours": 3313
+  },
+  {
+   "a": "Trieste",
+   "b": "Subotica",
+   "km": 459,
+   "sea_share": 0.0,
+   "rough_hours": 3305
+  },
+  {
+   "a": "Genoa",
+   "b": "Avignon",
+   "km": 334,
+   "sea_share": 0.0,
+   "rough_hours": 3301
+  },
+  {
+   "a": "Offenburg",
+   "b": "Böblingen",
+   "km": 82,
+   "sea_share": 0.0,
+   "rough_hours": 3298
+  },
+  {
+   "a": "Zagreb",
+   "b": "Trieste",
+   "km": 172,
+   "sea_share": 0.0,
+   "rough_hours": 3296
+  },
+  {
+   "a": "Nice",
+   "b": "Brescia",
+   "km": 310,
+   "sea_share": 0.0,
+   "rough_hours": 3293
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Torino",
+   "km": 391,
+   "sea_share": 0.0,
+   "rough_hours": 3290
+  },
+  {
+   "a": "Lugano",
+   "b": "Avignon",
+   "km": 401,
+   "sea_share": 0.0,
+   "rough_hours": 3290
+  },
+  {
+   "a": "Basel",
+   "b": "Stuttgart",
+   "km": 181,
+   "sea_share": 0.0,
+   "rough_hours": 3278
+  },
+  {
+   "a": "Zürich",
+   "b": "Metz",
+   "km": 260,
+   "sea_share": 0.0,
+   "rough_hours": 3264
+  },
+  {
+   "a": "Zagreb",
+   "b": "Graz",
+   "km": 147,
+   "sea_share": 0.0,
+   "rough_hours": 3251
+  },
+  {
+   "a": "Würzburg",
+   "b": "Mannheim",
+   "km": 112,
+   "sea_share": 0.0,
+   "rough_hours": 3239
+  },
+  {
+   "a": "Sofia",
+   "b": "Subotica",
+   "km": 475,
+   "sea_share": 0.0,
+   "rough_hours": 3210
+  },
+  {
+   "a": "Lyon",
+   "b": "Lugano",
+   "km": 318,
+   "sea_share": 0.0,
+   "rough_hours": 3205
+  },
+  {
+   "a": "Subotica",
+   "b": "Pécs",
+   "km": 111,
+   "sea_share": 0.0,
+   "rough_hours": 3197
+  },
+  {
+   "a": "Zürich",
+   "b": "Karlsruhe",
+   "km": 180,
+   "sea_share": 0.0,
+   "rough_hours": 3195
+  },
+  {
+   "a": "Frankfurt",
+   "b": "Metz",
+   "km": 211,
+   "sea_share": 0.0,
+   "rough_hours": 3195
+  },
+  {
+   "a": "Munich",
+   "b": "Bolzano",
+   "km": 183,
+   "sea_share": 0.0,
+   "rough_hours": 3194
+  },
+  {
+   "a": "Lugano",
+   "b": "Aix en Provence",
+   "km": 403,
+   "sea_share": 0.0,
+   "rough_hours": 3192
+  },
+  {
+   "a": "Krakow",
+   "b": "Szeged",
+   "km": 426,
+   "sea_share": 0.0,
+   "rough_hours": 3164
+  },
+  {
+   "a": "Torino",
+   "b": "Lugano",
+   "km": 143,
+   "sea_share": 0.0,
+   "rough_hours": 3160
+  },
+  {
+   "a": "Montpellier",
+   "b": "Ventimiglia",
+   "km": 300,
+   "sea_share": 0.0,
+   "rough_hours": 3158
+  },
+  {
+   "a": "Szeged",
+   "b": "Skopje",
+   "km": 483,
+   "sea_share": 0.0,
+   "rough_hours": 3143
+  },
+  {
+   "a": "Frankfurt",
+   "b": "Luxembourg",
+   "km": 190,
+   "sea_share": 0.0,
+   "rough_hours": 3142
+  },
+  {
+   "a": "Marseille",
+   "b": "Interlaken",
+   "km": 424,
+   "sea_share": 0.0,
+   "rough_hours": 3140
+  },
+  {
+   "a": "Sofia",
+   "b": "Novi Sad",
+   "km": 398,
+   "sea_share": 0.0,
+   "rough_hours": 3122
+  },
+  {
+   "a": "Milan",
+   "b": "Metz",
+   "km": 463,
+   "sea_share": 0.0,
+   "rough_hours": 3096
+  },
+  {
+   "a": "Montpellier",
+   "b": "Interlaken",
+   "km": 464,
+   "sea_share": 0.0,
+   "rough_hours": 3093
+  },
+  {
+   "a": "Warsaw",
+   "b": "Kaisiadorys",
+   "km": 371,
+   "sea_share": 0.0,
+   "rough_hours": 3088
+  },
+  {
+   "a": "Palermo",
+   "b": "Syracuse",
+   "km": 205,
+   "sea_share": 0.05,
+   "rough_hours": 3087
+  },
+  {
+   "a": "Strasbourg",
+   "b": "Bamberg",
+   "km": 272,
+   "sea_share": 0.0,
+   "rough_hours": 3086
+  },
+  {
+   "a": "Zagreb",
+   "b": "Brescia",
+   "km": 449,
+   "sea_share": 0.05,
+   "rough_hours": 3084
+  },
+  {
+   "a": "Brescia",
+   "b": "Avignon",
+   "km": 464,
+   "sea_share": 0.0,
+   "rough_hours": 3066
+  },
+  {
+   "a": "Torino",
+   "b": "Zürich",
+   "km": 265,
+   "sea_share": 0.0,
+   "rough_hours": 3056
+  },
+  {
+   "a": "Brescia",
+   "b": "Aix en Provence",
+   "km": 452,
+   "sea_share": 0.0,
+   "rough_hours": 3046
+  },
+  {
+   "a": "Milan",
+   "b": "Stuttgart",
+   "km": 367,
+   "sea_share": 0.0,
+   "rough_hours": 3025
+  },
+  {
+   "a": "Milan",
+   "b": "Offenburg",
+   "km": 346,
+   "sea_share": 0.0,
+   "rough_hours": 3015
+  },
+  {
+   "a": "Basel",
+   "b": "Torino",
+   "km": 276,
+   "sea_share": 0.0,
+   "rough_hours": 3012
+  },
+  {
+   "a": "Zürich",
+   "b": "Augsburg",
+   "km": 207,
+   "sea_share": 0.0,
+   "rough_hours": 3002
+  },
+  {
+   "a": "Zagreb",
+   "b": "Regensburg",
+   "km": 461,
+   "sea_share": 0.0,
+   "rough_hours": 3001
+  },
+  {
+   "a": "Zürich",
+   "b": "Verona",
+   "km": 287,
+   "sea_share": 0.0,
+   "rough_hours": 2986
+  },
+  {
+   "a": "Bern",
+   "b": "Lyon",
+   "km": 238,
+   "sea_share": 0.0,
+   "rough_hours": 2985
+  },
+  {
+   "a": "Munich",
+   "b": "Basel",
+   "km": 303,
+   "sea_share": 0.0,
+   "rough_hours": 2978
+  },
+  {
+   "a": "Würzburg",
+   "b": "Karlsruhe",
+   "km": 143,
+   "sea_share": 0.0,
+   "rough_hours": 2976
+  },
+  {
+   "a": "Nuremberg",
+   "b": "Stuttgart",
+   "km": 157,
+   "sea_share": 0.0,
+   "rough_hours": 2975
+  },
+  {
+   "a": "Luxembourg",
+   "b": "Köln",
+   "km": 160,
+   "sea_share": 0.0,
+   "rough_hours": 2973
+  },
+  {
+   "a": "Subotica",
+   "b": "Eger",
+   "km": 206,
+   "sea_share": 0.0,
+   "rough_hours": 2969
+  },
+  {
+   "a": "Milan",
+   "b": "Freiburg",
+   "km": 298,
+   "sea_share": 0.0,
+   "rough_hours": 2966
+  },
+  {
+   "a": "Warsaw",
+   "b": "Kaunas",
+   "km": 353,
+   "sea_share": 0.0,
+   "rough_hours": 2954
+  },
+  {
+   "a": "Nice",
+   "b": "Zürich",
+   "km": 420,
+   "sea_share": 0.0,
+   "rough_hours": 2954
+  },
+  {
+   "a": "Luxembourg",
+   "b": "Mannheim",
+   "km": 169,
+   "sea_share": 0.0,
+   "rough_hours": 2952
+  },
+  {
+   "a": "Lyon",
+   "b": "Lucerne",
+   "km": 301,
+   "sea_share": 0.0,
+   "rough_hours": 2941
+  },
+  {
+   "a": "Marseille",
+   "b": "Monaco",
+   "km": 171,
+   "sea_share": 0.0,
+   "rough_hours": 2936
+  },
+  {
+   "a": "Madrid",
+   "b": "Hendaye",
+   "km": 364,
+   "sea_share": 0.0,
+   "rough_hours": 2935
+  },
+  {
+   "a": "Innsbruck",
+   "b": "Milan",
+   "km": 260,
+   "sea_share": 0.0,
+   "rough_hours": 2931
+  },
+  {
+   "a": "Basel",
+   "b": "Böblingen",
+   "km": 165,
+   "sea_share": 0.0,
+   "rough_hours": 2923
+  },
+  {
+   "a": "Munich",
+   "b": "Luxembourg",
+   "km": 429,
+   "sea_share": 0.0,
+   "rough_hours": 2921
+  },
+  {
+   "a": "Würzburg",
+   "b": "Metz",
+   "km": 282,
+   "sea_share": 0.0,
+   "rough_hours": 2914
+  },
+  {
+   "a": "Zürich",
+   "b": "Ulm",
+   "km": 157,
+   "sea_share": 0.0,
+   "rough_hours": 2911
+  },
+  {
+   "a": "Zürich",
+   "b": "Brescia",
+   "km": 242,
+   "sea_share": 0.0,
+   "rough_hours": 2910
+  },
+  {
+   "a": "Budapest",
+   "b": "Wroclaw",
+   "km": 427,
+   "sea_share": 0.0,
+   "rough_hours": 2909
+  },
+  {
+   "a": "Torino",
+   "b": "Lucerne",
+   "km": 225,
+   "sea_share": 0.0,
+   "rough_hours": 2908
+  },
+  {
+   "a": "Lucerne",
+   "b": "Freiburg",
+   "km": 111,
+   "sea_share": 0.0,
+   "rough_hours": 2895
+  }
+ ],
+ "A1|Vienna|Belgrade": {
+  "kind": "new direct train",
+  "a": "Vienna",
+  "b": "Belgrade",
+  "km": 487,
+  "sea_share": 0.0,
+  "assumed_minutes": 422,
+  "departures_per_day": 8,
+  "screen_hours": 6344,
+  "today_minutes": 633
+ },
+ "A1|Vienna|Subotica": {
+  "kind": "new direct train",
+  "a": "Vienna",
+  "b": "Subotica",
+  "km": 340,
+  "sea_share": 0.0,
+  "assumed_minutes": 295,
+  "departures_per_day": 8,
+  "screen_hours": 5939,
+  "today_minutes": 439
+ },
+ "A1|Budapest|Belgrade": {
+  "kind": "new direct train",
+  "a": "Budapest",
+  "b": "Belgrade",
+  "km": 316,
+  "sea_share": 0.0,
+  "assumed_minutes": 274,
+  "departures_per_day": 8,
+  "screen_hours": 5848,
+  "today_minutes": 379
+ },
+ "A1|Budapest|Subotica": {
+  "kind": "new direct train",
+  "a": "Budapest",
+  "b": "Subotica",
+  "km": 162,
+  "sea_share": 0.0,
+  "assumed_minutes": 140,
+  "departures_per_day": 8,
+  "screen_hours": 5815,
+  "today_minutes": 239
+ },
+ "A1|Vienna|Novi Sad": {
+  "kind": "new direct train",
+  "a": "Vienna",
+  "b": "Novi Sad",
+  "km": 418,
+  "sea_share": 0.0,
+  "assumed_minutes": 362,
+  "departures_per_day": 8,
+  "screen_hours": 5755,
+  "today_minutes": 603
+ },
+ "A1|Montpellier|Avignon": {
+  "kind": "new direct train",
+  "a": "Montpellier",
+  "b": "Avignon",
+  "km": 81,
+  "sea_share": 0.0,
+  "assumed_minutes": 70,
+  "departures_per_day": 8,
+  "screen_hours": 5668,
+  "today_minutes": 160
+ },
+ "A1|Belgrade|Szeged": {
+  "kind": "new direct train",
+  "a": "Belgrade",
+  "b": "Szeged",
+  "km": 160,
+  "sea_share": 0.0,
+  "assumed_minutes": 139,
+  "departures_per_day": 8,
+  "screen_hours": 5344,
+  "today_minutes": 191
+ },
+ "A1|Budapest|Novi Sad": {
+  "kind": "new direct train",
+  "a": "Budapest",
+  "b": "Novi Sad",
+  "km": 255,
+  "sea_share": 0.0,
+  "assumed_minutes": 221,
+  "departures_per_day": 8,
+  "screen_hours": 5270,
+  "today_minutes": 349
+ },
+ "A1|Marseille|Torino": {
+  "kind": "new direct train",
+  "a": "Marseille",
+  "b": "Torino",
+  "km": 269,
+  "sea_share": 0.0,
+  "assumed_minutes": 233,
+  "departures_per_day": 8,
+  "screen_hours": 5187,
+  "today_minutes": 438
+ },
+ "A1|Marseille|Milan": {
+  "kind": "new direct train",
+  "a": "Marseille",
+  "b": "Milan",
+  "km": 389,
+  "sea_share": 0.0,
+  "assumed_minutes": 337,
+  "departures_per_day": 8,
+  "screen_hours": 5074,
+  "today_minutes": 529
+ },
+ "A1|Strasbourg|Zürich": {
+  "kind": "new direct train",
+  "a": "Strasbourg",
+  "b": "Zürich",
+  "km": 147,
+  "sea_share": 0.0,
+  "assumed_minutes": 127,
+  "departures_per_day": 8,
+  "screen_hours": 5013,
+  "today_minutes": 185
+ },
+ "A1|Montpellier|Aix en Provence": {
+  "kind": "new direct train",
+  "a": "Montpellier",
+  "b": "Aix en Provence",
+  "km": 117,
+  "sea_share": 0.0,
+  "assumed_minutes": 101,
+  "departures_per_day": 8,
+  "screen_hours": 4968,
+  "today_minutes": 137
+ },
+ "A1|Bratislava|Subotica": {
+  "kind": "new direct train",
+  "a": "Bratislava",
+  "b": "Subotica",
+  "km": 300,
+  "sea_share": 0.0,
+  "assumed_minutes": 260,
+  "departures_per_day": 8,
+  "screen_hours": 4786,
+  "today_minutes": 510
+ },
+ "A1|Szeged|Novi Sad": {
+  "kind": "new direct train",
+  "a": "Szeged",
+  "b": "Novi Sad",
+  "km": 111,
+  "sea_share": 0.0,
+  "assumed_minutes": 96,
+  "departures_per_day": 8,
+  "screen_hours": 4747,
+  "today_minutes": 161
+ },
+ "A1|Strasbourg|Böblingen": {
+  "kind": "new direct train",
+  "a": "Strasbourg",
+  "b": "Böblingen",
+  "km": 94,
+  "sea_share": 0.0,
+  "assumed_minutes": 82,
+  "departures_per_day": 8,
+  "screen_hours": 4705,
+  "today_minutes": 126
+ },
+ "A1|Torino|Montpellier": {
+  "kind": "new direct train",
+  "a": "Torino",
+  "b": "Montpellier",
+  "km": 344,
+  "sea_share": 0.0,
+  "assumed_minutes": 298,
+  "departures_per_day": 8,
+  "screen_hours": 4691,
+  "today_minutes": 386
+ },
+ "A1|Strasbourg|Freiburg": {
+  "kind": "new direct train",
+  "a": "Strasbourg",
+  "b": "Freiburg",
+  "km": 66,
+  "sea_share": 0.0,
+  "assumed_minutes": 57,
+  "departures_per_day": 8,
+  "screen_hours": 4561,
+  "today_minutes": 100
+ },
+ "A1|Marseille|Genoa": {
+  "kind": "new direct train",
+  "a": "Marseille",
+  "b": "Genoa",
+  "km": 310,
+  "sea_share": 0.0,
+  "assumed_minutes": 268,
+  "departures_per_day": 8,
+  "screen_hours": 4380,
+  "today_minutes": 406
+ },
+ "A1|Nice|Torino": {
+  "kind": "new direct train",
+  "a": "Nice",
+  "b": "Torino",
+  "km": 156,
+  "sea_share": 0.0,
+  "assumed_minutes": 135,
+  "departures_per_day": 8,
+  "screen_hours": 4111,
+  "today_minutes": 479
+ },
+ "A1|Nice|Milan": {
+  "kind": "new direct train",
+  "a": "Nice",
+  "b": "Milan",
+  "km": 251,
+  "sea_share": 0.0,
+  "assumed_minutes": 217,
+  "departures_per_day": 8,
+  "screen_hours": 4109,
+  "today_minutes": 360
+ },
+ "A1|Zagreb|Salzburg": {
+  "kind": "new direct train",
+  "a": "Zagreb",
+  "b": "Salzburg",
+  "km": 316,
+  "sea_share": 0.0,
+  "assumed_minutes": 274,
+  "departures_per_day": 8,
+  "screen_hours": 4012,
+  "today_minutes": 629
+ },
+ "A1|Sofia|Szeged": {
+  "kind": "new direct train",
+  "a": "Sofia",
+  "b": "Szeged",
+  "km": 466,
+  "sea_share": 0.0,
+  "assumed_minutes": 404,
+  "departures_per_day": 8,
+  "screen_hours": 3941,
+  "today_minutes": 593
+ },
+ "A1|Milan|Avignon": {
+  "kind": "new direct train",
+  "a": "Milan",
+  "b": "Avignon",
+  "km": 390,
+  "sea_share": 0.0,
+  "assumed_minutes": 338,
+  "departures_per_day": 8,
+  "screen_hours": 3938,
+  "today_minutes": 456
+ },
+ "A1|Böblingen|Karlsruhe": {
+  "kind": "new direct train",
+  "a": "Böblingen",
+  "b": "Karlsruhe",
+  "km": 56,
+  "sea_share": 0.0,
+  "assumed_minutes": 49,
+  "departures_per_day": 8,
+  "screen_hours": 3778,
+  "today_minutes": 84
+ },
+ "A1|Zagreb|Augsburg": {
+  "kind": "new direct train",
+  "a": "Zagreb",
+  "b": "Augsburg",
+  "km": 479,
+  "sea_share": 0.0,
+  "assumed_minutes": 415,
+  "departures_per_day": 8,
+  "screen_hours": 3771,
+  "today_minutes": 630
+ },
+ "A1|Zürich|Freiburg": {
+  "kind": "new direct train",
+  "a": "Zürich",
+  "b": "Freiburg",
+  "km": 86,
+  "sea_share": 0.0,
+  "assumed_minutes": 75,
+  "departures_per_day": 8,
+  "screen_hours": 3739,
+  "today_minutes": 114
+ },
+ "A1|Nice|Avignon": {
+  "kind": "new direct train",
+  "a": "Nice",
+  "b": "Avignon",
+  "km": 200,
+  "sea_share": 0.0,
+  "assumed_minutes": 173,
+  "departures_per_day": 8,
+  "screen_hours": 3702,
+  "today_minutes": 217
+ },
+ "A1|Offenburg|Zürich": {
+  "kind": "new direct train",
+  "a": "Offenburg",
+  "b": "Zürich",
+  "km": 130,
+  "sea_share": 0.0,
+  "assumed_minutes": 112,
+  "departures_per_day": 8,
+  "screen_hours": 3676,
+  "today_minutes": 194
+ },
+ "A1|Zagreb|Linz": {
+  "kind": "new direct train",
+  "a": "Zagreb",
+  "b": "Linz",
+  "km": 304,
+  "sea_share": 0.0,
+  "assumed_minutes": 264,
+  "departures_per_day": 8,
+  "screen_hours": 3598,
+  "today_minutes": 494
+ },
+ "A1|Würzburg|Stuttgart": {
+  "kind": "new direct train",
+  "a": "Würzburg",
+  "b": "Stuttgart",
+  "km": 126,
+  "sea_share": 0.0,
+  "assumed_minutes": 109,
+  "departures_per_day": 8,
+  "screen_hours": 3436,
+  "today_minutes": 187
+ },
+ "A1|Genoa|Aix en Provence": {
+  "kind": "new direct train",
+  "a": "Genoa",
+  "b": "Aix en Provence",
+  "km": 308,
+  "sea_share": 0.0,
+  "assumed_minutes": 267,
+  "departures_per_day": 8,
+  "screen_hours": 3317,
+  "today_minutes": 460
+ },
+ "A1|Offenburg|Böblingen": {
+  "kind": "new direct train",
+  "a": "Offenburg",
+  "b": "Böblingen",
+  "km": 82,
+  "sea_share": 0.0,
+  "assumed_minutes": 71,
+  "departures_per_day": 8,
+  "screen_hours": 3298,
+  "today_minutes": 128
+ },
+ "A1|Basel|Stuttgart": {
+  "kind": "new direct train",
+  "a": "Basel",
+  "b": "Stuttgart",
+  "km": 181,
+  "sea_share": 0.0,
+  "assumed_minutes": 157,
+  "departures_per_day": 8,
+  "screen_hours": 3278,
+  "today_minutes": 212
+ },
+ "A1|Würzburg|Mannheim": {
+  "kind": "new direct train",
+  "a": "Würzburg",
+  "b": "Mannheim",
+  "km": 112,
+  "sea_share": 0.0,
+  "assumed_minutes": 97,
+  "departures_per_day": 8,
+  "screen_hours": 3239,
+  "today_minutes": 141
+ },
+ "A1|Lyon|Lugano": {
+  "kind": "new direct train",
+  "a": "Lyon",
+  "b": "Lugano",
+  "km": 318,
+  "sea_share": 0.0,
+  "assumed_minutes": 275,
+  "departures_per_day": 8,
+  "screen_hours": 3205,
+  "today_minutes": 496
+ },
+ "A1|Frankfurt|Metz": {
+  "kind": "new direct train",
+  "a": "Frankfurt",
+  "b": "Metz",
+  "km": 211,
+  "sea_share": 0.0,
+  "assumed_minutes": 183,
+  "departures_per_day": 8,
+  "screen_hours": 3195,
+  "today_minutes": 252
+ },
+ "A1|Munich|Bolzano": {
+  "kind": "new direct train",
+  "a": "Munich",
+  "b": "Bolzano",
+  "km": 183,
+  "sea_share": 0.0,
+  "assumed_minutes": 159,
+  "departures_per_day": 8,
+  "screen_hours": 3194,
+  "today_minutes": 260
+ },
+ "A1|Lugano|Aix en Provence": {
+  "kind": "new direct train",
+  "a": "Lugano",
+  "b": "Aix en Provence",
+  "km": 403,
+  "sea_share": 0.0,
+  "assumed_minutes": 349,
+  "departures_per_day": 8,
+  "screen_hours": 3192,
+  "today_minutes": 641
+ },
+ "A1|Frankfurt|Luxembourg": {
+  "kind": "new direct train",
+  "a": "Frankfurt",
+  "b": "Luxembourg",
+  "km": 190,
+  "sea_share": 0.0,
+  "assumed_minutes": 165,
+  "departures_per_day": 8,
+  "screen_hours": 3142,
+  "today_minutes": 288
+ },
+ "A1|Warsaw|Kaisiadorys": {
+  "kind": "new direct train",
+  "a": "Warsaw",
+  "b": "Kaisiadorys",
+  "km": 371,
+  "sea_share": 0.0,
+  "assumed_minutes": 322,
+  "departures_per_day": 8,
+  "screen_hours": 3088,
+  "today_minutes": 444
+ },
+ "A1|Palermo|Syracuse": {
+  "kind": "new direct train",
+  "a": "Palermo",
+  "b": "Syracuse",
+  "km": 205,
+  "sea_share": 0.05,
+  "assumed_minutes": 177,
+  "departures_per_day": 8,
+  "screen_hours": 3087,
+  "today_minutes": 1592
+ },
+ "A1|Bern|Lyon": {
+  "kind": "new direct train",
+  "a": "Bern",
+  "b": "Lyon",
+  "km": 238,
+  "sea_share": 0.0,
+  "assumed_minutes": 206,
+  "departures_per_day": 8,
+  "screen_hours": 2985,
+  "today_minutes": 294
+ },
+ "A1|Munich|Basel": {
+  "kind": "new direct train",
+  "a": "Munich",
+  "b": "Basel",
+  "km": 303,
+  "sea_share": 0.0,
+  "assumed_minutes": 263,
+  "departures_per_day": 8,
+  "screen_hours": 2978,
+  "today_minutes": 298
+ },
+ "A1|Würzburg|Karlsruhe": {
+  "kind": "new direct train",
+  "a": "Würzburg",
+  "b": "Karlsruhe",
+  "km": 143,
+  "sea_share": 0.0,
+  "assumed_minutes": 124,
+  "departures_per_day": 8,
+  "screen_hours": 2976,
+  "today_minutes": 173
+ },
+ "A1|Nuremberg|Stuttgart": {
+  "kind": "new direct train",
+  "a": "Nuremberg",
+  "b": "Stuttgart",
+  "km": 157,
+  "sea_share": 0.0,
+  "assumed_minutes": 136,
+  "departures_per_day": 8,
+  "screen_hours": 2975,
+  "today_minutes": 218
+ },
+ "_screen_A3": [
+  {
+   "a": "Belgrade",
+   "b": "Sargans",
+   "km": 886,
+   "rough_hours": 1992
+  },
+  {
+   "a": "Sofia",
+   "b": "Vienna",
+   "km": 814,
+   "rough_hours": 1900
+  },
+  {
+   "a": "Belgrade",
+   "b": "Vaduz",
+   "km": 883,
+   "rough_hours": 1862
+  },
+  {
+   "a": "Munich",
+   "b": "Podgorica",
+   "km": 874,
+   "rough_hours": 1831
+  },
+  {
+   "a": "Belgrade",
+   "b": "Munich",
+   "km": 774,
+   "rough_hours": 1646
+  },
+  {
+   "a": "Munich",
+   "b": "Subotica",
+   "km": 654,
+   "rough_hours": 1618
+  },
+  {
+   "a": "Marseille",
+   "b": "Zürich",
+   "km": 516,
+   "rough_hours": 1618
+  },
+  {
+   "a": "Marseille",
+   "b": "Munich",
+   "km": 720,
+   "rough_hours": 1599
+  },
+  {
+   "a": "Bologna",
+   "b": "Brussels",
+   "km": 877,
+   "rough_hours": 1586
+  },
+  {
+   "a": "Marseille",
+   "b": "Stuttgart",
+   "km": 676,
+   "rough_hours": 1568
+  },
+  {
+   "a": "Basel",
+   "b": "Marseille",
+   "km": 502,
+   "rough_hours": 1512
+  },
+  {
+   "a": "Belgrade",
+   "b": "Istanbul",
+   "km": 812,
+   "rough_hours": 1493
+  },
+  {
+   "a": "Stuttgart",
+   "b": "Subotica",
+   "km": 842,
+   "rough_hours": 1492
+  },
+  {
+   "a": "Szeged",
+   "b": "Zürich",
+   "km": 891,
+   "rough_hours": 1490
+  },
+  {
+   "a": "Berlin",
+   "b": "Vilnius",
+   "km": 821,
+   "rough_hours": 1397
+  },
+  {
+   "a": "Marseille",
+   "b": "Sargans",
+   "km": 524,
+   "rough_hours": 1373
+  },
+  {
+   "a": "Prague",
+   "b": "Vilnius",
+   "km": 894,
+   "rough_hours": 1320
+  },
+  {
+   "a": "Berlin",
+   "b": "Paris",
+   "km": 874,
+   "rough_hours": 1318
+  },
+  {
+   "a": "Subotica",
+   "b": "Zürich",
+   "km": 859,
+   "rough_hours": 1316
+  },
+  {
+   "a": "Marseille",
+   "b": "Vaduz",
+   "km": 536,
+   "rough_hours": 1304
+  },
+  {
+   "a": "Nice",
+   "b": "Prague",
+   "km": 894,
+   "rough_hours": 1294
+  },
+  {
+   "a": "Luxembourg",
+   "b": "Marseille",
+   "km": 703,
+   "rough_hours": 1273
+  },
+  {
+   "a": "Paris",
+   "b": "Prague",
+   "km": 882,
+   "rough_hours": 1268
+  },
+  {
+   "a": "Budapest",
+   "b": "Mockava",
+   "km": 816,
+   "rough_hours": 1265
+  },
+  {
+   "a": "Belgrade",
+   "b": "Vienna",
+   "km": 487,
+   "rough_hours": 1255
+  },
+  {
+   "a": "Munich",
+   "b": "Szeged",
+   "km": 682,
+   "rough_hours": 1237
+  },
+  {
+   "a": "Berlin",
+   "b": "Subotica",
+   "km": 847,
+   "rough_hours": 1192
+  },
+  {
+   "a": "Mockava",
+   "b": "Vienna",
+   "km": 837,
+   "rough_hours": 1191
+  },
+  {
+   "a": "Bratislava",
+   "b": "Mockava",
+   "km": 812,
+   "rough_hours": 1173
+  },
+  {
+   "a": "Milan",
+   "b": "Subotica",
+   "km": 814,
+   "rough_hours": 1169
+  },
+  {
+   "a": "Bratislava",
+   "b": "Sofia",
+   "km": 775,
+   "rough_hours": 1164
+  },
+  {
+   "a": "Podgorica",
+   "b": "Vienna",
+   "km": 678,
+   "rough_hours": 1141
+  },
+  {
+   "a": "Bern",
+   "b": "Budapest",
+   "km": 881,
+   "rough_hours": 1138
+  },
+  {
+   "a": "Sargans",
+   "b": "Subotica",
+   "km": 788,
+   "rough_hours": 1136
+  },
+  {
+   "a": "Patras",
+   "b": "Szeged",
+   "km": 898,
+   "rough_hours": 1134
+  },
+  {
+   "a": "Patras",
+   "b": "Subotica",
+   "km": 890,
+   "rough_hours": 1127
+  },
+  {
+   "a": "Bratislava",
+   "b": "Chisinau",
+   "km": 890,
+   "rough_hours": 1100
+  },
+  {
+   "a": "Skopje",
+   "b": "Vienna",
+   "km": 794,
+   "rough_hours": 1068
+  },
+  {
+   "a": "Belgrade",
+   "b": "Patras",
+   "km": 738,
+   "rough_hours": 1064
+  },
+  {
+   "a": "Bratislava",
+   "b": "Skopje",
+   "km": 765,
+   "rough_hours": 1021
+  },
+  {
+   "a": "Köln",
+   "b": "Zagreb",
+   "km": 877,
+   "rough_hours": 1019
+  },
+  {
+   "a": "Chisinau",
+   "b": "Warsaw",
+   "km": 810,
+   "rough_hours": 1012
+  },
+  {
+   "a": "Chisinau",
+   "b": "Szeged",
+   "km": 671,
+   "rough_hours": 1012
+  },
+  {
+   "a": "Subotica",
+   "b": "Vaduz",
+   "km": 783,
+   "rough_hours": 1004
+  },
+  {
+   "a": "Belgrade",
+   "b": "Bratislava",
+   "km": 451,
+   "rough_hours": 995
+  },
+  {
+   "a": "Bratislava",
+   "b": "Podgorica",
+   "km": 659,
+   "rough_hours": 984
+  },
+  {
+   "a": "Chisinau",
+   "b": "Subotica",
+   "km": 709,
+   "rough_hours": 983
+  },
+  {
+   "a": "Subotica",
+   "b": "Warsaw",
+   "km": 688,
+   "rough_hours": 980
+  },
+  {
+   "a": "Belgrade",
+   "b": "Warsaw",
+   "km": 825,
+   "rough_hours": 977
+  },
+  {
+   "a": "Budapest",
+   "b": "Sofia",
+   "km": 628,
+   "rough_hours": 965
+  },
+  {
+   "a": "Chisinau",
+   "b": "Vilnius",
+   "km": 888,
+   "rough_hours": 959
+  },
+  {
+   "a": "Budapest",
+   "b": "Chisinau",
+   "km": 740,
+   "rough_hours": 946
+  },
+  {
+   "a": "Athens",
+   "b": "Pristina",
+   "km": 562,
+   "rough_hours": 939
+  },
+  {
+   "a": "Athens",
+   "b": "Tirana",
+   "km": 498,
+   "rough_hours": 923
+  },
+  {
+   "a": "Athens",
+   "b": "Skopje",
+   "km": 485,
+   "rough_hours": 904
+  },
+  {
+   "a": "Tirana",
+   "b": "Zagreb",
+   "km": 586,
+   "rough_hours": 884
+  },
+  {
+   "a": "Szeged",
+   "b": "Tirana",
+   "km": 547,
+   "rough_hours": 881
+  },
+  {
+   "a": "Belgrade",
+   "b": "Chisinau",
+   "km": 694,
+   "rough_hours": 867
+  },
+  {
+   "a": "Prague",
+   "b": "Subotica",
+   "km": 589,
+   "rough_hours": 864
+  },
+  {
+   "a": "Sofia",
+   "b": "Szeged",
+   "km": 466,
+   "rough_hours": 841
+  },
+  {
+   "a": "Stuttgart",
+   "b": "Zagreb",
+   "km": 610,
+   "rough_hours": 841
+  },
+  {
+   "a": "Tirana",
+   "b": "Vienna",
+   "km": 809,
+   "rough_hours": 840
+  },
+  {
+   "a": "Belgrade",
+   "b": "Prague",
+   "km": 740,
+   "rough_hours": 830
+  },
+  {
+   "a": "Sarajevo",
+   "b": "Stuttgart",
+   "km": 894,
+   "rough_hours": 823
+  },
+  {
+   "a": "Lisbon",
+   "b": "Madrid",
+   "km": 502,
+   "rough_hours": 819
+  },
+  {
+   "a": "Sofia",
+   "b": "Zagreb",
+   "km": 678,
+   "rough_hours": 816
+  },
+  {
+   "a": "Athens",
+   "b": "Sarajevo",
+   "km": 790,
+   "rough_hours": 811
+  },
+  {
+   "a": "Bucharest",
+   "b": "Vienna",
+   "km": 852,
+   "rough_hours": 800
+  },
+  {
+   "a": "Bratislava",
+   "b": "Tirana",
+   "km": 789,
+   "rough_hours": 787
+  },
+  {
+   "a": "Szeged",
+   "b": "Warsaw",
+   "km": 669,
+   "rough_hours": 783
+  },
+  {
+   "a": "Hamburg",
+   "b": "Mockava",
+   "km": 877,
+   "rough_hours": 751
+  },
+  {
+   "a": "Sofia",
+   "b": "Subotica",
+   "km": 475,
+   "rough_hours": 750
+  },
+  {
+   "a": "Subotica",
+   "b": "Tirana",
+   "km": 531,
+   "rough_hours": 738
+  },
+  {
+   "a": "Athens",
+   "b": "Podgorica",
+   "km": 621,
+   "rough_hours": 733
+  },
+  {
+   "a": "Budapest",
+   "b": "Skopje",
+   "km": 639,
+   "rough_hours": 726
+  },
+  {
+   "a": "Edinburgh",
+   "b": "Paris",
+   "km": 871,
+   "rough_hours": 723
+  },
+  {
+   "a": "Holyhead",
+   "b": "Luxembourg",
+   "km": 851,
+   "rough_hours": 705
+  },
+  {
+   "a": "Ankara",
+   "b": "Sofia",
+   "km": 852,
+   "rough_hours": 702
+  },
+  {
+   "a": "Budapest",
+   "b": "Tirana",
+   "km": 689,
+   "rough_hours": 701
+  },
+  {
+   "a": "Ljubljana",
+   "b": "Sofia",
+   "km": 792,
+   "rough_hours": 693
+  },
+  {
+   "a": "Madrid",
+   "b": "Tanger",
+   "km": 547,
+   "rough_hours": 690
+  },
+  {
+   "a": "Berlin",
+   "b": "Mockava",
+   "km": 691,
+   "rough_hours": 679
+  },
+  {
+   "a": "Kyiv",
+   "b": "Riga",
+   "km": 836,
+   "rough_hours": 671
+  },
+  {
+   "a": "Basel",
+   "b": "Zagreb",
+   "km": 668,
+   "rough_hours": 664
+  },
+  {
+   "a": "Algiers",
+   "b": "Tunis",
+   "km": 634,
+   "rough_hours": 651
+  },
+  {
+   "a": "Ljubljana",
+   "b": "Skopje",
+   "km": 714,
+   "rough_hours": 631
+  },
+  {
+   "a": "Skopje",
+   "b": "Zagreb",
+   "km": 608,
+   "rough_hours": 629
+  },
+  {
+   "a": "Prague",
+   "b": "Szeged",
+   "km": 601,
+   "rough_hours": 628
+  },
+  {
+   "a": "Skopje",
+   "b": "Szeged",
+   "km": 483,
+   "rough_hours": 597
+  },
+  {
+   "a": "Milan",
+   "b": "Zagreb",
+   "km": 528,
+   "rough_hours": 594
+  },
+  {
+   "a": "Bern",
+   "b": "Zagreb",
+   "km": 667,
+   "rough_hours": 582
+  },
+  {
+   "a": "Bratislava",
+   "b": "Monaco",
+   "km": 895,
+   "rough_hours": 559
+  },
+  {
+   "a": "Budapest",
+   "b": "Podgorica",
+   "km": 564,
+   "rough_hours": 541
+  },
+  {
+   "a": "Patras",
+   "b": "Sofia",
+   "km": 514,
+   "rough_hours": 536
+  },
+  {
+   "a": "Andorra la Vella",
+   "b": "Milan",
+   "km": 698,
+   "rough_hours": 500
+  },
+  {
+   "a": "Mockava",
+   "b": "Prague",
+   "km": 769,
+   "rough_hours": 490
+  },
+  {
+   "a": "Skopje",
+   "b": "Subotica",
+   "km": 478,
+   "rough_hours": 485
+  },
+  {
+   "a": "Pristina",
+   "b": "Vienna",
+   "km": 718,
+   "rough_hours": 479
+  },
+  {
+   "a": "Hamburg",
+   "b": "Milan",
+   "km": 899,
+   "rough_hours": 478
+  },
+  {
+   "a": "Ljubljana",
+   "b": "Podgorica",
+   "km": 553,
+   "rough_hours": 474
+  }
+ ],
+ "A3|Belgrade|Sargans": {
+  "kind": "new night train",
+  "a": "Belgrade",
+  "b": "Sargans",
+  "km": 886,
+  "assumed_minutes": 864,
+  "screen_hours": 1992,
+  "today_minutes": 1433,
+  "has_direct_day_train": 0
+ },
+ "A3|Sofia|Vienna": {
+  "kind": "new night train",
+  "a": "Sofia",
+  "b": "Vienna",
+  "km": 814,
+  "assumed_minutes": 794,
+  "screen_hours": 1900,
+  "today_minutes": 1460,
+  "has_direct_day_train": 0
+ },
+ "A3|Belgrade|Vaduz": {
+  "kind": "new night train",
+  "a": "Belgrade",
+  "b": "Vaduz",
+  "km": 883,
+  "assumed_minutes": 861,
+  "screen_hours": 1862,
+  "today_minutes": 1493,
+  "has_direct_day_train": 0
+ },
+ "A3|Munich|Podgorica": {
+  "kind": "new night train",
+  "a": "Munich",
+  "b": "Podgorica",
+  "km": 874,
+  "assumed_minutes": 853,
+  "screen_hours": 1831,
+  "today_minutes": 2175,
+  "has_direct_day_train": 0
+ },
+ "A3|Belgrade|Munich": {
+  "kind": "new night train",
+  "a": "Belgrade",
+  "b": "Munich",
+  "km": 774,
+  "assumed_minutes": 755,
+  "screen_hours": 1646,
+  "today_minutes": 957,
+  "has_direct_day_train": 0
+ },
+ "A3|Munich|Subotica": {
+  "kind": "new night train",
+  "a": "Munich",
+  "b": "Subotica",
+  "km": 654,
+  "assumed_minutes": 638,
+  "screen_hours": 1618,
+  "today_minutes": 952,
+  "has_direct_day_train": 0
+ },
+ "A3|Marseille|Zürich": {
+  "kind": "new night train",
+  "a": "Marseille",
+  "b": "Zürich",
+  "km": 516,
+  "assumed_minutes": 570,
+  "screen_hours": 1618,
+  "today_minutes": 504,
+  "has_direct_day_train": 0
+ },
+ "A3|Bologna|Brussels": {
+  "kind": "new night train",
+  "a": "Bologna",
+  "b": "Brussels",
+  "km": 877,
+  "assumed_minutes": 855,
+  "screen_hours": 1586,
+  "today_minutes": 711,
+  "has_direct_day_train": 0
+ },
+ "A3|Marseille|Stuttgart": {
+  "kind": "new night train",
+  "a": "Marseille",
+  "b": "Stuttgart",
+  "km": 676,
+  "assumed_minutes": 659,
+  "screen_hours": 1568,
+  "today_minutes": 518,
+  "has_direct_day_train": 0
+ },
+ "A3|Basel|Marseille": {
+  "kind": "new night train",
+  "a": "Basel",
+  "b": "Marseille",
+  "km": 502,
+  "assumed_minutes": 570,
+  "screen_hours": 1512,
+  "today_minutes": 443,
+  "has_direct_day_train": 0
+ },
+ "A3|Stuttgart|Subotica": {
+  "kind": "new night train",
+  "a": "Stuttgart",
+  "b": "Subotica",
+  "km": 842,
+  "assumed_minutes": 821,
+  "screen_hours": 1492,
+  "today_minutes": 1010,
+  "has_direct_day_train": 0
+ },
+ "A3|Szeged|Zürich": {
+  "kind": "new night train",
+  "a": "Szeged",
+  "b": "Zürich",
+  "km": 891,
+  "assumed_minutes": 869,
+  "screen_hours": 1490,
+  "today_minutes": 831,
+  "has_direct_day_train": 0
+ },
+ "A3|Berlin|Vilnius": {
+  "kind": "new night train",
+  "a": "Berlin",
+  "b": "Vilnius",
+  "km": 821,
+  "assumed_minutes": 800,
+  "screen_hours": 1397,
+  "today_minutes": 866,
+  "has_direct_day_train": 0
+ },
+ "A3|Prague|Vilnius": {
+  "kind": "new night train",
+  "a": "Prague",
+  "b": "Vilnius",
+  "km": 894,
+  "assumed_minutes": 872,
+  "screen_hours": 1320,
+  "today_minutes": 1110,
+  "has_direct_day_train": 0
+ },
+ "A3|Berlin|Paris": {
+  "kind": "new night train",
+  "a": "Berlin",
+  "b": "Paris",
+  "km": 874,
+  "assumed_minutes": 852,
+  "screen_hours": 1318,
+  "today_minutes": 519,
+  "has_direct_day_train": 0
+ },
+ "A3|Subotica|Zürich": {
+  "kind": "new night train",
+  "a": "Subotica",
+  "b": "Zürich",
+  "km": 859,
+  "assumed_minutes": 838,
+  "screen_hours": 1316,
+  "today_minutes": 987,
+  "has_direct_day_train": 0
+ },
+ "A3|Nice|Prague": {
+  "kind": "new night train",
+  "a": "Nice",
+  "b": "Prague",
+  "km": 894,
+  "assumed_minutes": 871,
+  "screen_hours": 1294,
+  "today_minutes": 1620,
+  "has_direct_day_train": 0
+ },
+ "A3|Paris|Prague": {
+  "kind": "new night train",
+  "a": "Paris",
+  "b": "Prague",
+  "km": 882,
+  "assumed_minutes": 860,
+  "screen_hours": 1268,
+  "today_minutes": 779,
+  "has_direct_day_train": 0
+ },
+ "A3|Budapest|Mockava": {
+  "kind": "new night train",
+  "a": "Budapest",
+  "b": "Mockava",
+  "km": 816,
+  "assumed_minutes": 795,
+  "screen_hours": 1265,
+  "today_minutes": 1439,
+  "has_direct_day_train": 0
+ },
+ "A3|Mockava|Vienna": {
+  "kind": "new night train",
+  "a": "Mockava",
+  "b": "Vienna",
+  "km": 837,
+  "assumed_minutes": 816,
+  "screen_hours": 1191,
+  "today_minutes": 804,
+  "has_direct_day_train": 0
+ },
+ "A3|Bratislava|Mockava": {
+  "kind": "new night train",
+  "a": "Bratislava",
+  "b": "Mockava",
+  "km": 812,
+  "assumed_minutes": 791,
+  "screen_hours": 1173,
+  "today_minutes": 1407,
+  "has_direct_day_train": 0
+ },
+ "A3|Bratislava|Sofia": {
+  "kind": "new night train",
+  "a": "Bratislava",
+  "b": "Sofia",
+  "km": 775,
+  "assumed_minutes": 756,
+  "screen_hours": 1164,
+  "today_minutes": 1664,
+  "has_direct_day_train": 0
+ },
+ "A3|Podgorica|Vienna": {
+  "kind": "new night train",
+  "a": "Podgorica",
+  "b": "Vienna",
+  "km": 678,
+  "assumed_minutes": 661,
+  "screen_hours": 1141,
+  "today_minutes": 1260,
+  "has_direct_day_train": 0
+ },
+ "A3|Bern|Budapest": {
+  "kind": "new night train",
+  "a": "Bern",
+  "b": "Budapest",
+  "km": 881,
+  "assumed_minutes": 859,
+  "screen_hours": 1138,
+  "today_minutes": 747,
+  "has_direct_day_train": 0
+ },
+ "A3|Patras|Szeged": {
+  "kind": "new night train",
+  "a": "Patras",
+  "b": "Szeged",
+  "km": 898,
+  "assumed_minutes": 876,
+  "screen_hours": 1134,
+  "today_minutes": 2903,
+  "has_direct_day_train": 0
+ },
+ "A3|Bratislava|Chisinau": {
+  "kind": "new night train",
+  "a": "Bratislava",
+  "b": "Chisinau",
+  "km": 890,
+  "assumed_minutes": 868,
+  "screen_hours": 1100,
+  "today_minutes": 1904,
+  "has_direct_day_train": 0
+ },
+ "A3|Köln|Zagreb": {
+  "kind": "new night train",
+  "a": "Köln",
+  "b": "Zagreb",
+  "km": 877,
+  "assumed_minutes": 855,
+  "screen_hours": 1019,
+  "today_minutes": 988,
+  "has_direct_day_train": 0
+ },
+ "A3|Chisinau|Warsaw": {
+  "kind": "new night train",
+  "a": "Chisinau",
+  "b": "Warsaw",
+  "km": 810,
+  "assumed_minutes": 790,
+  "screen_hours": 1012,
+  "today_minutes": 2354,
+  "has_direct_day_train": 0
+ },
+ "A3|Chisinau|Szeged": {
+  "kind": "new night train",
+  "a": "Chisinau",
+  "b": "Szeged",
+  "km": 671,
+  "assumed_minutes": 654,
+  "screen_hours": 1012,
+  "today_minutes": 1813,
+  "has_direct_day_train": 0
+ },
+ "A3|Budapest|Sofia": {
+  "kind": "new night train",
+  "a": "Budapest",
+  "b": "Sofia",
+  "km": 628,
+  "assumed_minutes": 612,
+  "screen_hours": 965,
+  "today_minutes": 904,
+  "has_direct_day_train": 0
+ },
+ "A4|fehmarn": {
+  "kind": "named project",
+  "label": "Fehmarnbelt tunnel: Hamburg – Copenhagen in 2 h 30",
+  "basis": "Femern A/S fact sheet (June 2026): Hamburg - Copenhagen 2 1/2 hours in future; a train every 2 h is assumed",
+  "assumed": "Hamburg–Copenhagen 2 h 30, every 2 h"
+ },
+ "A4|railbaltica": {
+  "kind": "named project",
+  "label": "Rail Baltica: Tallinn – Riga – Vilnius – Warsaw",
+  "basis": "railbaltica.org: Tallinn - Riga 1:42, Riga - Vilnius 1:54, Tallinn - Vilnius 3:38; its service plan: Tallinn - Warsaw 6:30, Vilnius - Warsaw 3:52, capitals joined every 2 h, Tallinn - Warsaw 4 a day; Riga - Warsaw 4:45 is derived",
+  "assumed": "Tallinn–Riga 1 h 42, every 2 h; Riga–Vilnius 1 h 54, every 2 h; Tallinn–Vilnius 3 h 38, every 4 h; Tallinn–Warsaw 6 h 30, every 4 h; Riga–Warsaw 4 h 45, every 4 h; Vilnius–Warsaw 3 h 52, every 2 h"
+ },
+ "A4|lyon-turin": {
+  "kind": "named project",
+  "label": "Lyon – Turin base tunnel: Lyon – Torino 1 h 47, Paris – Milan 4 h 30",
+  "basis": "FS Italiane: Turin - Lyon 1 h 47 without stops, Milan - Paris 4 1/2 hours; frequencies assumed (every 2 h, every 4 h)",
+  "assumed": "Lyon–Torino 1 h 47, every 2 h; Paris–Milan 4 h 30, every 4 h"
+ },
+ "A4|brenner": {
+  "kind": "named project",
+  "label": "Brenner base tunnel: Munich – Verona in 3 h",
+  "basis": "press reports of the target: about 3 hours (some say 2 1/2) instead of about 5; a train every 2 h is assumed",
+  "assumed": "Munich–Verona 3 h 00, every 2 h"
+ },
+ "A4|helsinki-tallinn-tunnel": {
+  "kind": "named project",
+  "label": "A Helsinki – Tallinn tunnel: 30 minutes, every hour",
+  "basis": "no project: time and frequency are an assumption",
+  "assumed": "Helsinki–Tallinn 0 h 30, every 1 h"
+ },
+ "A4|lisbon-madrid": {
+  "kind": "named project",
+  "label": "A direct Lisbon – Madrid day train: 6 h, every 4 h",
+  "basis": "no such train: time and frequency are an assumption",
+  "assumed": "Lisbon–Madrid 6 h 00, every 4 h"
+ }
+}

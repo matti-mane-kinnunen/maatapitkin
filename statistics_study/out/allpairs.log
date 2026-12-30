@@ -1,0 +1,9 @@
+worker 0: 0/303 2 s
+worker 0: 40/303 53 s
+worker 0: 80/303 103 s
+worker 0: 120/303 152 s
+worker 0: 160/303 203 s
+worker 0: 200/303 253 s
+worker 0: 240/303 304 s
+worker 0: 280/303 354 s
+worker 0 done in 381 s

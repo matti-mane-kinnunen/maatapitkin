@@ -1,0 +1,1 @@
+{"title": "Connections ridden", "description": "Per connection between two places: how many of the shortest capital-to-capital journeys ride it.", "source": {"kind": "file", "url": "/_blob/872b96fbd006927fe3b06148794579db", "name": "links.json", "format": "json"}, "updated": {"at": "2026-12-30T20:31:25Z", "by": "Claude"}, "fixed": true}
