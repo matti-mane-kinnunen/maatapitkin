@@ -15,6 +15,7 @@ import json
 import os
 import statistics as st
 import sys
+from math import fsum          # sums of decimals: the same in every Python version (plain sum() changed in 3.12)
 
 from lib import CAPS, DATES, DAY, DAYNAME, fmt_clock, km, LATER, LEGS, MAPS, PATCHED, PLACES, read_batch, REPO, take_apart, TUE
 from lib import OUT as STUDY_OUT
@@ -43,7 +44,7 @@ def med(xs):
 
 def mean(xs):
     xs = [x for x in xs if x is not None]
-    return sum(xs) / len(xs) if xs else None
+    return fsum(xs) / len(xs) if xs else None
 
 
 def waking(dep, arr):
@@ -154,8 +155,8 @@ def table_origins(od):
                "median_h_with": rd(med(w), 1), "median_h_without": rd(med(wo), 1),
                "mean_h_with": rd(mean(w), 1), "mean_h_without": rd(mean(wo), 1),
                "saved_mean_h": rd(mean(sav), 1), "saved_median_h": rd(med(sav), 1),
-               "saved_total_h": rd(sum(sav), 0) if sav else None,
-               "saved_pct": rd(100 * sum(sav) / sum(r["h_without"] for r in both), 1) if both else None,
+               "saved_total_h": rd(fsum(sav), 0) if sav else None,
+               "saved_pct": rd(100 * fsum(sav) / fsum(r["h_without"] for r in both), 1) if both else None,
                "helped": sum(1 for x in sav if x >= 0.5),
                "helped_pct": rd(100 * sum(1 for x in sav if x >= 0.5) / len(both), 0) if both else None,
                "helped_2h": sum(1 for x in sav if x >= 2),
@@ -176,9 +177,9 @@ def table_origins(od):
             row[f"within{lim}_with"] = sum(1 for x in w if x <= lim)
             row[f"within{lim}_without"] = sum(1 for x in wo if x <= lim)
         for pre, key in (("w", "h_with"), ("n", "h_without")):
-            tot = sum(r[key] for r in rs if key in r)
+            tot = fsum(r[key] for r in rs if key in r)
             for k in KINDS:
-                row[f"{pre}_{k}_pct"] = rd(100 * sum(kind_h(r, pre, k) for r in rs if key in r) / tot, 1) if tot else None
+                row[f"{pre}_{k}_pct"] = rd(100 * fsum(kind_h(r, pre, k) for r in rs if key in r) / tot, 1) if tot else None
             row[f"{pre}_total_h"] = rd(tot, 0)
         rows.append(row)
     return rows
@@ -195,11 +196,11 @@ def table_budget(od):
         rs = [r for r in od if (r["origin"] == o) or (o == "All capitals" and r["capital_origin"])]
         for pre, key, mode in (("w", "h_with", "with night trains"), ("n", "h_without", "without night trains")):
             ok = [r for r in rs if key in r]
-            tot = sum(r[key] for r in ok)
+            tot = fsum(r[key] for r in ok)
             if not ok:
                 continue
             for k in KINDS:
-                x = sum(kind_h(r, pre, k) for r in ok)
+                x = fsum(kind_h(r, pre, k) for r in ok)
                 rows.append({"origin": o, "mode": mode, "kind": LABEL[k], "hours": round(x, 1),
                              "share_pct": round(100 * x / tot, 1), "hours_per_journey": round(x / len(ok), 2),
                              "journeys": len(ok)})
@@ -359,7 +360,7 @@ def table_length(od):
                      "helped": sum(1 for r in rs if r["saved_h"] >= 0.5),
                      "helped_pct": round(100 * sum(1 for r in rs if r["saved_h"] >= 0.5) / len(rs), 1),
                      "saved_mean_h": round(mean([r["saved_h"] for r in rs]), 2),
-                     "saved_pct": round(100 * sum(r["saved_h"] for r in rs) / sum(r["h_without"] for r in rs), 1)})
+                     "saved_pct": round(100 * fsum(r["saved_h"] for r in rs) / fsum(r["h_without"] for r in rs), 1)})
     return rows
 
 
@@ -416,12 +417,12 @@ def table_summary(od, origins):
     cs = [r for r in co if r["saved_mean_h"] is not None]
     topo = max(cs, key=lambda r: r["saved_mean_h"]); lowo = min(cs, key=lambda r: r["saved_mean_h"])
     allw = [r for r in od if r["capital_origin"] and "h_with" in r]
-    tot_w = sum(r["h_with"] for r in allw)
-    comp = {k: round(100 * sum(r[f"w_{k}"] for r in allw) / tot_w, 1) for k in KINDS}
+    tot_w = fsum(r["h_with"] for r in allw)
+    comp = {k: round(100 * fsum(r[f"w_{k}"] for r in allw) / tot_w, 1) for k in KINDS}
     return [{"pairs": len(cap), "helped": len(helped), "helped_pct": round(100 * len(helped) / len(cap), 1),
              "saved_mean_h": round(mean([r["saved_h"] for r in cap]), 2),
              "saved_mean_helped_h": round(mean([r["saved_h"] for r in helped]), 2),
-             "saved_pct": round(100 * sum(r["saved_h"] for r in cap) / sum(r["h_without"] for r in cap), 1),
+             "saved_pct": round(100 * fsum(r["saved_h"] for r in cap) / fsum(r["h_without"] for r in cap), 1),
              "median_h_with": round(med([r["h_with"] for r in allw]), 1), "median_h_without": round(med([r["h_without"] for r in cap]), 1),
              "pairs_with": len(allw),
              "best_origin": best["origin"], "best_origin_h": best["median_h_with"],

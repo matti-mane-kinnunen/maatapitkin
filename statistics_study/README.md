@@ -79,7 +79,7 @@ made by `batch.cjs` (three cities) and by `batch2.cjs` with lists of cities, whi
 | `jrec.cjs` | A journey as a record, and its first departure – with the rule for journeys that start with the Rome – Vatican metro, which has no timetable. |
 | `batch2.cjs` | The journeys: per origin, travel date and night-train setting, the profile of the day (every departure worth taking, found by moving the start to one minute after the earliest first departure) and the journeys when ready at 06:00 / 17:00. `batch.cjs` is the first version, without the metro rule; kept for the record. |
 | `patch.cjs` | Drops Tuesday departures that a later day's departure matches (weekly ferries) and finds the first journey after Tuesday where none is left. |
-| `stats.py` | Every table of the dashboard. Each file it writes carries the code of the function that made it. `python3 stats.py <folder>` writes somewhere else, to compare. |
+| `stats.py` | Every table of the dashboard. Each file it writes carries the code of the function that made it. `python3 stats.py <folder>` writes somewhere else, to compare. It gives the same files at every run and in every Python version tried: equal rows are ordered by name, and decimals are added up with `math.fsum`. |
 | `history.py` | The build history from git: `out/summary.json`, `out/routes*.md` and `pairs.txt` at each commit of the update workflow. |
 | `allpairs.cjs`, `hubarr.cjs`, `candidates.py` | Candidate connections: the screens and the scenario lists. The assumptions (speeds, frequencies, the named projects and their times) are in the first lines of `candidates.py` and in its `NAMED`. |
 | `whatif.cjs` | A scenario removes legs or adds synthetic ones; the baseline journeys (ready at 06:00 and at 17:00 in each capital) are worked out again and compared. |
@@ -103,17 +103,27 @@ made by `batch.cjs` (three cities) and by `batch2.cjs` with lists of cities, whi
 | `whatif0.jsonl`, `whatif1.jsonl` (+ `.log`) | Their results. |
 | `scenarios-variant.json`, `whatif-variant.jsonl` | Rail Baltica once more with the other published times (Vilnius – Warsaw 4 h 07, Riga – Vilnius 1 h 52): 6,324 h instead of 6,368 h. |
 | `stats/*.json` | The sixteen tables of the dashboard, as `stats.py` writes them. |
-| `stats-as-uploaded/*.json` | Four of them as they went into the dashboard, where those differ – see below. |
+| `stats-as-uploaded/*.json` | The same sixteen tables exactly as they went into the dashboard – see below. |
 | `urls.json`, `docs/*.json` | Where the dashboard keeps each data file, and the documents written into the dashboard on 30.12.2026. |
 | `check_python.log` | The run of `check_python.py`. |
 
-**Four tables differ from the dashboard's copies, none in a number.** When the scripts moved here, `stats.py` was
-made to give the same file at every run: rows of equal value are now ordered by name, where their order used to
-be an accident of the run. So `places.json` has the same rows in another order, and `weekday.json` names
-Amsterdam instead of Skopje as the destination most sensitive to the travel day from Algiers (from Algiers every
-destination is equally sensitive: it is the weekly ferry). `history.json` and `whatif.json` have the same rows
-and differ only in the code they quote, as do the other two. The twelve others are byte for byte what the
-dashboard has. `stats-as-uploaded/` keeps the dashboard's copies of the four.
+**`out/stats/` is not byte for byte what the dashboard has, but no number differs.** `out/stats-as-uploaded/`
+holds the sixteen files exactly as they went into the dashboard on 30.12.2026: their SHA-256 are the ones the
+dashboard itself gives for its sixteen data files. `out/stats/` is what `stats.py` writes now, after two changes
+made when the scripts moved here, so that it gives the same files at every run and in every Python version:
+
+- Rows of equal value are ordered by name; their order used to be an accident of the run. So `places.json` has
+  the same rows in another order, and `weekday.json` names Amsterdam instead of Skopje as the destination most
+  sensitive to the travel day from Algiers – from Algiers every destination is equally sensitive (it is the
+  weekly ferry).
+- Decimals are added up with `math.fsum`. Plain `sum()` adds them up differently since Python 3.12, and a sum
+  ending in …5 then rounds the other way: with Python 3.10 and 3.11, 25 cells of `budget.json`'s column `hours`
+  came out 0.1 away from the dashboard's. With `fsum` every version gives the dashboard's numbers.
+
+In the other fourteen tables the rows are identical. Eight files are byte for byte the dashboard's (basemap,
+dephour, dest, direction, links, network, od, reach). The other eight (budget, history, length, origins, places,
+summary, weekday, whatif) differ in the code they quote, because that code changed; two of those, `places.json`
+and `weekday.json`, differ in their rows as said above.
 
 ## Checks
 
@@ -130,9 +140,10 @@ Made in the cloud workspace on 30.12.2026, on the files as they are here:
   a minute later a later one.
 - Made again from this folder, in a fresh clone of the repository, and compared with the stored files:
   `router-data.json`, `out/patch0.jsonl`, `out/patch1.jsonl`, `out/history.json`, `out/scenarios.json` and
-  `out/scenario_info.json` come out byte for byte; `out/allpairs.jsonl`, the journeys of Helsinki (32 records) and
-  the two Rail Baltica runs come out the same as data; `stats.py` gives `out/stats/` byte for byte, also with
-  other hash seeds.
+  `out/scenario_info.json`, `out/hubarr0.jsonl` and `out/hubarr1.jsonl` come out byte for byte;
+  `out/allpairs.jsonl`, the journeys of Helsinki (32 records) and the two Rail Baltica runs come out the same as
+  data; `make_docs.py` gives the 21 documents of `out/docs/` again but for their time stamp; `stats.py` gives
+  `out/stats/` byte for byte with Python 3.11, 3.12 and 3.13 and with several hash seeds.
 - The dashboard: its own check says "passed", and what it reports having shown – open at 806 px, Helsinki and
   Rome chosen – is the local test page's content word for word. The local page was looked at in light and dark at
   400, 806 and 1200 px.
