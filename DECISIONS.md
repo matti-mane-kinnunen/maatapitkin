@@ -2421,6 +2421,32 @@ the machinery in one place means that a fault is mended once.
   child's ticket or a charge without an amount. Exchange rates as in D-94.
 - tests/test_dogs_stats.py (27 tests). `in-numbers` joined the anchors of the dogs page that must stay.
 
+## D-96 The study's pages on the site: built once, committed in static/
+**Date:** 31.12.2026 · **Status:** Accepted
+
+**Context.** The statistics study (`statistics_study/`) had its findings as Claude artifacts. Matti wants to publish two
+of them, the story about night trains and "Standing still", for readers without a Claude account, interactive as they
+are.
+
+**Decision.**
+- Each is one self-contained HTML file on the site beside the maps: `night-trains.html` and `standing-still.html`.
+- They are built by `statistics_study/pages/build.cjs` and committed in `static/`, which every build of the maps
+  copies to the site. The workflows are not changed.
+- Only the columns a page uses go into it (about 0.5 MB a page instead of 2.3).
+- Nothing is loaded from other servers, and a Content-Security-Policy in the page says so. The one exception is the
+  visitor count, by the same functions as the maps' (D-56).
+- The numbers stay those of 30.12.2026, and the pages say so.
+
+**Why.** Building them in the weekly run would need d3 from npm in a job that may write to the repository or publish,
+for pages whose numbers do not change. Committed files need nothing, and a pull request shows what will be published.
+
+**Consequences.**
+- They reach the site with a run of *Update map*, not with *Update trip planner* (which changes its own files only,
+  and keeps these once they are there).
+- A changed text needs a new build; `tests/test_study_pages.py` fails until the page is built again.
+- `tests/check_pages.py` does not open them (they have no map). `statistics_study/pages/check.cjs` does, by hand.
+- New numbers mean running the study again (`statistics_study/README.md`), then building the pages.
+
 ## Template for a new decision
 
 ```

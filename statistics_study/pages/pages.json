@@ -1,0 +1,22 @@
+{
+  "night-trains.html": {
+    "source": "../story",
+    "title": "A night train is a hotel night that moves",
+    "description": "What night trains do to journeys between Europe's capitals: how many get shorter, by how much, and which connections matter most.",
+    "picture": "preview-night-trains.png",
+    "alt": "Every journey between two capitals as a dot, by hours door to door; those that night trains make shorter are blue",
+    "width": 1240,
+    "tables": ["od", "origins", "budget", "whatif", "basemap", "summary", "length"],
+    "also": ["standing-still.html", "Also: Standing still"]
+  },
+  "standing-still.html": {
+    "source": "standing-still",
+    "title": "Standing still",
+    "description": "Of every hundred hours on the way across Europe by train and ferry, 28 are spent not moving. Where they go, and what would help.",
+    "picture": "preview-standing-still.png",
+    "alt": "A hundred squares, one for each hour in a hundred: 17 waiting at changes, 11 in hotels, 72 moving",
+    "width": 1040,
+    "tables": ["budget", "od", "places", "whatif", "basemap"],
+    "also": ["night-trains.html", "Also: A night train is a hotel night that moves"]
+  }
+}

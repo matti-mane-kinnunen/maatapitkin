@@ -19,6 +19,10 @@ code from `data/us/` and the operators' own timetable files; pairs.txt and Trans
 on the same network as the maps, and what it costs with an Interrail pass or separate tickets (IDEA-28,
 D-75 – D-79). See *Trip planner* below.
 
+**The network in numbers.** https://matti-mane-kinnunen.github.io/maatapitkin/night-trains.html – what night trains do to
+journeys between the capitals – and https://matti-mane-kinnunen.github.io/maatapitkin/standing-still.html – how much of
+the time is spent waiting and in hotels. Snapshots of 30.12.2026 (`statistics_study/`, D-96).
+
 **Purpose.** To help people wondering how to plan an Interrail trip get over the first fear
 that train travel is difficult and slow: a map that shows it can be done, how long it takes,
 and a sensible way to do it. It is not a journey planner – for booking, use the operators,
@@ -49,7 +53,8 @@ data/i18n/<lang>.yaml page texts per language (en master; fi, sv, da, de, fr, it
 src/guide/<lang>.html the user guide per language
 data/basemap.geojson  country outlines for the map (Natural Earth, public domain)
 data/sources/         route lists (Eurostar, Frecce, railjet …) used with routes_to_pairs.py
-static/               files copied into the site as they are (link-preview pictures)
+static/               files copied into the site as they are (link-preview pictures; night-trains.html and standing-still.html,
+                      two pages of the statistics study, built by statistics_study/pages/ - D-96)
 social/               pictures for social-media posts: HTML cards (ticket prices from data/fares_rates.yaml via
                       make_ticket_prices.py; reservation fees written by hand) -> JPGs with render.sh (Chrome, macOS).
                       Not part of the site or the weekly build
