@@ -73,6 +73,7 @@ made by `batch.cjs` (three cities) and by `batch2.cjs` with lists of cities, whi
 
 | File | What it does |
 |---|---|
+| `RESULTS.md`, `NETWORK-STATISTICS-2026-12.md` | What came out; and the working note of the study – how it was asked for, made and checked, what was noticed on the way (a copy of the one in Matti's Claude project, 31.12.2026). |
 | `snapshot.py` | Step 0: writes `router-data.json` and `out/made-from.json`; `--check` says whether they still match the repository's data. |
 | `common.py`, `lib.py` | Where things are; the project's router and data; reading the stored journeys (with the check above); taking a journey apart into riding, waiting and hotel time – the parts must add up to the door-to-door time, or the script stops. |
 | `fast.cjs` | The search of `src/router.js` (objective "fastest") once more, with typed arrays and one shortcut that cannot change the result: a leg is skipped when the state's label already beats the best this leg could give. About 9 times faster (0.23 s a search). `withLegs` adds synthetic legs, `opt.skip` leaves legs out. |
