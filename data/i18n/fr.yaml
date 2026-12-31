@@ -4,6 +4,7 @@ weekdays_short: [dim., lun., mar., mer., jeu., ven., sam.]
 
 # --- header ---
 subtitle: "De {origin} aux capitales d’Europe et du pourtour méditerranéen en train, ferry et bus — la liaison la plus rapide selon les horaires"
+trip_link: 'Voir aussi le <a href="{url}">planificateur de voyage Interrail</a>'
 draft_note: " · <b>brouillon</b> : certaines liaisons peuvent encore manquer"
 maps_from_aria: "Cartes au départ d’autres villes"
 maps_from: "Cartes au départ de : "

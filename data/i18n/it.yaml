@@ -4,6 +4,7 @@ weekdays_short: [dom, lun, mar, mer, gio, ven, sab]
 
 # --- header ---
 subtitle: "Da {origin} alle capitali d’Europa e del Mediterraneo in treno, traghetto e autobus — il collegamento più rapido secondo gli orari"
+trip_link: 'Vedi anche il <a href="{url}">pianificatore di viaggi Interrail</a>'
 draft_note: " · <b>bozza</b>: alcuni collegamenti potrebbero ancora mancare"
 maps_from_aria: "Mappe da altre città"
 maps_from: "Mappe da: "

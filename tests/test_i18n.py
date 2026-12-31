@@ -13,6 +13,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 import i18n  # noqa: E402
+import make_map  # noqa: E402
 
 
 class Locale(unittest.TestCase):
@@ -35,6 +36,21 @@ class Locale(unittest.TestCase):
                 self.assertEqual(i18n.texts("fr")["bye"], "Bye")            # texts are still borrowed from English
                 self.assertEqual(i18n.texts("xx")["_locale"], "en-GB")      # no such language: the English page
                 self.assertEqual(i18n.texts("en")["_locale"], "en-GB")
+
+
+class TripLink(unittest.TestCase):
+    """"See also Interrail trip planner" under the subtitle of Europe's maps (IDEA-44)."""
+
+    def test_every_language_links_to_the_planner_in_that_language(self):
+        planner = {p.stem for p in (ROOT / "data" / "i18n" / "trip").glob("*.yaml")}
+        for lang in sorted(p.stem for p in (ROOT / "data" / "i18n").glob("*.yaml")):
+            with self.subTest(lang=lang):
+                own = yaml.safe_load((ROOT / "data" / "i18n" / f"{lang}.yaml").read_text(encoding="utf-8"))
+                self.assertIn("trip_link", own)
+                self.assertIn(lang, planner)
+                line = make_map.trip_link(i18n.texts(lang), lang)
+                self.assertIn(f'<a href="trip.html?lang={lang}">', line)
+                self.assertIn("Interrail", line)
 
 
 if __name__ == "__main__":

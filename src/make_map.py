@@ -111,7 +111,8 @@ def build(root: Path, net_file: str = "network.json", page_name: str = "index.ht
                .replace("__ORIGIN_FROM__", html.escape(net.get("origin_from") or (net.get("display") or {}).get(net["origin"], net["origin"])))
                .replace("__ORIGIN__", html.escape((net.get("display") or {}).get(net["origin"], net["origin"])))
                .replace("__TITLE__", html.escape(net.get("title") or "Maata pitkin"))
-               .replace("__DRAFT__", i18n.t(tx, "draft_note") if net.get("draft") else ""))
+               .replace("__DRAFT__", i18n.t(tx, "draft_note") if net.get("draft") else "")
+               .replace("__TRIP_LINK__", trip_link(tx, lang) if data == root / "data" else ""))
     if fragment:
         (out / "map.html").write_text(page)      # fragment: paste into a page or publish as is
     site.mkdir(parents=True, exist_ok=True)                  # a complete page for GitHub Pages
@@ -127,6 +128,12 @@ def build(root: Path, net_file: str = "network.json", page_name: str = "index.ht
         + head_tags(net, page_name, site, tx) +
         '</head>\n<body>\n' + re.sub(r"<title>.*?</title>\n?", "", page, count=1) + '\n</body>\n</html>\n')
     return site / page_name
+
+
+def trip_link(tx: dict, lang: str) -> str:
+    """The line under the subtitle: "See also Interrail trip planner" (IDEA-44), opened in the map's language.
+    Europe's maps only: the planner has no other network."""
+    return '<p class="trip-link">' + i18n.t(tx, "trip_link", url=f"trip.html?lang={page_lang(lang)}") + "</p>"
 
 
 def page_lang(lang: str) -> str:

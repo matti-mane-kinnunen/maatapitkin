@@ -80,7 +80,7 @@ ${read("style.css")}
 </head>
 <body>
 <div class="pg">
-<nav class="pg-top"><a href="${SITE}">Maata pitkin: the maps</a><a href="${cfg.also[0]}">${esc(cfg.also[1])}</a></nav>
+<nav class="pg-top"><a href="${SITE}">Maata pitkin: the maps</a><a href="${SITE}trip.html">Interrail trip planner</a><a href="${cfg.also[0]}">${esc(cfg.also[1])}</a></nav>
 <noscript><p>The numbers and charts on this page are drawn by JavaScript, which is switched off.</p></noscript>
 <main>
 ${html}</main>

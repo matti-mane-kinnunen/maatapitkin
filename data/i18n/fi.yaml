@@ -6,6 +6,7 @@ weekdays_short: [su, ma, ti, ke, to, pe, la]
 
 # --- otsikko ---
 subtitle: "{origin_from} pääkaupunkeihin Euroopassa ja Välimeren ympärillä junalla, laivalla ja bussilla — nopeimmat yhteydet aikataulutiedoista"
+trip_link: 'Katso myös <a href="{url}">Interrail-matkasuunnittelija</a>'
 draft_note: " · <b>luonnos</b>: osa yhteyksistä voi vielä puuttua"
 maps_from_aria: "Kartat muista lähtökaupungeista"
 maps_from: "Kartat: "

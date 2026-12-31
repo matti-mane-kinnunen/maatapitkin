@@ -7,6 +7,7 @@ weekdays_short: [Sun, Mon, Tue, Wed, Thu, Fri, Sat]
 
 # --- header ---
 subtitle: "{origin} to capitals in Europe and around the Mediterranean by train, ferry and bus — fastest connection from the timetable data"
+trip_link: 'See also <a href="{url}">Interrail trip planner</a>'
 draft_note: " · <b>draft</b>: some connections may still be missing"
 maps_from_aria: "Maps from other cities"
 maps_from: "Maps from: "

@@ -4,6 +4,7 @@ weekdays_short: [So, Mo, Di, Mi, Do, Fr, Sa]
 
 # --- Kopf ---
 subtitle: "Ab {origin} in die Hauptstädte Europas und rund ums Mittelmeer mit Zug, Fähre und Bus — schnellste Verbindung laut Fahrplandaten"
+trip_link: 'Siehe auch den <a href="{url}">Interrail-Reiseplaner</a>'
 draft_note: " · <b>Entwurf</b>: einige Verbindungen können noch fehlen"
 maps_from_aria: "Karten ab anderen Städten"
 maps_from: "Karten ab: "

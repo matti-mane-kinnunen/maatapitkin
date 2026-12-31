@@ -4,6 +4,7 @@ weekdays_short: [sön, mån, tis, ons, tors, fre, lör]
 
 # --- rubrik ---
 subtitle: "Från {origin} till huvudstäder i Europa och runt Medelhavet med tåg, färja och buss — snabbaste förbindelsen enligt tidtabellerna"
+trip_link: 'Se även <a href="{url}">Interrail-reseplaneraren</a>'
 draft_note: " · <b>utkast</b>: vissa förbindelser kan fortfarande saknas"
 maps_from_aria: "Kartor från andra städer"
 maps_from: "Kartor från: "
