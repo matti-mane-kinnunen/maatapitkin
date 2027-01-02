@@ -10,3 +10,39 @@ Freiburg -> Offenburg | TGV INOUI   # TGV inside Germany: as above
 Offenburg -> Freiburg | TGV INOUI   # the same
 Zürich -> Basel | EC            # EuroCity from Italy, inside Switzerland: reservation only to / from Italy (rail.cc; 17.12.2026)
 Frankfurt -> Basel | EC         # the same train in Germany / Switzerland: no reservation needed
+# --- issue #52 (lookup for the week of 12.1.2027; Matti's check + Claude, 2.1.2027) ---
+# The ICEs to / from France (ICE 95xx) on a leg inside Germany: as Munich - Stuttgart above. bahn.de FAQ "Ich reise nur
+# innerhalb Deutschlands ...": the compulsory reservation is for cross-border journeys only; interrail.com: EUR 19 to / from France
+Augsburg -> Munich | ICE        # ICE to / from France, inside Germany: reservation optional (bahn.de FAQ; 2.1.2027)
+Munich -> Augsburg | ICE        # the same
+Stuttgart -> Augsburg | ICE     # the same
+Stuttgart -> Ulm | ICE          # the same
+Stuttgart -> Karlsruhe | ICE    # the same
+Karlsruhe -> Stuttgart | ICE    # the same
+Frankfurt -> Mannheim | ICE     # the same
+Mannheim -> Frankfurt | ICE     # the same
+Frankfurt -> Karlsruhe | ICE    # the same
+Mannheim -> Karlsruhe | ICE     # the same
+# EC 150 / 151 Frankfurt - Basel - Zürich - Lugano - Milan: compulsory only to / from / inside Italy, as Frankfurt - Basel
+# above (interrail.com, trains in Germany: "Eurocity (EC) trains to/from/within Italy"; bahn.de FAQ on SBB; 2.1.2027)
+Frankfurt -> Mannheim | EC      # Frankfurt - Milan EuroCity inside Germany: no reservation needed
+Mannheim -> Frankfurt | EC      # the same
+Frankfurt -> Karlsruhe | EC     # the same
+Karlsruhe -> Frankfurt | EC     # the same
+Mannheim -> Karlsruhe | EC      # the same
+Karlsruhe -> Mannheim | EC      # the same
+Karlsruhe -> Freiburg | EC      # the same
+Freiburg -> Karlsruhe | EC      # the same
+Basel -> Lugano | EC            # the same train inside Switzerland
+# EuroCity Basel - Bern - Milan (EC 61 / 65 / 67) and Geneva - Milan - Venice (EC 41 / 146) inside Switzerland: compulsory
+# only on cross-border journeys (bahn.de FAQ "internationale-reise-sbb-reservierungspflicht"; rail.cc; 2.1.2027)
+Basel -> Bern | EC              # EuroCity to Italy, inside Switzerland: no reservation needed
+Geneve -> Lausanne | EC         # the same
+Lausanne -> Geneve | EC         # the same
+# "TER 184xx" is the RegioExpress RE33 Annemasse - Geneva - Lausanne - St-Maurice (18481 = RE 33 in the official Swiss
+# timetable, field 151, 2025 edition): a regional train, no reservations. Why the data says "compulsory" is not known.
+Geneve -> Lausanne | TER        # RE33 regional express: no reservation
+Lausanne -> Geneve | TER        # the same
+# "Stuttgart, Charlottenplatz -> Sindelfingen, Sifi.Marktpl.(BBstr)": not a train - from a Stadtbahn / bus stop to a bus
+# stop; which line it is was not found (2.1.2027). No Interrail fee either way.
+Stuttgart -> Böblingen | Stuttgart,   # a road service among the "direct trains", not a train
