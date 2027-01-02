@@ -150,6 +150,19 @@ rules:
   - {service: "^(NJ|EN)\\b|Nightjet|EuroNight", fee: 14, plus: 1}
   - {service: "European Sleeper|^ES( ?4\\d\\d)?$", fee: [11, 21], plus: 1}   # "ES" alone from Transitous, "ES 452" by hand
   - {service: "^NT$", countries: [SE, "*"], fee: 18.5}                                   # RDC EuroNight Berlin / Hamburg - Stockholm ("NT" in the data) on a day leg: seat EUR 18.50 (interrail.com, 17.12.2026)
+  # Snälltåget's day train Stockholm - Malmö - Copenhagen - Hamburg (trains 306 / 307): a seat reservation is compulsory
+  # with a pass (interrail.com, international fees; check_reservations.py, issue #52, 2.1.2027). In our data it is
+  # "083 000306 / 083 000307" from Transitous, "IC 306" by hand and plain "IC" on the Sweden - Germany pairs: Stockholm -
+  # Hamburg there is this train and the EuroNight (lookup 28.12.2026), a paid reservation either way. Snälltåget's own
+  # Interrail prices for 2027 (snalltaget.se/en/interrail, read 2.1.2027), low / high season: Malmö or Copenhagen -
+  # Stockholm SEK 49 / 49; Copenhagen - Hamburg 49 / 199; Malmö - Hamburg 99 / 199; Stockholm - Hamburg 149 / 299.
+  # In euros at about SEK 11 (interrail.com: EUR 4.50 - 14 for SEK 49 - 149). A range runs from the low-season to the
+  # high-season price; Sweden - Germany from Malmö in low season (99) to Stockholm in high season (299).
+  # No `plus`: whether a Plus Pass includes Snälltåget is not checked.
+  - {service: "^(083 0*|IC ?)30[67]$", countries: [SE, SE], fee: 4.5}
+  - {service: "^(083 0*|IC ?)30[67]$", countries: [DK, SE], fee: 4.5}
+  - {service: "^(083 0*|IC ?)30[67]$", countries: [DK, DE], fee: [4.5, 18]}
+  - {service: "^(083 0*|IC ?)30[67]$|^IC$", countries: [SE, DE], fee: [9, 27]}
   # Hungary: InterCity seat reservation EUR 3, a night train EUR 40 (Matti 13.12.2026); Norway: EUR 9 (Matti) -
   # after the night trains above, so Norway's night trains F4-F6 keep the berth
   - {service: "InterCity|^IC\\b|^EN", countries: [HU, "*"], night: true, fee: night_berth}
